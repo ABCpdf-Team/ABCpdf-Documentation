@@ -115,3 +115,23 @@ For these reasons ABCpdf operates a dual security policy. Binaries we produce ar
 HTML conversion is a common task and in most situations it is safe. However be cautious about allowing untrusted input here as HTML can pull in many different technologies and it exposes quite a wide attack surface. While ABCpdf .NET has many layers of defense here it is best to apply your own too. More details may be found in the [HTML / CSS Rendering](g-htmlrender.md) section of the documentation.
 
 Document rendering shows you how a document should appear but it does not say anything about the validity of a document. It is easy to craft a document which has a part which looks like a signature - so it may appear to be signed even though it is not. If you are relying on document signatures you must validate them in your code and report the results back to the user so that they are not mislead.
+
+## <a id="tempfiles"></a>Temporary Files
+
+ABCpdf uses temporary files for a variety of purposes. For example the HTML engines run as separate worker processes and the requests, the replies, the PDFs they produce and their caches are all held in temporary directories. Anyone who can read these files can see what you are converting. Anyone who can change them can change your output.
+
+So the temporary directory needs to be private to the account ABCpdf runs as.
+
+Windows...
+
+By default ABCpdf uses the temporary directory of the account it runs as. For most accounts this is in the user profile and only that account, SYSTEM and Administrators can use it. For accounts with no profile loaded it is C:\\Windows\\Temp. Here other accounts can create files, but by default what they create belongs to them and what you create belongs to you, so they cannot read or change your files. So the default is generally good.
+
+However this protection comes from the configuration rather than from ABCpdf. If you change the TEMP or TMP environment variables, or set the [TempDirectory](d-registrykeys.md) override, to point at a shared location you lose it. Similarly if you loosen the permissions on C:\\Windows\\Temp. If you do any of these things make sure only the account ABCpdf runs as can use the directory.
+
+Linux...
+
+Linux works in a different way. The temporary directory /tmp is shared by every account. What is created there can normally be read by all, because of the default permissions. Also the owner of a directory can rename or replace anything in it. So a shared directory under /tmp is not safe even if the files in it are protected.
+
+For this reason ABCpdf on Linux uses a directory which belongs to the account it runs as - /tmp/ABCpdf-\<uid>, where \<uid> is the numeric id of the account. ABCpdf creates it so that only that account can use it. If it already exists, it must be a directory owned by that account, and ABCpdf makes it private again if its permissions have been changed. Otherwise ABCpdf reports an error rather than use it. The directory it is in, normally /tmp, must be sticky if other accounts can write to it. This behavior can be controlled using the [IPCSecurity](d-registrykeys.md) override.
+
+If you set the TempDirectory override, ABCpdf uses the directory you specify as it is. Make sure only the account ABCpdf runs as can use it.

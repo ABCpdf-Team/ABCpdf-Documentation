@@ -32,11 +32,15 @@ A host and port without a scheme, such as "localhost:8080/page", is an exception
 
 The [BaseURI](baseuri.md) is checked only if it includes a scheme. A BaseURI without a scheme is relative to the page URL, which has already been checked.
 
-The "data" entry controls data URLs that you pass to [AddImageUrl](../../doc/1-methods/addimageurl.md). It does not affect [AddImageHtml](../../doc/1-methods/addimagehtml.md). The ABCChrome engines receive HTML from AddImageHtml as a data URL, but this is always allowed for the page itself, whatever the value of this property.
+The "data" entry controls data URLs that you pass to [AddImageUrl](../../doc/1-methods/addimageurl.md). It does not affect [AddImageHtml](../../doc/1-methods/addimagehtml.md). The ABCChrome engines receive HTML from AddImageHtml as a data URL, but this is always allowed for the page itself, whatever the value of this property. With the ABCChrome engines the "data" entry also controls frames that load data URLs.
 
 **What this property does not cover**
 
-This property controls the page URL and the BaseURI. It does not limit what the page itself loads - images, style sheets, scripts, frames and redirects. Those are subject to the security rules of the HTML engine and, for file access, to [FireShield](fireshield.md).
+With the ABCChrome engines this property also applies to what the page loads - frames, redirects, images, style sheets, scripts and requests made by script. A frame or resource whose scheme is not allowed is simply not loaded and the page is rendered without it. If the page itself is redirected or navigated to a scheme which is not allowed, the conversion fails. This includes a script sending the page to a URL such as mailto: or tel:, which the engine would otherwise ignore.
+
+Data and blob URLs that a page loads as images, style sheets or scripts are handled within the engine and are not checked, and nor are requests made by service workers. Frames are checked whatever their scheme, except for empty frames and frames whose content is in the srcdoc attribute.
+
+The other HTML engines check only the page URL and the BaseURI. What the page loads is subject to the security rules of the engine and, for file access, to [FireShield](fireshield.md).
 
 Restricting the schemes does not stop an http or https URL from reaching an address on your internal network. If you convert URLs from sources you do not trust, see the Security section of the [HTML / CSS Rendering](../../../3-concepts/g-htmlrender.md) documentation.
 

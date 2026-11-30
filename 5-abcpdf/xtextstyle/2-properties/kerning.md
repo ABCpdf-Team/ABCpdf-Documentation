@@ -12,25 +12,21 @@ Kerning is similar to [character spacing](charspacing.md) in that it controls ho
 
 The KerningType enumeration may take the following values:
 
-- None - No kerning.
-- Default - Applies kerning. GPOS tables are not used where white space characters are involved.
+- None - No kerning. This also turns off kerning when text shaping is used.
+- Default - Applies kerning. When text shaping is used, combinations involving white space characters are not kerned by the text shaping engine.
 - DefaultWithWhiteSpace - Applies kerning. White space characters are treated equally to other characters.
 
-The default kerning method is based around the kerning tables in the TrueType font file. Not all fonts contain kerning tables so not all fonts will kern.
+The default kerning method is based around the kerning tables in the TrueType or OpenType font file. Not all fonts contain kerning tables so not all fonts will kern.
 
-There are two font tables which may be used for kerning - the kern tables and the GPOS tables. The kern tables are an older and simpler standard while the GPOS tables are a more recent and complex standard. Many fonts will contain both - the kern table for backwards compatibility and the GPOS table for more sophisticated layout.
+When text shaping is not used - for example when the text [Direction](direction.md) is left at Default - kerning is applied pair by pair, using the kerning pairs in the font.
 
-When the text [Direction](direction.md) is left at Default and kerning is on, only TrueType kern tables are used for kerning - the GPOS tables are not used.
-
-If all the following conditions are met then the text shaping engine is engaged and the OpenType GPOS table is preferred over the kern table.
+If all the following conditions are met then the text shaping engine is engaged. It applies the font's kerning directly, which also allows for kerning that depends on the surrounding characters rather than on a single pair.
 
 - The [Direction](direction.md) is set to LeftToRight or RightToLeft.
 - The font is embedded using the Unicode language.
 - The [Shaping](shaping.md) property indicates that shaping should occur.
 
-When text shaping is used kern tables (if available) are used for applying kerning to combinations involving white space characters. If you prefer the GPOS tables for this type of combination you should specify the DefaultWithWhiteSpace.
-
-So for backwards compatibility with older layout code you will want to use the defaults but for newer code where you want better kerning, you may wish to change these settings.
+When text shaping is used, combinations involving white space characters are kerned in the same way as text that is not shaped, using the kerning pairs in the font. If you prefer the text shaping engine to kern these combinations too, you should specify DefaultWithWhiteSpace.
 
 ## Example
 

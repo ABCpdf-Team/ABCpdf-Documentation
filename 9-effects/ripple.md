@@ -1,6 +1,6 @@
 # Ripple Effect
 
-The Pinch effect distorts the image as if it had been rippled.
+The Ripple effect distorts the image as if it had been rippled.
 
 ## Settings
 

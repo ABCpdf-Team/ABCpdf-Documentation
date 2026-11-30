@@ -12,6 +12,16 @@ Enhanced web features support modern CSS and JavaScript APIs that were unavailab
 
 Handles modern web content more accurately and consistently with better support for flexible, user-friendly designs through CSS text scaling. Also includes numerous under-the-hood stability improvements not found in the older version.
 
+## HTML Security
+
+The new [XHtmlOptions.AllowedSchemes](../5-abcpdf/xhtmloptions/2-properties/allowedschemes.md) property lets you say which URL schemes may be used. By default only http, https, file, data and blob are allowed, so URLs which reach into the internals of the browser - like chrome: or view-source: - are rejected before anything is loaded.
+
+With the ABCChrome engines the same check applies to everything the page loads - frames, redirects, images, style sheets, scripts and requests made by script. Anything which is not allowed is simply left out, and if the page itself is sent somewhere it should not go the conversion fails.
+
+On Linux the temporary files ABCpdf uses - including those used to communicate with the HTML engines and the PDFs they produce - are now held in a directory which only the account ABCpdf runs as can use. See [Security - Temporary Files](../3-concepts/1-security.md#tempfiles).
+
+And the messages between ABCpdf and ABCChrome are now more tightly specified and more carefully checked.
+
 ## Ubuntu 26
 
 We have expanded our Linux support to include Ubuntu 26.04 LTS. Being the latest stable long-term support release, it will receive security and maintenance updates for five years (until April 2031). This means you can deploy your PDF workflows on a modern, well-supported foundation without having to worry about compatibility with older libraries.

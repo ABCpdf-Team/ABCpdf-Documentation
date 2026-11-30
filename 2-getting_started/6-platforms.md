@@ -12,7 +12,7 @@ If you are using WSL you need to use WSL 2. WSL version 1 is not supported
 
 By default, compared with Windows, Linux comes with a small number of fonts. You may wish to install new fonts at /usr/local/share/fonts, /usr/share/fonts or \~/.local/share/fonts.
 
-Config is held in the file system. You can select a different config file using [XSettings.SetConfigFile](../5-abcpdf/xsettings/1-methods/setconfigfile.md). Temp files are held at /tmp/ABCpdf.
+Config is held in the file system. You can select a different config file using [XSettings.SetConfigFile](../5-abcpdf/xsettings/1-methods/setconfigfile.md). Temp files are held at /tmp/ABCpdf-\<uid>, a directory private to the account ABCpdf runs as. See [Security - Temporary Files](../3-concepts/1-security.md#tempfiles).
 
 ## Docker
 

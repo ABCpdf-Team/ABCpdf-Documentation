@@ -56,13 +56,16 @@ For PresentationCore and System.Drawing you just need to open the project proper
 
 ## Names
 
-There are four public namespaces in ABCpdf. You can reference these using the following directives.
+There are seven public namespaces in ABCpdf. You can reference these using the following directives.
 
 ```csharp
 using WebSupergoo.ABCpdf14;
 using WebSupergoo.ABCpdf14.Objects;
 using WebSupergoo.ABCpdf14.Atoms;
 using WebSupergoo.ABCpdf14.Operations;
+using WebSupergoo.ABCpdf14.Elements;
+using WebSupergoo.ABCpdf14.JavaScript;
+using WebSupergoo.ABCpdf14.Python;
 ```
 
 The ABCpdf14 namespace contains the objects you will use for page layout. Most of the time, it is the only namespace you will need.
@@ -72,6 +75,12 @@ The Objects namespace allows you to access and manipulate content you've already
 The Atoms namespace allows you low level access to the raw PDF data structures. You are unlikely to use objects from this namespace unless you are writing very low level code.
 
 The Operations namespace allows you to perform complex operations with multiple parameters and callbacks.
+
+The Elements namespace allows structured access to the PDF objects in a document, based around the types defined in the PDF specification. Like the Atoms namespace, you are unlikely to need it unless you are working at a low level.
+
+The JavaScript namespace allows you to run JavaScript code and exchange values with it.
+
+The Python namespace allows you to set up a Python environment and run Python code.
 
 ## Example
 

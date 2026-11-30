@@ -39,11 +39,11 @@ allowDefinition="Everywhere" allowExeDefinition="MachineToLocalUser" overrideMod
 restartOnExternalChanges="true" requirePermission="true" />
   </configSections>
   <ABCpdf14>
-    <preferences>
+    <Preferences>
       <clear />
       <add Key="TempDirectory" Value="C:\Temp" />
       <add Key="MakeURLsUnique" Value="0" />
-    </preferences>
+    </Preferences>
   </ABCpdf14>
 </configuration>
 ```
