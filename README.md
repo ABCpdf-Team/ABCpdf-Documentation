@@ -61,6 +61,13 @@ the task in hand.
     [ABCpdf14.Python](9-abcpdf.python).
 - [Effects](9-effects): image effects
 
+## Symbols
+
+In the tables of a class's members:
+
+- Ⓢ marks a static member;
+- ⚠ marks a member that may throw an exception. The member's own page lists them, under Throws.
+
 ## License
 
 See [LICENSE.md](LICENSE.md).
