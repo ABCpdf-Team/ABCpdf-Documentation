@@ -20,16 +20,17 @@ The Prev entry gives the byte offset of the previous cross-reference stream or t
 
 Because the cross-reference stream is itself a compressed stream, a reader must be able to locate and decode it before it can find any other object. The stream's own dictionary entries must therefore not reference other indirect objects that require cross-reference lookup to resolve.
 
-`System.Object`  
-`    `[`WebSupergoo.ABCpdf14.Elements.Element`](../../01-base/1086-element/index.md)  
-`       WebSupergoo.ABCpdf14.Elements.CrossReferenceStreamElement`
+- System.Object
+  - [WebSupergoo.ABCpdf14.Elements.Element](../../01-base/1086-element/index.md)
+    - **WebSupergoo.ABCpdf14.Elements.CrossReferenceStreamElement**
 
 ## Methods
 
 | Method | Description |
 | --- | --- |
 | [CrossReferenceStreamElement](1-methods/01-crossreferencestreamelement.md) | Create a new CrossReferenceStreamElement. |
-|  | [inherited methods...](../../01-base/1086-element/index.md) |
+
+Inherited methods: [Element](../../01-base/1086-element/index.md).
 
 ## Properties
 
@@ -45,4 +46,5 @@ Because the cross-reference stream is itself a compressed stream, a reader must 
 | [EntryEncrypt](2-properties/08-entryencrypt.md) | Represents the "Encrypt" entry of the cross-reference stream dictionary object. |
 | [EntryInfo](2-properties/09-entryinfo.md) | Represents the "Info" entry of the cross-reference stream dictionary object. |
 | [EntryID](2-properties/10-entryid.md) | Represents the "ID" entry of the cross-reference stream dictionary object. |
-|  | [inherited properties...](../../01-base/1086-element/index.md) |
+
+Inherited properties: [Element](../../01-base/1086-element/index.md).

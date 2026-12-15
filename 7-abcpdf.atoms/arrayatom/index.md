@@ -2,11 +2,11 @@
 
 An Atom containing an array of other Atoms.
 
-`System.Object`  
-`    `[`WebSupergoo.ABCpdf14.Atoms.Atom`](../1-atom/index.md)  
-`       WebSupergoo.ABCpdf14.Atoms.ArrayAtom`
+- System.Object
+  - [WebSupergoo.ABCpdf14.Atoms.Atom](../1-atom/index.md)
+    - **WebSupergoo.ABCpdf14.Atoms.ArrayAtom**
 
-`Implements: IList<Atom>, ICollection<Atom>, IEnumerable<Atom>, IList, ICollection, IEnumerable, IEquatable<ArrayAtom>, IComparable<ArrayAtom>`
+Implements: IList\<Atom>, ICollection\<Atom>, IEnumerable\<Atom>, IList, ICollection, IEnumerable, IEquatable\<ArrayAtom>, IComparable\<ArrayAtom>
 
 ## Methods
 
@@ -34,7 +34,8 @@ An Atom containing an array of other Atoms.
 | ⚠ [InsertRange](1-methods/insertrange.md) | Inserts the elements in the supplied array into this array at the specified index. |
 | ⚠ [RemoveRange](1-methods/removerange.md) | Removes a range of elements from the source array. |
 | [ToString](1-methods/tostring.md) | The string representation of the StringAtom as it would appear in a PDF. |
-|  | [inherited methods...](../1-atom/index.md) |
+
+Inherited methods: [Atom](../1-atom/index.md).
 
 ## Properties
 
@@ -44,4 +45,5 @@ An Atom containing an array of other Atoms.
 | ⚠ [Item](2-properties/item.md) | Get or set the Atom at the specified index. |
 | [IsContentStream](2-properties/iscontentstream.md) | Determines whether the ArrayAtom represents a content stream or not. |
 | [ItemsPerLine](2-properties/itemsperline.md) | Determines the number of items that will be output per line when serializing an array. |
-|  | [inherited properties...](../1-atom/index.md) |
+
+Inherited properties: [Atom](../1-atom/index.md).

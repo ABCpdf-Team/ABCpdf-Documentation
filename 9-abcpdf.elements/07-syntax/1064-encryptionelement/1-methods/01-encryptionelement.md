@@ -4,17 +4,19 @@ Create a new [EncryptionElement](../index.md).
 
 ## Syntax
 
-*C#*
+```csharp
+EncryptionElement()
+EncryptionElement(Atom atom, IndirectObject host)
+EncryptionElement(IndirectObject obj)
+EncryptionElement(Element relation, CreationOptions options = CreationOptions.Default)
+```
 
-[`EncryptionElement`](../index.md)`()`  
-[`EncryptionElement`](../index.md)`(Atom atom, IndirectObject host)`  
-[`EncryptionElement`](../index.md)`(IndirectObject obj)`  
-[`EncryptionElement`](../index.md)`(`[`Element`](../../../01-base/1086-element/index.md)` relation, CreationOptions options = CreationOptions.Default)`
+Types: [EncryptionElement](../index.md), [Element](../../../01-base/1086-element/index.md)
 
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | atom | The Atom to be assigned to this [Element](../../../01-base/1086-element/index.md). |
 | host | An IndirectObject. This can be any IndirectObject from the Soup but ideally should be one closely associated with the Atom. |
 | obj | The IndirectObject to be assigned to this [Element](../../../01-base/1086-element/index.md). |

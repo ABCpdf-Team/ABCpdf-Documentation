@@ -11,7 +11,7 @@ void SetText(string value)
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | value | The content of the stream as a string. |
 
 ## Notes

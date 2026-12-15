@@ -2,10 +2,8 @@
 
 A class for managing document resources as found in Pages and FormXObjects.
 
-```
-System.Object
-    WebSupergoo.ABCpdf14.Operations.Resorcerer
-```
+- System.Object
+  - **WebSupergoo.ABCpdf14.Operations.Resorcerer**
 
 ## Methods
 
@@ -18,4 +16,4 @@ System.Object
 ## Properties
 
 | Property | Description |
-| :---: | --- |
+| --- | --- |

@@ -16,7 +16,7 @@ void SetInfo(int id, string type, bool info)
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | id | The Object ID of the object to be modified. |
 | type | The type of value to insert. |
 | info | The value to insert.<br>• The overloads taking integer/floating-point info converts this parameter to the string representation (numbers as used in PDF) in the invariant culture without creating a managed string object.<br>• The overload taking DateTime info converts this parameter to the string representation (PDF date string) so it is mostly used with the [:Text](../../../3-concepts/2-objectpaths.md) object type. |

@@ -14,16 +14,17 @@ The UserProperties entry, when true, indicates that one or more structure elemen
 
 The Suspects entry, when true, signals that the document contains structure elements whose content associations may be inaccurate, typically from automated tagging that could not reliably determine reading order.
 
-`System.Object`  
-`    `[`WebSupergoo.ABCpdf14.Elements.Element`](../../01-base/1086-element/index.md)  
-`       WebSupergoo.ABCpdf14.Elements.MarkInformationElement`
+- System.Object
+  - [WebSupergoo.ABCpdf14.Elements.Element](../../01-base/1086-element/index.md)
+    - **WebSupergoo.ABCpdf14.Elements.MarkInformationElement**
 
 ## Methods
 
 | Method | Description |
 | --- | --- |
 | [MarkInformationElement](1-methods/01-markinformationelement.md) | Create a new MarkInformationElement. |
-|  | [inherited methods...](../../01-base/1086-element/index.md) |
+
+Inherited methods: [Element](../../01-base/1086-element/index.md).
 
 ## Properties
 
@@ -32,4 +33,5 @@ The Suspects entry, when true, signals that the document contains structure elem
 | [EntryMarked](2-properties/01-entrymarked.md) | Represents the "Marked" entry of the mark information dictionary object. |
 | [EntryUserProperties](2-properties/02-entryuserproperties.md) | Represents the "UserProperties" entry of the mark information dictionary object. |
 | [EntrySuspects](2-properties/03-entrysuspects.md) | Represents the "Suspects" entry of the mark information dictionary object. |
-|  | [inherited properties...](../../01-base/1086-element/index.md) |
+
+Inherited properties: [Element](../../01-base/1086-element/index.md).

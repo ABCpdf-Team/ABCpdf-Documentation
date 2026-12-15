@@ -10,16 +10,17 @@ An embedded file set dictionary maps platform-specific path keys to embedded fil
 
 Each entry in the dictionary maps a path key (F, UF, DOS, Mac, or Unix) to an indirect reference to an embedded file stream. The referenced stream contains the actual file data with its own stream dictionary parameters.
 
-`System.Object`  
-`    `[`WebSupergoo.ABCpdf14.Elements.Element`](../../01-base/1086-element/index.md)  
-`       WebSupergoo.ABCpdf14.Elements.EmbeddedFileSetElement`
+- System.Object
+  - [WebSupergoo.ABCpdf14.Elements.Element](../../01-base/1086-element/index.md)
+    - **WebSupergoo.ABCpdf14.Elements.EmbeddedFileSetElement**
 
 ## Methods
 
 | Method | Description |
 | --- | --- |
 | [EmbeddedFileSetElement](1-methods/01-embeddedfilesetelement.md) | Create a new EmbeddedFileSetElement. |
-|  | [inherited methods...](../../01-base/1086-element/index.md) |
+
+Inherited methods: [Element](../../01-base/1086-element/index.md).
 
 ## Properties
 
@@ -30,4 +31,5 @@ Each entry in the dictionary maps a path key (F, UF, DOS, Mac, or Unix) to an in
 | [EntryDOS](2-properties/03-entrydos.md) | Represents the "DOS" entry of the embedded file set dictionary object. |
 | [EntryMac](2-properties/04-entrymac.md) | Represents the "Mac" entry of the embedded file set dictionary object. |
 | [EntryUnix](2-properties/05-entryunix.md) | Represents the "Unix" entry of the embedded file set dictionary object. |
-|  | [inherited properties...](../../01-base/1086-element/index.md) |
+
+Inherited properties: [Element](../../01-base/1086-element/index.md).

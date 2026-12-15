@@ -2,7 +2,7 @@
 
 | Type | Default Value | Read Only | Description |
 | --- | --- | --- | --- |
-| [`NameTreeNodeElement`](../../1097-nametreenodeelement_t_/index.md)`<`[`RenditionElement`](../../../13-multimedia/1497-renditionelement/index.md)`>` | null | No | Represents the "Renditions" entry of the name dictionary object. |
+| [`NameTreeNodeElement`](../../1097-nametreenodeelement_t_/index.md)<[`RenditionElement`](../../../13-multimedia/1497-renditionelement/index.md)> | null | No | Represents the "Renditions" entry of the name dictionary object. |
 
 ## Notes
 

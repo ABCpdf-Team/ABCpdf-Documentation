@@ -20,9 +20,9 @@ For XYZ destinations, the three parameter entries give the left coordinate, top 
 
 Destinations may be defined inline in a link annotation's Dest entry or stored by name in the document's name dictionary for reference by multiple links and bookmarks.
 
-`System.Object`  
-`    `[`WebSupergoo.ABCpdf14.Elements.Element`](../../01-base/1086-element/index.md)  
-`       WebSupergoo.ABCpdf14.Elements.DestinationElement`
+- System.Object
+  - [WebSupergoo.ABCpdf14.Elements.Element](../../01-base/1086-element/index.md)
+    - **WebSupergoo.ABCpdf14.Elements.DestinationElement**
 
 ## Methods
 
@@ -30,7 +30,8 @@ Destinations may be defined inline in a link annotation's Dest entry or stored b
 | --- | --- |
 | [DestinationElement](1-methods/01-destinationelement.md) | Create a new DestinationElement. |
 | [SetTarget](1-methods/02-settarget.md) | Sets the page and type for the destination. |
-|  | [inherited methods...](../../01-base/1086-element/index.md) |
+
+Inherited methods: [Element](../../01-base/1086-element/index.md).
 
 ## Properties
 
@@ -42,4 +43,5 @@ Destinations may be defined inline in a link annotation's Dest entry or stored b
 | [EntryParameter2](2-properties/04-entryparameter2.md) | This property represents the first parameter associated with the destination. |
 | [EntryParameter3](2-properties/05-entryparameter3.md) | This property represents the first parameter associated with the destination. |
 | [EntryParameter4](2-properties/06-entryparameter4.md) | This property represents the first parameter associated with the destination. |
-|  | [inherited properties...](../../01-base/1086-element/index.md) |
+
+Inherited properties: [Element](../../01-base/1086-element/index.md).

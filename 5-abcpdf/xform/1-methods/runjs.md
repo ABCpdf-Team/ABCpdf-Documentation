@@ -11,7 +11,7 @@ string RunJS(string js, JSOptions options)
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | js | The JavaScript code to be executed. The method does nothing if it is null/Nothing or empty. |
 | options | The options. If it is null, a default will be used. |
 | return | The result of the execution converted to string. |

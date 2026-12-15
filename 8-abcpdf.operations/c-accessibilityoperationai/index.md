@@ -10,10 +10,8 @@ Instead you can download the Python Install Manager from the Python web site and
 
 On Linux you want to first install python-pip using "sudo apt install python3-pip". Then you can install Docling using "python3 -m pip install docling". To upgrade Docling to a newer version, run "python -m pip install --upgrade docling".
 
-```
-System.Object
-   WebSupergoo.ABCpdf14.Operations.AccessibilityOperationAI
-```
+- System.Object
+  - **WebSupergoo.ABCpdf14.Operations.AccessibilityOperationAI**
 
 ## Methods
 

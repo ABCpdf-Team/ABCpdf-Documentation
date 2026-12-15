@@ -2,7 +2,7 @@
 
 | Type | Default Value | Read Only | Description |
 | --- | --- | --- | --- |
-| [`ArrayElement`](../../../01-base/0001-arrayelement_t_/index.md)`<`[`D3DCrossSectionElement`](../../1540-d3dcrosssectionelement/index.md)`>` | null | No | Represents the "SA" entry of the 3d view dictionary object. |
+| [`ArrayElement`](../../../01-base/0001-arrayelement_t_/index.md)<[`D3DCrossSectionElement`](../../1540-d3dcrosssectionelement/index.md)> | null | No | Represents the "SA" entry of the 3d view dictionary object. |
 
 ## Notes
 

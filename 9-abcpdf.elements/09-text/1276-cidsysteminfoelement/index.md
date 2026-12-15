@@ -6,9 +6,9 @@ This class represents the cidsysteminfo dictionary. This is definitively detaile
 
 [The ISO PDF Specification, ISO 32000-2:2017 PDF 2.0; Table: 114, page 326.](https://www.iso.org/standard/63534.html)
 
-`System.Object`  
-`    `[`WebSupergoo.ABCpdf14.Elements.Element`](../../01-base/1086-element/index.md)  
-`       WebSupergoo.ABCpdf14.Elements.CIDSystemInfoElement`
+- System.Object
+  - [WebSupergoo.ABCpdf14.Elements.Element](../../01-base/1086-element/index.md)
+    - **WebSupergoo.ABCpdf14.Elements.CIDSystemInfoElement**
 
 A CIDSystemInfo dictionary identifies the character collection that a CIDFont or CMap is designed for. It ties the font or CMap to a specific registry, ordering, and supplement level, which together define the set of character identifiers the font or CMap can handle.
 
@@ -23,7 +23,8 @@ CIDSystemInfo is a direct dictionary object, not an indirect one. It appears bot
 | Method | Description |
 | --- | --- |
 | [CIDSystemInfoElement](1-methods/01-cidsysteminfoelement.md) | Create a new CIDSystemInfoElement. |
-|  | [inherited methods...](../../01-base/1086-element/index.md) |
+
+Inherited methods: [Element](../../01-base/1086-element/index.md).
 
 ## Properties
 
@@ -32,4 +33,5 @@ CIDSystemInfo is a direct dictionary object, not an indirect one. It appears bot
 | [EntryRegistry](2-properties/01-entryregistry.md) | Represents the "Registry" entry of the cidsysteminfo dictionary object. |
 | [EntryOrdering](2-properties/02-entryordering.md) | Represents the "Ordering" entry of the cidsysteminfo dictionary object. |
 | [EntrySupplement](2-properties/03-entrysupplement.md) | Represents the "Supplement" entry of the cidsysteminfo dictionary object. |
-|  | [inherited properties...](../../01-base/1086-element/index.md) |
+
+Inherited properties: [Element](../../01-base/1086-element/index.md).

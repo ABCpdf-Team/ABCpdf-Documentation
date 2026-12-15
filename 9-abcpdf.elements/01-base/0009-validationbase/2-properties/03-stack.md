@@ -2,7 +2,7 @@
 
 | Type | Default Value | Read Only | Description |
 | --- | --- | --- | --- |
-| `Stack<`[`ValidationStackNode`](../../0008-validationstacknode/index.md)`>` | null | No | Gets or sets the stack. |
+| Stack<[`ValidationStackNode`](../../0008-validationstacknode/index.md)> | null | No | Gets or sets the stack. |
 
 ## Notes
 

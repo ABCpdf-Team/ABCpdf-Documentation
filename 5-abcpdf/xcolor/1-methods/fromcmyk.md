@@ -4,15 +4,17 @@ Create an XColor given a set of CMYK component values.
 
 ## Syntax
 
-*C#*
+```csharp
+static XColor FromCmyk(int cyan, int magenta, int yellow, int black)
+static XColor FromCmyk(double cyan, double magenta, double yellow, double black)
+```
 
-`static `[`XColor`](../index.md)` FromCmyk(int cyan, int magenta, int yellow, int black)`  
-`static `[`XColor`](../index.md)` FromCmyk(double cyan, double magenta, double yellow, double black)`
+Types: [XColor](../index.md)
 
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | cyan | The amount of cyan (0 to 100) |
 | magenta | The amount of magenta (0 to 100) |
 | yellow | The amount of yellow (0 to 100) |

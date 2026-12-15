@@ -8,14 +8,12 @@ Convert color components from the source color space to the destination one.
 void ConvertColor(double[] from, double[] to)
 ```
 
-*C#*
-
-⚠ `may throw Exception()`
+Throws: Exception.
 
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | from | An array of source color components. The number of items in the array should be equal to the number of components in the source color space. |
 | to | An array of destination color components which will be updated with the values. The number of items in the array should be equal to the number of components in the destination color space. |
 

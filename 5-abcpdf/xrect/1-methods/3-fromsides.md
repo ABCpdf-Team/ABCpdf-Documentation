@@ -4,14 +4,16 @@ Creates an XRect from the coordinates of two diagonally opposite corners.
 
 ## Syntax
 
-*C#*
+```csharp
+static XRect FromSides(double xMin, double yMin, double xMax, double yMax)
+```
 
-`static `[`XRect`](../index.md)` FromSides(double xMin, double yMin, double xMax, double yMax)`
+Types: [XRect](../index.md)
 
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | xMin | The minimum x coordinate. |
 | yMin | The minimum y coordinate. |
 | xMax | The maximum x coordinate. |

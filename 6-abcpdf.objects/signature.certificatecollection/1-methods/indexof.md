@@ -8,14 +8,12 @@ Gets the index of the certificate object's value.
 int IndexOf(X509Certificate2 cert)
 ```
 
-*C#*
-
-⚠ `may throw Exception()`
+Throws: Exception.
 
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | cert | The certificate object. |
 | return | The index of the certificate object or of its value in this collection if found; -1 otherwise. |
 

@@ -4,14 +4,16 @@ Sort the kids of the parent element so that they go in order from the left to th
 
 ## Syntax
 
-*C#*
+```csharp
+static void SortLeftToRight(Structure structure, StructureElementElement parent, List<XRect> areas)
+```
 
-`static void SortLeftToRight(`[`Structure`](../../n-accessibility.structure/index.md)` structure, StructureElementElement parent, List<XRect> areas)`
+Types: [Structure](../../n-accessibility.structure/index.md)
 
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | structure | The structure to operate on. |
 | parent | The parent whos kids need sorting. |
 | areas | A set of areas into which the elements should be placed. This value may be null. |

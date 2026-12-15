@@ -16,16 +16,17 @@ The optional black point identifies the XYZ of the darkest reproducible colour. 
 
 The matrix columns correspond to the XYZ primaries of the red, green, and blue channels. Choosing appropriate matrix values allows the space to accurately model a specific display or scanner.
 
-`System.Object`  
-`    `[`WebSupergoo.ABCpdf14.Elements.Element`](../../01-base/1086-element/index.md)  
-`       WebSupergoo.ABCpdf14.Elements.CalRGBColorSpaceAttributesElement`
+- System.Object
+  - [WebSupergoo.ABCpdf14.Elements.Element](../../01-base/1086-element/index.md)
+    - **WebSupergoo.ABCpdf14.Elements.CalRGBColorSpaceAttributesElement**
 
 ## Methods
 
 | Method | Description |
 | --- | --- |
 | [CalRGBColorSpaceAttributesElement](1-methods/01-calrgbcolorspaceattributeselement.md) | Create a new CalRGBColorSpaceAttributesElement. |
-|  | [inherited methods...](../../01-base/1086-element/index.md) |
+
+Inherited methods: [Element](../../01-base/1086-element/index.md).
 
 ## Properties
 
@@ -35,4 +36,5 @@ The matrix columns correspond to the XYZ primaries of the red, green, and blue c
 | [EntryBlackPoint](2-properties/02-entryblackpoint.md) | Represents the "BlackPoint" entry of the calrgb colour space dictionary object. |
 | [EntryGamma](2-properties/03-entrygamma.md) | Represents the "Gamma" entry of the calrgb colour space dictionary object. |
 | [EntryMatrix](2-properties/04-entrymatrix.md) | Represents the "Matrix" entry of the calrgb colour space dictionary object. |
-|  | [inherited properties...](../../01-base/1086-element/index.md) |
+
+Inherited properties: [Element](../../01-base/1086-element/index.md).

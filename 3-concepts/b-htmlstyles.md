@@ -55,7 +55,7 @@ This tag does not accept any attributes.
 This tag is used to mark the body of an HTML document. The body is a type of stylerun and so it accepts the same attributes as a [stylerun](#stylerun) tag. It also accepts the following additional attributes.
 
 | Attribute | Notes |
-| :---: | --- |
+| --- | --- |
 | link | The color for links (anchors) in subsequent content.<br>Colors are generally specified as RGB in hexadecimal notation (e.g. color="#FF0000") or as one of the sixteen standard color names (e.g. color=red").<br>You can specify grayscale colors by supplying only one component (e.g. color="#80") and CMYK colors by supplying four (e.g. color="#10203040"). CMYK component ranges between 0 and 100 inclusively so the hexadecimal representation is between 00 and 64.<br>You can specify high precision colors by passing an array of floating point numbers prepended by an at sign. Each number represents a component intensity in the range zero to one (e.g. color="@ 0.244 0.122 0.342"). The number of components indicates whether the color space is grayscale, RGB or CMYK (e.g. color="@ 0.123 0.246 0.999 0.025" would be CMYK). An alpha value can be indicated by prepending an 'a' to one of the components.<br>The default link color is RGB blue. |
 | vpos | The vertical positioning for the block of text.<br>Changing this attribute is identical to changing the [XTextStyle.VPos](../5-abcpdf/xtextstyle/2-properties/vpos.md) property. |
 
@@ -64,7 +64,7 @@ This tag is used to mark the body of an HTML document. The body is a type of sty
 This tag is used to force a line break. It also accepts the following additional attributes.
 
 | Attribute | Notes |
-| :---: | --- |
+| --- | --- |
 | collapse | Whether to vertically collapse the line break or not.<br>Normally, line breaks are affected by the paragraph and line spacing. However sometimes you may need a minimal line break with no spacing. By setting this property to true you can accomplish this.<br>The default collapse value is false. |
 
 ## <a id="p"></a>\<P>
@@ -72,7 +72,7 @@ This tag is used to force a line break. It also accepts the following additional
 This tag is used to mark up paragraphs. Paragraphs are types of styleruns and so they accept the same attributes as [stylerun](#stylerun) tags. They also accept the following additional attributes.
 
 | Attribute | Notes |
-| :---: | --- |
+| --- | --- |
 | align | The text alignment for the paragraph. If no value is specified it is assumed that the text should be left aligned.<br>You can specify left aligned text (e.g. align=left), right aligned text (e.g. align=right), centered text (e.g. align=center) or justified text (e.g. align=justify).<br>Changing this attribute is identical to changing the [XTextStyle.HPos](../5-abcpdf/xtextstyle/2-properties/hpos.md) or [XTextStyle.Justification](../5-abcpdf/xtextstyle/2-properties/justification.md) properties. |
 | break | The line breaking style for the paragraph. This attribute takes a comma delimited list of hints used to control how lines are broken when chaining from one text area to another.<br>You can specify that a paragraph should be kept with the next one by assigning the keepwithnext hint (e.g. break=keepwithnext). You can specify that there should be a break before a paragraph by specifying the breakbefore hint (e.g. break=breakbefore).<br>For details on chaining see the [AddTextStyled](../5-abcpdf/doc/1-methods/addtextstyled.md) function. |
 | spacebefore | Normally paragraphs have vertical space before and after the body text.<br>By setting this attribute to zero you can remove vertical space before the paragraph. |
@@ -89,7 +89,7 @@ This tag is used to indicate a list of items. Each list item consists of a marke
 Lists are types of paragraphs and so they accept the same attributes as [paragraph](#p) tags. They also accept the following additional attributes.
 
 | Attribute | Notes |
-| :---: | --- |
+| --- | --- |
 | itemindent | The indent of the item text from the left of the marker. This value is measured in the current units.<br>By altering this property you can change the distance between the marker and the text.<br>The default is dynamically determined based on the type of marker and the size of the text. |
 | markerindent | The indent of the left of the marker from the current left of the surrounding text. This value is measured in the current units.<br>By altering this property you can alter the indent distance for the markers in the list.<br>The default is dynamically determined based on the type of marker and the size of the text. |
 | start | Specifies the starting number for the first item in the list.<br>This is only used when ordered markers are specified.<br>The default is one. |
@@ -108,7 +108,7 @@ The OL tag is used to indicate an ordered list. Ordered lists are types of lists
 This tag is used to indicate an item within a list. It accepts the following attributes.
 
 | Attribute | Notes |
-| :---: | --- |
+| --- | --- |
 | value | Specifies the number for this list item.<br>Subsequent items are numbered incrementally from this new value. |
 | type | Specifies the type of marker to use.<br>You can use the same types as you find in the type attribute of the [list](#list) tag. |
 
@@ -117,7 +117,7 @@ This tag is used to indicate an item within a list. It accepts the following att
 The anchor tag is used to mark subsequent content as a hyperlink. Anchors are types of styleruns and so they accept the same attributes as [stylerun](#stylerun) tags. They also accept the following additional attributes.
 
 | Attribute | Notes |
-| :---: | --- |
+| --- | --- |
 | href | The URL of the destination. |
 
 Hyperlinks normally appear as blue underlined text. You can override this style using the [body](#body) link attribute or by using [stylerun](#stylerun) attributes in the body of your anchor tag.
@@ -167,7 +167,7 @@ This tag does not accept any attributes.
 The font tag is used to change the current font style. Fonts are types of styleruns and so they accept the same attributes as [stylerun](#stylerun) tags. They also accept the following additional attributes.
 
 | Attribute | Notes |
-| :---: | --- |
+| --- | --- |
 | size | The font size for subsequent content.<br>You can set absolute font size by specifying an integer ranging from one to seven (e.g. size=6). Or you can specify a font size relative to the current base font size (e.g. size="+1").<br>For greater control over the size of text you should use the [fontsize](#fontsize) attribute. |
 | color | The color for subsequent content.<br>Colors are generally specified as RGB in hexadecimal notation (e.g. color="#FF0000") or as one of the sixteen standard color names (e.g. color=red").<br>You can specify grayscale colors by supplying only one component (e.g. color="#80") and CMYK colors by supplying four (e.g. color="#10203040"). CMYK component ranges between 0 and 100 inclusively so the hexadecimal representation is between 00 and 64.<br>You can specify an alpha value for your color by appending a slash and a hex value to the end of your color string (e.g. color="#10203040/C0").<br>You can specify that no color should be applied by using the special 'none' keyword (e.g. color="none"). This can be useful if you wish to specify your own color operators in your own low level code.<br>You can specify high precision colors by passing an array of floating point numbers prepended by an at sign. Each number represents a component intensity in the range zero to one (e.g. color="@ 0.244 0.122 0.342"). The number of components indicates whether the color space is grayscale, RGB or CMYK (e.g. color="@ 0.123 0.246 0.999 0.025" would be CMYK). An alpha value can be indicated by prepending an 'a' to one of the components.<br>This attribute sets both the stroke and fill colors. |
 | color-stroke | The stroke color for subsequent content.<br>This attribute allows you to specify the stroke color independently from the fill color. |
@@ -189,7 +189,7 @@ The font tag is used to change the current font style. Fonts are types of styler
 The stylerun tag is used to change the current style. It accepts the following attributes.
 
 | Attribute | Notes |
-| :---: | --- |
+| --- | --- |
 | <a id="pid"></a>pid | The font typeface for subsequent content.<br>This attribute take an Object ID obtained from a previous call to [AddFont](../5-abcpdf/doc/1-methods/addfont.md) or [EmbedFont](../5-abcpdf/doc/1-methods/embedfont.md). |
 | <a id="fontsize"></a>fontsize | The font size for subsequent content.<br>Changing this attribute is identical to changing the [XTextStyle.Size](../5-abcpdf/xtextstyle/2-properties/size.md) property. |
 | charspacing | The character spacing for subsequent content.<br>Changing this attribute is identical to changing the [XTextStyle.CharSpacing](../5-abcpdf/xtextstyle/2-properties/charspacing.md) property. |
@@ -235,7 +235,7 @@ The stylerun tag is used to change the current style. It accepts the following a
 This tag is used to indicate quotations. Block quotes are indented on the left and right relative to the surrounding text. The tag accepts the following attributes.
 
 | Attribute | Notes |
-| :---: | --- |
+| --- | --- |
 | leftindent | The left indent for the block of text.<br>Distances are measured in the current units. The default is 36 points. |
 | rightindent | The right indent for the block of text.<br>Distances are measured in the current units. The default is 36 points. |
 
@@ -252,7 +252,7 @@ The item to be repeated is placed between the start and end tag of the leaders e
 The tag accepts the following attributes.
 
 | Attribute | Notes |
-| :---: | --- |
+| --- | --- |
 | align | Specifies whether the leaders should be horizontally aligned with each other.<br>If the tag value is set to true then the individual items in the leader (typically period characters) will be aligned so that leaders on one line are horizontally aligned with the leaders on the next.<br>If the tag value is set to false then the alignment of the leaders on a particular line will be determined by the width of the text which precedes the leaders..<br>The default align is 'true'. |
 | hpos | Specifies the alignment for the leaders.<br>The align and hpos tags are mutually incompatible. As such, specifying an hpos will automatically set the align to false.<br>A block of leaders may not exactly fill the gap between the item of text on the left and the item of text on the right. This setting controls how the block is aligned within this gap. It works in the same way as the [XTextStyle.HPos](../5-abcpdf/xtextstyle/2-properties/hpos.md) property. So to center your block of leaders between the two items of text you would set the value to 0.5.<br>By default the hpos is blank. |
 | padding | Specifies any padding for the leaders.<br>By default leaders will fit exactly into the gap between the header text and the page number. However it can be useful to be able to extend the leaders a little.<br>The padding is a distance measured in points, by which the leader will be extended. The effect of this is to push the page numbers out and past the Doc.Rect.Right. The main text remains in the Doc.Rect but the numbers are shifted to the right.<br>By default the padding is zero. |

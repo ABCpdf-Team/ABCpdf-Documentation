@@ -10,10 +10,10 @@ This class represents the widget annotation. This is definitively detailed in:.
 
 This class is always an indirect object because FieldElement.EntryKids requires it to be so.
 
-`System.Object`  
-`    `[`WebSupergoo.ABCpdf14.Elements.Element`](../../01-base/1086-element/index.md)  
-`       `[`WebSupergoo.ABCpdf14.Elements.AnnotationElement`](../1391-annotationelement/index.md)  
-`          WebSupergoo.ABCpdf14.Elements.WidgetAnnotationElement`
+- System.Object
+  - [WebSupergoo.ABCpdf14.Elements.Element](../../01-base/1086-element/index.md)
+    - [WebSupergoo.ABCpdf14.Elements.AnnotationElement](../1391-annotationelement/index.md)
+      - **WebSupergoo.ABCpdf14.Elements.WidgetAnnotationElement**
 
 A widget annotation is the visual representation of an interactive form field on a page. A single field can have multiple widget annotations, one for each page location where the field appears.
 
@@ -26,7 +26,8 @@ The PMD entry carries private data for use by the creating application, allowing
 | Method | Description |
 | --- | --- |
 | [WidgetAnnotationElement](1-methods/01-widgetannotationelement.md) | Create a new WidgetAnnotationElement. |
-|  | [inherited methods...](../1391-annotationelement/index.md) |
+
+Inherited methods: [AnnotationElement](../1391-annotationelement/index.md).
 
 ## Properties
 
@@ -40,4 +41,5 @@ The PMD entry carries private data for use by the creating application, allowing
 | [EntryBS](2-properties/06-entrybs.md) | Represents the "BS" entry of the widget annotation object. |
 | [EntryParent](2-properties/07-entryparent.md) | Represents the "Parent" entry of the widget annotation object. |
 | [EntryPMD](2-properties/08-entrypmd.md) | Represents the "PMD" entry of the widget annotation object. |
-|  | [inherited properties...](../1391-annotationelement/index.md) |
+
+Inherited properties: [AnnotationElement](../1391-annotationelement/index.md).

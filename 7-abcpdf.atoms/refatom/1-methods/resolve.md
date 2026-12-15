@@ -4,14 +4,16 @@ Get the IndirectObject that the reference is pointing to.
 
 ## Syntax
 
-*C#*
+```csharp
+IndirectObject Resolve(ObjectSoup objects)
+```
 
-[`IndirectObject`](../../../6-abcpdf.objects/1-indirectobject/index.md)` Resolve(ObjectSoup objects)`
+Types: [IndirectObject](../../../6-abcpdf.objects/1-indirectobject/index.md)
 
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | objects | The collection of objects to be searched. |
 | return | The matching IndirectObject. |
 

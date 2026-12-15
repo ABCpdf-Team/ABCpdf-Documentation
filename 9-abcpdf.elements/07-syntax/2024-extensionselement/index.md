@@ -12,16 +12,17 @@ The ADBE entry is reserved for Adobe extensions to the PDF specification. These 
 
 A document that uses developer extensions must include the Extensions dictionary so that conforming readers can identify which extensions are required and whether they can process the document fully.
 
-`System.Object`  
-`    `[`WebSupergoo.ABCpdf14.Elements.Element`](../../01-base/1086-element/index.md)  
-`       WebSupergoo.ABCpdf14.Elements.ExtensionsElement`
+- System.Object
+  - [WebSupergoo.ABCpdf14.Elements.Element](../../01-base/1086-element/index.md)
+    - **WebSupergoo.ABCpdf14.Elements.ExtensionsElement**
 
 ## Methods
 
 | Method | Description |
 | --- | --- |
 | [ExtensionsElement](1-methods/01-extensionselement.md) | Create a new ExtensionsElement. |
-|  | [inherited methods...](../../01-base/1086-element/index.md) |
+
+Inherited methods: [Element](../../01-base/1086-element/index.md).
 
 ## Properties
 
@@ -29,4 +30,5 @@ A document that uses developer extensions must include the Extensions dictionary
 | --- | --- |
 | [EntryType](2-properties/01-entrytype.md) | Represents the "Type" entry of the extensions dictionary object. |
 | [EntryADBE](2-properties/02-entryadbe.md) | Represents the "ADBE" entry of the extensions dictionary object. |
-|  | [inherited properties...](../../01-base/1086-element/index.md) |
+
+Inherited properties: [Element](../../01-base/1086-element/index.md).

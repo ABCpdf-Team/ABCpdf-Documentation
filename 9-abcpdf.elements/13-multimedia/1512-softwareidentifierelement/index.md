@@ -14,16 +14,17 @@ The L entry holds the minimum allowed version as an array of non-negative intege
 
 The H entry holds the maximum allowed version. The HI entry, when true, makes the maximum version inclusive. The OS entry specifies the operating systems on which this player runs.
 
-`System.Object`  
-`    `[`WebSupergoo.ABCpdf14.Elements.Element`](../../01-base/1086-element/index.md)  
-`       WebSupergoo.ABCpdf14.Elements.SoftwareIdentifierElement`
+- System.Object
+  - [WebSupergoo.ABCpdf14.Elements.Element](../../01-base/1086-element/index.md)
+    - **WebSupergoo.ABCpdf14.Elements.SoftwareIdentifierElement**
 
 ## Methods
 
 | Method | Description |
 | --- | --- |
 | [SoftwareIdentifierElement](1-methods/01-softwareidentifierelement.md) | Create a new SoftwareIdentifierElement. |
-|  | [inherited methods...](../../01-base/1086-element/index.md) |
+
+Inherited methods: [Element](../../01-base/1086-element/index.md).
 
 ## Properties
 
@@ -36,4 +37,5 @@ The H entry holds the maximum allowed version. The HI entry, when true, makes th
 | [EntryH](2-properties/05-entryh.md) | Represents the "H" entry of the software identifier dictionary object. |
 | [EntryHI](2-properties/06-entryhi.md) | Represents the "HI" entry of the software identifier dictionary object. |
 | [EntryOS](2-properties/07-entryos.md) | Represents the "OS" entry of the software identifier dictionary object. |
-|  | [inherited properties...](../../01-base/1086-element/index.md) |
+
+Inherited properties: [Element](../../01-base/1086-element/index.md).

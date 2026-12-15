@@ -11,7 +11,7 @@ List<FormXObject> GetAppearances()
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | return | The appearances |
 
 ## Notes

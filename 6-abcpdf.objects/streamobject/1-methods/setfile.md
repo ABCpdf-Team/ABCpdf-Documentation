@@ -8,14 +8,12 @@ Set the raw binary content of the stream using data from a file.
 void SetFile(string path)
 ```
 
-*C#*
-
-⚠ `may throw Exception()`
+Throws: Exception.
 
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | path | A path to a file containing data which should be placed in the StreamObject. |
 
 ## Notes

@@ -48,14 +48,14 @@ void function() {
 }
 ```
 
-![Original Image before Laplacian Filter](images/astroflag.jpg)  
+![Original Image before Laplacian Filter](images/astroflag.jpg)\
 Original Image before Laplacian Filter
 
-![Laplacian Radius 0.8 Pixels](images/laplacian/r08.jpg)  
+![Laplacian Radius 0.8 Pixels](images/laplacian/r08.jpg)\
 Laplacian Radius 0.8 Pixels
 
-![Laplacian Radius 1.6 Pixels](images/laplacian/r16.jpg)  
+![Laplacian Radius 1.6 Pixels](images/laplacian/r16.jpg)\
 Laplacian Radius 1.6 Pixels
 
-![Laplacian Radius 3.2 Pixels](images/laplacian/r32.jpg)  
+![Laplacian Radius 3.2 Pixels](images/laplacian/r32.jpg)\
 Laplacian Radius 3.2 Pixels

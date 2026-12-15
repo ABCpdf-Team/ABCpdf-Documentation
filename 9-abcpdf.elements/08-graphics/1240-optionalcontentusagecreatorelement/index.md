@@ -12,16 +12,17 @@ The Creator entry identifies the application that set the usage data. This is an
 
 The Subtype entry names the type of creator application, helping other tools understand the context in which the usage was defined.
 
-`System.Object`  
-`    `[`WebSupergoo.ABCpdf14.Elements.Element`](../../01-base/1086-element/index.md)  
-`       WebSupergoo.ABCpdf14.Elements.OptionalContentUsageCreatorElement`
+- System.Object
+  - [WebSupergoo.ABCpdf14.Elements.Element](../../01-base/1086-element/index.md)
+    - **WebSupergoo.ABCpdf14.Elements.OptionalContentUsageCreatorElement**
 
 ## Methods
 
 | Method | Description |
 | --- | --- |
 | [OptionalContentUsageCreatorElement](1-methods/01-optionalcontentusagecreatorelement.md) | Create a new OptionalContentUsageCreatorElement. |
-|  | [inherited methods...](../../01-base/1086-element/index.md) |
+
+Inherited methods: [Element](../../01-base/1086-element/index.md).
 
 ## Properties
 
@@ -29,4 +30,5 @@ The Subtype entry names the type of creator application, helping other tools und
 | --- | --- |
 | [EntryCreator](2-properties/01-entrycreator.md) | Represents the "Creator" entry of the optional content usage creator dictionary object. |
 | [EntrySubtype](2-properties/02-entrysubtype.md) | Represents the "Subtype" entry of the optional content usage creator dictionary object. |
-|  | [inherited properties...](../../01-base/1086-element/index.md) |
+
+Inherited properties: [Element](../../01-base/1086-element/index.md).

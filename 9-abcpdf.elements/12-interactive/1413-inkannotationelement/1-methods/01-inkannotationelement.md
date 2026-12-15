@@ -4,17 +4,19 @@ Create a new [InkAnnotationElement](../index.md).
 
 ## Syntax
 
-*C#*
+```csharp
+InkAnnotationElement()
+InkAnnotationElement(Atom atom, IndirectObject host)
+InkAnnotationElement(IndirectObject obj)
+InkAnnotationElement(Element relation, CreationOptions options = CreationOptions.Default)
+```
 
-[`InkAnnotationElement`](../index.md)`()`  
-[`InkAnnotationElement`](../index.md)`(Atom atom, IndirectObject host)`  
-[`InkAnnotationElement`](../index.md)`(IndirectObject obj)`  
-[`InkAnnotationElement`](../index.md)`(`[`Element`](../../../01-base/1086-element/index.md)` relation, CreationOptions options = CreationOptions.Default)`
+Types: [InkAnnotationElement](../index.md), [Element](../../../01-base/1086-element/index.md)
 
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | atom | The Atom to be assigned to this [Element](../../../01-base/1086-element/index.md). |
 | host | An IndirectObject. This can be any IndirectObject from the Soup but ideally should be one closely associated with the Atom. |
 | obj | The IndirectObject to be assigned to this [Element](../../../01-base/1086-element/index.md). |

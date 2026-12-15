@@ -8,14 +8,12 @@ Determines whether this object has a property.
 bool HasProperty(string name)
 ```
 
-*C#*
-
-⚠ `may throw Exception()`
+Throws: Exception.
 
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | name | The name of the property. |
 | return | Whether this object has the property. |
 

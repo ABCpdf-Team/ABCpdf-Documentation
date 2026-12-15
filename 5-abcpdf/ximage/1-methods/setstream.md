@@ -8,14 +8,12 @@ Load an image from stream.
 void SetStream(Stream stream)
 ```
 
-*C#*
-
-⚠ `may throw Exception()`
+Throws: Exception.
 
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | stream | The stream containing the graphic. |
 
 ## Notes
@@ -43,5 +41,5 @@ doc.AddImageObject(img, false);
 doc.Save("imagesetstream.pdf");
 ```
 
-![imagesetstream.pdf](../../../images/pdf/imagesetfile.pdf.png)  
+![imagesetstream.pdf](../../../images/pdf/imagesetfile.pdf.png)\
 imagesetstream.pdf

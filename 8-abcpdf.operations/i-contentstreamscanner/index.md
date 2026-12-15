@@ -4,10 +4,8 @@ A class to scan through a content stream keeping track of state while it does so
 
 Subclass to collect or extract content as it is being scanned.
 
-```
-System.Object
-   WebSupergoo.ABCpdf14.Operations.ContentStreamScanner
-```
+- System.Object
+  - **WebSupergoo.ABCpdf14.Operations.ContentStreamScanner**
 
 ## Methods
 

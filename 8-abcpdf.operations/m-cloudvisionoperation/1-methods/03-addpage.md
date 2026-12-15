@@ -11,7 +11,7 @@ void AddPage(int page)
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | page | The one based number of the page. |
 
 ## Notes

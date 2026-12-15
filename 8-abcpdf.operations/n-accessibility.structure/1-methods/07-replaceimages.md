@@ -11,7 +11,7 @@ void ReplaceImages(List<StructureElementElement> images, PixMap pm)
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | images | The images to be replaced. |
 | pm | The new image which will be substituted in. |
 

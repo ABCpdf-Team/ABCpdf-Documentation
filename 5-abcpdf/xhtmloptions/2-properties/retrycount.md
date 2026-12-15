@@ -40,7 +40,7 @@ catch {
 doc.Save("HtmlOptionsRetryCount.pdf");
 ```
 
-![HtmlOptionsRetryCount.pdf](../../../images/pdf/HtmlOptionsRetryCount.pdf.png)  
+![HtmlOptionsRetryCount.pdf](../../../images/pdf/HtmlOptionsRetryCount.pdf.png)\
 HtmlOptionsRetryCount.pdf
 
 Also see example code in: [WebPageOperation Doc Property](../../../8-abcpdf.operations/q-webpageoperation/2-properties/01-doc.md).

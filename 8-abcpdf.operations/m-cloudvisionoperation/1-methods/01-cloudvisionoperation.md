@@ -4,14 +4,16 @@ Create a [CloudVisionOperation](../index.md).
 
 ## Syntax
 
-*C#*
+```csharp
+CloudVisionOperation(Doc doc)
+```
 
-[`CloudVisionOperation`](../index.md)`(Doc doc)`
+Types: [CloudVisionOperation](../index.md)
 
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | doc | The document on which to operate. |
 
 ## Notes

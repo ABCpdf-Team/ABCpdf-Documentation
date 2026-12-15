@@ -2,7 +2,7 @@
 
 | Type | Default Value | Read Only | Description |
 | --- | --- | --- | --- |
-| [`ArrayElement`](../../../01-base/0001-arrayelement_t_/index.md)`<`[`FDFTemplateElement`](../../1472-fdftemplateelement/index.md)`>` | null | No | Represents the "Templates" entry of the fdf page dictionary object. |
+| [`ArrayElement`](../../../01-base/0001-arrayelement_t_/index.md)<[`FDFTemplateElement`](../../1472-fdftemplateelement/index.md)> | null | No | Represents the "Templates" entry of the fdf page dictionary object. |
 
 ## Notes
 

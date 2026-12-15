@@ -91,5 +91,5 @@ static class SignatureHelper {
 }
 ```
 
-![SignUsingCustomSigner2.pdf](../../../images/pdf/SignUsingCustomSigner2.pdf.png)  
+![SignUsingCustomSigner2.pdf](../../../images/pdf/SignUsingCustomSigner2.pdf.png)\
 SignUsingCustomSigner2.pdf

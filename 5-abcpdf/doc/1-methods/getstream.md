@@ -8,14 +8,12 @@ Gets a document as raw data stream.
 Stream GetStream()
 ```
 
-*C#*
-
-⚠ `may throw Exception()`
+Throws: Exception.
 
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | return | The PDF document as a stream. |
 
 ## Notes
@@ -79,5 +77,5 @@ Response.End();
 %>
 ```
 
-![hello.asp](../../../images/pdf/docsave.pdf.png)  
+![hello.asp](../../../images/pdf/docsave.pdf.png)\
 hello.asp

@@ -22,17 +22,18 @@ The Resources entry holds any resources needed by the pattern content stream, su
 
 The Matrix entry maps pattern space to the default user space of the page or form in which the pattern is used. Changing the matrix allows the pattern to be rotated, scaled, or sheared without altering its content stream.
 
-`System.Object`  
-`    `[`WebSupergoo.ABCpdf14.Elements.Element`](../../01-base/1086-element/index.md)  
-`       `[`WebSupergoo.ABCpdf14.Elements.PatternElement`](../1181-patternelement/index.md)  
-`          WebSupergoo.ABCpdf14.Elements.Type1PatternElement`
+- System.Object
+  - [WebSupergoo.ABCpdf14.Elements.Element](../../01-base/1086-element/index.md)
+    - [WebSupergoo.ABCpdf14.Elements.PatternElement](../1181-patternelement/index.md)
+      - **WebSupergoo.ABCpdf14.Elements.Type1PatternElement**
 
 ## Methods
 
 | Method | Description |
 | --- | --- |
 | [Type1PatternElement](1-methods/01-type1patternelement.md) | Create a new Type1PatternElement. |
-|  | [inherited methods...](../1181-patternelement/index.md) |
+
+Inherited methods: [PatternElement](../1181-patternelement/index.md).
 
 ## Properties
 
@@ -47,4 +48,5 @@ The Matrix entry maps pattern space to the default user space of the page or for
 | [EntryYStep](2-properties/07-entryystep.md) | Represents the "YStep" entry of the type 1 pattern dictionary object. |
 | [EntryResources](2-properties/08-entryresources.md) | Represents the "Resources" entry of the type 1 pattern dictionary object. |
 | [EntryMatrix](2-properties/09-entrymatrix.md) | Represents the "Matrix" entry of the type 1 pattern dictionary object. |
-|  | [inherited properties...](../1181-patternelement/index.md) |
+
+Inherited properties: [PatternElement](../1181-patternelement/index.md).

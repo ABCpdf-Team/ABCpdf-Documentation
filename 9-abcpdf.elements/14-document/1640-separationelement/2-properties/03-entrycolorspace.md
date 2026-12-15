@@ -2,7 +2,7 @@
 
 | Type | Default Value | Read Only | Description |
 | --- | --- | --- | --- |
-| [`ArrayElement`](../../../01-base/0001-arrayelement_t_/index.md)`<`[`ColorSpaceElement`](../../../08-graphics/0020-colorspaceelement/index.md)`>` | null | No | Represents the "ColorSpace" entry of the separation dictionary object. |
+| [`ArrayElement`](../../../01-base/0001-arrayelement_t_/index.md)<[`ColorSpaceElement`](../../../08-graphics/0020-colorspaceelement/index.md)> | null | No | Represents the "ColorSpace" entry of the separation dictionary object. |
 
 ## Notes
 

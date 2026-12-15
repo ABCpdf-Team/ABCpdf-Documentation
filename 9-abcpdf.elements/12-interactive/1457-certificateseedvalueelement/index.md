@@ -6,9 +6,9 @@ This class represents the certificate seed value dictionary. This is definitivel
 
 [The ISO PDF Specification, ISO 32000-2:2017 PDF 2.0; Table: 238, page 545.](https://www.iso.org/standard/63534.html)
 
-`System.Object`  
-`    `[`WebSupergoo.ABCpdf14.Elements.Element`](../../01-base/1086-element/index.md)  
-`       WebSupergoo.ABCpdf14.Elements.CertificateSeedValueElement`
+- System.Object
+  - [WebSupergoo.ABCpdf14.Elements.Element](../../01-base/1086-element/index.md)
+    - **WebSupergoo.ABCpdf14.Elements.CertificateSeedValueElement**
 
 A certificate seed value dictionary constrains the signing certificate that may be used to sign a signature field. The Subject, SubjectDN, KeyUsage, Issuer, and OID entries each restrict different certificate properties.
 
@@ -19,7 +19,8 @@ The Ff integer marks individual constraints as mandatory or advisory. The Signat
 | Method | Description |
 | --- | --- |
 | [CertificateSeedValueElement](1-methods/01-certificateseedvalueelement.md) | Create a new CertificateSeedValueElement. |
-|  | [inherited methods...](../../01-base/1086-element/index.md) |
+
+Inherited methods: [Element](../../01-base/1086-element/index.md).
 
 ## Properties
 
@@ -38,4 +39,5 @@ The Ff integer marks individual constraints as mandatory or advisory. The Signat
 | [EntrySignaturePolicyHashValue](2-properties/11-entrysignaturepolicyhashvalue.md) | Represents the "SignaturePolicyHashValue" entry of the certificate seed value dictionary object. |
 | [EntrySignaturePolicyHashAlgorithm](2-properties/12-entrysignaturepolicyhashalgorithm.md) | Represents the "SignaturePolicyHashAlgorithm" entry of the certificate seed value dictionary object. |
 | [EntrySignaturePolicyCommitmentType](2-properties/13-entrysignaturepolicycommitmenttype.md) | Represents the "SignaturePolicyCommitmentType" entry of the certificate seed value dictionary object. |
-|  | [inherited properties...](../../01-base/1086-element/index.md) |
+
+Inherited properties: [Element](../../01-base/1086-element/index.md).

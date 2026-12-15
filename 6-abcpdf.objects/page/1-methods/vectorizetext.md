@@ -8,14 +8,12 @@ Replaces the text on the page with glyph outlines.
 void VectorizeText()
 ```
 
-*C#*
-
-⚠ `may throw Exception()`
+Throws: Exception.
 
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | none |  |
 
 ## Notes

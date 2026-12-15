@@ -4,15 +4,17 @@ Sets the location and size of the rectangle.
 
 ## Syntax
 
-*C#*
+```csharp
+void SetRect(double x, double y, double w, double h)
+void SetRect(XRect rect)
+```
 
-`void SetRect(double x, double y, double w, double h)`  
-`void SetRect(`[`XRect`](../index.md)` rect)`
+Types: [XRect](../index.md)
 
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | x | The new left position. |
 | y | The new bottom position. |
 | w | The new width. |
@@ -46,7 +48,7 @@ Response.Write("Pos. = {rc}");
 
 Produces the following output.
 
-```
+```text
 Rect = 20 20 220 120
 Pos. = 20 40 70 190
 ```

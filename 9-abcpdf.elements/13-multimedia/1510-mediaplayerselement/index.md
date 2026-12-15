@@ -12,16 +12,17 @@ The MU entry holds an array of software identifier dictionaries for players that
 
 If none of the acceptable players is available and the MU list is empty, the clip cannot be played. The player selection system allows fine-grained control over which software is used for sensitive or format-specific media.
 
-`System.Object`  
-`    `[`WebSupergoo.ABCpdf14.Elements.Element`](../../01-base/1086-element/index.md)  
-`       WebSupergoo.ABCpdf14.Elements.MediaPlayersElement`
+- System.Object
+  - [WebSupergoo.ABCpdf14.Elements.Element](../../01-base/1086-element/index.md)
+    - **WebSupergoo.ABCpdf14.Elements.MediaPlayersElement**
 
 ## Methods
 
 | Method | Description |
 | --- | --- |
 | [MediaPlayersElement](1-methods/01-mediaplayerselement.md) | Create a new MediaPlayersElement. |
-|  | [inherited methods...](../../01-base/1086-element/index.md) |
+
+Inherited methods: [Element](../../01-base/1086-element/index.md).
 
 ## Properties
 
@@ -31,4 +32,5 @@ If none of the acceptable players is available and the MU list is empty, the cli
 | [EntryMU](2-properties/02-entrymu.md) | Represents the "MU" entry of the media players dictionary object. |
 | [EntryA](2-properties/03-entrya.md) | Represents the "A" entry of the media players dictionary object. |
 | [EntryNU](2-properties/04-entrynu.md) | Represents the "NU" entry of the media players dictionary object. |
-|  | [inherited properties...](../../01-base/1086-element/index.md) |
+
+Inherited properties: [Element](../../01-base/1086-element/index.md).

@@ -2,9 +2,9 @@
 
 An operation used to recolor PDF documents.
 
-`System.Object`  
-`    `[`WebSupergoo.ABCpdf14.Operations.Operation`](../1-operation/index.md)  
-`       WebSupergoo.ABCpdf14.Operations.RecolorOperation`
+- System.Object
+  - [WebSupergoo.ABCpdf14.Operations.Operation](../1-operation/index.md)
+    - **WebSupergoo.ABCpdf14.Operations.RecolorOperation**
 
 ## Methods
 
@@ -13,7 +13,8 @@ An operation used to recolor PDF documents.
 | [RecolorOperation](1-methods/1-recoloroperation.md) | RecolorOperation Constructor. |
 | ⚠ [Recolor](1-methods/recolor.md) | Recolor pages in a document. |
 | [GetPipe](1-methods/getpipe.md) | Gets a color conversion pipe which may be used to map colors from one color space to another. |
-|  | [inherited methods...](../1-operation/index.md) |
+
+Inherited methods: [Operation](../1-operation/index.md).
 
 ## Properties
 
@@ -30,4 +31,5 @@ An operation used to recolor PDF documents.
 | [RenderingIntent](2-properties/renderingintent.md) | Gets or sets the default rendering intent. |
 | [AllowIntentChanges](2-properties/allowintentchanges.md) | Whether content in the PDF is allowed to override the rendering intent. |
 | [Type0SampleCount](2-properties/type0samplecount.md) | Gets or sets the number of Type 0 function samples to generate when converting from Type 2 functions. |
-|  | [inherited properties...](../1-operation/index.md) |
+
+Inherited properties: [Operation](../1-operation/index.md).

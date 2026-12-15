@@ -11,7 +11,7 @@ IEnumerator<T> GetEnumerator()
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | return | An enumerator for the collection. |
 
 ## Notes

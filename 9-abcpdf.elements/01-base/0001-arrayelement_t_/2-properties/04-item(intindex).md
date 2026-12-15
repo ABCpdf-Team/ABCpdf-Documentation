@@ -4,7 +4,7 @@
 | --- | --- | --- | --- |
 | `T` | null | No | Gets or sets the [Element](../../1086-element/index.md) at the specified index. |
 
-⚠ `ArgumentOutOfRangeException: Thrown if the index provided is not valid.`⚠ `NullReferenceException: Thrown if an attempt is made to assign a null value in a non-`[`Nullable`](03-nullable.md)` array.`
+Throws: ArgumentOutOfRangeException: Thrown if the index provided is not valid. NullReferenceException: Thrown if an attempt is made to assign a null value in a non-Nullable array.
 
 ## Notes
 

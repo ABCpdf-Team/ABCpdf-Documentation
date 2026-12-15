@@ -11,7 +11,7 @@ int AddGrid()
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | return | The Object ID of the newly added Grid Object. |
 
 ## Notes
@@ -30,5 +30,5 @@ doc.AddGrid();
 doc.Save("docaddgrid.pdf");
 ```
 
-![docaddgrid.pdf](../../../images/pdf/docaddgrid.pdf.png)  
+![docaddgrid.pdf](../../../images/pdf/docaddgrid.pdf.png)\
 docaddgrid.pdf

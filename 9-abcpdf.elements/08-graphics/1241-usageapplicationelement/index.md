@@ -14,16 +14,17 @@ The OCGs entry lists the optional content groups to which this automatic state-s
 
 The Category entry lists the usage dictionary keys that are relevant for this application. For example, a print application might list Zoom and Print, meaning only those usage sub-dictionaries are consulted when setting states for printing.
 
-`System.Object`  
-`    `[`WebSupergoo.ABCpdf14.Elements.Element`](../../01-base/1086-element/index.md)  
-`       WebSupergoo.ABCpdf14.Elements.UsageApplicationElement`
+- System.Object
+  - [WebSupergoo.ABCpdf14.Elements.Element](../../01-base/1086-element/index.md)
+    - **WebSupergoo.ABCpdf14.Elements.UsageApplicationElement**
 
 ## Methods
 
 | Method | Description |
 | --- | --- |
 | [UsageApplicationElement](1-methods/01-usageapplicationelement.md) | Create a new UsageApplicationElement. |
-|  | [inherited methods...](../../01-base/1086-element/index.md) |
+
+Inherited methods: [Element](../../01-base/1086-element/index.md).
 
 ## Properties
 
@@ -32,4 +33,5 @@ The Category entry lists the usage dictionary keys that are relevant for this ap
 | [EntryEvent](2-properties/01-entryevent.md) | Represents the "Event" entry of the usage application dictionary object. |
 | [EntryOCGs](2-properties/02-entryocgs.md) | Represents the "OCGs" entry of the usage application dictionary object. |
 | [EntryCategory](2-properties/03-entrycategory.md) | Represents the "Category" entry of the usage application dictionary object. |
-|  | [inherited properties...](../../01-base/1086-element/index.md) |
+
+Inherited properties: [Element](../../01-base/1086-element/index.md).

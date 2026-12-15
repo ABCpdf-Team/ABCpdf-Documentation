@@ -13,7 +13,7 @@ bool Subset(int[] glyphs)
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | characters | The character set to be used for the subsetting. |
 | glyphs | The set of glyph IDs to be used for the subsetting. |
 | return | Whether subsetting was performed successfully. |

@@ -8,14 +8,12 @@ Compact and compress the document.
 void Compact(bool wholeDocument)
 ```
 
-*C#*
-
-⚠ `may throw Exception()`
+Throws: Exception.
 
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | wholeDocument | Whether to compact the entire document or only selected pages. |
 
 ## Notes

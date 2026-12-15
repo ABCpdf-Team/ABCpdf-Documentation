@@ -8,14 +8,12 @@ Add Long Term Validation (LTV) to the Document Security Store (DSS).
 void AddLTV(Oid oid)
 ```
 
-*C#*
-
-⚠ `may throw Exception()`
+Throws: Exception.
 
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | oid | The hash algorithm to use to create the digest of the signature to be timestamped where the [TimestampServiceUrl](../2-properties/timestampserviceurl.md) is specified, for example new Oid("SHA256"). |
 
 ## Notes

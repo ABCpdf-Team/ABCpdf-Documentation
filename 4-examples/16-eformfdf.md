@@ -64,5 +64,5 @@ doc.Save("fdf.pdf");
 
 This is the kind of PDF you might expect to produce.
 
-![fdf.pdf](../images/pdf/fdf.pdf.png)  
+![fdf.pdf](../images/pdf/fdf.pdf.png)\
 fdf.pdf

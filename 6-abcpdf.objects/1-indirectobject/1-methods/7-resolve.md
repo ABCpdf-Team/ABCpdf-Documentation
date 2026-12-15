@@ -4,14 +4,16 @@ Resolves any indirect references and returns the Atom.
 
 ## Syntax
 
-*C#*
+```csharp
+Atom Resolve(Atom atom)
+```
 
-[`Atom`](../../../7-abcpdf.atoms/1-atom/index.md)` Resolve(`[`Atom`](../../../7-abcpdf.atoms/1-atom/index.md)` atom)`
+Types: [Atom](../../../7-abcpdf.atoms/1-atom/index.md)
 
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | atom | The Atom to resolve. |
 | return | The final Atom or null if no Atom could be found. |
 

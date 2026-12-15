@@ -4,16 +4,18 @@ Inserts a child [StructureElementElement](../index.md) in a particular location 
 
 ## Syntax
 
-*C#*
+```csharp
+StructureElementElement InsertKid(int index, string type)
+void InsertKid(int index, IndirectObject obj, Page page)
+StructureElementElement InsertKid(int index, StructureElementElement kid)
+```
 
-[`StructureElementElement`](../index.md)` InsertKid(int index, string type)`  
-`void InsertKid(int index, `[`IndirectObject`](../../../../6-abcpdf.objects/1-indirectobject/index.md)` obj, `[`Page`](../../../../6-abcpdf.objects/page/index.md)` page)`  
-[`StructureElementElement`](../index.md)` InsertKid(int index, `[`StructureElementElement`](../index.md)` kid)`
+Types: [StructureElementElement](../index.md), [IndirectObject](../../../../6-abcpdf.objects/1-indirectobject/index.md), [Page](../../../../6-abcpdf.objects/page/index.md)
 
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | index | The zero based index at which position the child should be inserted.. |
 | type | The structure type, such as "P" (paragraph) or "TOC" (table of contents). |
 | obj | An object which is a structure element in its own right. |

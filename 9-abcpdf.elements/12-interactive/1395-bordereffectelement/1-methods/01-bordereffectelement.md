@@ -4,17 +4,19 @@ Create a new [BorderEffectElement](../index.md).
 
 ## Syntax
 
-*C#*
+```csharp
+BorderEffectElement()
+BorderEffectElement(Atom atom, IndirectObject host)
+BorderEffectElement(IndirectObject obj)
+BorderEffectElement(Element relation, CreationOptions options = CreationOptions.Default)
+```
 
-[`BorderEffectElement`](../index.md)`()`  
-[`BorderEffectElement`](../index.md)`(Atom atom, IndirectObject host)`  
-[`BorderEffectElement`](../index.md)`(IndirectObject obj)`  
-[`BorderEffectElement`](../index.md)`(`[`Element`](../../../01-base/1086-element/index.md)` relation, CreationOptions options = CreationOptions.Default)`
+Types: [BorderEffectElement](../index.md), [Element](../../../01-base/1086-element/index.md)
 
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | atom | The Atom to be assigned to this [Element](../../../01-base/1086-element/index.md). |
 | host | An IndirectObject. This can be any IndirectObject from the Soup but ideally should be one closely associated with the Atom. |
 | obj | The IndirectObject to be assigned to this [Element](../../../01-base/1086-element/index.md). |
@@ -45,8 +47,12 @@ The CreationOptions enumeration may take the following values:
 
 This code snippet is taken from Annotations.cs line 1347 in the Annotations example project.
 
-[`PolygonAnnotationElement`](../../1410-polygonannotationelement/index.md)` annot = new `[`PolygonAnnotationElement`](../../1410-polygonannotationelement/index.md)`(AnnotationElement.Object);`  
-`if (annot.EntryBE == null)`  
-`  annot.EntryBE = new `[`BorderEffectElement`](../index.md)`(annot);`  
-`annot.EntryBE.EntryS = "C";`  
-`annot.EntryBE.EntryI = value;`
+```csharp
+PolygonAnnotationElement annot = new PolygonAnnotationElement(AnnotationElement.Object);
+if (annot.EntryBE == null)
+  annot.EntryBE = new BorderEffectElement(annot);
+annot.EntryBE.EntryS = "C";
+annot.EntryBE.EntryI = value;
+```
+
+Types: [PolygonAnnotationElement](../../1410-polygonannotationelement/index.md), [BorderEffectElement](../index.md)

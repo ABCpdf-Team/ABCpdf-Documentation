@@ -16,21 +16,23 @@ The attributes dictionary attached to a CalGray space carries the white point, o
 
 Because CalGray is device-independent, a conforming reader can convert its values to any target color space using standard CIE arithmetic, allowing consistent gray reproduction across different output devices.
 
-`System.Object`  
-`    `[`WebSupergoo.ABCpdf14.Elements.Element`](../../01-base/1086-element/index.md)  
-`       `[`WebSupergoo.ABCpdf14.Elements.ColorSpaceElement`](../0020-colorspaceelement/index.md)  
-`          WebSupergoo.ABCpdf14.Elements.CalGrayColorSpaceElement`
+- System.Object
+  - [WebSupergoo.ABCpdf14.Elements.Element](../../01-base/1086-element/index.md)
+    - [WebSupergoo.ABCpdf14.Elements.ColorSpaceElement](../0020-colorspaceelement/index.md)
+      - **WebSupergoo.ABCpdf14.Elements.CalGrayColorSpaceElement**
 
 ## Methods
 
 | Method | Description |
 | --- | --- |
 | [CalGrayColorSpaceElement](1-methods/01-calgraycolorspaceelement.md) | Create a new CalGrayColorSpaceElement. |
-|  | [inherited methods...](../0020-colorspaceelement/index.md) |
+
+Inherited methods: [ColorSpaceElement](../0020-colorspaceelement/index.md).
 
 ## Properties
 
 | Property | Description |
 | --- | --- |
 | [EntryAttributes](2-properties/01-entryattributes.md) | This property represents the parameters that characterize this device independent color space. |
-|  | [inherited properties...](../0020-colorspaceelement/index.md) |
+
+Inherited properties: [ColorSpaceElement](../0020-colorspaceelement/index.md).

@@ -4,14 +4,16 @@ Get the bounding box for the structure element.
 
 ## Syntax
 
-*C#*
+```csharp
+XRect GetBBox()
+```
 
-[`XRect`](../../../../5-abcpdf/xrect/index.md)` GetBBox()`
+Types: [XRect](../../../../5-abcpdf/xrect/index.md)
 
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | return | The bounding box. |
 
 ## Notes

@@ -12,17 +12,18 @@ The EarlyChange entry controls when the encoder switches to the next code length
 
 LZWDecode supports the same Predictor, Colors, BitsPerComponent, and Columns entries as FlateDecode, with the same semantics. PDF 2.0 deprecates LZWDecode for new content in favour of FlateDecode.
 
-`System.Object`  
-`    `[`WebSupergoo.ABCpdf14.Elements.Element`](../../01-base/1086-element/index.md)  
-`       `[`WebSupergoo.ABCpdf14.Elements.ParameterElement`](../0012-parameterelement/index.md)  
-`          WebSupergoo.ABCpdf14.Elements.LzwParametersElement`
+- System.Object
+  - [WebSupergoo.ABCpdf14.Elements.Element](../../01-base/1086-element/index.md)
+    - [WebSupergoo.ABCpdf14.Elements.ParameterElement](../0012-parameterelement/index.md)
+      - **WebSupergoo.ABCpdf14.Elements.LzwParametersElement**
 
 ## Methods
 
 | Method | Description |
 | --- | --- |
 | [LzwParametersElement](1-methods/01-lzwparameterselement.md) | Create a new LzwParametersElement. |
-|  | [inherited methods...](../0012-parameterelement/index.md) |
+
+Inherited methods: [ParameterElement](../0012-parameterelement/index.md).
 
 ## Properties
 
@@ -33,4 +34,5 @@ LZWDecode supports the same Predictor, Colors, BitsPerComponent, and Columns ent
 | [EntryBitsPerComponent](2-properties/03-entrybitspercomponent.md) | Represents the "BitsPerComponent" entry of the lzw parameters object. |
 | [EntryColumns](2-properties/04-entrycolumns.md) | Represents the "Columns" entry of the lzw parameters object. |
 | [EntryEarlyChange](2-properties/05-entryearlychange.md) | Represents the "EarlyChange" entry of the lzw parameters object. |
-|  | [inherited properties...](../0012-parameterelement/index.md) |
+
+Inherited properties: [ParameterElement](../0012-parameterelement/index.md).

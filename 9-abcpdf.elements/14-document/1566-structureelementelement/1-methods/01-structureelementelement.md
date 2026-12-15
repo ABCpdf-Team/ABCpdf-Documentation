@@ -4,17 +4,19 @@ Create a new [StructureElementElement](../index.md).
 
 ## Syntax
 
-*C#*
+```csharp
+StructureElementElement()
+StructureElementElement(Atom atom, IndirectObject host)
+StructureElementElement(IndirectObject obj)
+StructureElementElement(Element relation, CreationOptions options = CreationOptions.Default)
+```
 
-[`StructureElementElement`](../index.md)`()`  
-[`StructureElementElement`](../index.md)`(Atom atom, IndirectObject host)`  
-[`StructureElementElement`](../index.md)`(IndirectObject obj)`  
-[`StructureElementElement`](../index.md)`(`[`Element`](../../../01-base/1086-element/index.md)` relation, CreationOptions options = CreationOptions.Default)`
+Types: [StructureElementElement](../index.md), [Element](../../../01-base/1086-element/index.md)
 
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | atom | The Atom to be assigned to this [Element](../../../01-base/1086-element/index.md). |
 | host | An IndirectObject. This can be any IndirectObject from the Soup but ideally should be one closely associated with the Atom. |
 | obj | The IndirectObject to be assigned to this [Element](../../../01-base/1086-element/index.md). |
@@ -45,146 +47,174 @@ The CreationOptions enumeration may take the following values:
 
 This code snippet is taken from Form1.cs line 294 in the AccessiblePDF example project.
 
-`if (table.Items.Count <= 1)`  
-`  continue; // too small`  
-`int index = 0;`  
-[`StructureElementElement`](../index.md)` parent = null;`  
-[`StructureElementElement`](../index.md)` tb = new `[`StructureElementElement`](../index.md)`(document);`  
-`tb.EntryType = "StructElem";`  
-`tb.EntryS = "Table";`  
-`foreach (Row row in table.Items) {`  
-`  `[`StructureElementElement`](../index.md)` tr = new `[`StructureElementElement`](../index.md)`(document);`  
-`  tr.EntryType = "StructElem";`  
-`  tr.EntryS = "TR";`  
-`  tr.SetParent(tb);`  
-`  foreach (`[`StructureElementElement`](../index.md)` item in row.Items) {`  
-`    if ((parent == null) && (item != null)) {`  
-`      Debug.Assert(item.EntryP is `[`StructureTreeRootElement`](../../1565-structuretreerootelement/index.md)` == false);`  
-`      parent = item.EntryP as `[`StructureElementElement`](../index.md)`;`  
-`      index = parent.EntryK.IndexOf(item);`  
-`    }`  
-`    `[`StructureElementElement`](../index.md)` td = new `[`StructureElementElement`](../index.md)`(document);`  
-`    td.EntryType = "StructElem";`  
-`    td.EntryS = "TD";`  
-`    td.SetParent(tr);`  
-`    if (item != null)`  
-`      item.SetParent(td);`  
-`  }`  
-`}`  
-`tb.SetParent(parent, index);`
+```csharp
+if (table.Items.Count <= 1)
+  continue; // too small
+int index = 0;
+StructureElementElement parent = null;
+StructureElementElement tb = new StructureElementElement(document);
+tb.EntryType = "StructElem";
+tb.EntryS = "Table";
+foreach (Row row in table.Items) {
+  StructureElementElement tr = new StructureElementElement(document);
+  tr.EntryType = "StructElem";
+  tr.EntryS = "TR";
+  tr.SetParent(tb);
+  foreach (StructureElementElement item in row.Items) {
+    if ((parent == null) && (item != null)) {
+      Debug.Assert(item.EntryP is StructureTreeRootElement == false);
+      parent = item.EntryP as StructureElementElement;
+      index = parent.EntryK.IndexOf(item);
+    }
+    StructureElementElement td = new StructureElementElement(document);
+    td.EntryType = "StructElem";
+    td.EntryS = "TD";
+    td.SetParent(tr);
+    if (item != null)
+      item.SetParent(td);
+  }
+}
+tb.SetParent(parent, index);
+```
+
+Types: [StructureElementElement](../index.md), [StructureTreeRootElement](../../1565-structuretreerootelement/index.md)
 
 This code snippet is taken from Form1.cs line 335 in the AccessiblePDF example project.
 
-`theDoc.Read(src);`  
-`AccessibilityOperation op = new AccessibilityOperation(theDoc);`  
-`op.PageContents.AddPages();`  
-`op.MakeAccessible();`  
-`theDoc.Save(dst);`  
-`Structure tags = new Structure();`  
-`tags.Load(theDoc);`  
-`// reorder elements so that they go from top to bottom`  
-[`StructureElementElement`](../index.md)` document = (`[`StructureElementElement`](../index.md)`)tags.Root.EntryK[0];`  
-`KidArranger.SortTopToBottom(tags, document);`  
-`// determine what styles are used for headers and change tag type appropriately`  
-`List<`[`StructureElementElement`](../index.md)`> elements = tags.FindElementsByType("P");`  
-`Dictionary<string, List<`[`StructureElementElement`](../index.md)`>> styles = new Dictionary<string, List<`[`StructureElementElement`](../index.md)`>>();`  
-`foreach (`[`StructureElementElement`](../index.md)` element in elements) {`  
-`  string weight = null;`  
-`  if (!element.GetStyle().TryGetValue("font-weight", out weight))`  
-`    continue; // we are only interested in bold fonts`  
-`  int value = 0;`  
-`  if ((!int.TryParse(weight, out value)) || (value < 700))`  
-`    continue;`  
-`  string size = null;`  
-`  if (!element.GetStyle().TryGetValue("font-size", out size))`  
-`    continue;`  
-`  List<`[`StructureElementElement`](../index.md)`> matches = null;`  
-`  if (!styles.TryGetValue(size, out matches)) {`  
-`    matches = new List<`[`StructureElementElement`](../index.md)`>();`  
-`    styles[size] = matches;`  
-`  }`  
-`  matches.Add(element);`  
-`}`  
-`List<Style> headers = new List<Style>();`  
-`foreach (KeyValuePair<string, List<`[`StructureElementElement`](../index.md)`>> pair in styles)`  
-`  headers.Add(new Style(pair.Key, pair.Value));`  
-`headers.Sort((i1, i2) => i1.Elements.Count.CompareTo(i2.Elements.Count));`  
-`for (int i = 0; i < headers.Count; i++) {`  
-`  if (i > 4)`  
-`    break; // limit the number of header levels`  
-`  string tag = "H" + (i + 1).ToString();`  
-`  foreach (`[`StructureElementElement`](../index.md)` element in headers[i].Elements) {`  
-`    element.EntryS = tag;`  
-`  }`  
-`}`  
-`theDoc.Save(dst);`
+```csharp
+theDoc.Read(src);
+AccessibilityOperation op = new AccessibilityOperation(theDoc);
+op.PageContents.AddPages();
+op.MakeAccessible();
+theDoc.Save(dst);
+Structure tags = new Structure();
+tags.Load(theDoc);
+// reorder elements so that they go from top to bottom
+StructureElementElement document = (StructureElementElement)tags.Root.EntryK[0];
+KidArranger.SortTopToBottom(tags, document);
+// determine what styles are used for headers and change tag type appropriately
+List<StructureElementElement> elements = tags.FindElementsByType("P");
+Dictionary<string, List<StructureElementElement>> styles = new Dictionary<string, List<StructureElementElement>>();
+foreach (StructureElementElement element in elements) {
+  string weight = null;
+  if (!element.GetStyle().TryGetValue("font-weight", out weight))
+    continue; // we are only interested in bold fonts
+  int value = 0;
+  if ((!int.TryParse(weight, out value)) || (value < 700))
+    continue;
+  string size = null;
+  if (!element.GetStyle().TryGetValue("font-size", out size))
+    continue;
+  List<StructureElementElement> matches = null;
+  if (!styles.TryGetValue(size, out matches)) {
+    matches = new List<StructureElementElement>();
+    styles[size] = matches;
+  }
+  matches.Add(element);
+}
+List<Style> headers = new List<Style>();
+foreach (KeyValuePair<string, List<StructureElementElement>> pair in styles)
+  headers.Add(new Style(pair.Key, pair.Value));
+headers.Sort((i1, i2) => i1.Elements.Count.CompareTo(i2.Elements.Count));
+for (int i = 0; i < headers.Count; i++) {
+  if (i > 4)
+    break; // limit the number of header levels
+  string tag = "H" + (i + 1).ToString();
+  foreach (StructureElementElement element in headers[i].Elements) {
+    element.EntryS = tag;
+  }
+}
+theDoc.Save(dst);
+```
+
+Types: [StructureElementElement](../index.md)
 
 This code snippet is taken from Form1.cs line 406 in the AccessiblePDF example project.
 
-`list = new `[`StructureElementElement`](../index.md)`(document);`  
-`list.EntryType = "StructElem";`  
-`list.EntryS = "L";`  
-`Debug.Assert(element.EntryP is `[`StructureTreeRootElement`](../../1565-structuretreerootelement/index.md)` == false);`  
-[`StructureElementElement`](../index.md)` parent = element.EntryP as `[`StructureElementElement`](../index.md)`;`  
-`Debug.Assert(parent != null);`  
-`int index = parent.EntryK.IndexOf(element);`  
-`list.SetParent(parent, index);`
+```csharp
+list = new StructureElementElement(document);
+list.EntryType = "StructElem";
+list.EntryS = "L";
+Debug.Assert(element.EntryP is StructureTreeRootElement == false);
+StructureElementElement parent = element.EntryP as StructureElementElement;
+Debug.Assert(parent != null);
+int index = parent.EntryK.IndexOf(element);
+list.SetParent(parent, index);
+```
+
+Types: [StructureElementElement](../index.md), [StructureTreeRootElement](../../1565-structuretreerootelement/index.md)
 
 This code snippet is taken from Form1.cs line 435 in the AccessiblePDF example project.
 
-`theDoc.Read(src);`  
-`AccessibilityOperation op = new AccessibilityOperation(theDoc);`  
-`op.PageContents.AddPages();`  
-`op.MakeAccessible();`  
-`theDoc.Save(dst);`  
-`Structure tags = new Structure();`  
-`tags.Load(theDoc);`  
-`// reorder elements so that they go from top to bottom`  
-[`StructureElementElement`](../index.md)` document = (`[`StructureElementElement`](../index.md)`)tags.Root.EntryK[0];`  
-`KidArranger.SortTopToBottom(tags, document);`  
-`// define structure hierarchy template`  
-`List<Heading> template = new List<Heading>();`  
-`template.Add(new Heading("Title ", "Part", 1));`  
-`template.Add(new Heading("Subheader ", "Sect", 2));`  
-`// detect and insert section item structure`  
-`List<`[`StructureElementElement`](../index.md)`> elements = tags.FindElementsByType("P");`  
-`Stack<`[`StructureElementElement`](../index.md)`> hierarchy = new Stack<`[`StructureElementElement`](../index.md)`>();`  
-`foreach (`[`StructureElementElement`](../index.md)` element in elements) {`  
-`  string text = element.EntryActualText.TrimStart();`  
-`  foreach (Heading item in template) {`  
-`    if (text.StartsWith(item.Match)) {`  
-`      while (hierarchy.Count >= item.Level)`  
-`        hierarchy.Pop();`  
-`      if (hierarchy.Count == item.Level - 1) {`  
-`        `[`StructureElementElement`](../index.md)` heading = new `[`StructureElementElement`](../index.md)`(document);`  
-`        heading.EntryType = "StructElem";`  
-`        heading.EntryS = item.Type;`  
-`        `[`StructureElementElement`](../index.md)` parent = (`[`StructureElementElement`](../index.md)`)element.EntryP;`  
-`        int index = parent.EntryK.IndexOf(element);`  
-`        heading.SetParent(hierarchy.Count > 0 ? hierarchy.Peek() : parent, index);`  
-`        hierarchy.Push(heading);`  
-`      }`  
-`      break;`  
-`    }`  
-`  }`  
-`  if (hierarchy.Count > 0)`  
-`    element.SetParent(hierarchy.Peek(), Int32.MaxValue);`  
-`}`  
-`theDoc.Save(dst);`
+```csharp
+theDoc.Read(src);
+AccessibilityOperation op = new AccessibilityOperation(theDoc);
+op.PageContents.AddPages();
+op.MakeAccessible();
+theDoc.Save(dst);
+Structure tags = new Structure();
+tags.Load(theDoc);
+// reorder elements so that they go from top to bottom
+StructureElementElement document = (StructureElementElement)tags.Root.EntryK[0];
+KidArranger.SortTopToBottom(tags, document);
+// define structure hierarchy template
+List<Heading> template = new List<Heading>();
+template.Add(new Heading("Title ", "Part", 1));
+template.Add(new Heading("Subheader ", "Sect", 2));
+// detect and insert section item structure
+List<StructureElementElement> elements = tags.FindElementsByType("P");
+Stack<StructureElementElement> hierarchy = new Stack<StructureElementElement>();
+foreach (StructureElementElement element in elements) {
+  string text = element.EntryActualText.TrimStart();
+  foreach (Heading item in template) {
+    if (text.StartsWith(item.Match)) {
+      while (hierarchy.Count >= item.Level)
+        hierarchy.Pop();
+      if (hierarchy.Count == item.Level - 1) {
+        StructureElementElement heading = new StructureElementElement(document);
+        heading.EntryType = "StructElem";
+        heading.EntryS = item.Type;
+        StructureElementElement parent = (StructureElementElement)element.EntryP;
+        int index = parent.EntryK.IndexOf(element);
+        heading.SetParent(hierarchy.Count > 0 ? hierarchy.Peek() : parent, index);
+        hierarchy.Push(heading);
+      }
+      break;
+    }
+  }
+  if (hierarchy.Count > 0)
+    element.SetParent(hierarchy.Peek(), Int32.MaxValue);
+}
+theDoc.Save(dst);
+```
+
+Types: [StructureElementElement](../index.md)
 
 This code snippet is taken from TableDetection.cs line 171 in the AccessiblePDF example project.
 
-`_tags = tags;`  
-`_items = new List<`[`StructureElementElement`](../index.md)`>();`
+```csharp
+_tags = tags;
+_items = new List<StructureElementElement>();
+```
+
+Types: [StructureElementElement](../index.md)
 
 This code snippet is taken from TaggedPDF.cs line 61 in the AccessiblePDF example project.
 
-`_root = new `[`StructureElementElement`](../index.md)`(root, _catalog);`  
-`DictAtom tree = _catalog.Resolve(Atom.GetItem(_root.Atom, "ParentTree")) as DictAtom;`  
-`_parentTree = new ParentTree(this, tree);`
+```csharp
+_root = new StructureElementElement(root, _catalog);
+DictAtom tree = _catalog.Resolve(Atom.GetItem(_root.Atom, "ParentTree")) as DictAtom;
+_parentTree = new ParentTree(this, tree);
+```
+
+Types: [StructureElementElement](../index.md)
 
 This code snippet is taken from TaggedPDF.cs line 69 in the AccessiblePDF example project.
 
-`List<`[`StructureElementElement`](../index.md)`> items = new List<`[`StructureElementElement`](../index.md)`>();`  
-`FindElementsByType(_root, items, type);`  
-`return items;`
+```csharp
+List<StructureElementElement> items = new List<StructureElementElement>();
+FindElementsByType(_root, items, type);
+return items;
+```
+
+Types: [StructureElementElement](../index.md)

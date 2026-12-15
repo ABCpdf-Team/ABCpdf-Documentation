@@ -37,7 +37,7 @@ for (int i = 1; i <= 8; i++) {
 doc.Save("docpos.pdf");
 ```
 
-![docpos.pdf](../../../images/pdf/docpos.pdf.png)  
+![docpos.pdf](../../../images/pdf/docpos.pdf.png)\
 docpos.pdf
 
 Also see example code in: [ABCpdf Tagged Text Example](../../../4-examples/02-texttagged.md), [ABCpdf Advanced Graphics Example](../../../4-examples/17-advancedgraphics.md), [ABCpdf Fields, Markup and Movies Example](../../../4-examples/18-annotations.md), [XPoint Point Property](../../xpoint/2-properties/point.md), [XRendering AntiAliasPolygons Property](../../xrendering/2-properties/antialiaspolygons.md), [XRendering AntiAliasText Property](../../xrendering/2-properties/antialiastext.md), [XTransform Invert Function](../../xtransform/1-methods/invert.md), [XTransform Reset Function](../../xtransform/1-methods/reset.md), [XTransform Rotate Function](../../xtransform/1-methods/rotate.md), [FontObject RuneWidths Property](../../../6-abcpdf.objects/fontobject/2-properties/runewidths.md), [FontObject Widths Property](../../../6-abcpdf.objects/fontobject/2-properties/widths.md), [Signature MaxSignatureLength Property](../../../6-abcpdf.objects/signature/2-properties/maxsignaturelength.md).

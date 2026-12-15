@@ -11,7 +11,7 @@ virtual void ReportNotIndirectObject()
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | none |  |
 
 ## Notes

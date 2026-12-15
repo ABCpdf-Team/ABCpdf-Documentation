@@ -6,16 +6,8 @@ FireShield lets you dynamically assign file permissions at runtime, to ensure th
 
 You can provide rules so that each request can be assigned custom rights and permissions, dependent on the type of conversion.
 
-```
-System.Object
-    WebSupergoo.ABCpdf14.XHtmlFireShield
-```
-
-## Methods
-
-| Method | Description |
-| :---: | --- |
-| none |  |
+- System.Object
+  - **WebSupergoo.ABCpdf14.XHtmlFireShield**
 
 ## Properties
 

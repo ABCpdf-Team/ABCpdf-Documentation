@@ -12,16 +12,17 @@ For each of the three measurement axes (translation T, a second axis U, and a de
 
 Unit names are text strings such as m, cm, mm, in, or ft. Consistent units allow measurement tools and external applications to interpret model dimensions correctly.
 
-`System.Object`  
-`    `[`WebSupergoo.ABCpdf14.Elements.Element`](../../01-base/1086-element/index.md)  
-`       WebSupergoo.ABCpdf14.Elements.D3DUnitsElement`
+- System.Object
+  - [WebSupergoo.ABCpdf14.Elements.Element](../../01-base/1086-element/index.md)
+    - **WebSupergoo.ABCpdf14.Elements.D3DUnitsElement**
 
 ## Methods
 
 | Method | Description |
 | --- | --- |
 | [D3DUnitsElement](1-methods/01-d3dunitselement.md) | Create a new D3DUnitsElement. |
-|  | [inherited methods...](../../01-base/1086-element/index.md) |
+
+Inherited methods: [Element](../../01-base/1086-element/index.md).
 
 ## Properties
 
@@ -36,4 +37,5 @@ Unit names are text strings such as m, cm, mm, in, or ft. Consistent units allow
 | [EntryDSm](2-properties/07-entrydsm.md) | Represents the "DSm" entry of the 3d units dictionary object. |
 | [EntryDSn](2-properties/08-entrydsn.md) | Represents the "DSn" entry of the 3d units dictionary object. |
 | [EntryDU](2-properties/09-entrydu.md) | Represents the "DU" entry of the 3d units dictionary object. |
-|  | [inherited properties...](../../01-base/1086-element/index.md) |
+
+Inherited properties: [Element](../../01-base/1086-element/index.md).

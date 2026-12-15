@@ -12,7 +12,7 @@ int StampFormXObjects(bool force, int levels)
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | force | Whether to stamp FormXObjects that may cause a change in the page appearance. |
 | levels | The maximum number of levels of nested FormXObjects that should be flattened. |
 | return | The number of FormXObjects removed from the page. |

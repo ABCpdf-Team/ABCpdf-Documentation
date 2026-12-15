@@ -10,14 +10,12 @@ void AddPages(int pageNumber)
 void AddPages(int startPageNumber, int endPageNumber)
 ```
 
-*C#*
-
-⚠ `may throw Exception()`
+Throws: Exception.
 
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | pageNumber | The number of the page to be processed. This is a one based index. |
 | startPageNumber | The number of the first page to be processed. This is a one based index. |
 | endPageNumber | The number of the last page to be processed. This is a one based index. |

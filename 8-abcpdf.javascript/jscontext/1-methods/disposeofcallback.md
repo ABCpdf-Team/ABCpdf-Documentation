@@ -11,7 +11,7 @@ void DisposeOfCallback(Func<JSCallInfo, object> func)
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | func | A delegate used to create a JavaScript function. |
 
 ## Notes

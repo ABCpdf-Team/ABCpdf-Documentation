@@ -20,18 +20,19 @@ The Length entry specifies the key length in bits. For V values that support var
 
 When SubFilter is present, it names a public-key or other non-standard encryption protocol layered on top of the named Filter. This allows vendor-specific encryption while retaining a standard outer handler name.
 
-`System.Object`  
-`    `[`WebSupergoo.ABCpdf14.Elements.Element`](../../01-base/1086-element/index.md)  
-`       WebSupergoo.ABCpdf14.Elements.EncryptionElement`  
-`          `[`WebSupergoo.ABCpdf14.Elements.PublicKeyEncryptionElement`](../1073-publickeyencryptionelement/index.md)  
-`          `[`WebSupergoo.ABCpdf14.Elements.StandardEncryptionElement`](../1068-standardencryptionelement/index.md)
+- System.Object
+  - [WebSupergoo.ABCpdf14.Elements.Element](../../01-base/1086-element/index.md)
+    - **WebSupergoo.ABCpdf14.Elements.EncryptionElement**
+      - [WebSupergoo.ABCpdf14.Elements.PublicKeyEncryptionElement](../1073-publickeyencryptionelement/index.md)
+      - [WebSupergoo.ABCpdf14.Elements.StandardEncryptionElement](../1068-standardencryptionelement/index.md)
 
 ## Methods
 
 | Method | Description |
 | --- | --- |
 | [EncryptionElement](1-methods/01-encryptionelement.md) | Create a new EncryptionElement. |
-|  | [inherited methods...](../../01-base/1086-element/index.md) |
+
+Inherited methods: [Element](../../01-base/1086-element/index.md).
 
 ## Properties
 
@@ -45,4 +46,5 @@ When SubFilter is present, it names a public-key or other non-standard encryptio
 | [EntryStmF](2-properties/06-entrystmf.md) | Represents the "StmF" entry of the encryption dictionary object. |
 | [EntryStrF](2-properties/07-entrystrf.md) | Represents the "StrF" entry of the encryption dictionary object. |
 | [EntryEFF](2-properties/08-entryeff.md) | Represents the "EFF" entry of the encryption dictionary object. |
-|  | [inherited properties...](../../01-base/1086-element/index.md) |
+
+Inherited properties: [Element](../../01-base/1086-element/index.md).

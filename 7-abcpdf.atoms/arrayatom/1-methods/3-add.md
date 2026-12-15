@@ -4,17 +4,19 @@ Add an item to the end of the array.
 
 ## Syntax
 
-*C#*
+```csharp
+int Add(Atom value)
+int Add(int value)
+int Add(double value)
+int Add(string value)
+```
 
-`int Add(`[`Atom`](../../1-atom/index.md)` value)`  
-`int Add(int value)`  
-`int Add(double value)`  
-`int Add(string value)`
+Types: [Atom](../../1-atom/index.md)
 
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | value | The value to be added - an Atom, an integer, a floating point value or a string. |
 | return | The position in which the new element was inserted. |
 

@@ -11,7 +11,7 @@ virtual void Abort()
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | none |  |
 
 ## Notes

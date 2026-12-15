@@ -6,9 +6,9 @@ This class represents the fdf javascript dictionary. This is definitively detail
 
 [The ISO PDF Specification, ISO 32000-2:2017 PDF 2.0; Table: 248, page 558.](https://www.iso.org/standard/63534.html)
 
-`System.Object`  
-`    `[`WebSupergoo.ABCpdf14.Elements.Element`](../../01-base/1086-element/index.md)  
-`       WebSupergoo.ABCpdf14.Elements.FDFJavaScriptElement`
+- System.Object
+  - [WebSupergoo.ABCpdf14.Elements.Element](../../01-base/1086-element/index.md)
+    - **WebSupergoo.ABCpdf14.Elements.FDFJavaScriptElement**
 
 An FDF JavaScript dictionary carries scripts to execute when FDF data is imported. The Before and After scripts run before and after import. The AfterPermsReady script runs after permission infrastructure is initialised. The Doc entry adds named scripts to the target PDF's JavaScript name tree.
 
@@ -17,7 +17,8 @@ An FDF JavaScript dictionary carries scripts to execute when FDF data is importe
 | Method | Description |
 | --- | --- |
 | [FDFJavaScriptElement](1-methods/01-fdfjavascriptelement.md) | Create a new FDFJavaScriptElement. |
-|  | [inherited methods...](../../01-base/1086-element/index.md) |
+
+Inherited methods: [Element](../../01-base/1086-element/index.md).
 
 ## Properties
 
@@ -27,4 +28,5 @@ An FDF JavaScript dictionary carries scripts to execute when FDF data is importe
 | [EntryAfter](2-properties/02-entryafter.md) | Represents the "After" entry of the fdf javascript dictionary object. |
 | [EntryAfterPermsReady](2-properties/03-entryafterpermsready.md) | Represents the "AfterPermsReady" entry of the fdf javascript dictionary object. |
 | [EntryDoc](2-properties/04-entrydoc.md) | Represents the "Doc" entry of the fdf javascript dictionary object. |
-|  | [inherited properties...](../../01-base/1086-element/index.md) |
+
+Inherited properties: [Element](../../01-base/1086-element/index.md).

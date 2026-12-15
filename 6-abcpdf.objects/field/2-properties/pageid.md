@@ -4,7 +4,7 @@
 | --- | --- | --- | --- |
 | `int` | See description. | No | The ID of the page on which the field appears. |
 
-⚠ `may throw ArgumentOutOfRangeException()`
+Throws: ArgumentOutOfRangeException.
 
 ## Notes
 

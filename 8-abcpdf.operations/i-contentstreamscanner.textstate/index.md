@@ -2,10 +2,8 @@
 
 The text state which determines the positioning of text.
 
-```
-System.Object
-    WebSupergoo.ABCpdf14.Operations.ContentStreamScanner.TextState
-```
+- System.Object
+  - **WebSupergoo.ABCpdf14.Operations.ContentStreamScanner.TextState**
 
 ## Methods
 

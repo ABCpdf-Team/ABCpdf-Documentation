@@ -2,10 +2,8 @@
 
 The graphics state as saved and restored using the PDF save and restore graphics state operators.
 
-```
-System.Object
-    WebSupergoo.ABCpdf14.Operations.ContentStreamScanner.GraphicsState
-```
+- System.Object
+  - **WebSupergoo.ABCpdf14.Operations.ContentStreamScanner.GraphicsState**
 
 ## Methods
 

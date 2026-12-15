@@ -4,17 +4,19 @@ Create a new [NameDictionaryElement](../index.md).
 
 ## Syntax
 
-*C#*
+```csharp
+NameDictionaryElement()
+NameDictionaryElement(Atom atom, IndirectObject host)
+NameDictionaryElement(IndirectObject obj)
+NameDictionaryElement(Element relation, CreationOptions options = CreationOptions.Default)
+```
 
-[`NameDictionaryElement`](../index.md)`()`  
-[`NameDictionaryElement`](../index.md)`(Atom atom, IndirectObject host)`  
-[`NameDictionaryElement`](../index.md)`(IndirectObject obj)`  
-[`NameDictionaryElement`](../index.md)`(`[`Element`](../../../01-base/1086-element/index.md)` relation, CreationOptions options = CreationOptions.Default)`
+Types: [NameDictionaryElement](../index.md), [Element](../../../01-base/1086-element/index.md)
 
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | atom | The Atom to be assigned to this [Element](../../../01-base/1086-element/index.md). |
 | host | An IndirectObject. This can be any IndirectObject from the Soup but ideally should be one closely associated with the Atom. |
 | obj | The IndirectObject to be assigned to this [Element](../../../01-base/1086-element/index.md). |
@@ -45,11 +47,15 @@ The CreationOptions enumeration may take the following values:
 
 This code snippet is taken from NameTree.cs line 90 in the Annotations example project.
 
-[`CatalogElement`](../../1081-catalogelement/index.md)` cat = new `[`CatalogElement`](../../1081-catalogelement/index.md)`(doc.ObjectSoup.Catalog);`  
-`if (cat.EntryNames == null)`  
-`  cat.EntryNames = new `[`NameDictionaryElement`](../index.md)`(cat);`  
-`if (cat.EntryNames.EntryEmbeddedFiles == null) {`  
-`  cat.EntryNames.EntryEmbeddedFiles = new `[`NameTreeNodeElement`](../../1097-nametreenodeelement_t_/index.md)`<`[`FileSpecificationElement`](../../0011-filespecificationelement/index.md)`>(cat);`  
-`  cat.EntryNames.EntryEmbeddedFiles.EntryNames = new `[`ArrayElement`](../../../01-base/0001-arrayelement_t_/index.md)`<`[`Element`](../../../01-base/1086-element/index.md)`>(cat);`  
-`}`  
-`Root = cat.EntryNames.EntryEmbeddedFiles;`
+```csharp
+CatalogElement cat = new CatalogElement(doc.ObjectSoup.Catalog);
+if (cat.EntryNames == null)
+  cat.EntryNames = new NameDictionaryElement(cat);
+if (cat.EntryNames.EntryEmbeddedFiles == null) {
+  cat.EntryNames.EntryEmbeddedFiles = new NameTreeNodeElement<FileSpecificationElement>(cat);
+  cat.EntryNames.EntryEmbeddedFiles.EntryNames = new ArrayElement<Element>(cat);
+}
+Root = cat.EntryNames.EntryEmbeddedFiles;
+```
+
+Types: [CatalogElement](../../1081-catalogelement/index.md), [NameDictionaryElement](../index.md), [NameTreeNodeElement](../../1097-nametreenodeelement_t_/index.md), [FileSpecificationElement](../../0011-filespecificationelement/index.md), [ArrayElement](../../../01-base/0001-arrayelement_t_/index.md), [Element](../../../01-base/1086-element/index.md)

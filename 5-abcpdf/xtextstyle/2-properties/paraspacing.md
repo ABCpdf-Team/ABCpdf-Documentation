@@ -27,7 +27,7 @@ doc.AddText(text);
 doc.Save("stylepspace.pdf");
 ```
 
-![stylepspace.pdf](../../../images/pdf/stylepspace.pdf.png)  
+![stylepspace.pdf](../../../images/pdf/stylepspace.pdf.png)\
 stylepspace.pdf
 
 Also see example code in: [Doc TextStyle Property](../../doc/2-properties/textstyle.md), [XTextStyle Indent Property](indent.md).

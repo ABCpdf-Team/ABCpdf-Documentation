@@ -4,17 +4,19 @@ Create a new [NavigationNodeElement](../index.md).
 
 ## Syntax
 
-*C#*
+```csharp
+NavigationNodeElement()
+NavigationNodeElement(Atom atom, IndirectObject host)
+NavigationNodeElement(IndirectObject obj)
+NavigationNodeElement(Element relation, CreationOptions options = CreationOptions.Default)
+```
 
-[`NavigationNodeElement`](../index.md)`()`  
-[`NavigationNodeElement`](../index.md)`(Atom atom, IndirectObject host)`  
-[`NavigationNodeElement`](../index.md)`(IndirectObject obj)`  
-[`NavigationNodeElement`](../index.md)`(`[`Element`](../../../01-base/1086-element/index.md)` relation, CreationOptions options = CreationOptions.Default)`
+Types: [NavigationNodeElement](../index.md), [Element](../../../01-base/1086-element/index.md)
 
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | atom | The Atom to be assigned to this [Element](../../../01-base/1086-element/index.md). |
 | host | An IndirectObject. This can be any IndirectObject from the Soup but ideally should be one closely associated with the Atom. |
 | obj | The IndirectObject to be assigned to this [Element](../../../01-base/1086-element/index.md). |

@@ -4,15 +4,17 @@ Path rewrite rule constructor.
 
 ## Syntax
 
-*C#*
+```csharp
+RewriteRule()
+RewriteRule(string regex)
+```
 
-[`RewriteRule`](../index.md)`()`  
-[`RewriteRule`](../index.md)`(string regex)`
+Types: [RewriteRule](../index.md)
 
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | regex | A case insensitive ECMAScript type RegEx used to process each file path. See the [RegEx](../2-properties/01-regex.md) property. |
 
 ## Notes

@@ -4,17 +4,19 @@ Create a new [Type1FontElement](../index.md).
 
 ## Syntax
 
-*C#*
+```csharp
+Type1FontElement()
+Type1FontElement(Atom atom, IndirectObject host)
+Type1FontElement(IndirectObject obj)
+Type1FontElement(Element relation, CreationOptions options = CreationOptions.Default)
+```
 
-[`Type1FontElement`](../index.md)`()`  
-[`Type1FontElement`](../index.md)`(Atom atom, IndirectObject host)`  
-[`Type1FontElement`](../index.md)`(IndirectObject obj)`  
-[`Type1FontElement`](../index.md)`(`[`Element`](../../../01-base/1086-element/index.md)` relation, CreationOptions options = CreationOptions.Default)`
+Types: [Type1FontElement](../index.md), [Element](../../../01-base/1086-element/index.md)
 
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | atom | The Atom to be assigned to this [Element](../../../01-base/1086-element/index.md). |
 | host | An IndirectObject. This can be any IndirectObject from the Soup but ideally should be one closely associated with the Atom. |
 | obj | The IndirectObject to be assigned to this [Element](../../../01-base/1086-element/index.md). |

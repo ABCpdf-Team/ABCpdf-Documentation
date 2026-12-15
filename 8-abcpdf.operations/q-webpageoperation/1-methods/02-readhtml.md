@@ -11,7 +11,7 @@ void ReadHtml(string html)
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | html | The HTML to read. |
 
 ## Notes

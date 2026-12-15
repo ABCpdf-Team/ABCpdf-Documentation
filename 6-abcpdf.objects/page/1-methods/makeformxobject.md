@@ -4,15 +4,17 @@ Makes a FormXObject out of the page.
 
 ## Syntax
 
-*C#*
+```csharp
+FormXObject MakeFormXObject()
+FormXObject MakeFormXObject(string gstate, string prefix)
+```
 
-[`FormXObject`](../../formxobject/index.md)` MakeFormXObject()`  
-`FormXObject MakeFormXObject(string gstate, string prefix)`
+Types: [FormXObject](../../formxobject/index.md)
 
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | gstate | A string to become a Graphics State Parameter Dictionary applied at the start of the Form XObject. |
 | prefix | A prefix of state changes to be made at the start of the Form XObject. |
 | return | The newly created FormXObject. |
@@ -63,8 +65,8 @@ page2.AddLayer(layer);
 doc.Save("exampleformxobject.pdf");
 ```
 
-![exampleformxobject.pdf \[Page 1\]](../../../images/pdf/exampleformxobject.pdf.png)  
+![exampleformxobject.pdf \[Page 1\]](../../../images/pdf/exampleformxobject.pdf.png)\
 exampleformxobject.pdf \[Page 1\]
 
-![exampleformxobject.pdf \[Page 2\]](../../../images/pdf/exampleformxobject.pdf2.png)  
+![exampleformxobject.pdf \[Page 2\]](../../../images/pdf/exampleformxobject.pdf2.png)\
 exampleformxobject.pdf \[Page 2\]

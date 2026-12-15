@@ -4,16 +4,18 @@ Creates a shallow copy of a range of elements in the source array
 
 ## Syntax
 
-*C#*
+```csharp
+ArrayAtom GetRange(int index, int count)
+```
 
-[`ArrayAtom`](../index.md)` GetRange(int index, int count)`
+Types: [ArrayAtom](../index.md)
 
-⚠ `may throw Exception()`
+Throws: Exception.
 
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | index | The zero-based index specifying the first element. |
 | count | The number of elements to be selected. |
 

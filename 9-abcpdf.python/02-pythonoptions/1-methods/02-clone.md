@@ -4,14 +4,16 @@ Creates a deep copy of the current PythonOptions.
 
 ## Syntax
 
-*C#*
+```csharp
+PythonOptions Clone()
+```
 
-[`PythonOptions`](../index.md)` Clone()`
+Types: [PythonOptions](../index.md)
 
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | return | The newly created copy. |
 
 ## Notes

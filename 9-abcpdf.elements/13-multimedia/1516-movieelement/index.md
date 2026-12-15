@@ -12,16 +12,17 @@ The F entry holds a file specification for the movie file. Aspect holds a two-el
 
 The Rotate entry specifies a clockwise rotation in degrees applied to the movie frame. The Poster entry may be a boolean or an indirect reference: if true, a frame from the movie is used as the poster image; if an indirect reference, it points to an image XObject used as the poster.
 
-`System.Object`  
-`    `[`WebSupergoo.ABCpdf14.Elements.Element`](../../01-base/1086-element/index.md)  
-`       WebSupergoo.ABCpdf14.Elements.MovieElement`
+- System.Object
+  - [WebSupergoo.ABCpdf14.Elements.Element](../../01-base/1086-element/index.md)
+    - **WebSupergoo.ABCpdf14.Elements.MovieElement**
 
 ## Methods
 
 | Method | Description |
 | --- | --- |
 | [MovieElement](1-methods/01-movieelement.md) | Create a new MovieElement. |
-|  | [inherited methods...](../../01-base/1086-element/index.md) |
+
+Inherited methods: [Element](../../01-base/1086-element/index.md).
 
 ## Properties
 
@@ -31,4 +32,5 @@ The Rotate entry specifies a clockwise rotation in degrees applied to the movie 
 | [EntryAspect](2-properties/02-entryaspect.md) | Represents the "Aspect" entry of the movie dictionary object. |
 | [EntryRotate](2-properties/03-entryrotate.md) | Represents the "Rotate" entry of the movie dictionary object. |
 | [EntryPoster](2-properties/04-entryposter.md) | Represents the "Poster" entry of the movie dictionary object. |
-|  | [inherited properties...](../../01-base/1086-element/index.md) |
+
+Inherited properties: [Element](../../01-base/1086-element/index.md).

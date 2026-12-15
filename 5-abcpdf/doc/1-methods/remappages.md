@@ -14,7 +14,7 @@ void RemapPages(int[] pages, int index, int count, bool aggressive)
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | pages | The list of page numbers. |
 | index | The index of the first page number into the array pages. |
 | count | The number of page numbers in the array pages to use. |

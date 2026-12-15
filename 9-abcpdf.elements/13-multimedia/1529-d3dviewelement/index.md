@@ -32,16 +32,17 @@ The NR entry, when true, renders node names in the 3D viewport. The MS entry nam
 
 The Snapshot entry holds an image XObject providing a 2D snapshot of the view for display when the 3D runtime is unavailable. The Params entry holds additional view parameters as a dictionary.
 
-`System.Object`  
-`    `[`WebSupergoo.ABCpdf14.Elements.Element`](../../01-base/1086-element/index.md)  
-`       WebSupergoo.ABCpdf14.Elements.D3DViewElement`
+- System.Object
+  - [WebSupergoo.ABCpdf14.Elements.Element](../../01-base/1086-element/index.md)
+    - **WebSupergoo.ABCpdf14.Elements.D3DViewElement**
 
 ## Methods
 
 | Method | Description |
 | --- | --- |
 | [D3DViewElement](1-methods/01-d3dviewelement.md) | Create a new D3DViewElement. |
-|  | [inherited methods...](../../01-base/1086-element/index.md) |
+
+Inherited methods: [Element](../../01-base/1086-element/index.md).
 
 ## Properties
 
@@ -65,4 +66,5 @@ The Snapshot entry holds an image XObject providing a 2D snapshot of the view fo
 | [EntryMA](2-properties/16-entryma.md) | Represents the "MA" entry of the 3d view dictionary object. |
 | [EntrySnapshot](2-properties/17-entrysnapshot.md) | Represents the "Snapshot" entry of the 3d view dictionary object. |
 | [EntryParams](2-properties/18-entryparams.md) | Represents the "Params" entry of the 3d view dictionary object. |
-|  | [inherited properties...](../../01-base/1086-element/index.md) |
+
+Inherited properties: [Element](../../01-base/1086-element/index.md).

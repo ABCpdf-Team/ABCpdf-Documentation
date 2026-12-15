@@ -6,9 +6,9 @@ This class represents the document security store dictionary. This is definitive
 
 This class is always an indirect object because SignatureValidationRelatedInformationElement.EntryCRL and SignatureValidationRelatedInformationElement.EntryOCSP require it to be so.
 
-`System.Object`  
-`    `[`WebSupergoo.ABCpdf14.Elements.Element`](../../01-base/1086-element/index.md)  
-`       WebSupergoo.ABCpdf14.Elements.DocumentSecurityStoreElement`
+- System.Object
+  - [WebSupergoo.ABCpdf14.Elements.Element](../../01-base/1086-element/index.md)
+    - **WebSupergoo.ABCpdf14.Elements.DocumentSecurityStoreElement**
 
 A document security store holds the revocation and certificate data needed to verify digital signatures without requiring a network connection at the time of verification. Embedding this data in the PDF makes long-term validation possible after the original certificates or OCSP responders have expired.
 
@@ -23,7 +23,8 @@ This structure follows PAdES long-term validation requirements and enables a ver
 | Method | Description |
 | --- | --- |
 | [DocumentSecurityStoreElement](1-methods/01-documentsecuritystoreelement.md) | Create a new DocumentSecurityStoreElement. |
-|  | [inherited methods...](../../01-base/1086-element/index.md) |
+
+Inherited methods: [Element](../../01-base/1086-element/index.md).
 
 ## Properties
 
@@ -34,4 +35,5 @@ This structure follows PAdES long-term validation requirements and enables a ver
 | [EntryCerts](2-properties/03-entrycerts.md) | Represents the "Certs" entry of the document security store dictionary object. |
 | [EntryOCSPs](2-properties/04-entryocsps.md) | Represents the "OCSPs" entry of the document security store dictionary object. |
 | [EntryCRLs](2-properties/05-entrycrls.md) | Represents the "CRLs" entry of the document security store dictionary object. |
-|  | [inherited properties...](../../01-base/1086-element/index.md) |
+
+Inherited properties: [Element](../../01-base/1086-element/index.md).

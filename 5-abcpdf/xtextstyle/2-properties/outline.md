@@ -29,5 +29,5 @@ doc.AddText("Outline 10");
 doc.Save("styleoutline.pdf");
 ```
 
-![styleoutline.pdf](../../../images/pdf/styleoutline.pdf.png)  
+![styleoutline.pdf](../../../images/pdf/styleoutline.pdf.png)\
 styleoutline.pdf

@@ -11,7 +11,7 @@ static List<XRect> GetPageLayout(XRect page, double marginV, double marginH, int
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | page | The page from which to generate areas. |
 | marginV | The height of the header and footer. |
 | marginH | The width of the left and right margins. |

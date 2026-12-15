@@ -11,7 +11,7 @@ void Rationalize()
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | none | n/a |
 
 ## Notes

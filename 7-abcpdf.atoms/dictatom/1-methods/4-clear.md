@@ -11,7 +11,7 @@ void Clear()
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | none |  |
 
 ## Notes

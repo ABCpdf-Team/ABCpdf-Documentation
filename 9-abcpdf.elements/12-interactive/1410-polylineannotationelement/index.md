@@ -8,11 +8,11 @@ This class represents the polyline annotation. This is definitively detailed in:
 
 This class is always an indirect object because it inherits from MarkupAnnotationElement which is always an indirect object.
 
-`System.Object`  
-`    `[`WebSupergoo.ABCpdf14.Elements.Element`](../../01-base/1086-element/index.md)  
-`       `[`WebSupergoo.ABCpdf14.Elements.AnnotationElement`](../1391-annotationelement/index.md)  
-`          `[`WebSupergoo.ABCpdf14.Elements.MarkupAnnotationElement`](../1399-markupannotationelement/index.md)  
-`             WebSupergoo.ABCpdf14.Elements.PolylineAnnotationElement`
+- System.Object
+  - [WebSupergoo.ABCpdf14.Elements.Element](../../01-base/1086-element/index.md)
+    - [WebSupergoo.ABCpdf14.Elements.AnnotationElement](../1391-annotationelement/index.md)
+      - [WebSupergoo.ABCpdf14.Elements.MarkupAnnotationElement](../1399-markupannotationelement/index.md)
+        - **WebSupergoo.ABCpdf14.Elements.PolylineAnnotationElement**
 
 A polyline annotation draws an open multi-segment path between a list of vertex coordinates. Unlike a polygon annotation the path is not closed.
 
@@ -23,7 +23,8 @@ The Vertices entry lists coordinate pairs. The LE entry specifies line-end style
 | Method | Description |
 | --- | --- |
 | [PolylineAnnotationElement](1-methods/01-polylineannotationelement.md) | Create a new PolylineAnnotationElement. |
-|  | [inherited methods...](../1399-markupannotationelement/index.md) |
+
+Inherited methods: [MarkupAnnotationElement](../1399-markupannotationelement/index.md).
 
 ## Properties
 
@@ -37,4 +38,5 @@ The Vertices entry lists coordinate pairs. The LE entry specifies line-end style
 | [EntryIT](2-properties/06-entryit.md) | Represents the "IT" entry of the polyline annotation object. |
 | [EntryMeasure](2-properties/07-entrymeasure.md) | Represents the "Measure" entry of the polyline annotation object. |
 | [EntryPath](2-properties/08-entrypath.md) | Represents the "Path" entry of the polyline annotation object. |
-|  | [inherited properties...](../1399-markupannotationelement/index.md) |
+
+Inherited properties: [MarkupAnnotationElement](../1399-markupannotationelement/index.md).

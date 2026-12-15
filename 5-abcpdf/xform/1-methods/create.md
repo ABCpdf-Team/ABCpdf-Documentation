@@ -11,7 +11,7 @@ void Create()
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | none |  |
 
 ## Notes

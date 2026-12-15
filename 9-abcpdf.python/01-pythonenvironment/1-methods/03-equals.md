@@ -4,14 +4,16 @@ Indicates whether this Python environment is equal to the specified Python envir
 
 ## Syntax
 
-*C#*
+```csharp
+bool Equals(PythonEnvironment other)
+```
 
-`bool Equals(`[`PythonEnvironment`](../index.md)` other)`
+Types: [PythonEnvironment](../index.md)
 
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | other | The Python environment to compare. |
 | return | Whether this Python environment is equal to the specified Python environment. |
 

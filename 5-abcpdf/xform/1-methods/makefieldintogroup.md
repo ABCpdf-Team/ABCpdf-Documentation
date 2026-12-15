@@ -11,7 +11,7 @@ bool MakeFieldIntoGroup(Field inField)
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | inField | The field to operate on |
 
 ## Notes

@@ -10,16 +10,17 @@ The web capture information dictionary stores metadata about a PDF document crea
 
 The V entry gives the web capture specification version as a real number. The C entry holds an array of indirect references to web capture content set dictionaries, one for each set of captured content.
 
-`System.Object`  
-`    `[`WebSupergoo.ABCpdf14.Elements.Element`](../../01-base/1086-element/index.md)  
-`       WebSupergoo.ABCpdf14.Elements.WebCaptureInformationElement`
+- System.Object
+  - [WebSupergoo.ABCpdf14.Elements.Element](../../01-base/1086-element/index.md)
+    - **WebSupergoo.ABCpdf14.Elements.WebCaptureInformationElement**
 
 ## Methods
 
 | Method | Description |
 | --- | --- |
 | [WebCaptureInformationElement](1-methods/01-webcaptureinformationelement.md) | Create a new WebCaptureInformationElement. |
-|  | [inherited methods...](../../01-base/1086-element/index.md) |
+
+Inherited methods: [Element](../../01-base/1086-element/index.md).
 
 ## Properties
 
@@ -27,4 +28,5 @@ The V entry gives the web capture specification version as a real number. The C 
 | --- | --- |
 | [EntryV](2-properties/01-entryv.md) | Represents the "V" entry of the web capture information dictionary object. |
 | [EntryC](2-properties/02-entryc.md) | Represents the "C" entry of the web capture information dictionary object. |
-|  | [inherited properties...](../../01-base/1086-element/index.md) |
+
+Inherited properties: [Element](../../01-base/1086-element/index.md).

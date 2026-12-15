@@ -8,14 +8,12 @@ Removes a range of elements from the source array
 void RemoveRange(int index, int count)
 ```
 
-*C#*
-
-⚠ `may throw Exception()`
+Throws: Exception.
 
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | index | The zero-based index specifying the first element. |
 | count | The number of elements to be removed. |
 

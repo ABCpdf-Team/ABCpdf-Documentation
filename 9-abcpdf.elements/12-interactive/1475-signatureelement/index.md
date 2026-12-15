@@ -8,9 +8,9 @@ This class represents the signature dictionary. This is definitively detailed in
 
 This class is always an indirect object because PermissionsElement.EntryDocMDP requires it to be so.
 
-`System.Object`  
-`    `[`WebSupergoo.ABCpdf14.Elements.Element`](../../01-base/1086-element/index.md)  
-`       WebSupergoo.ABCpdf14.Elements.SignatureElement`
+- System.Object
+  - [WebSupergoo.ABCpdf14.Elements.Element](../../01-base/1086-element/index.md)
+    - **WebSupergoo.ABCpdf14.Elements.SignatureElement**
 
 A signature dictionary holds all data associated with a digital signature applied to a PDF. The Filter entry names the security handler. SubFilter names the encoding convention. Both are required so that a verifier can locate the correct processing module.
 
@@ -23,7 +23,8 @@ The M entry records the signing time. Name, Location, Reason, and ContactInfo pr
 | Method | Description |
 | --- | --- |
 | [SignatureElement](1-methods/01-signatureelement.md) | Create a new SignatureElement. |
-|  | [inherited methods...](../../01-base/1086-element/index.md) |
+
+Inherited methods: [Element](../../01-base/1086-element/index.md).
 
 ## Properties
 
@@ -47,4 +48,5 @@ The M entry records the signing time. Name, Location, Reason, and ContactInfo pr
 | [EntryProp_Build](2-properties/16-entryprop_build.md) | Represents the "Prop_Build" entry of the signature dictionary object. |
 | [EntryProp_AuthTime](2-properties/17-entryprop_authtime.md) | Represents the "Prop_AuthTime" entry of the signature dictionary object. |
 | [EntryProp_AuthType](2-properties/18-entryprop_authtype.md) | Represents the "Prop_AuthType" entry of the signature dictionary object. |
-|  | [inherited properties...](../../01-base/1086-element/index.md) |
+
+Inherited properties: [Element](../../01-base/1086-element/index.md).

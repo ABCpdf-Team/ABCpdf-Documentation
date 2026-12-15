@@ -2,7 +2,7 @@
 
 | Type | Default Value | Read Only | Description |
 | --- | --- | --- | --- |
-| [`NameTreeNodeElement`](../../1097-nametreenodeelement_t_/index.md)`<`[`FileSpecificationElement`](../../0011-filespecificationelement/index.md)`>` | null | No | Represents the "EmbeddedFiles" entry of the name dictionary object. |
+| [`NameTreeNodeElement`](../../1097-nametreenodeelement_t_/index.md)<[`FileSpecificationElement`](../../0011-filespecificationelement/index.md)> | null | No | Represents the "EmbeddedFiles" entry of the name dictionary object. |
 
 ## Notes
 

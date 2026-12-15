@@ -8,14 +8,10 @@ In contrast the DrawPagesOperation is aware of state which means that, for a pro
 
 It also means it can factor out duplicate resources more effectively. So document level structures like optional content group - OCG - layers can be represented more efficiently rather than being repeated for each page added.
 
-```
-System.Object
-    WebSupergoo.ABCpdf14.Operations.DrawPagesOperation
-```
+- System.Object
+  - **WebSupergoo.ABCpdf14.Operations.DrawPagesOperation**
 
-```
 Implements: IDisposable
-```
 
 ## Methods
 

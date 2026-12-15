@@ -10,21 +10,21 @@ The term 'indirect object' is often shortened to 'PDF object' or sometime simply
 
 Indirect objects are held in an [ObjectSoup](../2-objectsoup/index.md). This is a non-traditional collection with some of the characteristics of an Array and some of a Dictionary.
 
-`System.Object`  
-`    WebSupergoo.ABCpdf14.Objects.IndirectObject`  
-`       `[`WebSupergoo.ABCpdf14.Objects.Annotation`](../annotation/index.md)  
-`       `[`WebSupergoo.ABCpdf14.Objects.Bookmark`](../bookmark/index.md)  
-`       `[`WebSupergoo.ABCpdf14.Objects.Catalog`](../catalog/index.md)  
-`       `[`WebSupergoo.ABCpdf14.Objects.ColorSpace`](../colorspace/index.md)  
-`       `[`WebSupergoo.ABCpdf14.Objects.Field`](../field/index.md)  
-`       `[`WebSupergoo.ABCpdf14.Objects.FileSpecification`](../filespecification/index.md)  
-`       `[`WebSupergoo.ABCpdf14.Objects.FontObject`](../fontobject/index.md)  
-`       `[`WebSupergoo.ABCpdf14.Objects.GraphicsState`](../graphicsstate/index.md)  
-`       `[`WebSupergoo.ABCpdf14.Objects.Page`](../page/index.md)  
-`       `[`WebSupergoo.ABCpdf14.Objects.Pages`](../pages/index.md)  
-`       `[`WebSupergoo.ABCpdf14.Objects.StreamObject`](../streamobject/index.md)
+- System.Object
+  - **WebSupergoo.ABCpdf14.Objects.IndirectObject**
+    - [WebSupergoo.ABCpdf14.Objects.Annotation](../annotation/index.md)
+    - [WebSupergoo.ABCpdf14.Objects.Bookmark](../bookmark/index.md)
+    - [WebSupergoo.ABCpdf14.Objects.Catalog](../catalog/index.md)
+    - [WebSupergoo.ABCpdf14.Objects.ColorSpace](../colorspace/index.md)
+    - [WebSupergoo.ABCpdf14.Objects.Field](../field/index.md)
+    - [WebSupergoo.ABCpdf14.Objects.FileSpecification](../filespecification/index.md)
+    - [WebSupergoo.ABCpdf14.Objects.FontObject](../fontobject/index.md)
+    - [WebSupergoo.ABCpdf14.Objects.GraphicsState](../graphicsstate/index.md)
+    - [WebSupergoo.ABCpdf14.Objects.Page](../page/index.md)
+    - [WebSupergoo.ABCpdf14.Objects.Pages](../pages/index.md)
+    - [WebSupergoo.ABCpdf14.Objects.StreamObject](../streamobject/index.md)
 
-`Implements: ICloneable, IDisposable, IEquatable<IndirectObject>`
+Implements: ICloneable, IDisposable, IEquatable\<IndirectObject>
 
 ## Methods
 

@@ -11,7 +11,7 @@ virtual void ReportIncorrectNumberOfEntries(int expected, int found)
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | expected | The value which was expected. |
 | found | The value which was found. |
 

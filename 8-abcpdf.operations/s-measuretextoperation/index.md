@@ -6,10 +6,8 @@ This class is unit agnostic so you can use whatever units you like and the resul
 
 However typically you would provide point based measurements.
 
-```
-System.Object
-   WebSupergoo.ABCpdf14.Operations.MeasureTextOperation
-```
+- System.Object
+  - **WebSupergoo.ABCpdf14.Operations.MeasureTextOperation**
 
 ## Methods
 

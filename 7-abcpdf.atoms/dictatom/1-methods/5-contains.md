@@ -11,7 +11,7 @@ bool Contains(string key)
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | key | The element to locate in the dictionary. |
 | return | True if the name is found, otherwise false. |
 

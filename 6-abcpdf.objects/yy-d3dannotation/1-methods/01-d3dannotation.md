@@ -4,14 +4,16 @@ Add 3D annotation to the current page of the doc.
 
 ## Syntax
 
-*C#*
+```csharp
+D3DAnnotation(Doc doc, XRect rect)
+```
 
-[`D3DAnnotation`](../index.md)`(Doc doc, XRect rect)`
+Types: [D3DAnnotation](../index.md)
 
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | doc | Doc |
 | rect | Annotation rectangle |
 

@@ -4,15 +4,17 @@ Create a new [ContentStreamScanner](../index.md).
 
 ## Syntax
 
-*C#*
+```csharp
+ContentStreamScanner()
+ContentStreamScanner(ContentStreamScanner sibling)
+```
 
-[`ContentStreamScanner`](../index.md)`()`  
-[`ContentStreamScanner`](../index.md)`(`[`ContentStreamScanner`](../index.md)` sibling)`
+Types: [ContentStreamScanner](../index.md)
 
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | sibling | A scanner which contains cached data. |
 
 ## Notes

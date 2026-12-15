@@ -8,16 +8,17 @@ A related file set dictionary maps platform path keys to arrays of file specific
 
 Each entry maps a path key to an array of file path strings identifying supplementary files. These files are not embedded in the PDF; they are expected to be present on the file system alongside the main referenced file.
 
-`System.Object`  
-`    `[`WebSupergoo.ABCpdf14.Elements.Element`](../../01-base/1086-element/index.md)  
-`       WebSupergoo.ABCpdf14.Elements.RelatedFileSetElement`
+- System.Object
+  - [WebSupergoo.ABCpdf14.Elements.Element](../../01-base/1086-element/index.md)
+    - **WebSupergoo.ABCpdf14.Elements.RelatedFileSetElement**
 
 ## Methods
 
 | Method | Description |
 | --- | --- |
 | [RelatedFileSetElement](1-methods/01-relatedfilesetelement.md) | Create a new RelatedFileSetElement. |
-|  | [inherited methods...](../../01-base/1086-element/index.md) |
+
+Inherited methods: [Element](../../01-base/1086-element/index.md).
 
 ## Properties
 
@@ -28,4 +29,5 @@ Each entry maps a path key to an array of file path strings identifying suppleme
 | [EntryDOS](2-properties/03-entrydos.md) | Represents the "DOS" entry of the related file set dictionary object. |
 | [EntryMac](2-properties/04-entrymac.md) | Represents the "Mac" entry of the related file set dictionary object. |
 | [EntryUnix](2-properties/05-entryunix.md) | Represents the "Unix" entry of the related file set dictionary object. |
-|  | [inherited properties...](../../01-base/1086-element/index.md) |
+
+Inherited properties: [Element](../../01-base/1086-element/index.md).

@@ -11,7 +11,7 @@ static void SetConfigSection(ConfigSection section)
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | section | The ABCpdf configuration section. |
 | return | None. |
 

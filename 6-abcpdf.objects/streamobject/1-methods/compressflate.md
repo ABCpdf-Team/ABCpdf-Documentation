@@ -13,7 +13,7 @@ bool CompressFlate(bool force, int compressionLevel)
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | force | Whether to force the stream to be compressed in this way. |
 | compressionLevel | The level of compression to apply as a percentage. Smaller numbers are faster but produce lower compression ratios. Pass -1 for a default choice. |
 | return | Whether the compression was applied. |

@@ -12,7 +12,7 @@ void ClearCachedDecompressedStreams(StreamObjectTypes types)
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | types | The types of stream objects whose cached, decompressed data are discarded. The default value is All. |
 
 ## Notes

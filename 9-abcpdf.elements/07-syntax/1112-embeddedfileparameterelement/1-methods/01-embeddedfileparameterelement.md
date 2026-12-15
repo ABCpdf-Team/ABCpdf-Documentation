@@ -4,17 +4,19 @@ Create a new [EmbeddedFileParameterElement](../index.md).
 
 ## Syntax
 
-*C#*
+```csharp
+EmbeddedFileParameterElement()
+EmbeddedFileParameterElement(Atom atom, IndirectObject host)
+EmbeddedFileParameterElement(IndirectObject obj)
+EmbeddedFileParameterElement(Element relation, CreationOptions options = CreationOptions.Default)
+```
 
-[`EmbeddedFileParameterElement`](../index.md)`()`  
-[`EmbeddedFileParameterElement`](../index.md)`(Atom atom, IndirectObject host)`  
-[`EmbeddedFileParameterElement`](../index.md)`(IndirectObject obj)`  
-[`EmbeddedFileParameterElement`](../index.md)`(`[`Element`](../../../01-base/1086-element/index.md)` relation, CreationOptions options = CreationOptions.Default)`
+Types: [EmbeddedFileParameterElement](../index.md), [Element](../../../01-base/1086-element/index.md)
 
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | atom | The Atom to be assigned to this [Element](../../../01-base/1086-element/index.md). |
 | host | An IndirectObject. This can be any IndirectObject from the Soup but ideally should be one closely associated with the Atom. |
 | obj | The IndirectObject to be assigned to this [Element](../../../01-base/1086-element/index.md). |
@@ -45,15 +47,19 @@ The CreationOptions enumeration may take the following values:
 
 This code snippet is taken from NameTree.cs line 53 in the Annotations example project.
 
-`string filePath = info.FullName;`  
-`StreamObject obj = new StreamObject(soup, filePath);`  
-`if (obj.Length > 64)`  
-`  obj.CompressFlate();`  
-[`EmbeddedFileStreamElement`](../../1112-embeddedfilestreamelement/index.md)` fs = new `[`EmbeddedFileStreamElement`](../../1112-embeddedfilestreamelement/index.md)`(obj);`  
-`fs.EntryType = "EmbeddedFile";`  
-`fs.EntrySubtype = GetContentType(filePath);`  
-`fs.EntryParams = new `[`EmbeddedFileParameterElement`](../index.md)`(fs);`  
-`fs.EntryParams.EntrySize = (int)info.Length;`  
-`fs.EntryParams.EntryModDate = `[`StringAtom.DateToString`](../../../../7-abcpdf.atoms/stringatom/1-methods/datetostring.md)`(info.LastWriteTimeUtc);`  
-`fs.EntryParams.EntryCreationDate = `[`StringAtom.DateToString`](../../../../7-abcpdf.atoms/stringatom/1-methods/datetostring.md)`(info.CreationTimeUtc);`  
-`return fs;`
+```csharp
+string filePath = info.FullName;
+StreamObject obj = new StreamObject(soup, filePath);
+if (obj.Length > 64)
+  obj.CompressFlate();
+EmbeddedFileStreamElement fs = new EmbeddedFileStreamElement(obj);
+fs.EntryType = "EmbeddedFile";
+fs.EntrySubtype = GetContentType(filePath);
+fs.EntryParams = new EmbeddedFileParameterElement(fs);
+fs.EntryParams.EntrySize = (int)info.Length;
+fs.EntryParams.EntryModDate = StringAtom.DateToString(info.LastWriteTimeUtc);
+fs.EntryParams.EntryCreationDate = StringAtom.DateToString(info.CreationTimeUtc);
+return fs;
+```
+
+Types: [EmbeddedFileStreamElement](../../1112-embeddedfilestreamelement/index.md), [EmbeddedFileParameterElement](../index.md), [StringAtom.DateToString](../../../../7-abcpdf.atoms/stringatom/1-methods/datetostring.md)

@@ -8,10 +8,10 @@ This class represents the combo field. This is definitively detailed in:.
 
 This class is always an indirect object because it inherits from FieldElement which is always an indirect object.
 
-`System.Object`  
-`    `[`WebSupergoo.ABCpdf14.Elements.Element`](../../01-base/1086-element/index.md)  
-`       `[`WebSupergoo.ABCpdf14.Elements.FieldElement`](../1440-fieldelement/index.md)  
-`          WebSupergoo.ABCpdf14.Elements.ComboFieldElement`
+- System.Object
+  - [WebSupergoo.ABCpdf14.Elements.Element](../../01-base/1086-element/index.md)
+    - [WebSupergoo.ABCpdf14.Elements.FieldElement](../1440-fieldelement/index.md)
+      - **WebSupergoo.ABCpdf14.Elements.ComboFieldElement**
 
 A combo field presents a drop-down list of options and optionally allows the user to type a value not in the list. The TI (top index) entry records which option is scrolled to the top of the visible list. The I entry records the indices of selected items.
 
@@ -20,7 +20,8 @@ A combo field presents a drop-down list of options and optionally allows the use
 | Method | Description |
 | --- | --- |
 | [ComboFieldElement](1-methods/01-combofieldelement.md) | Create a new ComboFieldElement. |
-|  | [inherited methods...](../1440-fieldelement/index.md) |
+
+Inherited methods: [FieldElement](../1440-fieldelement/index.md).
 
 ## Properties
 
@@ -28,4 +29,5 @@ A combo field presents a drop-down list of options and optionally allows the use
 | --- | --- |
 | [EntryTI](2-properties/01-entryti.md) | Represents the "TI" entry of the combo field object. |
 | [EntryI](2-properties/02-entryi.md) | Represents the "I" entry of the combo field object. |
-|  | [inherited properties...](../1440-fieldelement/index.md) |
+
+Inherited properties: [FieldElement](../1440-fieldelement/index.md).

@@ -9,14 +9,12 @@ void Save(string path)
 void Save(string name, Stream stream)
 ```
 
-*C#*
-
-⚠ `may throw Exception()`
+Throws: Exception.
 
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | path | The destination file path. |
 | name | A dummy file name used to determine the type of image required. |
 | stream | The destination stream. |

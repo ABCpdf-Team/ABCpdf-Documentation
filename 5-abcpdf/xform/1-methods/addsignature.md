@@ -11,7 +11,7 @@ Signature AddSignature(XRect rect, string name, bool minimal = false)
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | rect | Rectangle of the form field |
 | name | Name of the form field |
 | minimal | Whether to add a minimal signature |

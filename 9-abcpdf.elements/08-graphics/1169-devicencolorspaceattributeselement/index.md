@@ -14,16 +14,17 @@ The Process entry identifies which of the DeviceN components correspond to stand
 
 The MixingHints entry provides additional guidance for soft-proofing and ink limiting, including solidities and printing order. These values are advisory rather than normative.
 
-`System.Object`  
-`    `[`WebSupergoo.ABCpdf14.Elements.Element`](../../01-base/1086-element/index.md)  
-`       WebSupergoo.ABCpdf14.Elements.DeviceNColorSpaceAttributesElement`
+- System.Object
+  - [WebSupergoo.ABCpdf14.Elements.Element](../../01-base/1086-element/index.md)
+    - **WebSupergoo.ABCpdf14.Elements.DeviceNColorSpaceAttributesElement**
 
 ## Methods
 
 | Method | Description |
 | --- | --- |
 | [DeviceNColorSpaceAttributesElement](1-methods/01-devicencolorspaceattributeselement.md) | Create a new DeviceNColorSpaceAttributesElement. |
-|  | [inherited methods...](../../01-base/1086-element/index.md) |
+
+Inherited methods: [Element](../../01-base/1086-element/index.md).
 
 ## Properties
 
@@ -33,4 +34,5 @@ The MixingHints entry provides additional guidance for soft-proofing and ink lim
 | [EntryColorants](2-properties/02-entrycolorants.md) | Represents the "Colorants" entry of the devicen colour space attributes dictionary object. |
 | [EntryProcess](2-properties/03-entryprocess.md) | Represents the "Process" entry of the devicen colour space attributes dictionary object. |
 | [EntryMixingHints](2-properties/04-entrymixinghints.md) | Represents the "MixingHints" entry of the devicen colour space attributes dictionary object. |
-|  | [inherited properties...](../../01-base/1086-element/index.md) |
+
+Inherited properties: [Element](../../01-base/1086-element/index.md).

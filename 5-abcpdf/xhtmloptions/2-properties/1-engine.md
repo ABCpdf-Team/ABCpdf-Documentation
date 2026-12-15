@@ -26,7 +26,7 @@ For new work use Chrome146. The other engines are there so existing code keeps w
 
 Each HTML engine supports a different subset of HtmlOptions methods and properties. You can use one of the filter objects: [ForChrome](2-forchrome.md), [ForGecko](2-forgecko.md), [ForWebKit](2-forwebkit.md) and [ForMSHtml](2-formshtml.md) to filter the supported options in your IDE.
 
-****Characteristics of the ABCChrome Engines:****
+**Characteristics of the ABCChrome Engines:**
 
 - Chrome146, Chrome123 and Chrome117 require Windows Server 2016 / Windows 10 or later and at minimum an Intel Pentium 4 supporting SSE3.
 - Earlier ABCChrome versions require Windows 2008 R2 / Windows 7 or later.
@@ -100,13 +100,13 @@ If you are not familiar with the format of these files, you may find it easier t
 Preferences set by the **end user** are in the JavaScript file whose path is assigned to the [GeckoPrefFile](../../../3-concepts/d-registrykeys.md) registry value. (Registry values can alternatively be specified in [web.config or app.config](../../xsettings/1-methods/setconfigsection.md).) The file is loaded after all JavaScript files in "XULRunner??\_?\\defaults\\pref", so user-set preferences take precedence. Some preferences are in effect only when set by the end user. Here is an incomplete list of such preferences:
 
 | Preference in effect only if it is set by the end user | Default Value | Description |
-| :---: | --- | --- |
+| --- | --- | --- |
 | intl.accept_languages | "en-US, en" | The order of languages of the fonts to search when the specified font does not support a character. The Gecko engine appends to the list the ones that are missing in the following in order ja, ko, zh-CN, zh-HK, zh-TW. For example, without specifying this preference, a piece of simplified Chinese text (in a Latin font) may be imported in multiple fonts because some characters are supported by Japanese fonts and some are not. |
 
 Additional supported settings:
 
 | Preference | Default Value |
-| :---: | --- |
+| --- | --- |
 | print.print_shrink_to_fit | true |
 | print.print_scaling | "1" |
 

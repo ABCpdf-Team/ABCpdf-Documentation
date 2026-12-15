@@ -2,7 +2,7 @@
 
 | Type | Default Value | Read Only | Description |
 | --- | --- | --- | --- |
-| `List<`[`XHtmlFireShield.Rule`](../../xhtmlfireshield.rule/index.md)`>` | See below. | No | File access rules for the worker process |
+| List<[`XHtmlFireShield.Rule`](../../xhtmlfireshield.rule/index.md)> | See below. | No | File access rules for the worker process |
 
 ## Notes
 

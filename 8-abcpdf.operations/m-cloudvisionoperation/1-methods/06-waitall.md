@@ -11,7 +11,7 @@ void WaitAll()
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | none |  |
 
 ## Notes

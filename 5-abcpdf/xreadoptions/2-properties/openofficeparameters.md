@@ -11,7 +11,7 @@ This property is used by the OpenOffice.org import module. It is used to pass cu
 The parameters are a set of named objects. The names and object types vary between versions of OpenOffice.org but ABCpdf defaults to a base set that is appropriate for most conversions.
 
 | Name | Description | Type | Value |
-| :---: | --- | --- | --- |
+| --- | --- | --- | --- |
 | UseLosslessCompression | Lossless compression of images. All pixels are preserved. | Boolean | false |
 | Quality | Quality level for JPEG compression. | Int32 | 90 |
 | ReduceImageResolution | Resample or downsize the images to a lower number of pixels per inch. | Boolean | false |

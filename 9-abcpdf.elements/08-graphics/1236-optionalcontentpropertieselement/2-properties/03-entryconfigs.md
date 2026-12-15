@@ -2,7 +2,7 @@
 
 | Type | Default Value | Read Only | Description |
 | --- | --- | --- | --- |
-| [`ArrayElement`](../../../01-base/0001-arrayelement_t_/index.md)`<`[`OptionalContentConfigElement`](../../1237-optionalcontentconfigelement/index.md)`>` | null | No | Represents the "Configs" entry of the optional content properties dictionary object. |
+| [`ArrayElement`](../../../01-base/0001-arrayelement_t_/index.md)<[`OptionalContentConfigElement`](../../1237-optionalcontentconfigelement/index.md)> | null | No | Represents the "Configs" entry of the optional content properties dictionary object. |
 
 ## Notes
 

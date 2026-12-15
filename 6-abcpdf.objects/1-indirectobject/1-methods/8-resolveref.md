@@ -4,14 +4,16 @@ Resolves any indirect references and returns the final RefAtom.
 
 ## Syntax
 
-*C#*
+```csharp
+RefAtom ResolveRef(Atom atom)
+```
 
-[`RefAtom`](../../../7-abcpdf.atoms/refatom/index.md)` ResolveRef(`[`Atom`](../../../7-abcpdf.atoms/1-atom/index.md)` atom)`
+Types: [RefAtom](../../../7-abcpdf.atoms/refatom/index.md), [Atom](../../../7-abcpdf.atoms/1-atom/index.md)
 
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | atom | The Atom to resolve. |
 | return | The final RefAtom or null if no valid RefAtom could be found. |
 

@@ -2,7 +2,7 @@
 
 | Type | Default Value | Read Only | Description |
 | --- | --- | --- | --- |
-| [`ArrayElement`](../../../01-base/0001-arrayelement_t_/index.md)`<`[`CuePointElement`](../../2092-cuepointelement/index.md)`>` | null | No | Represents the "CuePoints" entry of the richmediaparams dictionary object. |
+| [`ArrayElement`](../../../01-base/0001-arrayelement_t_/index.md)<[`CuePointElement`](../../2092-cuepointelement/index.md)> | null | No | Represents the "CuePoints" entry of the richmediaparams dictionary object. |
 
 ## Notes
 

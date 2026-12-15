@@ -11,7 +11,7 @@ ProcessingInfo()
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | none |  |
 
 ## Notes

@@ -18,16 +18,17 @@ The Params entry references an embedded file parameter dictionary that carries t
 
 The EncryptionRevision entry records the revision of the document's encryption handler that was in effect when the file was embedded. This supports correct decryption of embedded files in documents that undergo encryption revision upgrades.
 
-`System.Object`  
-`    `[`WebSupergoo.ABCpdf14.Elements.Element`](../../01-base/1086-element/index.md)  
-`       WebSupergoo.ABCpdf14.Elements.EmbeddedFileStreamElement`
+- System.Object
+  - [WebSupergoo.ABCpdf14.Elements.Element](../../01-base/1086-element/index.md)
+    - **WebSupergoo.ABCpdf14.Elements.EmbeddedFileStreamElement**
 
 ## Methods
 
 | Method | Description |
 | --- | --- |
 | [EmbeddedFileStreamElement](1-methods/01-embeddedfilestreamelement.md) | Create a new EmbeddedFileStreamElement. |
-|  | [inherited methods...](../../01-base/1086-element/index.md) |
+
+Inherited methods: [Element](../../01-base/1086-element/index.md).
 
 ## Properties
 
@@ -38,4 +39,5 @@ The EncryptionRevision entry records the revision of the document's encryption h
 | [EntrySubtype](2-properties/03-entrysubtype.md) | Represents the "Subtype" entry of the embedded file stream dictionary object. |
 | [EntryParams](2-properties/04-entryparams.md) | Represents the "Params" entry of the embedded file stream dictionary object. |
 | [EntryEncryptionRevision](2-properties/05-entryencryptionrevision.md) | Represents the "EncryptionRevision" entry of the embedded file stream dictionary object. |
-|  | [inherited properties...](../../01-base/1086-element/index.md) |
+
+Inherited properties: [Element](../../01-base/1086-element/index.md).

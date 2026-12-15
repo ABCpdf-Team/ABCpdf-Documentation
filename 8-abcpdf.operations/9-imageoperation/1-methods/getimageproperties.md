@@ -4,16 +4,18 @@ Get the image information for all the raster images.
 
 ## Syntax
 
-*C#*
+```csharp
+IList<ImageProperties> GetImageProperties()
+```
 
-`IList<`[`ImageProperties`](../../9-imageproperties/index.md)`> GetImageProperties()`
+Types: [ImageProperties](../../9-imageproperties/index.md)
 
-⚠ `may throw Exception()`
+Throws: Exception.
 
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | Return | A collection of all the image properties.. |
 
 ## Notes

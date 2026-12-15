@@ -11,7 +11,7 @@ DictAtom.Enumerator GetEnumerator()
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | return | The enumerator for the dictionary. |
 
 ## Notes

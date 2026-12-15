@@ -4,12 +4,10 @@ Represents the style used when adding text.
 
 All measurements are specified using the current [Doc.Units](../doc/2-properties/units.md).
 
-```
-System.Object
-    WebSupergoo.ABCpdf14.XTextStyle
+- System.Object
+  - **WebSupergoo.ABCpdf14.XTextStyle**
 
 Implements: IDisposable
-```
 
 ## Methods
 

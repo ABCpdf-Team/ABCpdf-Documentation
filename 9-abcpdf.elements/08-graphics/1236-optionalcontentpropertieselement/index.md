@@ -14,16 +14,17 @@ The D entry holds the default viewing configuration. This configuration sets the
 
 The Configs entry lists additional named configurations. Each configuration is an independent set of group states and interface settings. Users or applications may switch between configurations to change the document's appearance.
 
-`System.Object`  
-`    `[`WebSupergoo.ABCpdf14.Elements.Element`](../../01-base/1086-element/index.md)  
-`       WebSupergoo.ABCpdf14.Elements.OptionalContentPropertiesElement`
+- System.Object
+  - [WebSupergoo.ABCpdf14.Elements.Element](../../01-base/1086-element/index.md)
+    - **WebSupergoo.ABCpdf14.Elements.OptionalContentPropertiesElement**
 
 ## Methods
 
 | Method | Description |
 | --- | --- |
 | [OptionalContentPropertiesElement](1-methods/01-optionalcontentpropertieselement.md) | Create a new OptionalContentPropertiesElement. |
-|  | [inherited methods...](../../01-base/1086-element/index.md) |
+
+Inherited methods: [Element](../../01-base/1086-element/index.md).
 
 ## Properties
 
@@ -32,4 +33,5 @@ The Configs entry lists additional named configurations. Each configuration is a
 | [EntryOCGs](2-properties/01-entryocgs.md) | Represents the "OCGs" entry of the optional content properties dictionary object. |
 | [EntryD](2-properties/02-entryd.md) | Represents the "D" entry of the optional content properties dictionary object. |
 | [EntryConfigs](2-properties/03-entryconfigs.md) | Represents the "Configs" entry of the optional content properties dictionary object. |
-|  | [inherited properties...](../../01-base/1086-element/index.md) |
+
+Inherited properties: [Element](../../01-base/1086-element/index.md).

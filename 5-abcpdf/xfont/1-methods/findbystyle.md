@@ -4,18 +4,20 @@ Find a font from a specific family, with a given style.
 
 ## Syntax
 
-*C#*
+```csharp
+static XFont FindByStyle(string family, FontWeight weight, bool italic)
+static XFont FindByStyle(string family, int weight, bool italic)
+static XFont FindByStyle(string family, FontWeight weight, bool italic, Store store)
+static XFont FindByStyle(string family, int weight, bool italic, Store store)
+static XFont FindByStyle(IEnumerable<XFont> fonts, int weight, int weightTolerance, bool italic)
+```
 
-`static `[`XFont`](../index.md)` FindByStyle(string family, FontWeight weight, bool italic)`  
-`static `[`XFont`](../index.md)` FindByStyle(string family, int weight, bool italic)`  
-`static `[`XFont`](../index.md)` FindByStyle(string family, FontWeight weight, bool italic, `[`Store`](../../xfont.store/index.md)` store)`  
-`static `[`XFont`](../index.md)` FindByStyle(string family, int weight, bool italic, `[`Store`](../../xfont.store/index.md)` store)`  
-`static `[`XFont`](../index.md)` FindByStyle(IEnumerable<XFont> fonts, int weight, int weightTolerance, bool italic)`
+Types: [XFont](../index.md), [Store](../../xfont.store/index.md)
 
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | family | The name of the font family. |
 | fonts | The fonts. |
 | weight | The weight (or the midpoint of the permitted weight range) of the required font. |

@@ -6,9 +6,9 @@ This class represents the page label dictionary. This is definitively detailed i
 
 [The ISO PDF Specification, ISO 32000-2:2017 PDF 2.0; Table: 161, page 456.](https://www.iso.org/standard/63534.html)
 
-`System.Object`  
-`    `[`WebSupergoo.ABCpdf14.Elements.Element`](../../01-base/1086-element/index.md)  
-`       WebSupergoo.ABCpdf14.Elements.PageLabelElement`
+- System.Object
+  - [WebSupergoo.ABCpdf14.Elements.Element](../../01-base/1086-element/index.md)
+    - **WebSupergoo.ABCpdf14.Elements.PageLabelElement**
 
 A page label dictionary defines the numbering style and optional prefix for a range of pages. The PDF page label number tree maps page indices to these dictionaries so different ranges can use different numbering conventions in the same file.
 
@@ -21,7 +21,8 @@ The P entry supplies a string prefix that appears before the numeric portion. Th
 | Method | Description |
 | --- | --- |
 | [PageLabelElement](1-methods/01-pagelabelelement.md) | Create a new PageLabelElement. |
-|  | [inherited methods...](../../01-base/1086-element/index.md) |
+
+Inherited methods: [Element](../../01-base/1086-element/index.md).
 
 ## Properties
 
@@ -31,4 +32,5 @@ The P entry supplies a string prefix that appears before the numeric portion. Th
 | [EntryS](2-properties/02-entrys.md) | Represents the "S" entry of the page label dictionary object. |
 | [EntryP](2-properties/03-entryp.md) | Represents the "P" entry of the page label dictionary object. |
 | [EntrySt](2-properties/04-entryst.md) | Represents the "St" entry of the page label dictionary object. |
-|  | [inherited properties...](../../01-base/1086-element/index.md) |
+
+Inherited properties: [Element](../../01-base/1086-element/index.md).

@@ -11,7 +11,7 @@ string SetPath(string platform, string path)
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | platform | The platform name. |
 | path | The file path. |
 

@@ -4,15 +4,17 @@ Clears the image.
 
 ## Syntax
 
-*C#*
+```csharp
+void Clear()
+void Clear(out XReadOptions outOptions, out Stream outStream)
+```
 
-`void Clear()`  
-`void Clear(out `[`XReadOptions`](../../xreadoptions/index.md)` outOptions, out Stream outStream)`
+Types: [XReadOptions](../../xreadoptions/index.md)
 
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | outOptions | The [XReadOptions](../../xreadoptions/index.md) used to create the object. |
 | outStream | The Stream used to create the object if [NeedsStream](../2-properties/needsstream.md) is true. |
 

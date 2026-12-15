@@ -22,17 +22,18 @@ A leaf node holds a Names array of alternating key-value pairs. The keys are str
 
 The root node may be either an intermediate node or a leaf node. A root that holds Names directly is a leaf root covering all entries in a single node.
 
-`System.Object`  
-`    `[`WebSupergoo.ABCpdf14.Elements.Element`](../../01-base/1086-element/index.md)  
-`       `[`WebSupergoo.ABCpdf14.Elements.TreeNodeElement`](../0019-treenodeelement/index.md)  
-`          WebSupergoo.ABCpdf14.Elements.NameTreeNodeElement<T>`
+- System.Object
+  - [WebSupergoo.ABCpdf14.Elements.Element](../../01-base/1086-element/index.md)
+    - [WebSupergoo.ABCpdf14.Elements.TreeNodeElement](../0019-treenodeelement/index.md)
+      - **WebSupergoo.ABCpdf14.Elements.NameTreeNodeElement\<T>**
 
 ## Methods
 
 | Method | Description |
 | --- | --- |
 | [NameTreeNodeElement\<T>](1-methods/01-nametreenodeelement_t_.md) | Create a new NameTreeNodeElement. |
-|  | [inherited methods...](../0019-treenodeelement/index.md) |
+
+Inherited methods: [TreeNodeElement](../0019-treenodeelement/index.md).
 
 ## Properties
 
@@ -41,4 +42,5 @@ The root node may be either an intermediate node or a leaf node. A root that hol
 | [EntryKids](2-properties/01-entrykids.md) | This property represents the "Kids" entry of the name tree node dictionary object. |
 | [EntryNames](2-properties/02-entrynames.md) | This property represents the "Names" entry of the name tree node dictionary object. |
 | [EntryLimits](2-properties/03-entrylimits.md) | This property represents the "Limits" entry of the name tree node dictionary object. |
-|  | [inherited properties...](../0019-treenodeelement/index.md) |
+
+Inherited properties: [TreeNodeElement](../0019-treenodeelement/index.md).

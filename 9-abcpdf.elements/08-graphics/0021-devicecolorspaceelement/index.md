@@ -24,20 +24,19 @@ Device color spaces are commonly used in documents where color fidelity across d
 
 A conforming reader may apply a default color space mapping when a device color space is encountered, substituting a calibrated equivalent defined in the document's default color space entries. This allows colour management to be applied retroactively.
 
-`System.Object`  
-`    `[`WebSupergoo.ABCpdf14.Elements.Element`](../../01-base/1086-element/index.md)  
-`       `[`WebSupergoo.ABCpdf14.Elements.ColorSpaceElement`](../0020-colorspaceelement/index.md)  
-`          WebSupergoo.ABCpdf14.Elements.DeviceColorSpaceElement`
+- System.Object
+  - [WebSupergoo.ABCpdf14.Elements.Element](../../01-base/1086-element/index.md)
+    - [WebSupergoo.ABCpdf14.Elements.ColorSpaceElement](../0020-colorspaceelement/index.md)
+      - **WebSupergoo.ABCpdf14.Elements.DeviceColorSpaceElement**
 
 ## Methods
 
 | Method | Description |
 | --- | --- |
 | [DeviceColorSpaceElement](1-methods/01-devicecolorspaceelement.md) | Create a new DeviceColorSpaceElement. |
-|  | [inherited methods...](../0020-colorspaceelement/index.md) |
+
+Inherited methods: [ColorSpaceElement](../0020-colorspaceelement/index.md).
 
 ## Properties
 
-| Property | Description |
-| :---: | --- |
-|  | [inherited properties...](../0020-colorspaceelement/index.md) |
+Inherited properties: [ColorSpaceElement](../0020-colorspaceelement/index.md).

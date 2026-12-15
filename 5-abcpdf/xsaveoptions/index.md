@@ -2,16 +2,8 @@
 
 Represents the current save settings.
 
-```
-System.Object
-    WebSupergoo.ABCpdf14.XSaveOptions
-```
-
-## Methods
-
-| Method | Description |
-| :---: | --- |
-| none |  |
+- System.Object
+  - **WebSupergoo.ABCpdf14.XSaveOptions**
 
 ## Properties
 

@@ -12,17 +12,18 @@ The Recipients entry holds the DER-encoded CMS EnvelopedData structures for each
 
 The EncryptMetadata entry controls whether the document metadata stream is covered by this filter. When false, metadata remains unencrypted regardless of the filter's other settings.
 
-`System.Object`  
-`    `[`WebSupergoo.ABCpdf14.Elements.Element`](../../01-base/1086-element/index.md)  
-`       `[`WebSupergoo.ABCpdf14.Elements.CryptFilterElement`](../1076-cryptfilterelement/index.md)  
-`          WebSupergoo.ABCpdf14.Elements.PublicKeyCryptFilterElement`
+- System.Object
+  - [WebSupergoo.ABCpdf14.Elements.Element](../../01-base/1086-element/index.md)
+    - [WebSupergoo.ABCpdf14.Elements.CryptFilterElement](../1076-cryptfilterelement/index.md)
+      - **WebSupergoo.ABCpdf14.Elements.PublicKeyCryptFilterElement**
 
 ## Methods
 
 | Method | Description |
 | --- | --- |
 | [PublicKeyCryptFilterElement](1-methods/01-publickeycryptfilterelement.md) | Create a new PublicKeyCryptFilterElement. |
-|  | [inherited methods...](../1076-cryptfilterelement/index.md) |
+
+Inherited methods: [CryptFilterElement](../1076-cryptfilterelement/index.md).
 
 ## Properties
 
@@ -30,4 +31,5 @@ The EncryptMetadata entry controls whether the document metadata stream is cover
 | --- | --- |
 | [EntryRecipients](2-properties/01-entryrecipients.md) | Represents the "Recipients" entry of the public-key security handler crypt filter object. |
 | [EntryEncryptMetadata](2-properties/02-entryencryptmetadata.md) | Represents the "EncryptMetadata" entry of the public-key security handler crypt filter object. |
-|  | [inherited properties...](../1076-cryptfilterelement/index.md) |
+
+Inherited properties: [CryptFilterElement](../1076-cryptfilterelement/index.md).

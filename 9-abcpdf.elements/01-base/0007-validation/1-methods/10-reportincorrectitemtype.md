@@ -11,7 +11,7 @@ virtual void ReportIncorrectItemType(string expectedType, string actualType, Ato
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | expectedType | The expected type name. |
 | actualType | The actual type name. |
 | atom | The atom which was found. |

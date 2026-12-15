@@ -28,7 +28,7 @@ doc.AddText(text);
 doc.Save("styleindent.pdf");
 ```
 
-![styleindent.pdf](../../../images/pdf/styleindent.pdf.png)  
+![styleindent.pdf](../../../images/pdf/styleindent.pdf.png)\
 styleindent.pdf
 
 Also see example code in: [Doc TextStyle Property](../../doc/2-properties/textstyle.md), [XTransform Rotate Function](../../xtransform/1-methods/rotate.md).

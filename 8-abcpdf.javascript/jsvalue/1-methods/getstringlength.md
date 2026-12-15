@@ -8,14 +8,12 @@ Gets the length of this string.
 int GetStringLength()
 ```
 
-*C#*
-
-⚠ `may throw Exception()`
+Throws: Exception.
 
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | return | The length. |
 
 ## Notes

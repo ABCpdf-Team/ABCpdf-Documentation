@@ -12,7 +12,7 @@ static Atom SetItem(Atom atom, int index, Atom val)
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | atom | The Atom to which the item should be added. |
 | key | The name of the item to be added. |
 | index | The index at which the item should be added. |

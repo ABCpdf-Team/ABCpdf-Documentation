@@ -2,7 +2,7 @@
 
 | Type | Default Value | Read Only | Description |
 | --- | --- | --- | --- |
-| [`ArrayElement`](../../../01-base/0001-arrayelement_t_/index.md)`<`[`AlternateImageElement`](../../1220-alternateimageelement/index.md)`>` | null | No | Represents the "Alternates" entry of the image dictionary object. |
+| [`ArrayElement`](../../../01-base/0001-arrayelement_t_/index.md)<[`AlternateImageElement`](../../1220-alternateimageelement/index.md)> | null | No | Represents the "Alternates" entry of the image dictionary object. |
 
 ## Notes
 

@@ -2,7 +2,7 @@
 
 | Type | Default Value | Read Only | Description |
 | --- | --- | --- | --- |
-| [`ArrayElement`](../../../01-base/0001-arrayelement_t_/index.md)`<`[`D3DViewElement`](../../../13-multimedia/1529-d3dviewelement/index.md)`>` | null | No | Represents the "Views" entry of the richmediacontent dictionary object. |
+| [`ArrayElement`](../../../01-base/0001-arrayelement_t_/index.md)<[`D3DViewElement`](../../../13-multimedia/1529-d3dviewelement/index.md)> | null | No | Represents the "Views" entry of the richmediacontent dictionary object. |
 
 ## Notes
 

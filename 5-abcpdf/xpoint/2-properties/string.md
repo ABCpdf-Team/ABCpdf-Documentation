@@ -24,7 +24,7 @@ Response.Write($"Y = {pt.Y}");
 
 Produces the following output.
 
-```
+```text
 X = 20
 Y = 10
 ```

@@ -8,14 +8,12 @@ Defines this object's own property.
 void DefineProperty(string name, object value)
 ```
 
-*C#*
-
-⚠ `may throw Exception()`
+Throws: Exception.
 
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | name | The name of the property. |
 | value | A new value of the property, a JSDataDescriptor, or a JSAccessorDescriptor. |
 

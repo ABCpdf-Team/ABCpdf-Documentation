@@ -4,14 +4,16 @@ Create a new [Resorcerer](../index.md).
 
 ## Syntax
 
-*C#*
+```csharp
+Resorcerer()
+```
 
-[`Resorcerer`](../index.md)`()`
+Types: [Resorcerer](../index.md)
 
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | none |  |
 
 ## Notes

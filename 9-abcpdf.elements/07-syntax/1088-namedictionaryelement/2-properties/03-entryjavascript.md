@@ -2,7 +2,7 @@
 
 | Type | Default Value | Read Only | Description |
 | --- | --- | --- | --- |
-| [`NameTreeNodeElement`](../../1097-nametreenodeelement_t_/index.md)`<`[`JavaScriptActionElement`](../../../12-interactive/1438-javascriptactionelement/index.md)`>` | null | No | Represents the "JavaScript" entry of the name dictionary object. |
+| [`NameTreeNodeElement`](../../1097-nametreenodeelement_t_/index.md)<[`JavaScriptActionElement`](../../../12-interactive/1438-javascriptactionelement/index.md)> | null | No | Represents the "JavaScript" entry of the name dictionary object. |
 
 ## Notes
 

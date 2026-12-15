@@ -11,7 +11,7 @@ virtual void ReportIncorrectEntryValue(string value)
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | value | The incorrect value. |
 
 ## Notes

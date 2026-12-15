@@ -2,7 +2,7 @@
 
 | Type | Default Value | Read Only | Description |
 | --- | --- | --- | --- |
-| [`ArrayElement`](../../../01-base/0001-arrayelement_t_/index.md)`<`[`UsageApplicationElement`](../../1241-usageapplicationelement/index.md)`>` | null | No | Represents the "AS" entry of the optional content configuration dictionary object. |
+| [`ArrayElement`](../../../01-base/0001-arrayelement_t_/index.md)<[`UsageApplicationElement`](../../1241-usageapplicationelement/index.md)> | null | No | Represents the "AS" entry of the optional content configuration dictionary object. |
 
 ## Notes
 

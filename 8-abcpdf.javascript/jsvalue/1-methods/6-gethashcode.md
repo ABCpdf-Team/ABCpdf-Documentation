@@ -8,14 +8,12 @@ Gets a hash code of this JavaScript value.
 override int GetHashCode()
 ```
 
-*C#*
-
-⚠ `may throw Exception()`
+Throws: Exception.
 
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | return | A hash code for this object. |
 
 ## Notes

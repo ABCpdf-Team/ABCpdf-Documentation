@@ -6,10 +6,10 @@ This class represents the type 16 halftone dictionary. This is definitively deta
 
 [The ISO PDF Specification, ISO 32000-2:2017 PDF 2.0; Table: 131, page 376.](https://www.iso.org/standard/63534.html)
 
-`System.Object`  
-`    `[`WebSupergoo.ABCpdf14.Elements.Element`](../../01-base/1086-element/index.md)  
-`       `[`WebSupergoo.ABCpdf14.Elements.HalftoneElement`](../1316-halftoneelement/index.md)  
-`          WebSupergoo.ABCpdf14.Elements.Type16HalftoneElement`
+- System.Object
+  - [WebSupergoo.ABCpdf14.Elements.Element](../../01-base/1086-element/index.md)
+    - [WebSupergoo.ABCpdf14.Elements.HalftoneElement](../1316-halftoneelement/index.md)
+      - **WebSupergoo.ABCpdf14.Elements.Type16HalftoneElement**
 
 A type 16 halftone works on the same principle as type 6 but stores two-byte samples instead of one-byte samples. Each 16-bit value gives 65536 possible threshold levels, which allows finer tonal control and is better suited to high-bit-depth colour workflows where eight-bit thresholds would introduce visible banding.
 
@@ -26,7 +26,8 @@ TransferFunction works as in other threshold types. The name Identity leaves tin
 | Method | Description |
 | --- | --- |
 | [Type16HalftoneElement](1-methods/01-type16halftoneelement.md) | Create a new Type16HalftoneElement. |
-|  | [inherited methods...](../1316-halftoneelement/index.md) |
+
+Inherited methods: [HalftoneElement](../1316-halftoneelement/index.md).
 
 ## Properties
 
@@ -38,4 +39,5 @@ TransferFunction works as in other threshold types. The name Identity leaves tin
 | [EntryWidth2](2-properties/04-entrywidth2.md) | Represents the "Width2" entry of the type 16 halftone dictionary object. |
 | [EntryHeight2](2-properties/05-entryheight2.md) | Represents the "Height2" entry of the type 16 halftone dictionary object. |
 | [EntryTransferFunction](2-properties/06-entrytransferfunction.md) | Represents the "TransferFunction" entry of the type 16 halftone dictionary object. |
-|  | [inherited properties...](../1316-halftoneelement/index.md) |
+
+Inherited properties: [HalftoneElement](../1316-halftoneelement/index.md).

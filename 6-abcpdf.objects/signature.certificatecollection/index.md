@@ -2,10 +2,8 @@
 
 Represents a collection of X509Certificate2 objects.
 
-```
-System.Object
-    WebSupergoo.ABCpdf14.Objects.Signature.CertificateCollection
-```
+- System.Object
+  - **WebSupergoo.ABCpdf14.Objects.Signature.CertificateCollection**
 
 ## Methods
 

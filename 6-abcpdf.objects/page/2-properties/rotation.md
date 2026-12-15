@@ -52,8 +52,8 @@ doc.AddImageDoc(src, 1, null);
 doc.Save("addtoportrait.pdf");
 ```
 
-![landscape.pdf](../../../images/pdf/landscape.pdf.png)  
+![landscape.pdf](../../../images/pdf/landscape.pdf.png)\
 landscape.pdf
 
-![addtoportrait.pdf](../../../images/pdf/addtoportrait.pdf.png)  
+![addtoportrait.pdf](../../../images/pdf/addtoportrait.pdf.png)\
 addtoportrait.pdf

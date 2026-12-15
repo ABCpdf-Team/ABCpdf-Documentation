@@ -12,7 +12,7 @@ void SetParent(StructureElementElement parent, int index)
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | parent | The parent which will adopt this structure element. |
 | index | The index at which the element should be inserted in the child array. |
 

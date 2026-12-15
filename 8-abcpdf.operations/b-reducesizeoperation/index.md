@@ -6,9 +6,9 @@ Use after [Append](../../5-abcpdf/doc/1-methods/append.md) (merging) to remove d
 
 The default settings here are aimed a reasonably aggressive size reduction. The most common changes you may wish to make relate to monochrome (eg black and white) images and palettization. The default settings here may be too aggressive for some applications so may require a little moderation. See the [MonochromeImageDpi](2-properties/monochromeimagedpi.md) property for details.
 
-`System.Object`  
-`    `[`WebSupergoo.ABCpdf14.Operations.Operation`](../1-operation/index.md)  
-`       WebSupergoo.ABCpdf14.Operations.ReduceSizeOperation`
+- System.Object
+  - [WebSupergoo.ABCpdf14.Operations.Operation](../1-operation/index.md)
+    - **WebSupergoo.ABCpdf14.Operations.ReduceSizeOperation**
 
 ## Methods
 

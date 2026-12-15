@@ -34,5 +34,5 @@ doc.AddImageUrl(url);
 doc.Save("HtmlOptionsHideBackground.pdf");
 ```
 
-![HtmlOptionsHideBackground.pdf](../../../images/pdf/HtmlOptionsHideBackground.pdf.png)  
+![HtmlOptionsHideBackground.pdf](../../../images/pdf/HtmlOptionsHideBackground.pdf.png)\
 HtmlOptionsHideBackground.pdf

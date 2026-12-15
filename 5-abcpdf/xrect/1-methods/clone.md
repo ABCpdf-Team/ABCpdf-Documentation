@@ -4,14 +4,16 @@ Creates a deep copy of the current XRect.
 
 ## Syntax
 
-*C#*
+```csharp
+XRect Clone()
+```
 
-[`XRect`](../index.md)` Clone()`
+Types: [XRect](../index.md)
 
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | return | The newly created copy. |
 
 ## Notes

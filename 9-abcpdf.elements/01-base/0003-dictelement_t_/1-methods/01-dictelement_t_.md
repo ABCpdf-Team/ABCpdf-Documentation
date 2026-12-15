@@ -4,17 +4,19 @@ Create a new [DictElement](../index.md).
 
 ## Syntax
 
-*C#*
+```csharp
+DictElement<T>()
+DictElement<T>(Atom atom, IndirectObject host)
+DictElement<T>(IndirectObject obj)
+DictElement<T>(Element relation, CreationOptions options = CreationOptions.Default)
+```
 
-[`DictElement`](../index.md)`<T>()`  
-[`DictElement`](../index.md)`<T>(Atom atom, IndirectObject host)`  
-[`DictElement`](../index.md)`<T>(IndirectObject obj)`  
-[`DictElement`](../index.md)`<T>(`[`Element`](../../1086-element/index.md)` relation, CreationOptions options = CreationOptions.Default)`
+Types: [DictElement](../index.md), [Element](../../1086-element/index.md)
 
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | atom | The Atom to be assigned to this [Element](../../1086-element/index.md). |
 | host | An IndirectObject. This can be any IndirectObject from the Soup but ideally should be one closely associated with the Atom. |
 | obj | The IndirectObject to be assigned to this [Element](../../1086-element/index.md). |
@@ -45,12 +47,20 @@ The CreationOptions enumeration may take the following values:
 
 This code snippet is taken from Annotations.cs line 1101 in the Annotations example project.
 
-`appearanceElement.EntryResources.EntryXObject = new `[`DictElement`](../index.md)`<`[`XObjectElement`](../../../08-graphics/1209-xobjectelement/index.md)`>(appearanceElement);`  
-`if (imageResName.Length > 0)`  
-`  appearanceElement.EntryResources.EntryXObject[imageResName] = new `[`XObjectElement`](../../../08-graphics/1209-xobjectelement/index.md)`(Doc.ObjectSoup[imageID]);`
+```csharp
+appearanceElement.EntryResources.EntryXObject = new DictElement<XObjectElement>(appearanceElement);
+if (imageResName.Length > 0)
+  appearanceElement.EntryResources.EntryXObject[imageResName] = new XObjectElement(Doc.ObjectSoup[imageID]);
+```
+
+Types: [DictElement](../index.md), [XObjectElement](../../../08-graphics/1209-xobjectelement/index.md)
 
 This code snippet is taken from Annotations.cs line 1106 in the Annotations example project.
 
-`appearanceElement.EntryResources.EntryFont = new `[`DictElement`](../index.md)`<`[`FontElement`](../../../09-text/1262-fontelement/index.md)`>(appearanceElement);`  
-`if (fontResName.Length > 0)`  
-`  appearanceElement.EntryResources.EntryFont[fontResName] = new `[`FontElement`](../../../09-text/1262-fontelement/index.md)`(Doc.ObjectSoup[fontID]);`
+```csharp
+appearanceElement.EntryResources.EntryFont = new DictElement<FontElement>(appearanceElement);
+if (fontResName.Length > 0)
+  appearanceElement.EntryResources.EntryFont[fontResName] = new FontElement(Doc.ObjectSoup[fontID]);
+```
+
+Types: [DictElement](../index.md), [FontElement](../../../09-text/1262-fontelement/index.md)

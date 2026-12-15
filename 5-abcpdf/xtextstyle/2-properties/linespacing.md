@@ -35,5 +35,5 @@ doc.AddText(text);
 doc.Save("stylelspace.pdf");
 ```
 
-![stylelspace.pdf](../../../images/pdf/stylelspace.pdf.png)  
+![stylelspace.pdf](../../../images/pdf/stylelspace.pdf.png)\
 stylelspace.pdf

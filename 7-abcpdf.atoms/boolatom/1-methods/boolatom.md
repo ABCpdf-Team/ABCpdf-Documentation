@@ -4,15 +4,17 @@ Construct a BoolAtom.
 
 ## Syntax
 
-*C#*
+```csharp
+BoolAtom()
+BoolAtom(bool value)
+```
 
-[`BoolAtom`](../index.md)`()`  
-[`BoolAtom`](../index.md)`(bool value)`
+Types: [BoolAtom](../index.md)
 
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | value | The initial value that the Atom should adopt. |
 
 ## Notes

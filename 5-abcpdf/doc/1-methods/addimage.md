@@ -16,14 +16,12 @@ int AddImage(Doc doc, int page)
 int AddImage(Doc doc, int page, XRect rect)
 ```
 
-*C#*
-
-⚠ `may throw Exception()`
+Throws: Exception.
 
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | image | An [XImage](../../ximage/index.md) containing the image to be added to the page. |
 | path | A file path, URL or html string to be added to the page. |
 | data | The raw JPEG data to be added to the page. |

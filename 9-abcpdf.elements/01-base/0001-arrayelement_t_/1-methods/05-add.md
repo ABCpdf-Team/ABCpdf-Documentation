@@ -8,14 +8,12 @@ Add an [Element](../../1086-element/index.md) to the end of the array.
 void Add(T value)
 ```
 
-*C#*
-
-⚠ `NullReferenceException: Thrown if an attempt is made to insert a null value in a non-`[`Nullable`](../2-properties/03-nullable.md)` array.`
+Throws: NullReferenceException: Thrown if an attempt is made to insert a null value in a non-Nullable array.
 
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | value | The value. |
 
 ## Notes

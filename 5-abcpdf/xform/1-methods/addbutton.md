@@ -11,7 +11,7 @@ Field AddButton(XRect rect, string name, string caption)
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | rect | Rectangle of the form field |
 | name | Name of the form field |
 | caption | Caption of the button |

@@ -11,7 +11,7 @@ bool Decompress(int width, int height)
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | width | The desired final width. |
 | height | The desired final height |
 | return | Whether the data was decompressed correctly. |

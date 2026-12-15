@@ -2,10 +2,8 @@
 
 A class for converting Atoms to different types while resolving any references.
 
-```
-System.Object
-    WebSupergoo.ABCpdf14.Objects.Converter
-```
+- System.Object
+  - **WebSupergoo.ABCpdf14.Objects.Converter**
 
 ## Methods
 

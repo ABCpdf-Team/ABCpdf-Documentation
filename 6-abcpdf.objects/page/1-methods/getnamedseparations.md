@@ -11,7 +11,7 @@ string[] GetNamedSeparations()
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | return | An array of the names of the separations. |
 
 ## Notes

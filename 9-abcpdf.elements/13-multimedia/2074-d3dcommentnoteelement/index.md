@@ -12,17 +12,18 @@ The A1 entry holds the anchor point in model coordinates. The N1 entry holds the
 
 The TB entry, when true, causes the note to display in a text bubble. The TS entry holds the note text content. The C entry holds the note colour. The UT entry controls unit display. The S entry specifies the scale.
 
-`System.Object`  
-`    `[`WebSupergoo.ABCpdf14.Elements.Element`](../../01-base/1086-element/index.md)  
-`       `[`WebSupergoo.ABCpdf14.Elements.D3DMeasurementElement`](../2062-d3dmeasurementelement/index.md)  
-`          WebSupergoo.ABCpdf14.Elements.D3DCommentNoteElement`
+- System.Object
+  - [WebSupergoo.ABCpdf14.Elements.Element](../../01-base/1086-element/index.md)
+    - [WebSupergoo.ABCpdf14.Elements.D3DMeasurementElement](../2062-d3dmeasurementelement/index.md)
+      - **WebSupergoo.ABCpdf14.Elements.D3DCommentNoteElement**
 
 ## Methods
 
 | Method | Description |
 | --- | --- |
 | [D3DCommentNoteElement](1-methods/01-d3dcommentnoteelement.md) | Create a new D3DCommentNoteElement. |
-|  | [inherited methods...](../2062-d3dmeasurementelement/index.md) |
+
+Inherited methods: [D3DMeasurementElement](../2062-d3dmeasurementelement/index.md).
 
 ## Properties
 
@@ -36,4 +37,5 @@ The TB entry, when true, causes the note to display in a text bubble. The TS ent
 | [EntryC](2-properties/06-entryc.md) | Represents the "C" entry of the 3d comment note object. |
 | [EntryUT](2-properties/07-entryut.md) | Represents the "UT" entry of the 3d comment note object. |
 | [EntryS](2-properties/08-entrys.md) | Represents the "S" entry of the 3d comment note object. |
-|  | [inherited properties...](../2062-d3dmeasurementelement/index.md) |
+
+Inherited properties: [D3DMeasurementElement](../2062-d3dmeasurementelement/index.md).

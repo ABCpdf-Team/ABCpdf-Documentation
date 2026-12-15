@@ -14,18 +14,19 @@ The ID entry uniquely identifies the content set within the document. The O entr
 
 The SI entry holds source information dictionaries describing the source URLs. The CT and TS entries record the MIME type and capture timestamp.
 
-`System.Object`  
-`    `[`WebSupergoo.ABCpdf14.Elements.Element`](../../01-base/1086-element/index.md)  
-`       WebSupergoo.ABCpdf14.Elements.WebCaptureContentSetElement`  
-`          `[`WebSupergoo.ABCpdf14.Elements.WebCaptureImageSetElement`](../1630-webcaptureimagesetelement/index.md)  
-`          `[`WebSupergoo.ABCpdf14.Elements.WebCapturePageSetElement`](../1630-webcapturepagesetelement/index.md)
+- System.Object
+  - [WebSupergoo.ABCpdf14.Elements.Element](../../01-base/1086-element/index.md)
+    - **WebSupergoo.ABCpdf14.Elements.WebCaptureContentSetElement**
+      - [WebSupergoo.ABCpdf14.Elements.WebCaptureImageSetElement](../1630-webcaptureimagesetelement/index.md)
+      - [WebSupergoo.ABCpdf14.Elements.WebCapturePageSetElement](../1630-webcapturepagesetelement/index.md)
 
 ## Methods
 
 | Method | Description |
 | --- | --- |
 | [WebCaptureContentSetElement](1-methods/01-webcapturecontentsetelement.md) | Create a new WebCaptureContentSetElement. |
-|  | [inherited methods...](../../01-base/1086-element/index.md) |
+
+Inherited methods: [Element](../../01-base/1086-element/index.md).
 
 ## Properties
 
@@ -38,4 +39,5 @@ The SI entry holds source information dictionaries describing the source URLs. T
 | [EntrySI](2-properties/05-entrysi.md) | Represents the "SI" entry of the web capture content set object. |
 | [EntryCT](2-properties/06-entryct.md) | Represents the "CT" entry of the web capture content set object. |
 | [EntryTS](2-properties/07-entryts.md) | Represents the "TS" entry of the web capture content set object. |
-|  | [inherited properties...](../../01-base/1086-element/index.md) |
+
+Inherited properties: [Element](../../01-base/1086-element/index.md).

@@ -2,7 +2,7 @@
 
 | Type | Default Value | Read Only | Description |
 | --- | --- | --- | --- |
-| [`ArrayElement`](../../../01-base/0001-arrayelement_t_/index.md)`<`[`ActionElement`](../index.md)`>` | null | No | Represents the "Next" entry of the action dictionary object. |
+| [`ArrayElement`](../../../01-base/0001-arrayelement_t_/index.md)<[`ActionElement`](../index.md)> | null | No | Represents the "Next" entry of the action dictionary object. |
 
 ## Notes
 

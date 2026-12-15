@@ -11,7 +11,7 @@ int AddStructParent(IndirectObject parent, IndirectObject target, bool commit = 
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | parent | The parent object to be added. |
 | target | The structure item which contains the parent. |
 | commit | Whether to commit changes to the document. |

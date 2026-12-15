@@ -26,29 +26,31 @@ A color space may be specified inline in a content stream or stored as a named r
 
 When a color space is used with an image XObject, it defines how the sample data in the image stream maps to colors. The number of color components in the space must match the expected number of samples per pixel.
 
-`System.Object`  
-`    `[`WebSupergoo.ABCpdf14.Elements.Element`](../../01-base/1086-element/index.md)  
-`       WebSupergoo.ABCpdf14.Elements.ColorSpaceElement`  
-`          `[`WebSupergoo.ABCpdf14.Elements.CalGrayColorSpaceElement`](../1153-calgraycolorspaceelement/index.md)  
-`          `[`WebSupergoo.ABCpdf14.Elements.CalRGBColorSpaceElement`](../1154-calrgbcolorspaceelement/index.md)  
-`          `[`WebSupergoo.ABCpdf14.Elements.DeviceColorSpaceElement`](../0021-devicecolorspaceelement/index.md)  
-`          `[`WebSupergoo.ABCpdf14.Elements.DeviceNColorSpaceElement`](../1168-devicencolorspaceelement/index.md)  
-`          `[`WebSupergoo.ABCpdf14.Elements.ICCBasedColorSpaceElement`](../1156-iccbasedcolorspaceelement/index.md)  
-`          `[`WebSupergoo.ABCpdf14.Elements.IndexedColorSpaceElement`](../1164-indexedcolorspaceelement/index.md)  
-`          `[`WebSupergoo.ABCpdf14.Elements.LabColorSpaceElement`](../1156-labcolorspaceelement/index.md)  
-`          `[`WebSupergoo.ABCpdf14.Elements.PatternColorSpaceElement`](../1186-patterncolorspaceelement/index.md)  
-`          `[`WebSupergoo.ABCpdf14.Elements.SeparationColorSpaceElement`](../1164-separationcolorspaceelement/index.md)
+- System.Object
+  - [WebSupergoo.ABCpdf14.Elements.Element](../../01-base/1086-element/index.md)
+    - **WebSupergoo.ABCpdf14.Elements.ColorSpaceElement**
+      - [WebSupergoo.ABCpdf14.Elements.CalGrayColorSpaceElement](../1153-calgraycolorspaceelement/index.md)
+      - [WebSupergoo.ABCpdf14.Elements.CalRGBColorSpaceElement](../1154-calrgbcolorspaceelement/index.md)
+      - [WebSupergoo.ABCpdf14.Elements.DeviceColorSpaceElement](../0021-devicecolorspaceelement/index.md)
+      - [WebSupergoo.ABCpdf14.Elements.DeviceNColorSpaceElement](../1168-devicencolorspaceelement/index.md)
+      - [WebSupergoo.ABCpdf14.Elements.ICCBasedColorSpaceElement](../1156-iccbasedcolorspaceelement/index.md)
+      - [WebSupergoo.ABCpdf14.Elements.IndexedColorSpaceElement](../1164-indexedcolorspaceelement/index.md)
+      - [WebSupergoo.ABCpdf14.Elements.LabColorSpaceElement](../1156-labcolorspaceelement/index.md)
+      - [WebSupergoo.ABCpdf14.Elements.PatternColorSpaceElement](../1186-patterncolorspaceelement/index.md)
+      - [WebSupergoo.ABCpdf14.Elements.SeparationColorSpaceElement](../1164-separationcolorspaceelement/index.md)
 
 ## Methods
 
 | Method | Description |
 | --- | --- |
 | [ColorSpaceElement](1-methods/01-colorspaceelement.md) | Create a new ColorSpaceElement. |
-|  | [inherited methods...](../../01-base/1086-element/index.md) |
+
+Inherited methods: [Element](../../01-base/1086-element/index.md).
 
 ## Properties
 
 | Property | Description |
 | --- | --- |
 | [ColorSpace](2-properties/01-colorspace.md) | This property represents the type of color space. |
-|  | [inherited properties...](../../01-base/1086-element/index.md) |
+
+Inherited properties: [Element](../../01-base/1086-element/index.md).

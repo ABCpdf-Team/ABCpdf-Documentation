@@ -4,17 +4,19 @@ Create a new [DestinationActionElement](../index.md).
 
 ## Syntax
 
-*C#*
+```csharp
+DestinationActionElement()
+DestinationActionElement(Atom atom, IndirectObject host)
+DestinationActionElement(IndirectObject obj)
+DestinationActionElement(Element relation, CreationOptions options = CreationOptions.Default)
+```
 
-[`DestinationActionElement`](../index.md)`()`  
-[`DestinationActionElement`](../index.md)`(Atom atom, IndirectObject host)`  
-[`DestinationActionElement`](../index.md)`(IndirectObject obj)`  
-[`DestinationActionElement`](../index.md)`(`[`Element`](../../../01-base/1086-element/index.md)` relation, CreationOptions options = CreationOptions.Default)`
+Types: [DestinationActionElement](../index.md), [Element](../../../01-base/1086-element/index.md)
 
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | atom | The Atom to be assigned to this [Element](../../../01-base/1086-element/index.md). |
 | host | An IndirectObject. This can be any IndirectObject from the Soup but ideally should be one closely associated with the Atom. |
 | obj | The IndirectObject to be assigned to this [Element](../../../01-base/1086-element/index.md). |

@@ -11,7 +11,7 @@ string[] GetTagIDs(int id)
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | id | The Object ID of the object. |
 | return | The IDs of tagged visible HTML objects. |
 
@@ -25,7 +25,7 @@ This function takes an ID obtained from a call to [Doc.AddImageUrl,](../../doc/1
 
 For example the ID associated with the following paragraph is "p1".
 
-```
+```html
 <p id="p1" style="abcpdf-tag-visible: true">Gallia est omnis divisa in partes tres.<p>
 ```
 

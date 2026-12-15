@@ -28,8 +28,8 @@ doc.Rendering.AntiAliasImages = false;
 doc.Rendering.Save("RenderingAntiAliasImagesFalse.png");
 ```
 
-![RenderingAntiAliasImagesTrue.png](../../../images/pdf/RenderingAntiAliasImagesTrue.png)  
+![RenderingAntiAliasImagesTrue.png](../../../images/pdf/RenderingAntiAliasImagesTrue.png)\
 RenderingAntiAliasImagesTrue.png
 
-![RenderingAntiAliasImagesFalse.png](../../../images/pdf/RenderingAntiAliasImagesFalse.png)  
+![RenderingAntiAliasImagesFalse.png](../../../images/pdf/RenderingAntiAliasImagesFalse.png)\
 RenderingAntiAliasImagesFalse.png

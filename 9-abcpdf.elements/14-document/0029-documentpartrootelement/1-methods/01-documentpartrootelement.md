@@ -4,17 +4,19 @@ Create a new [DocumentPartRootElement](../index.md).
 
 ## Syntax
 
-*C#*
+```csharp
+DocumentPartRootElement()
+DocumentPartRootElement(Atom atom, IndirectObject host)
+DocumentPartRootElement(IndirectObject obj)
+DocumentPartRootElement(Element relation, CreationOptions options = CreationOptions.Default)
+```
 
-[`DocumentPartRootElement`](../index.md)`()`  
-[`DocumentPartRootElement`](../index.md)`(Atom atom, IndirectObject host)`  
-[`DocumentPartRootElement`](../index.md)`(IndirectObject obj)`  
-[`DocumentPartRootElement`](../index.md)`(`[`Element`](../../../01-base/1086-element/index.md)` relation, CreationOptions options = CreationOptions.Default)`
+Types: [DocumentPartRootElement](../index.md), [Element](../../../01-base/1086-element/index.md)
 
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | atom | The Atom to be assigned to this [Element](../../../01-base/1086-element/index.md). |
 | host | An IndirectObject. This can be any IndirectObject from the Soup but ideally should be one closely associated with the Atom. |
 | obj | The IndirectObject to be assigned to this [Element](../../../01-base/1086-element/index.md). |

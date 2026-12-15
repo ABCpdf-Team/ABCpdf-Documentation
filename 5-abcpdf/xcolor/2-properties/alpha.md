@@ -26,7 +26,7 @@ for (int i = 1; i <= 10; i++) {
 doc.Save("coloralpha.pdf");
 ```
 
-![coloralpha.pdf](../../../images/pdf/coloralpha.pdf.png)  
+![coloralpha.pdf](../../../images/pdf/coloralpha.pdf.png)\
 coloralpha.pdf
 
 Also see example code in: [SwfImportOperation Import Function](../../../8-abcpdf.operations/5-swfimportoperation/1-methods/import.md).

@@ -4,15 +4,17 @@ Adds a Bookmark to the end of the list.
 
 ## Syntax
 
-*C#*
+```csharp
+int Add(Bookmark value)
+int Add(string value)
+```
 
-`int Add(`[`Bookmark`](../index.md)` value)`  
-`int Add(string value)`
+Types: [Bookmark](../index.md)
 
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | value | The bookmark to be added, or the title for a new bookmark to be added. |
 | return | The position in which the new element was inserted. |
 

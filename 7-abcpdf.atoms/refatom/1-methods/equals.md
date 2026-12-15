@@ -4,14 +4,16 @@ Test whether the two RefAtoms are the same
 
 ## Syntax
 
-*C#*
+```csharp
+bool Equals(RefAtom other)
+```
 
-`bool Equals(`[`RefAtom`](../index.md)` other)`
+Types: [RefAtom](../index.md)
 
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | other | The RefAtom to test against. |
 
 ## Notes

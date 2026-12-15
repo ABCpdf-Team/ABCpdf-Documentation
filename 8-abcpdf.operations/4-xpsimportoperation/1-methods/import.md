@@ -8,14 +8,12 @@ Imports a portion of an XPS document.
 void Import(Doc doc, string path)
 ```
 
-*C#*
-
-⚠ `may throw Exception()`
+Throws: Exception.
 
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | doc | The target PDF document. |
 | path | The file path to the XPS document. |
 
@@ -82,7 +80,7 @@ You may notice that colors in the PDF files are slightly different. PDF handles 
 Unless stated otherwise, a [ProcessedObject](../../1-operation/3-events/2-processedobject.md) event corresponding to each [ProcessingObject](../../1-operation/3-events/1-processingobject.md) event is generated with an object as follows:
 
 | [ProcessingObjectEventArgs.Info.SourceType](../../2-processinginfo/2-properties/1-sourcetype.md) | [ProcessedObjectEventArgs.Object](../../2-processedobjecteventargs/2-properties/object.md) when [successful](../../2-processedobjecteventargs/2-properties/successful.md) |
-| :---: | --- |
+| --- | --- |
 | ProcessingSourceType.Document | null |
 | ProcessingSourceType.Page | [GraphicLayer](../../../6-abcpdf.objects/graphiclayer/index.md) |
 | ProcessingSourceType.PageContent | null |

@@ -6,10 +6,8 @@ Accessible or Tagged PDFs are the same as normal PDFs but have been annotated wi
 
 See the [MakeAccessible](1-methods/makeaccessible.md) function for further information on accessibility standards and tagged PDF.
 
-```
-System.Object
-    WebSupergoo.ABCpdf14.Operations.AccessibilityOperation
-```
+- System.Object
+  - **WebSupergoo.ABCpdf14.Operations.AccessibilityOperation**
 
 ## Methods
 

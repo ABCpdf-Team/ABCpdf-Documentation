@@ -4,17 +4,19 @@ Create a new [OutlineItemElement](../index.md).
 
 ## Syntax
 
-*C#*
+```csharp
+OutlineItemElement()
+OutlineItemElement(Atom atom, IndirectObject host)
+OutlineItemElement(IndirectObject obj)
+OutlineItemElement(Element relation, CreationOptions options = CreationOptions.Default)
+```
 
-[`OutlineItemElement`](../index.md)`()`  
-[`OutlineItemElement`](../index.md)`(Atom atom, IndirectObject host)`  
-[`OutlineItemElement`](../index.md)`(IndirectObject obj)`  
-[`OutlineItemElement`](../index.md)`(`[`Element`](../../../01-base/1086-element/index.md)` relation, CreationOptions options = CreationOptions.Default)`
+Types: [OutlineItemElement](../index.md), [Element](../../../01-base/1086-element/index.md)
 
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | atom | The Atom to be assigned to this [Element](../../../01-base/1086-element/index.md). |
 | host | An IndirectObject. This can be any IndirectObject from the Soup but ideally should be one closely associated with the Atom. |
 | obj | The IndirectObject to be assigned to this [Element](../../../01-base/1086-element/index.md). |

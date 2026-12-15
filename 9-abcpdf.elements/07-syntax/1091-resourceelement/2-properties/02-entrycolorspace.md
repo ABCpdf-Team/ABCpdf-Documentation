@@ -2,7 +2,7 @@
 
 | Type | Default Value | Read Only | Description |
 | --- | --- | --- | --- |
-| [`DictElement`](../../../01-base/0003-dictelement_t_/index.md)`<`[`ColorSpaceElement`](../../../08-graphics/0020-colorspaceelement/index.md)`>` | null | No | Represents the "ColorSpace" entry of the resource dictionary object. |
+| [`DictElement`](../../../01-base/0003-dictelement_t_/index.md)<[`ColorSpaceElement`](../../../08-graphics/0020-colorspaceelement/index.md)> | null | No | Represents the "ColorSpace" entry of the resource dictionary object. |
 
 ## Notes
 

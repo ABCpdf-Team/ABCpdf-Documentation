@@ -39,7 +39,7 @@ doc.Rendering.ColorSpace = XRendering ColorSpaceType.Rgb;
 doc.Rendering.Save("RenderingIccCmyk.png");
 ```
 
-![RenderingIccCmyk.png](../../../images/pdf/RenderingIccCmyk.png)  
+![RenderingIccCmyk.png](../../../images/pdf/RenderingIccCmyk.png)\
 RenderingIccCmyk.png
 
 Also see example code in: [XRendering Overprint Property](overprint.md).

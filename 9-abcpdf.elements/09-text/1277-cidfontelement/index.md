@@ -8,10 +8,10 @@ This class represents the cidfont dictionary. This is definitively detailed in:.
 
 This class is always an indirect object because it inherits from FontElement which is always an indirect object.
 
-`System.Object`  
-`    `[`WebSupergoo.ABCpdf14.Elements.Element`](../../01-base/1086-element/index.md)  
-`       `[`WebSupergoo.ABCpdf14.Elements.FontElement`](../1262-fontelement/index.md)  
-`          WebSupergoo.ABCpdf14.Elements.CIDFontElement`
+- System.Object
+  - [WebSupergoo.ABCpdf14.Elements.Element](../../01-base/1086-element/index.md)
+    - [WebSupergoo.ABCpdf14.Elements.FontElement](../1262-fontelement/index.md)
+      - **WebSupergoo.ABCpdf14.Elements.CIDFontElement**
 
 A CIDFont dictionary describes a font that uses two-byte character identifiers, called CIDs, to select glyphs. CIDFonts are not used directly as top-level fonts; they always appear as the descendant of a type 0 composite font, which handles the mapping from character codes to CIDs.
 
@@ -28,7 +28,8 @@ CIDToGIDMap is only valid for CIDFontType2 fonts. When present as a stream, it m
 | Method | Description |
 | --- | --- |
 | [CIDFontElement](1-methods/01-cidfontelement.md) | Create a new CIDFontElement. |
-|  | [inherited methods...](../1262-fontelement/index.md) |
+
+Inherited methods: [FontElement](../1262-fontelement/index.md).
 
 ## Properties
 
@@ -43,4 +44,5 @@ CIDToGIDMap is only valid for CIDFontType2 fonts. When present as a stream, it m
 | [EntryDW2](2-properties/07-entrydw2.md) | Represents the "DW2" entry of the cidfont dictionary object. |
 | [EntryW2](2-properties/08-entryw2.md) | Represents the "W2" entry of the cidfont dictionary object. |
 | [EntryCIDToGIDMap](2-properties/09-entrycidtogidmap.md) | Represents the "CIDToGIDMap" entry of the cidfont dictionary object. |
-|  | [inherited properties...](../1262-fontelement/index.md) |
+
+Inherited properties: [FontElement](../1262-fontelement/index.md).

@@ -6,10 +6,10 @@ This class represents the type 1 halftone dictionary. This is definitively detai
 
 [The ISO PDF Specification, ISO 32000-2:2017 PDF 2.0; Table: 128, page 371.](https://www.iso.org/standard/63534.html)
 
-`System.Object`  
-`    `[`WebSupergoo.ABCpdf14.Elements.Element`](../../01-base/1086-element/index.md)  
-`       `[`WebSupergoo.ABCpdf14.Elements.HalftoneElement`](../1316-halftoneelement/index.md)  
-`          WebSupergoo.ABCpdf14.Elements.Type1HalftoneElement`
+- System.Object
+  - [WebSupergoo.ABCpdf14.Elements.Element](../../01-base/1086-element/index.md)
+    - [WebSupergoo.ABCpdf14.Elements.HalftoneElement](../1316-halftoneelement/index.md)
+      - **WebSupergoo.ABCpdf14.Elements.Type1HalftoneElement**
 
 A type 1 halftone defines a screen using three values: a cell frequency, a rotation angle, and a spot function, rather than storing pre-computed dot data. The viewer calculates the exact dot pattern at render time by evaluating the spot function for every device pixel in the cell.
 
@@ -28,7 +28,8 @@ TransferFunction adjusts tint values before the spot function is evaluated. A fu
 | Method | Description |
 | --- | --- |
 | [Type1HalftoneElement](1-methods/01-type1halftoneelement.md) | Create a new Type1HalftoneElement. |
-|  | [inherited methods...](../1316-halftoneelement/index.md) |
+
+Inherited methods: [HalftoneElement](../1316-halftoneelement/index.md).
 
 ## Properties
 
@@ -40,4 +41,5 @@ TransferFunction adjusts tint values before the spot function is evaluated. A fu
 | [EntrySpotFunction](2-properties/04-entryspotfunction.md) | Represents the "SpotFunction" entry of the type 1 halftone dictionary object. |
 | [EntryAccurateScreens](2-properties/05-entryaccuratescreens.md) | Represents the "AccurateScreens" entry of the type 1 halftone dictionary object. |
 | [EntryTransferFunction](2-properties/06-entrytransferfunction.md) | Represents the "TransferFunction" entry of the type 1 halftone dictionary object. |
-|  | [inherited properties...](../1316-halftoneelement/index.md) |
+
+Inherited properties: [HalftoneElement](../1316-halftoneelement/index.md).

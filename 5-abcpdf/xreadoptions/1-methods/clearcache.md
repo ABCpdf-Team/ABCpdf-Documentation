@@ -11,7 +11,7 @@ bool ClearCache()
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | return | Whether it has taken an action. |
 
 ## Notes

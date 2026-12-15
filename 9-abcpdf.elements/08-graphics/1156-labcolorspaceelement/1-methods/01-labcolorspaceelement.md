@@ -4,17 +4,19 @@ Create a new [LabColorSpaceElement](../index.md).
 
 ## Syntax
 
-*C#*
+```csharp
+LabColorSpaceElement()
+LabColorSpaceElement(Atom atom, IndirectObject host)
+LabColorSpaceElement(IndirectObject obj)
+LabColorSpaceElement(Element relation, CreationOptions options = CreationOptions.Default)
+```
 
-[`LabColorSpaceElement`](../index.md)`()`  
-[`LabColorSpaceElement`](../index.md)`(Atom atom, IndirectObject host)`  
-[`LabColorSpaceElement`](../index.md)`(IndirectObject obj)`  
-[`LabColorSpaceElement`](../index.md)`(`[`Element`](../../../01-base/1086-element/index.md)` relation, CreationOptions options = CreationOptions.Default)`
+Types: [LabColorSpaceElement](../index.md), [Element](../../../01-base/1086-element/index.md)
 
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | atom | The Atom to be assigned to this [Element](../../../01-base/1086-element/index.md). |
 | host | An IndirectObject. This can be any IndirectObject from the Soup but ideally should be one closely associated with the Atom. |
 | obj | The IndirectObject to be assigned to this [Element](../../../01-base/1086-element/index.md). |

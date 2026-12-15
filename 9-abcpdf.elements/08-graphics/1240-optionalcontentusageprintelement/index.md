@@ -12,16 +12,17 @@ The PrintState entry holds ON or OFF to indicate the desired group state during 
 
 The Subtype entry further qualifies the printing condition, for example distinguishing screen printing from commercial printing. This allows groups to target specific output workflows.
 
-`System.Object`  
-`    `[`WebSupergoo.ABCpdf14.Elements.Element`](../../01-base/1086-element/index.md)  
-`       WebSupergoo.ABCpdf14.Elements.OptionalContentUsagePrintElement`
+- System.Object
+  - [WebSupergoo.ABCpdf14.Elements.Element](../../01-base/1086-element/index.md)
+    - **WebSupergoo.ABCpdf14.Elements.OptionalContentUsagePrintElement**
 
 ## Methods
 
 | Method | Description |
 | --- | --- |
 | [OptionalContentUsagePrintElement](1-methods/01-optionalcontentusageprintelement.md) | Create a new OptionalContentUsagePrintElement. |
-|  | [inherited methods...](../../01-base/1086-element/index.md) |
+
+Inherited methods: [Element](../../01-base/1086-element/index.md).
 
 ## Properties
 
@@ -29,4 +30,5 @@ The Subtype entry further qualifies the printing condition, for example distingu
 | --- | --- |
 | [EntrySubtype](2-properties/01-entrysubtype.md) | Represents the "Subtype" entry of the optional content usage print dictionary object. |
 | [EntryPrintState](2-properties/02-entryprintstate.md) | Represents the "PrintState" entry of the optional content usage print dictionary object. |
-|  | [inherited properties...](../../01-base/1086-element/index.md) |
+
+Inherited properties: [Element](../../01-base/1086-element/index.md).

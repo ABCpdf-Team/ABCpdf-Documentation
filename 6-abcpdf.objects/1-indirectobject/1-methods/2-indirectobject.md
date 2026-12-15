@@ -4,14 +4,16 @@ IndirectObject Constructor.
 
 ## Syntax
 
-*C#*
+```csharp
+IndirectObject()
+```
 
-[`IndirectObject`](../index.md)`()`
+Types: [IndirectObject](../index.md)
 
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | none |  |
 
 ## Notes

@@ -4,16 +4,18 @@ Attempts to get a string from the specified entry in a DictAtom or ArrayAtom res
 
 ## Syntax
 
-*C#*
+```csharp
+string ToString(Atom atom, int index)
+string ToString(Atom atom, string key)
+string ToString(Atom atom)
+```
 
-`string ToString(`[`Atom`](../../../7-abcpdf.atoms/1-atom/index.md)` atom, int index)`  
-`string ToString(`[`Atom`](../../../7-abcpdf.atoms/1-atom/index.md)` atom, string key)`  
-`string ToString(`[`Atom`](../../../7-abcpdf.atoms/1-atom/index.md)` atom)`
+Types: [Atom](../../../7-abcpdf.atoms/1-atom/index.md)
 
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | atom | The [DictAtom](../../../7-abcpdf.atoms/dictatom/index.md) or [ArrayAtom](../../../7-abcpdf.atoms/arrayatom/index.md) from which to obtain the value. |
 | index | The zero based index from which the value should be obtained. |
 | key | The key identifying the entry to be obtained. |

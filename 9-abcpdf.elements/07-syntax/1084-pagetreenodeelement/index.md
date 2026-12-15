@@ -18,16 +18,17 @@ The Resources, MediaBox, CropBox, and Rotate entries may appear in a page tree n
 
 The Kids array contains the immediate children of this node. The order of entries in Kids defines the page order of the document. A well-formed tree has no cycles and every page object appears exactly once.
 
-`System.Object`  
-`    `[`WebSupergoo.ABCpdf14.Elements.Element`](../../01-base/1086-element/index.md)  
-`       WebSupergoo.ABCpdf14.Elements.PageTreeNodeElement`
+- System.Object
+  - [WebSupergoo.ABCpdf14.Elements.Element](../../01-base/1086-element/index.md)
+    - **WebSupergoo.ABCpdf14.Elements.PageTreeNodeElement**
 
 ## Methods
 
 | Method | Description |
 | --- | --- |
 | [PageTreeNodeElement](1-methods/01-pagetreenodeelement.md) | Create a new PageTreeNodeElement. |
-|  | [inherited methods...](../../01-base/1086-element/index.md) |
+
+Inherited methods: [Element](../../01-base/1086-element/index.md).
 
 ## Properties
 
@@ -41,4 +42,5 @@ The Kids array contains the immediate children of this node. The order of entrie
 | [EntryMediaBox](2-properties/06-entrymediabox.md) | Represents the "MediaBox" entry of the page tree node object. |
 | [EntryCropBox](2-properties/07-entrycropbox.md) | Represents the "CropBox" entry of the page tree node object. |
 | [EntryRotate](2-properties/08-entryrotate.md) | Represents the "Rotate" entry of the page tree node object. |
-|  | [inherited properties...](../../01-base/1086-element/index.md) |
+
+Inherited properties: [Element](../../01-base/1086-element/index.md).

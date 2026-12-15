@@ -2,7 +2,7 @@
 
 | Type | Default Value | Read Only | Description |
 | --- | --- | --- | --- |
-| [`DictElement`](../../../01-base/0003-dictelement_t_/index.md)`<`[`PatternElement`](../../../08-graphics/1181-patternelement/index.md)`>` | null | No | Represents the "Pattern" entry of the resource dictionary object. |
+| [`DictElement`](../../../01-base/0003-dictelement_t_/index.md)<[`PatternElement`](../../../08-graphics/1181-patternelement/index.md)> | null | No | Represents the "Pattern" entry of the resource dictionary object. |
 
 ## Notes
 

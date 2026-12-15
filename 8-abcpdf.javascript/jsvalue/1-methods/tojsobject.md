@@ -8,14 +8,12 @@ Gets an object from this value using the standard JavaScript conversion.
 JSValue ToJSObject()
 ```
 
-*C#*
-
-⚠ `may throw Exception()`
+Throws: Exception.
 
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | return | The converted object. |
 
 ## Notes

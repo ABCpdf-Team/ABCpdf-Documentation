@@ -8,14 +8,12 @@ Creates a new JavaScript call information object.
 JSCallInfo(JSContext context, JSValue callee, bool isConstructCall, IList<JSValue> args)
 ```
 
-*C#*
-
-⚠ `may throw Exception()`
+Throws: Exception.
 
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | context | The JavaScript context. This must be non-null/non-Nothing. |
 | callee | The callee. |
 | isConstructCall | Indicates whether the call is a 'new' call. |

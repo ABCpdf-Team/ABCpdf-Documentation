@@ -2,7 +2,7 @@
 
 | Type | Default Value | Read Only | Description |
 | --- | --- | --- | --- |
-| [`ArrayElement`](../../../01-base/0001-arrayelement_t_/index.md)`<`[`D3DMeasurementElement`](../../2062-d3dmeasurementelement/index.md)`>` | null | No | Represents the "MA" entry of the 3d view dictionary object. |
+| [`ArrayElement`](../../../01-base/0001-arrayelement_t_/index.md)<[`D3DMeasurementElement`](../../2062-d3dmeasurementelement/index.md)> | null | No | Represents the "MA" entry of the 3d view dictionary object. |
 
 ## Notes
 

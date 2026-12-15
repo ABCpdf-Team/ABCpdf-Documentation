@@ -18,17 +18,18 @@ The Decode array maps encoded integer values to the coordinate and color compone
 
 The optional Function entry allows a single tint value per vertex in place of full color components, with the function converting that tint to the shading's color space.
 
-`System.Object`  
-`    `[`WebSupergoo.ABCpdf14.Elements.Element`](../../01-base/1086-element/index.md)  
-`       `[`WebSupergoo.ABCpdf14.Elements.ShadingElement`](../1191-shadingelement/index.md)  
-`          WebSupergoo.ABCpdf14.Elements.Type5ShadingElement`
+- System.Object
+  - [WebSupergoo.ABCpdf14.Elements.Element](../../01-base/1086-element/index.md)
+    - [WebSupergoo.ABCpdf14.Elements.ShadingElement](../1191-shadingelement/index.md)
+      - **WebSupergoo.ABCpdf14.Elements.Type5ShadingElement**
 
 ## Methods
 
 | Method | Description |
 | --- | --- |
 | [Type5ShadingElement](1-methods/01-type5shadingelement.md) | Create a new Type5ShadingElement. |
-|  | [inherited methods...](../1191-shadingelement/index.md) |
+
+Inherited methods: [ShadingElement](../1191-shadingelement/index.md).
 
 ## Properties
 
@@ -40,4 +41,5 @@ The optional Function entry allows a single tint value per vertex in place of fu
 | [EntryDecode](2-properties/04-entrydecode.md) | Represents the "Decode" entry of the type 5 shading dictionary object. |
 | [EntryFunction](2-properties/05-entryfunction.md) | Represents the "Function" entry of the type 5 shading dictionary object. |
 | [EntryVerticesPerRow](2-properties/06-entryverticesperrow.md) | Represents the "VerticesPerRow" entry of the type 5 shading dictionary object. |
-|  | [inherited properties...](../1191-shadingelement/index.md) |
+
+Inherited properties: [ShadingElement](../1191-shadingelement/index.md).

@@ -6,10 +6,10 @@ This class represents the uri action. This is definitively detailed in:.
 
 [The ISO PDF Specification, ISO 32000-2:2017 PDF 2.0; Table: 210, page 515.](https://www.iso.org/standard/63534.html)
 
-`System.Object`  
-`    `[`WebSupergoo.ABCpdf14.Elements.Element`](../../01-base/1086-element/index.md)  
-`       `[`WebSupergoo.ABCpdf14.Elements.ActionElement`](../1422-actionelement/index.md)  
-`          WebSupergoo.ABCpdf14.Elements.UriActionElement`
+- System.Object
+  - [WebSupergoo.ABCpdf14.Elements.Element](../../01-base/1086-element/index.md)
+    - [WebSupergoo.ABCpdf14.Elements.ActionElement](../1422-actionelement/index.md)
+      - **WebSupergoo.ABCpdf14.Elements.UriActionElement**
 
 A URI action opens a resource identified by a Uniform Resource Identifier. The URI entry holds the URI string, which may be absolute or relative (resolved against the catalog base URI). The IsMap entry supports server-side image maps.
 
@@ -18,7 +18,8 @@ A URI action opens a resource identified by a Uniform Resource Identifier. The U
 | Method | Description |
 | --- | --- |
 | [UriActionElement](1-methods/01-uriactionelement.md) | Create a new UriActionElement. |
-|  | [inherited methods...](../1422-actionelement/index.md) |
+
+Inherited methods: [ActionElement](../1422-actionelement/index.md).
 
 ## Properties
 
@@ -26,4 +27,5 @@ A URI action opens a resource identified by a Uniform Resource Identifier. The U
 | --- | --- |
 | [EntryURI](2-properties/01-entryuri.md) | Represents the "URI" entry of the uri action object. |
 | [EntryIsMap](2-properties/02-entryismap.md) | Represents the "IsMap" entry of the uri action object. |
-|  | [inherited properties...](../1422-actionelement/index.md) |
+
+Inherited properties: [ActionElement](../1422-actionelement/index.md).

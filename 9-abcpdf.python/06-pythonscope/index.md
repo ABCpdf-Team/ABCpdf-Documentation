@@ -2,14 +2,10 @@
 
 Python scope module.
 
-```
-System.Object
-   WebSupergoo.ABCpdf14.Python.PythonScope
-```
+- System.Object
+  - **WebSupergoo.ABCpdf14.Python.PythonScope**
 
-```
 Implements: IDisposable
-```
 
 ## Methods
 

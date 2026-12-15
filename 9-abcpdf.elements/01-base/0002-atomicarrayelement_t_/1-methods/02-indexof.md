@@ -11,7 +11,7 @@ int IndexOf(T value)
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | value | The value to locate in the Collection |
 | return | If found, the index of value, otherwise -1. |
 

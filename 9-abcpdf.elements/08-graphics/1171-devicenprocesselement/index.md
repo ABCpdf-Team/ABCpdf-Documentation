@@ -12,16 +12,17 @@ The ColorSpace entry names the process color space, such as DeviceCMYK, to which
 
 The Components entry lists the names of those DeviceN components that are process colorants. Components absent from this list are treated as spot colorants with no process equivalent.
 
-`System.Object`  
-`    `[`WebSupergoo.ABCpdf14.Elements.Element`](../../01-base/1086-element/index.md)  
-`       WebSupergoo.ABCpdf14.Elements.DeviceNProcessElement`
+- System.Object
+  - [WebSupergoo.ABCpdf14.Elements.Element](../../01-base/1086-element/index.md)
+    - **WebSupergoo.ABCpdf14.Elements.DeviceNProcessElement**
 
 ## Methods
 
 | Method | Description |
 | --- | --- |
 | [DeviceNProcessElement](1-methods/01-devicenprocesselement.md) | Create a new DeviceNProcessElement. |
-|  | [inherited methods...](../../01-base/1086-element/index.md) |
+
+Inherited methods: [Element](../../01-base/1086-element/index.md).
 
 ## Properties
 
@@ -29,4 +30,5 @@ The Components entry lists the names of those DeviceN components that are proces
 | --- | --- |
 | [EntryColorSpace](2-properties/01-entrycolorspace.md) | Represents the "ColorSpace" entry of the devicen process dictionary object. |
 | [EntryComponents](2-properties/02-entrycomponents.md) | Represents the "Components" entry of the devicen process dictionary object. |
-|  | [inherited properties...](../../01-base/1086-element/index.md) |
+
+Inherited properties: [Element](../../01-base/1086-element/index.md).

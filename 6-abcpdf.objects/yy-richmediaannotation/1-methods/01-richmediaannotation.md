@@ -4,14 +4,16 @@ Adds rich media to the current page of the doc.
 
 ## Syntax
 
-*C#*
+```csharp
+RichMediaAnnotation(Doc doc, XRect rect, string filePathOrUrl, string mediaType)
+```
 
-[`RichMediaAnnotation`](../index.md)`(Doc doc, XRect rect, string filePathOrUrl, string mediaType)`
+Types: [RichMediaAnnotation](../index.md)
 
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | doc | Doc |
 | rect | Annotation rectangle |
 | filePathOrUrl | Media file path or URL |

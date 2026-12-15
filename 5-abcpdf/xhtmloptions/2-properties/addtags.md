@@ -20,19 +20,19 @@ The ABCChrome engine relies on JavaScript for this feature, so if you set the [U
 
 For the ABCChrome engine, elements with an attribute 'abcpdf-tag-visible' will be tagged. For example:
 
-```
+```html
 <p id="p1" abcpdf-tag-visible="">Gallia est omnis divisa in partes tres.<p>
 ```
 
 For the Gecko and MSHTML engines, elements of style 'abcpdf-tag-visible: true' will be tagged. For example:
 
-```
+```html
 <p id="p1" style="abcpdf-tag-visible: true">Gallia est omnis divisa in partes tres.<p>
 ```
 
 However for the Gecko engine it is generally also a good idea to apply a border to ensure that the item is taggable. For example:
 
-```
+```html
 <p id="p1" style="abcpdf-tag-visible: true; outline: 1px solid transparent;">Gallia est omnis divisa in partes tres.<p>
 ```
 

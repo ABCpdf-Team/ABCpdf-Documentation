@@ -8,9 +8,9 @@ This class represents the folder dictionary. This is definitively detailed in:.
 
 This class is always an indirect object because CollectionElement.EntryFolders, FolderElement.EntryChild, FolderElement.EntryNext and FolderElement.EntryParent require it to be so.
 
-`System.Object`  
-`    `[`WebSupergoo.ABCpdf14.Elements.Element`](../../01-base/1086-element/index.md)  
-`       WebSupergoo.ABCpdf14.Elements.FolderElement`
+- System.Object
+  - [WebSupergoo.ABCpdf14.Elements.Element](../../01-base/1086-element/index.md)
+    - **WebSupergoo.ABCpdf14.Elements.FolderElement**
 
 A folder dictionary represents a virtual folder in a PDF portfolio's folder hierarchy. Folders are chained through Child and Next references into a tree; Parent points back to the enclosing folder.
 
@@ -21,7 +21,8 @@ The ID entry is a unique integer identifier. The Name, CI, Desc, CreationDate, a
 | Method | Description |
 | --- | --- |
 | [FolderElement](1-methods/01-folderelement.md) | Create a new FolderElement. |
-|  | [inherited methods...](../../01-base/1086-element/index.md) |
+
+Inherited methods: [Element](../../01-base/1086-element/index.md).
 
 ## Properties
 
@@ -39,4 +40,5 @@ The ID entry is a unique integer identifier. The Name, CI, Desc, CreationDate, a
 | [EntryModDate](2-properties/10-entrymoddate.md) | Represents the "ModDate" entry of the folder dictionary object. |
 | [EntryThumb](2-properties/11-entrythumb.md) | Represents the "Thumb" entry of the folder dictionary object. |
 | [EntryFree](2-properties/12-entryfree.md) | Represents the "Free" entry of the folder dictionary object. |
-|  | [inherited properties...](../../01-base/1086-element/index.md) |
+
+Inherited properties: [Element](../../01-base/1086-element/index.md).

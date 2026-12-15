@@ -4,14 +4,16 @@ Add stamp annotation to the current page of the doc.
 
 ## Syntax
 
-*C#*
+```csharp
+StampAnnotation(Doc doc, XRect rect, string caption, XColor color)
+```
 
-[`StampAnnotation`](../index.md)`(Doc doc, XRect rect, string caption, XColor color)`
+Types: [StampAnnotation](../index.md)
 
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | doc | Doc |
 | rect | Annotation rectangle |
 | caption | The text of the stamp. |

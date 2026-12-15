@@ -18,16 +18,17 @@ The JavaScript entry maps script names to JavaScript action dictionaries. Docume
 
 The Pages entry maps page names to page object references, supporting named page targets in links and actions. The Templates, IDS, URLS, AlternatePresentations, and Renditions entries support specialised workflows including web capture, multimedia, and presentations.
 
-`System.Object`  
-`    `[`WebSupergoo.ABCpdf14.Elements.Element`](../../01-base/1086-element/index.md)  
-`       WebSupergoo.ABCpdf14.Elements.NameDictionaryElement`
+- System.Object
+  - [WebSupergoo.ABCpdf14.Elements.Element](../../01-base/1086-element/index.md)
+    - **WebSupergoo.ABCpdf14.Elements.NameDictionaryElement**
 
 ## Methods
 
 | Method | Description |
 | --- | --- |
 | [NameDictionaryElement](1-methods/01-namedictionaryelement.md) | Create a new NameDictionaryElement. |
-|  | [inherited methods...](../../01-base/1086-element/index.md) |
+
+Inherited methods: [Element](../../01-base/1086-element/index.md).
 
 ## Properties
 
@@ -44,4 +45,5 @@ The Pages entry maps page names to page object references, supporting named page
 | [EntryAlternatePresentations](2-properties/09-entryalternatepresentations.md) | Represents the "AlternatePresentations" entry of the name dictionary object. |
 | [EntryRenditions](2-properties/10-entryrenditions.md) | Represents the "Renditions" entry of the name dictionary object. |
 | [EntryXFAResources](2-properties/11-entryxfaresources.md) | Represents the "XFAResources" entry of the name dictionary object. |
-|  | [inherited properties...](../../01-base/1086-element/index.md) |
+
+Inherited properties: [Element](../../01-base/1086-element/index.md).

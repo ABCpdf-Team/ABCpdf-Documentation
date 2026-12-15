@@ -2,7 +2,7 @@
 
 | Type | Default Value | Read Only | Description |
 | --- | --- | --- | --- |
-| [`ArrayElement`](../../../01-base/0001-arrayelement_t_/index.md)`<`[`NameTreeNodeElement`](../index.md)`<T>>` | null | No | This property represents the "Kids" entry of the name tree node dictionary object. |
+| [`ArrayElement`](../../../01-base/0001-arrayelement_t_/index.md)<[`NameTreeNodeElement`](../index.md)\<T>> | null | No | This property represents the "Kids" entry of the name tree node dictionary object. |
 
 ## Notes
 

@@ -12,7 +12,7 @@ string GetText(Page.TextType type, bool includeAnnotations)
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | type | The format in which to return the content. |
 | includeAnnotations | Whether to include field and annotation text. |
 | return | The returned content. |

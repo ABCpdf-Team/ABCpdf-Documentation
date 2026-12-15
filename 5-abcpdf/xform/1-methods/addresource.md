@@ -11,7 +11,7 @@ string AddResource(IndirectObject resource, string type, string name)
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | resource | The resource to be added. |
 | type | The type of resource. |
 | name | The format of the name that should be used. |

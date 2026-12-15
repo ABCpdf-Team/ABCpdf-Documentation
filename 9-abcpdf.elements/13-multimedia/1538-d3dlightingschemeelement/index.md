@@ -10,16 +10,17 @@ A 3D lighting scheme dictionary specifies the lighting environment applied to a 
 
 The named scheme selects a predefined lighting configuration. Authors can choose from standard schemes such as Artwork, White, Day, Night, Hard, Primary, Blue, Red, and Cube, each providing a different visual mood for the model.
 
-`System.Object`  
-`    `[`WebSupergoo.ABCpdf14.Elements.Element`](../../01-base/1086-element/index.md)  
-`       WebSupergoo.ABCpdf14.Elements.D3DLightingSchemeElement`
+- System.Object
+  - [WebSupergoo.ABCpdf14.Elements.Element](../../01-base/1086-element/index.md)
+    - **WebSupergoo.ABCpdf14.Elements.D3DLightingSchemeElement**
 
 ## Methods
 
 | Method | Description |
 | --- | --- |
 | [D3DLightingSchemeElement](1-methods/01-d3dlightingschemeelement.md) | Create a new D3DLightingSchemeElement. |
-|  | [inherited methods...](../../01-base/1086-element/index.md) |
+
+Inherited methods: [Element](../../01-base/1086-element/index.md).
 
 ## Properties
 
@@ -27,4 +28,5 @@ The named scheme selects a predefined lighting configuration. Authors can choose
 | --- | --- |
 | [EntryType](2-properties/01-entrytype.md) | Represents the "Type" entry of the 3d lighting scheme dictionary object. |
 | [EntrySubtype](2-properties/02-entrysubtype.md) | Represents the "Subtype" entry of the 3d lighting scheme dictionary object. |
-|  | [inherited properties...](../../01-base/1086-element/index.md) |
+
+Inherited properties: [Element](../../01-base/1086-element/index.md).

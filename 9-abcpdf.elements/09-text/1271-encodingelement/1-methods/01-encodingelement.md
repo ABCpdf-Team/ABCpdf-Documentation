@@ -4,17 +4,19 @@ Create a new [EncodingElement](../index.md).
 
 ## Syntax
 
-*C#*
+```csharp
+EncodingElement()
+EncodingElement(Atom atom, IndirectObject host)
+EncodingElement(IndirectObject obj)
+EncodingElement(Element relation, CreationOptions options = CreationOptions.Default)
+```
 
-[`EncodingElement`](../index.md)`()`  
-[`EncodingElement`](../index.md)`(Atom atom, IndirectObject host)`  
-[`EncodingElement`](../index.md)`(IndirectObject obj)`  
-[`EncodingElement`](../index.md)`(`[`Element`](../../../01-base/1086-element/index.md)` relation, CreationOptions options = CreationOptions.Default)`
+Types: [EncodingElement](../index.md), [Element](../../../01-base/1086-element/index.md)
 
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | atom | The Atom to be assigned to this [Element](../../../01-base/1086-element/index.md). |
 | host | An IndirectObject. This can be any IndirectObject from the Soup but ideally should be one closely associated with the Atom. |
 | obj | The IndirectObject to be assigned to this [Element](../../../01-base/1086-element/index.md). |

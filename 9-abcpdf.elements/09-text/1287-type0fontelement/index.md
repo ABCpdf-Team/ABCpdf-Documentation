@@ -8,10 +8,10 @@ This class represents the type 0 font dictionary. This is definitively detailed 
 
 This class is always an indirect object because it inherits from FontElement which is always an indirect object.
 
-`System.Object`  
-`    `[`WebSupergoo.ABCpdf14.Elements.Element`](../../01-base/1086-element/index.md)  
-`       `[`WebSupergoo.ABCpdf14.Elements.FontElement`](../1262-fontelement/index.md)  
-`          WebSupergoo.ABCpdf14.Elements.Type0FontElement`
+- System.Object
+  - [WebSupergoo.ABCpdf14.Elements.Element](../../01-base/1086-element/index.md)
+    - [WebSupergoo.ABCpdf14.Elements.FontElement](../1262-fontelement/index.md)
+      - **WebSupergoo.ABCpdf14.Elements.Type0FontElement**
 
 A type 0 font is a composite font that maps multi-byte character codes to glyphs through a combination of a CMap encoding and one or more CIDFont descendants. It is the standard mechanism in PDF for handling large character sets such as Chinese, Japanese, and Korean.
 
@@ -28,7 +28,8 @@ ToUnicode is particularly important for type 0 fonts because the character codes
 | Method | Description |
 | --- | --- |
 | [Type0FontElement](1-methods/01-type0fontelement.md) | Create a new Type0FontElement. |
-|  | [inherited methods...](../1262-fontelement/index.md) |
+
+Inherited methods: [FontElement](../1262-fontelement/index.md).
 
 ## Properties
 
@@ -39,4 +40,5 @@ ToUnicode is particularly important for type 0 fonts because the character codes
 | [EntryEncoding](2-properties/03-entryencoding.md) | Represents the "Encoding" entry of the type 0 font dictionary object. |
 | [EntryDescendantFonts](2-properties/04-entrydescendantfonts.md) | Represents the "DescendantFonts" entry of the type 0 font dictionary object. |
 | [EntryToUnicode](2-properties/05-entrytounicode.md) | Represents the "ToUnicode" entry of the type 0 font dictionary object. |
-|  | [inherited properties...](../1262-fontelement/index.md) |
+
+Inherited properties: [FontElement](../1262-fontelement/index.md).

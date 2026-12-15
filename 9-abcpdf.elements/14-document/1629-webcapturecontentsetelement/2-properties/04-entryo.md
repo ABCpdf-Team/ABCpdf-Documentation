@@ -2,7 +2,7 @@
 
 | Type | Default Value | Read Only | Description |
 | --- | --- | --- | --- |
-| [`ArrayElement`](../../../01-base/0001-arrayelement_t_/index.md)`<`[`Element`](../../../01-base/1086-element/index.md)`>` | null | No | Represents the "O" entry of the web capture content set object. |
+| [`ArrayElement`](../../../01-base/0001-arrayelement_t_/index.md)<[`Element`](../../../01-base/1086-element/index.md)> | null | No | Represents the "O" entry of the web capture content set object. |
 
 ## Notes
 

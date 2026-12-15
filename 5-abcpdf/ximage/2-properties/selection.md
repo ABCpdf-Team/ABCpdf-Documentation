@@ -31,5 +31,5 @@ doc.AddImageObject(img, false);
 doc.Save("imageselect.pdf");
 ```
 
-![imageselect.pdf](../../../images/pdf/imageselect.pdf.png)  
+![imageselect.pdf](../../../images/pdf/imageselect.pdf.png)\
 imageselect.pdf

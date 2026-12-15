@@ -28,8 +28,8 @@ doc.Rendering.DrawAnnotations = false;
 doc.Rendering.Save("RenderingDrawAnnotationsFalse.png");
 ```
 
-![RenderingDrawAnnotationsTrue.png](../../../images/pdf/RenderingDrawAnnotationsTrue.png)  
+![RenderingDrawAnnotationsTrue.png](../../../images/pdf/RenderingDrawAnnotationsTrue.png)\
 RenderingDrawAnnotationsTrue.png
 
-![RenderingDrawAnnotationsFalse.png](../../../images/pdf/RenderingDrawAnnotationsFalse.png)  
+![RenderingDrawAnnotationsFalse.png](../../../images/pdf/RenderingDrawAnnotationsFalse.png)\
 RenderingDrawAnnotationsFalse.png

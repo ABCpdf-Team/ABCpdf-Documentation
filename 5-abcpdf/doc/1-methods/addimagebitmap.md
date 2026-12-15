@@ -8,14 +8,12 @@ Adds a System.Drawing.Bitmap to the current page.
 int AddImageBitmap(System.Drawing.Bitmap bitmap, bool transparent)
 ```
 
-*C#*
-
-⚠ `may throw Exception()`
+Throws: Exception.
 
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | bitmap | A .NET Bitmap to be added to the page. |
 | transparent | Whether transparency information should be preserved. |
 | return | The ID of the newly added Image Object. |
@@ -43,7 +41,7 @@ doc.AddImageBitmap(bm, true);
 doc.Save("docaddimagebitmap.pdf");
 ```
 
-![docaddimagebitmap.pdf](../../../images/pdf/docaddimagebitmap.pdf.png)  
+![docaddimagebitmap.pdf](../../../images/pdf/docaddimagebitmap.pdf.png)\
 docaddimagebitmap.pdf
 
 Also see example code in: [XRendering AntiAliasPolygons Property](../../xrendering/2-properties/antialiaspolygons.md), [XRendering AntiAliasText Property](../../xrendering/2-properties/antialiastext.md), [XRendering SaveAlpha Property](../../xrendering/2-properties/savealpha.md).

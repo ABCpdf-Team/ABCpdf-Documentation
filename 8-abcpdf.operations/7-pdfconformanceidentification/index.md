@@ -4,10 +4,8 @@ The PDF conformance identification.
 
 Note that this feature is only available under the ABCpdf Professional License.
 
-```
-System.Object
-    WebSupergoo.ABCpdf14.Operations.PdfConformanceIdentification
-```
+- System.Object
+  - **WebSupergoo.ABCpdf14.Operations.PdfConformanceIdentification**
 
 ## Methods
 

@@ -4,14 +4,16 @@ Adds an object to the Soup.
 
 ## Syntax
 
-*C#*
+```csharp
+int Add(IndirectObject value)
+```
 
-`int Add(`[`IndirectObject`](../../1-indirectobject/index.md)` value)`
+Types: [IndirectObject](../../1-indirectobject/index.md)
 
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | value | The IndirectObject to be added. |
 | return | The position in which the new element was inserted. |
 

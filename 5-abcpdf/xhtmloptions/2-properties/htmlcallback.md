@@ -47,5 +47,5 @@ doc.AddText(theLog.ToString());
 doc.Save("HtmlOptionsCallback.pdf");
 ```
 
-![HtmlOptionsCallback.pdf](../../../images/pdf/HtmlOptionsCallback.pdf.png)  
+![HtmlOptionsCallback.pdf](../../../images/pdf/HtmlOptionsCallback.pdf.png)\
 HtmlOptionsCallback.pdf

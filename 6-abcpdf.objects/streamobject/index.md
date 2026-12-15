@@ -2,18 +2,18 @@
 
 A PDF data stream.
 
-`System.Object`  
-`    `[`WebSupergoo.ABCpdf14.Objects.IndirectObject`](../1-indirectobject/index.md)  
-`       WebSupergoo.ABCpdf14.Objects.StreamObject`  
-`          `[`WebSupergoo.ABCpdf14.Objects.D3DStream`](../d3dstream/index.md)  
-`          `[`WebSupergoo.ABCpdf14.Objects.EmbeddedFile`](../embeddedfile/index.md)  
-`          `[`WebSupergoo.ABCpdf14.Objects.FormXObject`](../formxobject/index.md)  
-`          `[`WebSupergoo.ABCpdf14.Objects.IccProfile`](../iccprofile/index.md)  
-`          `[`WebSupergoo.ABCpdf14.Objects.Layer`](../layer/index.md)  
-`          `[`WebSupergoo.ABCpdf14.Objects.Metadata`](../metadata/index.md)  
-`          `[`WebSupergoo.ABCpdf14.Objects.PixMap`](../pixmap/index.md)
+- System.Object
+  - [WebSupergoo.ABCpdf14.Objects.IndirectObject](../1-indirectobject/index.md)
+    - **WebSupergoo.ABCpdf14.Objects.StreamObject**
+      - [WebSupergoo.ABCpdf14.Objects.D3DStream](../d3dstream/index.md)
+      - [WebSupergoo.ABCpdf14.Objects.EmbeddedFile](../embeddedfile/index.md)
+      - [WebSupergoo.ABCpdf14.Objects.FormXObject](../formxobject/index.md)
+      - [WebSupergoo.ABCpdf14.Objects.IccProfile](../iccprofile/index.md)
+      - [WebSupergoo.ABCpdf14.Objects.Layer](../layer/index.md)
+      - [WebSupergoo.ABCpdf14.Objects.Metadata](../metadata/index.md)
+      - [WebSupergoo.ABCpdf14.Objects.PixMap](../pixmap/index.md)
 
-`Implements: IEquatable<StreamObject>`
+Implements: IEquatable\<StreamObject>
 
 ## Methods
 
@@ -35,7 +35,8 @@ A PDF data stream.
 | [SetData](1-methods/setdata.md) | Set the raw binary content of the stream. |
 | ⚠ [SetFile](1-methods/setfile.md) | Set the raw binary content of the stream using data from a file. |
 | [SetText](1-methods/settext.md) | Set the content of the stream as a string. |
-|  | [inherited methods...](../1-indirectobject/index.md) |
+
+Inherited methods: [IndirectObject](../1-indirectobject/index.md).
 
 ## Properties
 
@@ -45,4 +46,5 @@ A PDF data stream.
 | [Compression](2-properties/compression.md) | The primary compression type. |
 | [Compressions](2-properties/compressions.md) | All the compression types applied to the stream. |
 | [Length](2-properties/length.md) | The number of bytes of encoded stream data. |
-|  | [inherited properties...](../1-indirectobject/index.md) |
+
+Inherited properties: [IndirectObject](../1-indirectobject/index.md).

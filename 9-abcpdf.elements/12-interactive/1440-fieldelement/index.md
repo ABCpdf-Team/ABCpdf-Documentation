@@ -12,16 +12,16 @@ This class represents the field dictionary. This is definitively detailed in:.
 
 This class is always an indirect object because FDFFieldElement.EntryKids, FDFTemplateElement.EntryFields, FieldElement.EntryKids, InteractiveFormElement.EntryCO, InteractiveFormElement.EntryFields, ResetFormActionElement.EntryFields, SubmitFormActionElement.EntryFields and WidgetAnnotationElement.EntryParent require it to be so.
 
-`System.Object`  
-`    `[`WebSupergoo.ABCpdf14.Elements.Element`](../../01-base/1086-element/index.md)  
-`       WebSupergoo.ABCpdf14.Elements.FieldElement`  
-`          `[`WebSupergoo.ABCpdf14.Elements.CheckboxFieldElement`](../0022-checkboxfieldelement/index.md)  
-`          `[`WebSupergoo.ABCpdf14.Elements.ComboFieldElement`](../1453-combofieldelement/index.md)  
-`          `[`WebSupergoo.ABCpdf14.Elements.ListFieldElement`](../1453-listfieldelement/index.md)  
-`          `[`WebSupergoo.ABCpdf14.Elements.PushbuttonFieldElement`](../0025-pushbuttonfieldelement/index.md)  
-`          `[`WebSupergoo.ABCpdf14.Elements.RadioFieldElement`](../0026-radiofieldelement/index.md)  
-`          `[`WebSupergoo.ABCpdf14.Elements.SignatureFieldElement`](../1454-signaturefieldelement/index.md)  
-`          `[`WebSupergoo.ABCpdf14.Elements.TextFieldElement`](../1452-textfieldelement/index.md)
+- System.Object
+  - [WebSupergoo.ABCpdf14.Elements.Element](../../01-base/1086-element/index.md)
+    - **WebSupergoo.ABCpdf14.Elements.FieldElement**
+      - [WebSupergoo.ABCpdf14.Elements.CheckboxFieldElement](../0022-checkboxfieldelement/index.md)
+      - [WebSupergoo.ABCpdf14.Elements.ComboFieldElement](../1453-combofieldelement/index.md)
+      - [WebSupergoo.ABCpdf14.Elements.ListFieldElement](../1453-listfieldelement/index.md)
+      - [WebSupergoo.ABCpdf14.Elements.PushbuttonFieldElement](../0025-pushbuttonfieldelement/index.md)
+      - [WebSupergoo.ABCpdf14.Elements.RadioFieldElement](../0026-radiofieldelement/index.md)
+      - [WebSupergoo.ABCpdf14.Elements.SignatureFieldElement](../1454-signaturefieldelement/index.md)
+      - [WebSupergoo.ABCpdf14.Elements.TextFieldElement](../1452-textfieldelement/index.md)
 
 A field dictionary is the core dictionary for an interactive form field. It holds the field type, value, default value, flags, and the widget annotations that represent the field on screen.
 
@@ -36,7 +36,8 @@ The V and DV entries hold current and default values. The DA, Q, DS, and RV entr
 | Method | Description |
 | --- | --- |
 | [FieldElement](1-methods/01-fieldelement.md) | Create a new FieldElement. |
-|  | [inherited methods...](../../01-base/1086-element/index.md) |
+
+Inherited methods: [Element](../../01-base/1086-element/index.md).
 
 ## Properties
 
@@ -59,4 +60,5 @@ The V and DV entries hold current and default values. The DA, Q, DS, and RV entr
 | [EntryRV](2-properties/15-entryrv.md) | Represents the "RV" entry of the field dictionary object. |
 | [EntryOpt](2-properties/16-entryopt.md) | Represents the "Opt" entry of the field dictionary object. |
 | [EntryMaxLen](2-properties/17-entrymaxlen.md) | Represents the "MaxLen" entry of the field dictionary object. |
-|  | [inherited properties...](../../01-base/1086-element/index.md) |
+
+Inherited properties: [Element](../../01-base/1086-element/index.md).

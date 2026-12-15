@@ -6,9 +6,9 @@ This class represents the target dictionary. This is definitively detailed in:.
 
 [The ISO PDF Specification, ISO 32000-2:2017 PDF 2.0; Table: 205, page 510.](https://www.iso.org/standard/63534.html)
 
-`System.Object`  
-`    `[`WebSupergoo.ABCpdf14.Elements.Element`](../../01-base/1086-element/index.md)  
-`       WebSupergoo.ABCpdf14.Elements.TargetElement`
+- System.Object
+  - [WebSupergoo.ABCpdf14.Elements.Element](../../01-base/1086-element/index.md)
+    - **WebSupergoo.ABCpdf14.Elements.TargetElement**
 
 A target dictionary describes a single step in the file-embedding path used by an embedded go-to action. The R entry gives the relationship (P for parent, C for child). For child targets N names the embedded file. The T entry chains another target for further traversal.
 
@@ -17,7 +17,8 @@ A target dictionary describes a single step in the file-embedding path used by a
 | Method | Description |
 | --- | --- |
 | [TargetElement](1-methods/01-targetelement.md) | Create a new TargetElement. |
-|  | [inherited methods...](../../01-base/1086-element/index.md) |
+
+Inherited methods: [Element](../../01-base/1086-element/index.md).
 
 ## Properties
 
@@ -28,4 +29,5 @@ A target dictionary describes a single step in the file-embedding path used by a
 | [EntryP](2-properties/03-entryp.md) | Represents the "P" entry of the target dictionary object. |
 | [EntryA](2-properties/04-entrya.md) | Represents the "A" entry of the target dictionary object. |
 | [EntryT](2-properties/05-entryt.md) | Represents the "T" entry of the target dictionary object. |
-|  | [inherited properties...](../../01-base/1086-element/index.md) |
+
+Inherited properties: [Element](../../01-base/1086-element/index.md).

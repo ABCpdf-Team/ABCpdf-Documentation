@@ -4,15 +4,17 @@ Sets the content data for the page.
 
 ## Syntax
 
-*C#*
+```csharp
+StreamObject SetContentData(byte[] buffer, bool compress)
+StreamObject SetContentData(byte[] buffer, int index, int count, bool compress)
+```
 
-[`StreamObject`](../../streamobject/index.md)` SetContentData(byte[] buffer, bool compress)`  
-[`StreamObject`](../../streamobject/index.md)` SetContentData(byte[] buffer, int index, int count, bool compress)`
+Types: [StreamObject](../../streamobject/index.md)
 
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | buffer | The bytes containing the data to be set. |
 | compress | Whether the new stream should be Flate compressed. |
 | index | The byte offset in buffer, at which to begin copying bytes to the page contents. The default is zero. |

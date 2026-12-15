@@ -37,10 +37,10 @@ doc.Save("eformstamp.pdf");
 
 Given the following document.
 
-![form.pdf](../images/pdf/form.pdf.png)  
+![form.pdf](../images/pdf/form.pdf.png)\
 form.pdf
 
 This is the kind of output you might expect.
 
-![eformstamp.pdf](../images/pdf/eformstamp.pdf.png)  
+![eformstamp.pdf](../images/pdf/eformstamp.pdf.png)\
 eformstamp.pdf

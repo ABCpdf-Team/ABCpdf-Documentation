@@ -15,7 +15,7 @@ The Sharpen Filter uses a simple three square convolution to enhance edges.
 The matrix for this convolution is:
 
 |  |  |  |
-| :---: | --- | --- |
+| --- | --- | --- |
 | -0.125 | -0.125 | -0.125 |
 | -0.125 | **+2.000** | -0.125 |
 | -0.125 | -0.125 | -0.125 |
@@ -55,24 +55,24 @@ void function() {
 }
 ```
 
-![Original Image before Sharpen Filter](images/bouy2.jpg)  
+![Original Image before Sharpen Filter](images/bouy2.jpg)\
 Original Image before Sharpen Filter
 
-![After Sharpen Filter Applied.](images/sharpen/bouy.jpg)  
+![After Sharpen Filter Applied.](images/sharpen/bouy.jpg)\
 After Sharpen Filter Applied.
 
-![Original Image before Sharpen Filter](images/astroflag.jpg)  
+![Original Image before Sharpen Filter](images/astroflag.jpg)\
 Original Image before Sharpen Filter
 
-![After Sharpen Filter Applied.](images/sharpen/astroflag.jpg)  
+![After Sharpen Filter Applied.](images/sharpen/astroflag.jpg)\
 After Sharpen Filter Applied.
 
 Note that as well as enhancing edges the effect has also enhanced 'mosquito noise' artifacts from the JPEG compression used on the original image. These are especially visible around the legs of the astronaut.
 
-![Original Image before Sharpen Filter](images/bouy.jpg)  
+![Original Image before Sharpen Filter](images/bouy.jpg)\
 Original Image before Sharpen Filter
 
-![After Sharpen Filter Applied.](images/sharpen/noisybouy.jpg)  
+![After Sharpen Filter Applied.](images/sharpen/noisybouy.jpg)\
 After Sharpen Filter Applied.
 
 Note that the main effect here has been to enhance noise rather than improve quality.

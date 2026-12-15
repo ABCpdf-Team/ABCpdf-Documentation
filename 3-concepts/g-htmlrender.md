@@ -42,8 +42,8 @@ The standard reason that content gets cached is that pages are sending HTTP head
 
 If you want to be totally sure that your URLs are rendered afresh each time, you need to vary the URL. For example:
 
-http://www.microsoft.com/?dummy=1  
-http://www.microsoft.com/?dummy=2  
+http://www.microsoft.com/?dummy=1\
+http://www.microsoft.com/?dummy=2\
 http://www.microsoft.com/?dummy=3
 
 These will all render the same page (www.microsoft.com) but because the URL is varying, you can be sure that they will be rendered afresh each time.
@@ -106,13 +106,13 @@ ABCpdf uses a sophisticated set of heuristics to determine where to break pages.
 
 You should ensure that the element to which you apply your page breaking style is visible. This is not always required for all engines but it is a sensible thing to do and it makes output predictable. For example:
 
-```
+```html
 <div style="page-break-before:always"> </div>
 ```
 
 ... will break but ...
 
-```
+```html
 <div style="page-break-before:always"></div>
 ```
 
@@ -179,7 +179,7 @@ The file permissions associated with a web server process, provide yet another l
 There are some variations between engines and what they allow. See below for details. Note that while engines should be completely consistent here, it is our experience that this is not always the case so you may not want to rely on these permissions as absolutes.
 
 |  | ABCChrome | ABCGecko | Mshtml |
-| --- | :---: | :---: | :---: |
+| --- | --- | --- | --- |
 | Redirection from one page to another within the current web site | Allowed | Allowed | Allowed |
 | Redirection from a page on one web site to a page on a different one | Denied | Denied | Denied |
 | Redirection from a page on a web site to a local file | Denied | Denied | Denied |

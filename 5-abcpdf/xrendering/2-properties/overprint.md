@@ -54,5 +54,5 @@ theRgb.Rendering.ColorSpace = XRendering ColorSpaceType.Rgb;
 theRgb.Rendering.Save("RenderingOverprint.png");
 ```
 
-![RenderingOverprint.png](../../../images/pdf/RenderingOverprint.png)  
+![RenderingOverprint.png](../../../images/pdf/RenderingOverprint.png)\
 RenderingOverprint.png

@@ -4,15 +4,17 @@ Create an operator atom for a string
 
 ## Syntax
 
-*C#*
+```csharp
+OpAtom()
+OpAtom(string value)
+```
 
-[`OpAtom`](../index.md)`()`  
-[`OpAtom`](../index.md)`(string value)`
+Types: [OpAtom](../index.md)
 
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | value | The operator text. |
 
 ## Notes

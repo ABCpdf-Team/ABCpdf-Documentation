@@ -4,16 +4,18 @@ XPoint Constructor.
 
 ## Syntax
 
-*C#*
+```csharp
+XPoint()
+XPoint(string value)
+XPoint(double x, double y)
+```
 
-[`XPoint`](../index.md)`()`  
-[`XPoint`](../index.md)`(string value)`  
-[`XPoint`](../index.md)`(double x, double y)`
+Types: [XPoint](../index.md)
 
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | value | A string defining the initial point in the format "x y". |
 | x | The x coordinate for the point. |
 | y | The y coordinate for the point. |

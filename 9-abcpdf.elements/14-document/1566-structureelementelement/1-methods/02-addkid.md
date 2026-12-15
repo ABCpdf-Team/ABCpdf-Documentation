@@ -4,16 +4,18 @@ Adds a child [StructureElementElement](../index.md) to this one.
 
 ## Syntax
 
-*C#*
+```csharp
+StructureElementElement AddKid(string type)
+void AddKid(IndirectObject obj, Page page)
+StructureElementElement AddKid(StructureElementElement kid)
+```
 
-[`StructureElementElement`](../index.md)` AddKid(string type)`  
-`void AddKid(`[`IndirectObject`](../../../../6-abcpdf.objects/1-indirectobject/index.md)` obj, `[`Page`](../../../../6-abcpdf.objects/page/index.md)` page)`  
-[`StructureElementElement`](../index.md)` AddKid(`[`StructureElementElement`](../index.md)` kid)`
+Types: [StructureElementElement](../index.md), [IndirectObject](../../../../6-abcpdf.objects/1-indirectobject/index.md), [Page](../../../../6-abcpdf.objects/page/index.md)
 
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | type | The structure type, such as "P" (paragraph) or "TOC" (table of contents). |
 | obj | An object which is a structure element in its own right. |
 | page | The page on which that object appears. |

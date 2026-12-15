@@ -4,17 +4,19 @@ Create a new [RichMediaDeactivationElement](../index.md).
 
 ## Syntax
 
-*C#*
+```csharp
+RichMediaDeactivationElement()
+RichMediaDeactivationElement(Atom atom, IndirectObject host)
+RichMediaDeactivationElement(IndirectObject obj)
+RichMediaDeactivationElement(Element relation, CreationOptions options = CreationOptions.Default)
+```
 
-[`RichMediaDeactivationElement`](../index.md)`()`  
-[`RichMediaDeactivationElement`](../index.md)`(Atom atom, IndirectObject host)`  
-[`RichMediaDeactivationElement`](../index.md)`(IndirectObject obj)`  
-[`RichMediaDeactivationElement`](../index.md)`(`[`Element`](../../../01-base/1086-element/index.md)` relation, CreationOptions options = CreationOptions.Default)`
+Types: [RichMediaDeactivationElement](../index.md), [Element](../../../01-base/1086-element/index.md)
 
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | atom | The Atom to be assigned to this [Element](../../../01-base/1086-element/index.md). |
 | host | An IndirectObject. This can be any IndirectObject from the Soup but ideally should be one closely associated with the Atom. |
 | obj | The IndirectObject to be assigned to this [Element](../../../01-base/1086-element/index.md). |
@@ -45,6 +47,10 @@ The CreationOptions enumeration may take the following values:
 
 This code snippet is taken from Annotations.cs line 1935 in the Annotations example project.
 
-`if (RichMediaElement.EntryRichMediaSettings.EntryDeactivation == null)`  
-`  RichMediaElement.EntryRichMediaSettings.EntryDeactivation = new `[`RichMediaDeactivationElement`](../index.md)`(`[`AnnotationElement`](../../1391-annotationelement/index.md)`);`  
-`RichMediaElement.EntryRichMediaSettings.EntryDeactivation.EntryCondition = value;`
+```csharp
+if (RichMediaElement.EntryRichMediaSettings.EntryDeactivation == null)
+  RichMediaElement.EntryRichMediaSettings.EntryDeactivation = new RichMediaDeactivationElement(AnnotationElement);
+RichMediaElement.EntryRichMediaSettings.EntryDeactivation.EntryCondition = value;
+```
+
+Types: [RichMediaDeactivationElement](../index.md), [AnnotationElement](../../1391-annotationelement/index.md)

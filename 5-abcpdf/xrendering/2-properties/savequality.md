@@ -28,8 +28,8 @@ doc.Rendering.SaveQuality = 75;
 doc.Rendering.Save("RenderingQuality75.jpg");
 ```
 
-![RenderingQuality5.jpg \[file size 9.26 KB\]](../../../images/pdf/RenderingQuality5.jpg)  
+![RenderingQuality5.jpg \[file size 9.26 KB\]](../../../images/pdf/RenderingQuality5.jpg)\
 RenderingQuality5.jpg \[file size 9.26 KB\]
 
-![RenderingQuality75.jpg \[file size 37.3 KB\]](../../../images/pdf/RenderingQuality75.jpg)  
+![RenderingQuality75.jpg \[file size 37.3 KB\]](../../../images/pdf/RenderingQuality75.jpg)\
 RenderingQuality75.jpg \[file size 37.3 KB\]

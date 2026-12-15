@@ -2,7 +2,7 @@
 
 | Type | Default Value | Read Only | Description |
 | --- | --- | --- | --- |
-| [`ArrayElement`](../../../01-base/0001-arrayelement_t_/index.md)`<`[`StreamElement`](../../../07-syntax/1028-streamelement/index.md)`>` | null | No | Represents the "Cert" entry of the signature validation-related information dictionary object. |
+| [`ArrayElement`](../../../01-base/0001-arrayelement_t_/index.md)<[`StreamElement`](../../../07-syntax/1028-streamelement/index.md)> | null | No | Represents the "Cert" entry of the signature validation-related information dictionary object. |
 
 ## Notes
 

@@ -16,16 +16,17 @@ The Data entry references a 3D stream providing replacement geometry data for th
 
 The V entry, when false, hides the node. The M entry holds a 12-element array defining a transformation matrix for the node.
 
-`System.Object`  
-`    `[`WebSupergoo.ABCpdf14.Elements.Element`](../../01-base/1086-element/index.md)  
-`       WebSupergoo.ABCpdf14.Elements.D3DNodeElement`
+- System.Object
+  - [WebSupergoo.ABCpdf14.Elements.Element](../../01-base/1086-element/index.md)
+    - **WebSupergoo.ABCpdf14.Elements.D3DNodeElement**
 
 ## Methods
 
 | Method | Description |
 | --- | --- |
 | [D3DNodeElement](1-methods/01-d3dnodeelement.md) | Create a new D3DNodeElement. |
-|  | [inherited methods...](../../01-base/1086-element/index.md) |
+
+Inherited methods: [Element](../../01-base/1086-element/index.md).
 
 ## Properties
 
@@ -39,4 +40,5 @@ The V entry, when false, hides the node. The M entry holds a 12-element array de
 | [EntryO](2-properties/06-entryo.md) | Represents the "O" entry of the 3d node dictionary object. |
 | [EntryV](2-properties/07-entryv.md) | Represents the "V" entry of the 3d node dictionary object. |
 | [EntryM](2-properties/08-entrym.md) | Represents the "M" entry of the 3d node dictionary object. |
-|  | [inherited properties...](../../01-base/1086-element/index.md) |
+
+Inherited properties: [Element](../../01-base/1086-element/index.md).

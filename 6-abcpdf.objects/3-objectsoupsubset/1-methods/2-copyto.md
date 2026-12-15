@@ -4,14 +4,16 @@ Copy the objects in this subset to a new soup while preserving the relationships
 
 ## Syntax
 
-*C#*
+```csharp
+void CopyTo(ObjectSoup soup)
+```
 
-`void CopyTo(`[`ObjectSoup`](../../2-objectsoup/index.md)` soup)`
+Types: [ObjectSoup](../../2-objectsoup/index.md)
 
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | soup | The destination soup. |
 
 ## Notes

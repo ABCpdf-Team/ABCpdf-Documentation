@@ -4,14 +4,16 @@ Get the vertical metric for a character.
 
 ## Syntax
 
-*C#*
+```csharp
+VerticalMetric GetVerticalMetric(int code)
+```
 
-[`VerticalMetric`](../index.md)` GetVerticalMetric(int code)`
+Types: [VerticalMetric](../index.md)
 
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | code | The native character code to get metrics for. |
 | return | The vertical metrics. |
 

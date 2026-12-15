@@ -11,7 +11,7 @@ void ClearTextOperation()
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | none | n/a |
 
 ## Notes

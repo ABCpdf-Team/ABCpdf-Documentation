@@ -4,14 +4,16 @@
 
 ## Syntax
 
-*C#*
+```csharp
+NumberTree<T>(NumberTreeNodeElement<T> root)
+```
 
-[`NumberTree`](../index.md)`<T>(`[`NumberTreeNodeElement`](../../../07-syntax/1099-numbertreenodeelement_t_/index.md)`<T> root)`
+Types: [NumberTree](../index.md), [NumberTreeNodeElement](../../../07-syntax/1099-numbertreenodeelement_t_/index.md)
 
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | root | The root node for the tree. |
 
 ## Notes

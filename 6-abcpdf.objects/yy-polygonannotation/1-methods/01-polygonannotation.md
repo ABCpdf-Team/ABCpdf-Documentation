@@ -4,14 +4,16 @@ Add polygon annotation to the current page of the doc.
 
 ## Syntax
 
-*C#*
+```csharp
+PolygonAnnotation(Doc doc, double[] vertices, XColor borderColor, XColor fillColor)
+```
 
-[`PolygonAnnotation`](../index.md)`(Doc doc, double[] vertices, XColor borderColor, XColor fillColor)`
+Types: [PolygonAnnotation](../index.md)
 
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | doc | Doc |
 | vertices | Polygon vertices |
 | borderColor | Border color |

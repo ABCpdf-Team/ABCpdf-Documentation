@@ -26,17 +26,18 @@ The optional attributes dictionary adds metadata about the colorants, including 
 
 DeviceN is commonly used in prepress workflows to describe multi-ink combinations, including HiFi color systems that use more than four process inks.
 
-`System.Object`  
-`    `[`WebSupergoo.ABCpdf14.Elements.Element`](../../01-base/1086-element/index.md)  
-`       `[`WebSupergoo.ABCpdf14.Elements.ColorSpaceElement`](../0020-colorspaceelement/index.md)  
-`          WebSupergoo.ABCpdf14.Elements.DeviceNColorSpaceElement`
+- System.Object
+  - [WebSupergoo.ABCpdf14.Elements.Element](../../01-base/1086-element/index.md)
+    - [WebSupergoo.ABCpdf14.Elements.ColorSpaceElement](../0020-colorspaceelement/index.md)
+      - **WebSupergoo.ABCpdf14.Elements.DeviceNColorSpaceElement**
 
 ## Methods
 
 | Method | Description |
 | --- | --- |
 | [DeviceNColorSpaceElement](1-methods/01-devicencolorspaceelement.md) | Create a new DeviceNColorSpaceElement. |
-|  | [inherited methods...](../0020-colorspaceelement/index.md) |
+
+Inherited methods: [ColorSpaceElement](../0020-colorspaceelement/index.md).
 
 ## Properties
 
@@ -46,4 +47,5 @@ DeviceN is commonly used in prepress workflows to describe multi-ink combination
 | [EntryAlternateColorSpace](2-properties/02-entryalternatecolorspace.md) | This property represents the alternate color space for this DeviceN color space. |
 | [EntryTintTransform](2-properties/03-entrytinttransform.md) | This property represents the tint transform function. |
 | [EntryAttributes](2-properties/04-entryattributes.md) | This property represents addition attributes specific to this color space. |
-|  | [inherited properties...](../0020-colorspaceelement/index.md) |
+
+Inherited properties: [ColorSpaceElement](../0020-colorspaceelement/index.md).

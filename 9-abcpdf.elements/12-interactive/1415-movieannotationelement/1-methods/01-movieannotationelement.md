@@ -4,17 +4,19 @@ Create a new [MovieAnnotationElement](../index.md).
 
 ## Syntax
 
-*C#*
+```csharp
+MovieAnnotationElement()
+MovieAnnotationElement(Atom atom, IndirectObject host)
+MovieAnnotationElement(IndirectObject obj)
+MovieAnnotationElement(Element relation, CreationOptions options = CreationOptions.Default)
+```
 
-[`MovieAnnotationElement`](../index.md)`()`  
-[`MovieAnnotationElement`](../index.md)`(Atom atom, IndirectObject host)`  
-[`MovieAnnotationElement`](../index.md)`(IndirectObject obj)`  
-[`MovieAnnotationElement`](../index.md)`(`[`Element`](../../../01-base/1086-element/index.md)` relation, CreationOptions options = CreationOptions.Default)`
+Types: [MovieAnnotationElement](../index.md), [Element](../../../01-base/1086-element/index.md)
 
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | atom | The Atom to be assigned to this [Element](../../../01-base/1086-element/index.md). |
 | host | An IndirectObject. This can be any IndirectObject from the Soup but ideally should be one closely associated with the Atom. |
 | obj | The IndirectObject to be assigned to this [Element](../../../01-base/1086-element/index.md). |

@@ -22,7 +22,7 @@ doc.AddText(text);
 doc.Save("styleunderline.pdf");
 ```
 
-![styleunderline.pdf](../../../images/pdf/styleunderline.pdf.png)  
+![styleunderline.pdf](../../../images/pdf/styleunderline.pdf.png)\
 styleunderline.pdf
 
 Also see example code in: [XTransform AngleUnit Property](../../xtransform/2-properties/angleunit.md).

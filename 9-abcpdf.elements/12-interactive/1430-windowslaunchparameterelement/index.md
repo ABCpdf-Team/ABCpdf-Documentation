@@ -6,9 +6,9 @@ This class represents the windows launch parameter dictionary. This is definitiv
 
 [The ISO PDF Specification, ISO 32000-2:2017 PDF 2.0; Table: 208, page 513.](https://www.iso.org/standard/63534.html)
 
-`System.Object`  
-`    `[`WebSupergoo.ABCpdf14.Elements.Element`](../../01-base/1086-element/index.md)  
-`       WebSupergoo.ABCpdf14.Elements.WindowsLaunchParameterElement`
+- System.Object
+  - [WebSupergoo.ABCpdf14.Elements.Element](../../01-base/1086-element/index.md)
+    - **WebSupergoo.ABCpdf14.Elements.WindowsLaunchParameterElement**
 
 A Windows launch parameter dictionary supplies platform-specific parameters for launching a file on Windows: the file (F), default directory (D), operation verb (O) such as open or print, and optional parameters string (P). These mirror the Windows ShellExecute API fields.
 
@@ -17,7 +17,8 @@ A Windows launch parameter dictionary supplies platform-specific parameters for 
 | Method | Description |
 | --- | --- |
 | [WindowsLaunchParameterElement](1-methods/01-windowslaunchparameterelement.md) | Create a new WindowsLaunchParameterElement. |
-|  | [inherited methods...](../../01-base/1086-element/index.md) |
+
+Inherited methods: [Element](../../01-base/1086-element/index.md).
 
 ## Properties
 
@@ -27,4 +28,5 @@ A Windows launch parameter dictionary supplies platform-specific parameters for 
 | [EntryD](2-properties/02-entryd.md) | Represents the "D" entry of the windows launch parameter dictionary object. |
 | [EntryO](2-properties/03-entryo.md) | Represents the "O" entry of the windows launch parameter dictionary object. |
 | [EntryP](2-properties/04-entryp.md) | Represents the "P" entry of the windows launch parameter dictionary object. |
-|  | [inherited properties...](../../01-base/1086-element/index.md) |
+
+Inherited properties: [Element](../../01-base/1086-element/index.md).

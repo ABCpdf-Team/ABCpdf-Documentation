@@ -10,16 +10,17 @@ A URL alias dictionary records the relationship between the originally requested
 
 The U entry holds the final URL. The C entry holds an array of indirect references to the web capture content sets retrieved from that URL.
 
-`System.Object`  
-`    `[`WebSupergoo.ABCpdf14.Elements.Element`](../../01-base/1086-element/index.md)  
-`       WebSupergoo.ABCpdf14.Elements.UrlAliasElement`
+- System.Object
+  - [WebSupergoo.ABCpdf14.Elements.Element](../../01-base/1086-element/index.md)
+    - **WebSupergoo.ABCpdf14.Elements.UrlAliasElement**
 
 ## Methods
 
 | Method | Description |
 | --- | --- |
 | [UrlAliasElement](1-methods/01-urlaliaselement.md) | Create a new UrlAliasElement. |
-|  | [inherited methods...](../../01-base/1086-element/index.md) |
+
+Inherited methods: [Element](../../01-base/1086-element/index.md).
 
 ## Properties
 
@@ -27,4 +28,5 @@ The U entry holds the final URL. The C entry holds an array of indirect referenc
 | --- | --- |
 | [EntryU](2-properties/01-entryu.md) | Represents the "U" entry of the url alias dictionary object. |
 | [EntryC](2-properties/02-entryc.md) | Represents the "C" entry of the url alias dictionary object. |
-|  | [inherited properties...](../../01-base/1086-element/index.md) |
+
+Inherited properties: [Element](../../01-base/1086-element/index.md).

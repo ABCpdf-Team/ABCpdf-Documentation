@@ -2,7 +2,7 @@
 
 | Type | Default Value | Read Only | Description |
 | --- | --- | --- | --- |
-| `List<`[`Focus`](../../xtagging.focus/index.md)`>` | null | Yes | The focii to use for area based tagging. |
+| List<[`Focus`](../../xtagging.focus/index.md)> | null | Yes | The focii to use for area based tagging. |
 
 ## Notes
 

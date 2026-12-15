@@ -11,7 +11,7 @@ void CreateAsRequired()
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | none |  |
 
 ## Notes

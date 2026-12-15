@@ -4,14 +4,16 @@ Gets all the Annotations on the page.
 
 ## Syntax
 
-*C#*
+```csharp
+Annotation[] GetAnnotations()
+```
 
-[`Annotation`](../../annotation/index.md)`[] GetAnnotations()`
+Types: [Annotation](../../annotation/index.md)
 
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | return | An array of all the Annotations on the page. |
 
 ## Notes

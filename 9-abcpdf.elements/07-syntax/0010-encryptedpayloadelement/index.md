@@ -10,16 +10,17 @@ The Version entry in the dictionary identifies the PDF version of the encrypted 
 
 This mechanism supports a two-layer document structure: a conforming reader that can decrypt the payload ignores the wrapper, while a non-conforming reader presents the wrapper as a fallback.
 
-`System.Object`  
-`    `[`WebSupergoo.ABCpdf14.Elements.Element`](../../01-base/1086-element/index.md)  
-`       WebSupergoo.ABCpdf14.Elements.EncryptedPayloadElement`
+- System.Object
+  - [WebSupergoo.ABCpdf14.Elements.Element](../../01-base/1086-element/index.md)
+    - **WebSupergoo.ABCpdf14.Elements.EncryptedPayloadElement**
 
 ## Methods
 
 | Method | Description |
 | --- | --- |
 | [EncryptedPayloadElement](1-methods/01-encryptedpayloadelement.md) | Create a new EncryptedPayloadElement. |
-|  | [inherited methods...](../../01-base/1086-element/index.md) |
+
+Inherited methods: [Element](../../01-base/1086-element/index.md).
 
 ## Properties
 
@@ -28,4 +29,5 @@ This mechanism supports a two-layer document structure: a conforming reader that
 | [EntryType](2-properties/01-entrytype.md) | Represents the "Type" entry of the encrypted payload dictionary object. |
 | [EntrySubtype](2-properties/02-entrysubtype.md) | Represents the "Subtype" entry of the encrypted payload dictionary object. |
 | [EntryVersion](2-properties/03-entryversion.md) | Represents the "Version" entry of the encrypted payload dictionary object. |
-|  | [inherited properties...](../../01-base/1086-element/index.md) |
+
+Inherited properties: [Element](../../01-base/1086-element/index.md).

@@ -4,18 +4,22 @@ Evaluates a Python expression and gets its string value.
 
 ## Syntax
 
-*C#*
+```csharp
+string EvalString(string expr, in PythonRunOptions options = new())
+```
 
-`string EvalString(string expr, in `[`PythonRunOptions`](../../05-pythonrunoptions/index.md)` options = new())`
+Types: [PythonRunOptions](../../05-pythonrunoptions/index.md)
 
-⚠ `ObjectDisposedException: Thrown when this PythonScope has been disposed of.`  
-⚠ `ArgumentNullException: Thrown when expr is null.`  
-⚠ `InvalidCastException: Thrown when the result is neither a string nor None.`
+Throws:
+
+- ObjectDisposedException: Thrown when this PythonScope has been disposed of.
+- ArgumentNullException: Thrown when expr is null.
+- InvalidCastException: Thrown when the result is neither a string nor None.
 
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | expr | A Python expression. |
 | options | Options for running Python code. |
 | return | The string value of the result, or null if the result is None. |

@@ -32,5 +32,5 @@ doc.AddOval(true);
 doc.Save("examplecalgraycolorspace.pdf");
 ```
 
-![examplecalgraycolorspace.pdf](../../../images/pdf/examplecalgraycolorspace.pdf.png)  
+![examplecalgraycolorspace.pdf](../../../images/pdf/examplecalgraycolorspace.pdf.png)\
 examplecalgraycolorspace.pdf

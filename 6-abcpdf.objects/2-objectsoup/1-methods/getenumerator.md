@@ -4,14 +4,16 @@ Gets an enumerator for the Soup.
 
 ## Syntax
 
-*C#*
+```csharp
+IEnumerator<IndirectObject> GetEnumerator()
+```
 
-`IEnumerator<`[`IndirectObject`](../../1-indirectobject/index.md)`> GetEnumerator()`
+Types: [IndirectObject](../../1-indirectobject/index.md)
 
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | return | The enumerator for the collection. |
 
 ## Notes

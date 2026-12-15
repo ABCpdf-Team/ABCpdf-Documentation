@@ -4,14 +4,16 @@ XpsImportOperation Constructor.
 
 ## Syntax
 
-*C#*
+```csharp
+XpsImportOperation()
+```
 
-[`XpsImportOperation`](../index.md)`()`
+Types: [XpsImportOperation](../index.md)
 
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | none |  |
 
 ## Notes

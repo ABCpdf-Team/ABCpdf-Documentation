@@ -2,10 +2,8 @@
 
 A class that represents one image placement in a document.
 
-```
-System.Object
-    WebSupergoo.ABCpdf14.Operations.ImageRendition
-```
+- System.Object
+  - **WebSupergoo.ABCpdf14.Operations.ImageRendition**
 
 ## Methods
 

@@ -2,7 +2,7 @@
 
 | Type | Default Value | Read Only | Description |
 | --- | --- | --- | --- |
-| [`ArrayElement`](../../../01-base/0001-arrayelement_t_/index.md)`<`[`Element`](../../../01-base/1086-element/index.md)`>` | null | No | Represents the "Tags" entry of the version 2. |
+| [`ArrayElement`](../../../01-base/0001-arrayelement_t_/index.md)<[`Element`](../../../01-base/1086-element/index.md)> | null | No | Represents the "Tags" entry of the version 2. |
 
 ## Notes
 

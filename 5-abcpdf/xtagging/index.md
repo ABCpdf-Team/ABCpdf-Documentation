@@ -2,10 +2,8 @@
 
 A class that allows control over PDF tagging for document accessibility.
 
-```
-System.Object
-   WebSupergoo.ABCpdf14.XTagging
-```
+- System.Object
+  - **WebSupergoo.ABCpdf14.XTagging**
 
 ## Methods
 

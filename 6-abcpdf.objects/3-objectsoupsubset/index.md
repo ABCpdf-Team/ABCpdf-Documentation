@@ -4,10 +4,8 @@ A set of [IndirectObjects](../1-indirectobject/index.md) from an [ObjectSoup](..
 
 This may be used for selecting related objects and copying them to a new soup while maintaining the relationships between the items in the selection.
 
-```
-System.Object
-    WebSupergoo.ABCpdf14.Objects.ObjectSoupSubset
-```
+- System.Object
+  - **WebSupergoo.ABCpdf14.Objects.ObjectSoupSubset**
 
 ## Methods
 

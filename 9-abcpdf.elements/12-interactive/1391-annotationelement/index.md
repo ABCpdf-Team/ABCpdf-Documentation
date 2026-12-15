@@ -12,20 +12,20 @@ This class represents the annotation dictionary. This is definitively detailed i
 
 This class is always an indirect object because HideActionElement.EntryT, MarkupAnnotationElement.EntryIRT, PageObjectElement.EntryAnnots and PopUpAnnotationElement.EntryParent require it to be so.
 
-`System.Object`  
-`    `[`WebSupergoo.ABCpdf14.Elements.Element`](../../01-base/1086-element/index.md)  
-`       WebSupergoo.ABCpdf14.Elements.AnnotationElement`  
-`          `[`WebSupergoo.ABCpdf14.Elements.D3DAnnotationElement`](../../13-multimedia/1520-d3dannotationelement/index.md)  
-`          `[`WebSupergoo.ABCpdf14.Elements.LinkAnnotationElement`](../1402-linkannotationelement/index.md)  
-`          `[`WebSupergoo.ABCpdf14.Elements.MarkupAnnotationElement`](../1399-markupannotationelement/index.md)  
-`          `[`WebSupergoo.ABCpdf14.Elements.MovieAnnotationElement`](../1415-movieannotationelement/index.md)  
-`          `[`WebSupergoo.ABCpdf14.Elements.PopUpAnnotationElement`](../1414-popupannotationelement/index.md)  
-`          `[`WebSupergoo.ABCpdf14.Elements.PrintersMarkAnnotationElement`](../../14-document/1640-printersmarkannotationelement/index.md)  
-`          `[`WebSupergoo.ABCpdf14.Elements.RichMediaAnnotationElement`](../2077-richmediaannotationelement/index.md)  
-`          `[`WebSupergoo.ABCpdf14.Elements.ScreenAnnotationElement`](../1415-screenannotationelement/index.md)  
-`          `[`WebSupergoo.ABCpdf14.Elements.TrapNetworkAnnotationElement`](../../14-document/1645-trapnetworkannotationelement/index.md)  
-`          `[`WebSupergoo.ABCpdf14.Elements.WatermarkAnnotationElement`](../1419-watermarkannotationelement/index.md)  
-`          `[`WebSupergoo.ABCpdf14.Elements.WidgetAnnotationElement`](../1416-widgetannotationelement/index.md)
+- System.Object
+  - [WebSupergoo.ABCpdf14.Elements.Element](../../01-base/1086-element/index.md)
+    - **WebSupergoo.ABCpdf14.Elements.AnnotationElement**
+      - [WebSupergoo.ABCpdf14.Elements.D3DAnnotationElement](../../13-multimedia/1520-d3dannotationelement/index.md)
+      - [WebSupergoo.ABCpdf14.Elements.LinkAnnotationElement](../1402-linkannotationelement/index.md)
+      - [WebSupergoo.ABCpdf14.Elements.MarkupAnnotationElement](../1399-markupannotationelement/index.md)
+      - [WebSupergoo.ABCpdf14.Elements.MovieAnnotationElement](../1415-movieannotationelement/index.md)
+      - [WebSupergoo.ABCpdf14.Elements.PopUpAnnotationElement](../1414-popupannotationelement/index.md)
+      - [WebSupergoo.ABCpdf14.Elements.PrintersMarkAnnotationElement](../../14-document/1640-printersmarkannotationelement/index.md)
+      - [WebSupergoo.ABCpdf14.Elements.RichMediaAnnotationElement](../2077-richmediaannotationelement/index.md)
+      - [WebSupergoo.ABCpdf14.Elements.ScreenAnnotationElement](../1415-screenannotationelement/index.md)
+      - [WebSupergoo.ABCpdf14.Elements.TrapNetworkAnnotationElement](../../14-document/1645-trapnetworkannotationelement/index.md)
+      - [WebSupergoo.ABCpdf14.Elements.WatermarkAnnotationElement](../1419-watermarkannotationelement/index.md)
+      - [WebSupergoo.ABCpdf14.Elements.WidgetAnnotationElement](../1416-widgetannotationelement/index.md)
 
 An annotation dictionary describes an interactive or graphical object placed at a specific location on a page. Annotations can display content, accept user input, trigger actions, or represent marks and comments.
 
@@ -44,7 +44,8 @@ In PDF 2.0 annotations gained additional entries for language, blending mode, an
 | Method | Description |
 | --- | --- |
 | [AnnotationElement](1-methods/01-annotationelement.md) | Create a new AnnotationElement. |
-|  | [inherited methods...](../../01-base/1086-element/index.md) |
+
+Inherited methods: [Element](../../01-base/1086-element/index.md).
 
 ## Properties
 
@@ -70,4 +71,5 @@ In PDF 2.0 annotations gained additional entries for language, blending mode, an
 | [EntryCA](2-properties/18-entryca.md) | Represents the "CA" entry of the annotation dictionary object. |
 | [EntryBM](2-properties/19-entrybm.md) | Represents the "BM" entry of the annotation dictionary object. |
 | [EntryLang](2-properties/20-entrylang.md) | Represents the "Lang" entry of the annotation dictionary object. |
-|  | [inherited properties...](../../01-base/1086-element/index.md) |
+
+Inherited properties: [Element](../../01-base/1086-element/index.md).

@@ -4,14 +4,16 @@ Construct a StructParent given an owner and a container.
 
 ## Syntax
 
-*C#*
+```csharp
+StructParent(IndirectObject owner, IndirectObject container)
+```
 
-`StructParent(`[`IndirectObject`](../../../6-abcpdf.objects/1-indirectobject/index.md)` owner, `[`IndirectObject`](../../../6-abcpdf.objects/1-indirectobject/index.md)` container)`
+Types: [IndirectObject](../../../6-abcpdf.objects/1-indirectobject/index.md)
 
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | owner | The owner of the marked content sequences. |
 | container | The container of the marked content sequences. |
 

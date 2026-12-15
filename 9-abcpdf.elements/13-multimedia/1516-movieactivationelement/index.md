@@ -14,16 +14,17 @@ ShowControls, when true, causes the player to display its user interface control
 
 FWScale and FWPosition control the size and position of the floating playback window relative to the annotation rectangle.
 
-`System.Object`  
-`    `[`WebSupergoo.ABCpdf14.Elements.Element`](../../01-base/1086-element/index.md)  
-`       WebSupergoo.ABCpdf14.Elements.MovieActivationElement`
+- System.Object
+  - [WebSupergoo.ABCpdf14.Elements.Element](../../01-base/1086-element/index.md)
+    - **WebSupergoo.ABCpdf14.Elements.MovieActivationElement**
 
 ## Methods
 
 | Method | Description |
 | --- | --- |
 | [MovieActivationElement](1-methods/01-movieactivationelement.md) | Create a new MovieActivationElement. |
-|  | [inherited methods...](../../01-base/1086-element/index.md) |
+
+Inherited methods: [Element](../../01-base/1086-element/index.md).
 
 ## Properties
 
@@ -38,4 +39,5 @@ FWScale and FWPosition control the size and position of the floating playback wi
 | [EntrySynchronous](2-properties/07-entrysynchronous.md) | Represents the "Synchronous" entry of the movie activation dictionary object. |
 | [EntryFWScale](2-properties/08-entryfwscale.md) | Represents the "FWScale" entry of the movie activation dictionary object. |
 | [EntryFWPosition](2-properties/09-entryfwposition.md) | Represents the "FWPosition" entry of the movie activation dictionary object. |
-|  | [inherited properties...](../../01-base/1086-element/index.md) |
+
+Inherited properties: [Element](../../01-base/1086-element/index.md).

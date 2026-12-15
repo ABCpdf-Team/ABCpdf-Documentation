@@ -11,7 +11,7 @@ bool RegenerateToUnicode()
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | return | Whether a new ToUnicode map was inserted. |
 
 ## Notes

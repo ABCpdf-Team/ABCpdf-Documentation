@@ -11,7 +11,7 @@ void Flip(bool horizontal, bool vertical)
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | horizontal | Whether to flip the image horizontally. |
 | vertical | Whether to flip the image vertically |
 

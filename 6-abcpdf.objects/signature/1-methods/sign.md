@@ -16,14 +16,12 @@ void Sign(Oid oid, DataType dataType, int sizeEstimate)
 void Sign(Oid oid, DataType dataType, int sizeEstimate, X509Certificate2 templateCert)
 ```
 
-*C#*
-
-⚠ `may throw Exception()`
+Throws: Exception.
 
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | path | The path to the PFX/PKCS #12 (.pfx or .p12) file used for signing. |
 | data | The data for the PFX/PKCS #12 (.pfx or .p12) file used for signing. |
 | stream | The stream for the PFX/PKCS #12 (.pfx or .p12) file used for signing. |

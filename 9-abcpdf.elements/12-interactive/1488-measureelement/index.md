@@ -8,11 +8,11 @@ This class represents the measure dictionary. This is definitively detailed in:.
 
 [Adobe Supplement to the ISO 32000, BaseVersion: 1.7, ExtensionLevel: 3; Table: 8.110, page 49.](http://www.adobe.com/content/dam/Adobe/en/devnet/acrobat/pdfs/adobe_supplement_iso32000.pdf#page=49)
 
-`System.Object`  
-`    `[`WebSupergoo.ABCpdf14.Elements.Element`](../../01-base/1086-element/index.md)  
-`       WebSupergoo.ABCpdf14.Elements.MeasureElement`  
-`          `[`WebSupergoo.ABCpdf14.Elements.GeospatialMeasureElement`](../2050-geospatialmeasureelement/index.md)  
-`          `[`WebSupergoo.ABCpdf14.Elements.RectilinearMeasureElement`](../1489-rectilinearmeasureelement/index.md)
+- System.Object
+  - [WebSupergoo.ABCpdf14.Elements.Element](../../01-base/1086-element/index.md)
+    - **WebSupergoo.ABCpdf14.Elements.MeasureElement**
+      - [WebSupergoo.ABCpdf14.Elements.GeospatialMeasureElement](../2050-geospatialmeasureelement/index.md)
+      - [WebSupergoo.ABCpdf14.Elements.RectilinearMeasureElement](../1489-rectilinearmeasureelement/index.md)
 
 A measure dictionary is the base type for rectilinear and geospatial measurement dictionaries. The Subtype entry distinguishes the model: RL for rectilinear measurement and GEO for geospatial measurement.
 
@@ -21,7 +21,8 @@ A measure dictionary is the base type for rectilinear and geospatial measurement
 | Method | Description |
 | --- | --- |
 | [MeasureElement](1-methods/01-measureelement.md) | Create a new MeasureElement. |
-|  | [inherited methods...](../../01-base/1086-element/index.md) |
+
+Inherited methods: [Element](../../01-base/1086-element/index.md).
 
 ## Properties
 
@@ -29,4 +30,5 @@ A measure dictionary is the base type for rectilinear and geospatial measurement
 | --- | --- |
 | [EntryType](2-properties/01-entrytype.md) | Represents the "Type" entry of the measure dictionary object. |
 | [EntrySubtype](2-properties/02-entrysubtype.md) | Represents the "Subtype" entry of the measure dictionary object. |
-|  | [inherited properties...](../../01-base/1086-element/index.md) |
+
+Inherited properties: [Element](../../01-base/1086-element/index.md).

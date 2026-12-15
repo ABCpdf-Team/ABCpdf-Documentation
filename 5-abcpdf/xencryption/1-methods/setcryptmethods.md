@@ -9,14 +9,12 @@ void SetCryptMethods(CryptMethodType method)
 void SetCryptMethods(CryptMethodType stringMethod, CryptMethodType streamMethod)
 ```
 
-*C#*
-
-⚠ `may throw Exception()`
+Throws: Exception.
 
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | method | The crypt method for strings and streams. |
 | stringMethod | The crypt method for strings. |
 | streamMethod | The crypt method for streams. |

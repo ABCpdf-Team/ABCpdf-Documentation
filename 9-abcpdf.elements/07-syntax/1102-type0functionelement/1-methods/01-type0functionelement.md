@@ -4,17 +4,19 @@ Create a new [Type0FunctionElement](../index.md).
 
 ## Syntax
 
-*C#*
+```csharp
+Type0FunctionElement()
+Type0FunctionElement(Atom atom, IndirectObject host)
+Type0FunctionElement(IndirectObject obj)
+Type0FunctionElement(Element relation, CreationOptions options = CreationOptions.Default)
+```
 
-[`Type0FunctionElement`](../index.md)`()`  
-[`Type0FunctionElement`](../index.md)`(Atom atom, IndirectObject host)`  
-[`Type0FunctionElement`](../index.md)`(IndirectObject obj)`  
-[`Type0FunctionElement`](../index.md)`(`[`Element`](../../../01-base/1086-element/index.md)` relation, CreationOptions options = CreationOptions.Default)`
+Types: [Type0FunctionElement](../index.md), [Element](../../../01-base/1086-element/index.md)
 
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | atom | The Atom to be assigned to this [Element](../../../01-base/1086-element/index.md). |
 | host | An IndirectObject. This can be any IndirectObject from the Soup but ideally should be one closely associated with the Atom. |
 | obj | The IndirectObject to be assigned to this [Element](../../../01-base/1086-element/index.md). |

@@ -4,14 +4,16 @@ Determine if this rectangle intersects with another.
 
 ## Syntax
 
-*C#*
+```csharp
+bool IntersectsWith(XRect rect)
+```
 
-`bool IntersectsWith(`[`XRect`](../index.md)` rect)`
+Types: [XRect](../index.md)
 
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | rect | Another rectangle. |
 | return | Whether the two rectangles intersect. |
 

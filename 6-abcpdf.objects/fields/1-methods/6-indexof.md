@@ -4,14 +4,16 @@ Determines the index of a specific item.
 
 ## Syntax
 
-*C#*
+```csharp
+int IndexOf(Field value)
+```
 
-`int IndexOf(`[`Field`](../../field/index.md)` value)`
+Types: [Field](../../field/index.md)
 
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | value | The object to locate in the collection. |
 | return | If found, the index of value, otherwise -1. |
 

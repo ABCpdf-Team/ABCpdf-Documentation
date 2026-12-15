@@ -11,7 +11,7 @@ virtual void ReportMissingRequiredEntry()
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | none |  |
 
 ## Notes

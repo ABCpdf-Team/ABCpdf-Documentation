@@ -4,17 +4,19 @@ Create a new [TextMarkupAnnotationElement](../index.md).
 
 ## Syntax
 
-*C#*
+```csharp
+TextMarkupAnnotationElement()
+TextMarkupAnnotationElement(Atom atom, IndirectObject host)
+TextMarkupAnnotationElement(IndirectObject obj)
+TextMarkupAnnotationElement(Element relation, CreationOptions options = CreationOptions.Default)
+```
 
-[`TextMarkupAnnotationElement`](../index.md)`()`  
-[`TextMarkupAnnotationElement`](../index.md)`(Atom atom, IndirectObject host)`  
-[`TextMarkupAnnotationElement`](../index.md)`(IndirectObject obj)`  
-[`TextMarkupAnnotationElement`](../index.md)`(`[`Element`](../../../01-base/1086-element/index.md)` relation, CreationOptions options = CreationOptions.Default)`
+Types: [TextMarkupAnnotationElement](../index.md), [Element](../../../01-base/1086-element/index.md)
 
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | atom | The Atom to be assigned to this [Element](../../../01-base/1086-element/index.md). |
 | host | An IndirectObject. This can be any IndirectObject from the Soup but ideally should be one closely associated with the Atom. |
 | obj | The IndirectObject to be assigned to this [Element](../../../01-base/1086-element/index.md). |
@@ -45,28 +47,40 @@ The CreationOptions enumeration may take the following values:
 
 This code snippet is taken from Annotations.cs line 1746 in the Annotations example project.
 
-[`TextMarkupAnnotationElement`](../index.md)` annot = new `[`TextMarkupAnnotationElement`](../index.md)`(AnnotationElement.Object);`  
-`annot.EntrySubtype = markupType;`  
-`annot.EntryQuadPoints = Array.ConvertAll(quadPoints.Split(new char[] { ' ' }), s => double.Parse(s, NumberFormatInfo.InvariantInfo));`  
-[`AnnotationElement`](../../1391-annotationelement/index.md)` = annot;`  
-`Color = color;`
+```csharp
+TextMarkupAnnotationElement annot = new TextMarkupAnnotationElement(AnnotationElement.Object);
+annot.EntrySubtype = markupType;
+annot.EntryQuadPoints = Array.ConvertAll(quadPoints.Split(new char[] { ' ' }), s => double.Parse(s, NumberFormatInfo.InvariantInfo));
+AnnotationElement = annot;
+Color = color;
+```
+
+Types: [TextMarkupAnnotationElement](../index.md), [AnnotationElement](../../1391-annotationelement/index.md)
 
 This code snippet is taken from Annotations.cs line 1767 in the Annotations example project.
 
-`XRect rect = new XRect(Form.Doc.GetInfo(id, "Rect"));`  
-[`TextMarkupAnnotationElement`](../index.md)` annot = new `[`TextMarkupAnnotationElement`](../index.md)`(AnnotationElement.Object);`  
-`annot.EntrySubtype = markupType;`  
-`annot.EntryQuadPoints = new double[] { rect.Left, rect.Top, rect.Right, rect.Top, rect.Left, rect.Bottom, rect.Right, rect.Bottom };`  
-`annot.EntryRect = new `[`RectangleElement`](../../../07-syntax/0017-rectangleelement/index.md)`(ArrayAtom.FromXRect(rect), annot.Host);`  
-[`AnnotationElement`](../../1391-annotationelement/index.md)` = annot;`  
-`Color = color;`
+```csharp
+XRect rect = new XRect(Form.Doc.GetInfo(id, "Rect"));
+TextMarkupAnnotationElement annot = new TextMarkupAnnotationElement(AnnotationElement.Object);
+annot.EntrySubtype = markupType;
+annot.EntryQuadPoints = new double[] { rect.Left, rect.Top, rect.Right, rect.Top, rect.Left, rect.Bottom, rect.Right, rect.Bottom };
+annot.EntryRect = new RectangleElement(ArrayAtom.FromXRect(rect), annot.Host);
+AnnotationElement = annot;
+Color = color;
+```
+
+Types: [TextMarkupAnnotationElement](../index.md), [RectangleElement](../../../07-syntax/0017-rectangleelement/index.md), [AnnotationElement](../../1391-annotationelement/index.md)
 
 This code snippet is taken from Annotations.cs line 1784 in the Annotations example project.
 
-`XRect rect = Form.Doc.Rect;`  
-[`TextMarkupAnnotationElement`](../index.md)` annot = new `[`TextMarkupAnnotationElement`](../index.md)`(AnnotationElement.Object);`  
-`annot.EntrySubtype = markupType;`  
-`annot.EntryQuadPoints = new double[] { rect.Left, rect.Top, rect.Right, rect.Top, rect.Left, rect.Bottom, rect.Right, rect.Bottom };`  
-`annot.EntryRect = new `[`RectangleElement`](../../../07-syntax/0017-rectangleelement/index.md)`(ArrayAtom.FromXRect(rect), annot.Host);`  
-[`AnnotationElement`](../../1391-annotationelement/index.md)` = annot;`  
-`Color = color;`
+```csharp
+XRect rect = Form.Doc.Rect;
+TextMarkupAnnotationElement annot = new TextMarkupAnnotationElement(AnnotationElement.Object);
+annot.EntrySubtype = markupType;
+annot.EntryQuadPoints = new double[] { rect.Left, rect.Top, rect.Right, rect.Top, rect.Left, rect.Bottom, rect.Right, rect.Bottom };
+annot.EntryRect = new RectangleElement(ArrayAtom.FromXRect(rect), annot.Host);
+AnnotationElement = annot;
+Color = color;
+```
+
+Types: [TextMarkupAnnotationElement](../index.md), [RectangleElement](../../../07-syntax/0017-rectangleelement/index.md), [AnnotationElement](../../1391-annotationelement/index.md)

@@ -8,14 +8,12 @@ Gets a Boolean value from this value using the standard JavaScript conversion.
 JSValue ToJSBoolean()
 ```
 
-*C#*
-
-⚠ `may throw Exception()`
+Throws: Exception.
 
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | return | The converted Boolean value. |
 
 ## Notes

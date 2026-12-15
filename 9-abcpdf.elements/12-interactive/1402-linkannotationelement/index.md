@@ -8,10 +8,10 @@ This class represents the link annotation. This is definitively detailed in:.
 
 This class is always an indirect object because it inherits from AnnotationElement which is always an indirect object.
 
-`System.Object`  
-`    `[`WebSupergoo.ABCpdf14.Elements.Element`](../../01-base/1086-element/index.md)  
-`       `[`WebSupergoo.ABCpdf14.Elements.AnnotationElement`](../1391-annotationelement/index.md)  
-`          WebSupergoo.ABCpdf14.Elements.LinkAnnotationElement`
+- System.Object
+  - [WebSupergoo.ABCpdf14.Elements.Element](../../01-base/1086-element/index.md)
+    - [WebSupergoo.ABCpdf14.Elements.AnnotationElement](../1391-annotationelement/index.md)
+      - **WebSupergoo.ABCpdf14.Elements.LinkAnnotationElement**
 
 A link annotation activates a destination or action when the user interacts with the region it covers. It is the primary mechanism for clickable hyperlinks and cross-references in PDF.
 
@@ -24,7 +24,8 @@ The H entry selects the visual feedback shown while the link is being activated:
 | Method | Description |
 | --- | --- |
 | [LinkAnnotationElement](1-methods/01-linkannotationelement.md) | Create a new LinkAnnotationElement. |
-|  | [inherited methods...](../1391-annotationelement/index.md) |
+
+Inherited methods: [AnnotationElement](../1391-annotationelement/index.md).
 
 ## Properties
 
@@ -36,4 +37,5 @@ The H entry selects the visual feedback shown while the link is being activated:
 | [EntryPA](2-properties/04-entrypa.md) | Represents the "PA" entry of the link annotation object. |
 | [EntryQuadPoints](2-properties/05-entryquadpoints.md) | Represents the "QuadPoints" entry of the link annotation object. |
 | [EntryBS](2-properties/06-entrybs.md) | Represents the "BS" entry of the link annotation object. |
-|  | [inherited properties...](../1391-annotationelement/index.md) |
+
+Inherited properties: [AnnotationElement](../1391-annotationelement/index.md).

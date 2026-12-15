@@ -11,7 +11,7 @@ static string GetText(Atom atom)
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | atom | The Atom to get the text from. |
 | return | The returned text. |
 

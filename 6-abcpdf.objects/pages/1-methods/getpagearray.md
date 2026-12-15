@@ -4,14 +4,16 @@ Gets all the Page objects immediately under this node.
 
 ## Syntax
 
-*C#*
+```csharp
+Page[] GetPageArray()
+```
 
-[`Page`](../../page/index.md)`[] GetPageArray()`
+Types: [Page](../../page/index.md)
 
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | return | An array of Page objects. |
 
 ## Notes

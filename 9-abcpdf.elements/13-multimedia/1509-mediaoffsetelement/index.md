@@ -10,19 +10,20 @@ A media offset dictionary specifies a position within a media clip, used to set 
 
 Offset subtypes are T for a time value in seconds, F for a frame number, and M for a named marker in the media file. The actual offset value is carried in a subtype-specific dictionary.
 
-`System.Object`  
-`    `[`WebSupergoo.ABCpdf14.Elements.Element`](../../01-base/1086-element/index.md)  
-`       WebSupergoo.ABCpdf14.Elements.MediaOffsetElement`  
-`          `[`WebSupergoo.ABCpdf14.Elements.MediaOffsetFrameElement`](../1509-mediaoffsetframeelement/index.md)  
-`          `[`WebSupergoo.ABCpdf14.Elements.MediaOffsetMarkerElement`](../1509-mediaoffsetmarkerelement/index.md)  
-`          `[`WebSupergoo.ABCpdf14.Elements.MediaOffsetTimeElement`](../1509-mediaoffsettimeelement/index.md)
+- System.Object
+  - [WebSupergoo.ABCpdf14.Elements.Element](../../01-base/1086-element/index.md)
+    - **WebSupergoo.ABCpdf14.Elements.MediaOffsetElement**
+      - [WebSupergoo.ABCpdf14.Elements.MediaOffsetFrameElement](../1509-mediaoffsetframeelement/index.md)
+      - [WebSupergoo.ABCpdf14.Elements.MediaOffsetMarkerElement](../1509-mediaoffsetmarkerelement/index.md)
+      - [WebSupergoo.ABCpdf14.Elements.MediaOffsetTimeElement](../1509-mediaoffsettimeelement/index.md)
 
 ## Methods
 
 | Method | Description |
 | --- | --- |
 | [MediaOffsetElement](1-methods/01-mediaoffsetelement.md) | Create a new MediaOffsetElement. |
-|  | [inherited methods...](../../01-base/1086-element/index.md) |
+
+Inherited methods: [Element](../../01-base/1086-element/index.md).
 
 ## Properties
 
@@ -30,4 +31,5 @@ Offset subtypes are T for a time value in seconds, F for a frame number, and M f
 | --- | --- |
 | [EntryType](2-properties/01-entrytype.md) | Represents the "Type" entry of the media offset dictionary object. |
 | [EntryS](2-properties/02-entrys.md) | Represents the "S" entry of the media offset dictionary object. |
-|  | [inherited properties...](../../01-base/1086-element/index.md) |
+
+Inherited properties: [Element](../../01-base/1086-element/index.md).

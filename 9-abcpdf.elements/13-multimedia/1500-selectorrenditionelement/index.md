@@ -12,21 +12,23 @@ The R entry holds the array of rendition dictionaries to try in order. A conform
 
 Selector renditions may be nested: an element of the R array may itself be a selector rendition, allowing hierarchical fallback strategies.
 
-`System.Object`  
-`    `[`WebSupergoo.ABCpdf14.Elements.Element`](../../01-base/1086-element/index.md)  
-`       `[`WebSupergoo.ABCpdf14.Elements.RenditionElement`](../1497-renditionelement/index.md)  
-`          WebSupergoo.ABCpdf14.Elements.SelectorRenditionElement`
+- System.Object
+  - [WebSupergoo.ABCpdf14.Elements.Element](../../01-base/1086-element/index.md)
+    - [WebSupergoo.ABCpdf14.Elements.RenditionElement](../1497-renditionelement/index.md)
+      - **WebSupergoo.ABCpdf14.Elements.SelectorRenditionElement**
 
 ## Methods
 
 | Method | Description |
 | --- | --- |
 | [SelectorRenditionElement](1-methods/01-selectorrenditionelement.md) | Create a new SelectorRenditionElement. |
-|  | [inherited methods...](../1497-renditionelement/index.md) |
+
+Inherited methods: [RenditionElement](../1497-renditionelement/index.md).
 
 ## Properties
 
 | Property | Description |
 | --- | --- |
 | [EntryR](2-properties/01-entryr.md) | Represents the "R" entry of the selector rendition dictionary object. |
-|  | [inherited properties...](../1497-renditionelement/index.md) |
+
+Inherited properties: [RenditionElement](../1497-renditionelement/index.md).

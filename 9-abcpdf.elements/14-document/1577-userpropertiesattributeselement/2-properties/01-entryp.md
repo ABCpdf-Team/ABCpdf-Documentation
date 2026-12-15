@@ -2,7 +2,7 @@
 
 | Type | Default Value | Read Only | Description |
 | --- | --- | --- | --- |
-| [`ArrayElement`](../../../01-base/0001-arrayelement_t_/index.md)`<`[`UserPropertyElement`](../../1577-userpropertyelement/index.md)`>` | null | No | Represents the "P" entry of the user properties attributes object. |
+| [`ArrayElement`](../../../01-base/0001-arrayelement_t_/index.md)<[`UserPropertyElement`](../../1577-userpropertyelement/index.md)> | null | No | Represents the "P" entry of the user properties attributes object. |
 
 ## Notes
 

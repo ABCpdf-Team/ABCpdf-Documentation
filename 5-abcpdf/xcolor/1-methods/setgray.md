@@ -14,7 +14,7 @@ void SetGray(double gray, double alpha)
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | gray | The amount of black (0 to 255). |
 | alpha | The level of opacity from transparent through to fully opaque (0 to 255). |
 

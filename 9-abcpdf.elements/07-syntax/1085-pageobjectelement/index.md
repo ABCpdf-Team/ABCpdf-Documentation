@@ -28,16 +28,17 @@ The UserUnit entry, introduced in PDF 1.6, specifies the size of one user space 
 
 The AF entry holds associated files linked to this page for PDF/A-3 and PDF 2.0 workflows. The OutputIntents entry provides output intent information specific to this page, overriding any document-level output intents.
 
-`System.Object`  
-`    `[`WebSupergoo.ABCpdf14.Elements.Element`](../../01-base/1086-element/index.md)  
-`       WebSupergoo.ABCpdf14.Elements.PageObjectElement`
+- System.Object
+  - [WebSupergoo.ABCpdf14.Elements.Element](../../01-base/1086-element/index.md)
+    - **WebSupergoo.ABCpdf14.Elements.PageObjectElement**
 
 ## Methods
 
 | Method | Description |
 | --- | --- |
 | [PageObjectElement](1-methods/01-pageobjectelement.md) | Create a new PageObjectElement. |
-|  | [inherited methods...](../../01-base/1086-element/index.md) |
+
+Inherited methods: [Element](../../01-base/1086-element/index.md).
 
 ## Properties
 
@@ -75,4 +76,5 @@ The AF entry holds associated files linked to this page for PDF/A-3 and PDF 2.0 
 | [EntryAF](2-properties/30-entryaf.md) | Represents the "AF" entry of the page object object. |
 | [EntryOutputIntents](2-properties/31-entryoutputintents.md) | Represents the "OutputIntents" entry of the page object object. |
 | [EntryDPart](2-properties/32-entrydpart.md) | Represents the "DPart" entry of the page object object. |
-|  | [inherited properties...](../../01-base/1086-element/index.md) |
+
+Inherited properties: [Element](../../01-base/1086-element/index.md).

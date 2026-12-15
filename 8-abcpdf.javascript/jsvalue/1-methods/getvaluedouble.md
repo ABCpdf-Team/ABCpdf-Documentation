@@ -8,14 +8,12 @@ Gets the Double value of this value converted to number using the standard JavaS
 double GetValueDouble()
 ```
 
-*C#*
-
-⚠ `may throw Exception()`
+Throws: Exception.
 
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | return | The Double value of the converted value. |
 
 ## Notes

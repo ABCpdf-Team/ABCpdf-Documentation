@@ -6,9 +6,9 @@ This class represents the point data dictionary. This is definitively detailed i
 
 [Adobe Supplement to the ISO 32000, BaseVersion: 1.7, ExtensionLevel: 3; Table: 8.111d, page 53.](http://www.adobe.com/content/dam/Adobe/en/devnet/acrobat/pdfs/adobe_supplement_iso32000.pdf#page=53)
 
-`System.Object`  
-`    `[`WebSupergoo.ABCpdf14.Elements.Element`](../../01-base/1086-element/index.md)  
-`       WebSupergoo.ABCpdf14.Elements.PointDataElement`
+- System.Object
+  - [WebSupergoo.ABCpdf14.Elements.Element](../../01-base/1086-element/index.md)
+    - **WebSupergoo.ABCpdf14.Elements.PointDataElement**
 
 A point data dictionary stores named arrays of geographic point data associated with a page or viewport in geospatial PDFs. The Names array labels the data columns. The XPTS stream holds the point data. Subtype classifies the kind of point data.
 
@@ -17,7 +17,8 @@ A point data dictionary stores named arrays of geographic point data associated 
 | Method | Description |
 | --- | --- |
 | [PointDataElement](1-methods/01-pointdataelement.md) | Create a new PointDataElement. |
-|  | [inherited methods...](../../01-base/1086-element/index.md) |
+
+Inherited methods: [Element](../../01-base/1086-element/index.md).
 
 ## Properties
 
@@ -27,4 +28,5 @@ A point data dictionary stores named arrays of geographic point data associated 
 | [EntrySubtype](2-properties/02-entrysubtype.md) | Represents the "Subtype" entry of the point data dictionary object. |
 | [EntryNames](2-properties/03-entrynames.md) | Represents the "Names" entry of the point data dictionary object. |
 | [EntryXPTS](2-properties/04-entryxpts.md) | Represents the "XPTS" entry of the point data dictionary object. |
-|  | [inherited properties...](../../01-base/1086-element/index.md) |
+
+Inherited properties: [Element](../../01-base/1086-element/index.md).

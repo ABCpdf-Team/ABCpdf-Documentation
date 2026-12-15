@@ -6,9 +6,9 @@ This class represents the signature field time stamp dictionary. This is definit
 
 [The ISO PDF Specification, ISO 32000-2:2017 PDF 2.0; Table: 237, page 542.](https://www.iso.org/standard/63534.html)
 
-`System.Object`  
-`    `[`WebSupergoo.ABCpdf14.Elements.Element`](../../01-base/1086-element/index.md)  
-`       WebSupergoo.ABCpdf14.Elements.SignatureFieldTimeStampElement`
+- System.Object
+  - [WebSupergoo.ABCpdf14.Elements.Element](../../01-base/1086-element/index.md)
+    - **WebSupergoo.ABCpdf14.Elements.SignatureFieldTimeStampElement**
 
 A signature field time stamp dictionary supplies the URL of a time-stamping authority for use when the field is signed. The Ff entry uses a flag bit to indicate whether use of this TSA is mandatory.
 
@@ -17,7 +17,8 @@ A signature field time stamp dictionary supplies the URL of a time-stamping auth
 | Method | Description |
 | --- | --- |
 | [SignatureFieldTimeStampElement](1-methods/01-signaturefieldtimestampelement.md) | Create a new SignatureFieldTimeStampElement. |
-|  | [inherited methods...](../../01-base/1086-element/index.md) |
+
+Inherited methods: [Element](../../01-base/1086-element/index.md).
 
 ## Properties
 
@@ -25,4 +26,5 @@ A signature field time stamp dictionary supplies the URL of a time-stamping auth
 | --- | --- |
 | [EntryURL](2-properties/01-entryurl.md) | Represents the "URL" entry of the signature field time stamp dictionary object. |
 | [EntryFf](2-properties/02-entryff.md) | Represents the "Ff" entry of the signature field time stamp dictionary object. |
-|  | [inherited properties...](../../01-base/1086-element/index.md) |
+
+Inherited properties: [Element](../../01-base/1086-element/index.md).

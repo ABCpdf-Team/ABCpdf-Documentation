@@ -4,16 +4,18 @@ Occurs just before an IndirectObject is processed.
 
 ## Syntax
 
-*C#*
+```csharp
+event ProcessingObjectEventHandler ProcessingObject;
 
-`event ProcessingObjectEventHandler ProcessingObject;`
+delegate void ProcessingObjectEventHandler(object sender, ProcessingObjectEventArgs e);
+```
 
-`delegate void ProcessingObjectEventHandler(object sender, `[`ProcessingObjectEventArgs`](../../2-processingobjecteventargs/index.md)` e);`
+Types: [ProcessingObjectEventArgs](../../2-processingobjecteventargs/index.md)
 
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | sender | The Operation firing the event. |
 | e | The [ProcessingObjectEventArgs](../../2-processingobjecteventargs/index.md) used to control the operation. |
 

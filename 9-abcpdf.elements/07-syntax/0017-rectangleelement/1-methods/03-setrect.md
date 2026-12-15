@@ -11,7 +11,7 @@ XRect SetRect(XRect rect)
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | rect | The XRect containing values to be inserted into this [RectangleElement](../index.md) |
 | return | The XRect that was passed in. |
 

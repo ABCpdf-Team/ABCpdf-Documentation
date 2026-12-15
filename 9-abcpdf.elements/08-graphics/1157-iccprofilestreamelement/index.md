@@ -18,16 +18,17 @@ The Range entry bounds the valid component values. Although component values are
 
 The stream data must be a valid ICC profile. A conforming reader that supports ICC color management will embed this data into its color pipeline for accurate conversion from the encoded space to the output device.
 
-`System.Object`  
-`    `[`WebSupergoo.ABCpdf14.Elements.Element`](../../01-base/1086-element/index.md)  
-`       WebSupergoo.ABCpdf14.Elements.ICCProfileStreamElement`
+- System.Object
+  - [WebSupergoo.ABCpdf14.Elements.Element](../../01-base/1086-element/index.md)
+    - **WebSupergoo.ABCpdf14.Elements.ICCProfileStreamElement**
 
 ## Methods
 
 | Method | Description |
 | --- | --- |
 | [ICCProfileStreamElement](1-methods/01-iccprofilestreamelement.md) | Create a new ICCProfileStreamElement. |
-|  | [inherited methods...](../../01-base/1086-element/index.md) |
+
+Inherited methods: [Element](../../01-base/1086-element/index.md).
 
 ## Properties
 
@@ -37,4 +38,5 @@ The stream data must be a valid ICC profile. A conforming reader that supports I
 | [EntryN](2-properties/02-entryn.md) | Represents the "N" entry of the icc profile stream dictionary object. |
 | [EntryAlternate](2-properties/03-entryalternate.md) | Represents the "Alternate" entry of the icc profile stream dictionary object. |
 | [EntryRange](2-properties/04-entryrange.md) | Represents the "Range" entry of the icc profile stream dictionary object. |
-|  | [inherited properties...](../../01-base/1086-element/index.md) |
+
+Inherited properties: [Element](../../01-base/1086-element/index.md).

@@ -11,7 +11,7 @@ static string GetName(Atom atom)
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | atom | The Atom to get the name from. |
 | return | The returned name. |
 

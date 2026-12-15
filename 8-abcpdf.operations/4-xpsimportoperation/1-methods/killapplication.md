@@ -11,7 +11,7 @@ bool KillApplication(ImportApplicationType app)
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | app | The import [application](../2-properties/application.md). |
 | return | Whether the application has been running and killed. |
 

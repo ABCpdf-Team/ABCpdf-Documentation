@@ -16,16 +16,17 @@ The DestOutputProfile entry references an embedded ICC profile stream characteri
 
 The MixingHints and SpectralData entries carry additional color characterization data for advanced workflows.
 
-`System.Object`  
-`    `[`WebSupergoo.ABCpdf14.Elements.Element`](../../01-base/1086-element/index.md)  
-`       WebSupergoo.ABCpdf14.Elements.OutputIntentElement`
+- System.Object
+  - [WebSupergoo.ABCpdf14.Elements.Element](../../01-base/1086-element/index.md)
+    - **WebSupergoo.ABCpdf14.Elements.OutputIntentElement**
 
 ## Methods
 
 | Method | Description |
 | --- | --- |
 | [OutputIntentElement](1-methods/01-outputintentelement.md) | Create a new OutputIntentElement. |
-|  | [inherited methods...](../../01-base/1086-element/index.md) |
+
+Inherited methods: [Element](../../01-base/1086-element/index.md).
 
 ## Properties
 
@@ -41,4 +42,5 @@ The MixingHints and SpectralData entries carry additional color characterization
 | [EntryDestOutputProfileRef](2-properties/08-entrydestoutputprofileref.md) | Represents the "DestOutputProfileRef" entry of the output intent dictionary object. |
 | [EntryMixingHints](2-properties/09-entrymixinghints.md) | Represents the "MixingHints" entry of the output intent dictionary object. |
 | [EntrySpectralData](2-properties/10-entryspectraldata.md) | Represents the "SpectralData" entry of the output intent dictionary object. |
-|  | [inherited properties...](../../01-base/1086-element/index.md) |
+
+Inherited properties: [Element](../../01-base/1086-element/index.md).

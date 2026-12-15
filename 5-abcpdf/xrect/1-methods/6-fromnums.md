@@ -4,15 +4,17 @@ Create an XRect from an array or list of four numbers.
 
 ## Syntax
 
-*C#*
+```csharp
+static XRect FromNums(double[] array)
+static XRect FromNums(IList<double> list)
+```
 
-`static `[`XRect`](../index.md)` FromNums(double[] array)`  
-`static `[`XRect`](../index.md)` FromNums(IList<double> list)`
+Types: [XRect](../index.md)
 
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | array | An array containing four doubles. |
 | list | An IList containing four doubles. |
 | return | The newly created XRect object. |

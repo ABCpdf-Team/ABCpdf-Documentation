@@ -13,7 +13,7 @@ double MeasureText(string text, double fontSize, double charSpacing, double word
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | text | The text to be measured. |
 | html | Whether the text is HTML styled text. Default false. |
 | fontSize | The size of the font. |

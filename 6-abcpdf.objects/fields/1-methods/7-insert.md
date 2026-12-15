@@ -4,16 +4,18 @@ Inserts an item into the collection at the specified position.
 
 ## Syntax
 
-*C#*
+```csharp
+void Insert(int index, Field value)
+```
 
-`void Insert(int index, `[`Field`](../../field/index.md)` value)`
+Types: [Field](../../field/index.md)
 
-⚠ `may throw NotSupportedException()`
+Throws: NotSupportedException.
 
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | index | The zero-based index at which value should be inserted. |
 | value | The item to insert into the array. |
 

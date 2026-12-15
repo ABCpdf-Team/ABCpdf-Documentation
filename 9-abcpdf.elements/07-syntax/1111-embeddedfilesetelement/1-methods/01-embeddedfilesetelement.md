@@ -4,17 +4,19 @@ Create a new [EmbeddedFileSetElement](../index.md).
 
 ## Syntax
 
-*C#*
+```csharp
+EmbeddedFileSetElement()
+EmbeddedFileSetElement(Atom atom, IndirectObject host)
+EmbeddedFileSetElement(IndirectObject obj)
+EmbeddedFileSetElement(Element relation, CreationOptions options = CreationOptions.Default)
+```
 
-[`EmbeddedFileSetElement`](../index.md)`()`  
-[`EmbeddedFileSetElement`](../index.md)`(Atom atom, IndirectObject host)`  
-[`EmbeddedFileSetElement`](../index.md)`(IndirectObject obj)`  
-[`EmbeddedFileSetElement`](../index.md)`(`[`Element`](../../../01-base/1086-element/index.md)` relation, CreationOptions options = CreationOptions.Default)`
+Types: [EmbeddedFileSetElement](../index.md), [Element](../../../01-base/1086-element/index.md)
 
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | atom | The Atom to be assigned to this [Element](../../../01-base/1086-element/index.md). |
 | host | An IndirectObject. This can be any IndirectObject from the Soup but ideally should be one closely associated with the Atom. |
 | obj | The IndirectObject to be assigned to this [Element](../../../01-base/1086-element/index.md). |
@@ -45,14 +47,18 @@ The CreationOptions enumeration may take the following values:
 
 This code snippet is taken from NameTree.cs line 36 in the Annotations example project.
 
-`FileInfo info = new FileInfo(filePath);`  
-[`EmbeddedFileStreamElement`](../../1112-embeddedfilestreamelement/index.md)` stream = EmbedFileStream(info, soup);`  
-[`CatalogElement`](../../1081-catalogelement/index.md)` cat = new `[`CatalogElement`](../../1081-catalogelement/index.md)`(soup.Catalog);`  
-[`FullFileSpecificationElement`](../../1110-fullfilespecificationelement/index.md)` file = new `[`FullFileSpecificationElement`](../../1110-fullfilespecificationelement/index.md)`(cat);`  
-`file.EntryType = "Filespec";`  
-`file.EntryF = info.Name;`  
-`file.EntryUF = info.Name;`  
-`file.EntryEF = new `[`EmbeddedFileSetElement`](../index.md)`(file);`  
-`file.EntryEF.EntryF = stream;`  
-`file.EntryDesc = description;`  
-`return file;`
+```csharp
+FileInfo info = new FileInfo(filePath);
+EmbeddedFileStreamElement stream = EmbedFileStream(info, soup);
+CatalogElement cat = new CatalogElement(soup.Catalog);
+FullFileSpecificationElement file = new FullFileSpecificationElement(cat);
+file.EntryType = "Filespec";
+file.EntryF = info.Name;
+file.EntryUF = info.Name;
+file.EntryEF = new EmbeddedFileSetElement(file);
+file.EntryEF.EntryF = stream;
+file.EntryDesc = description;
+return file;
+```
+
+Types: [EmbeddedFileStreamElement](../../1112-embeddedfilestreamelement/index.md), [CatalogElement](../../1081-catalogelement/index.md), [FullFileSpecificationElement](../../1110-fullfilespecificationelement/index.md), [EmbeddedFileSetElement](../index.md)

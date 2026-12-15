@@ -4,16 +4,18 @@ Creates an XImage from an array of bytes.
 
 ## Syntax
 
-*C#*
+```csharp
+static XImage FromData(byte[] data, XReadOptions options)
+```
 
-`static `[`XImage`](../index.md)` FromData(byte[] data, `[`XReadOptions`](../../xreadoptions/index.md)` options)`
+Types: [XImage](../index.md), [XReadOptions](../../xreadoptions/index.md)
 
-⚠ `may throw Exception()`
+Throws: Exception.
 
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | data | The data containing the graphic. |
 | options | The settings for the read. The XImage takes ownership of this parameter. This may be null. |
 | return | The resulting IndirectObject. |

@@ -127,5 +127,5 @@ doc.Save("abcpdf.drawing.pdf");
 
 ## Results
 
-![abcpdf.drawing.pdf](../images/pdf/abcpdf.drawing.pdf.png)  
+![abcpdf.drawing.pdf](../images/pdf/abcpdf.drawing.pdf.png)\
 abcpdf.drawing.pdf

@@ -11,7 +11,7 @@ virtual void ClearCache()
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | none |  |
 
 ## Notes

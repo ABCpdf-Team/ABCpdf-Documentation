@@ -11,7 +11,7 @@ virtual void ReportRecursiveStructure()
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | none |  |
 
 ## Notes

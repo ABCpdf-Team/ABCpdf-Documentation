@@ -24,16 +24,17 @@ The PronunciationLexicon entry holds an array of file specifications for pronunc
 
 The AF entry holds associated files attached to the structure tree as a whole, supporting workflows that link supplementary data to the logical structure rather than to individual pages or objects.
 
-`System.Object`  
-`    `[`WebSupergoo.ABCpdf14.Elements.Element`](../../01-base/1086-element/index.md)  
-`       WebSupergoo.ABCpdf14.Elements.StructureTreeRootElement`
+- System.Object
+  - [WebSupergoo.ABCpdf14.Elements.Element](../../01-base/1086-element/index.md)
+    - **WebSupergoo.ABCpdf14.Elements.StructureTreeRootElement**
 
 ## Methods
 
 | Method | Description |
 | --- | --- |
 | [StructureTreeRootElement](1-methods/01-structuretreerootelement.md) | Create a new StructureTreeRootElement. |
-|  | [inherited methods...](../../01-base/1086-element/index.md) |
+
+Inherited methods: [Element](../../01-base/1086-element/index.md).
 
 ## Properties
 
@@ -49,4 +50,5 @@ The AF entry holds associated files attached to the structure tree as a whole, s
 | [EntryNamespaces](2-properties/08-entrynamespaces.md) | Represents the "Namespaces" entry of the structure tree root object. |
 | [EntryPronunciationLexicon](2-properties/09-entrypronunciationlexicon.md) | Represents the "PronunciationLexicon" entry of the structure tree root object. |
 | [EntryAF](2-properties/10-entryaf.md) | Represents the "AF" entry of the structure tree root object. |
-|  | [inherited properties...](../../01-base/1086-element/index.md) |
+
+Inherited properties: [Element](../../01-base/1086-element/index.md).

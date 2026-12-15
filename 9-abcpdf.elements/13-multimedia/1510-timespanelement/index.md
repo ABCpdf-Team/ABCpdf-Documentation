@@ -10,16 +10,17 @@ A timespan dictionary specifies a time duration or offset. It is used in media d
 
 The S entry names the timespan subtype. The V entry holds the actual time value. For simple time durations, the value is a real number of seconds. The subtype determines how V is interpreted.
 
-`System.Object`  
-`    `[`WebSupergoo.ABCpdf14.Elements.Element`](../../01-base/1086-element/index.md)  
-`       WebSupergoo.ABCpdf14.Elements.TimespanElement`
+- System.Object
+  - [WebSupergoo.ABCpdf14.Elements.Element](../../01-base/1086-element/index.md)
+    - **WebSupergoo.ABCpdf14.Elements.TimespanElement**
 
 ## Methods
 
 | Method | Description |
 | --- | --- |
 | [TimespanElement](1-methods/01-timespanelement.md) | Create a new TimespanElement. |
-|  | [inherited methods...](../../01-base/1086-element/index.md) |
+
+Inherited methods: [Element](../../01-base/1086-element/index.md).
 
 ## Properties
 
@@ -28,4 +29,5 @@ The S entry names the timespan subtype. The V entry holds the actual time value.
 | [EntryType](2-properties/01-entrytype.md) | Represents the "Type" entry of the timespan dictionary object. |
 | [EntryS](2-properties/02-entrys.md) | Represents the "S" entry of the timespan dictionary object. |
 | [EntryV](2-properties/03-entryv.md) | Represents the "V" entry of the timespan dictionary object. |
-|  | [inherited properties...](../../01-base/1086-element/index.md) |
+
+Inherited properties: [Element](../../01-base/1086-element/index.md).

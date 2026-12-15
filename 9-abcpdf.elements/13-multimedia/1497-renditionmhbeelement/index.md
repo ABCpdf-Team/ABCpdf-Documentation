@@ -10,20 +10,22 @@ A rendition must-honour or best-effort dictionary carries parameters that contro
 
 Parameters in a must-honour dictionary block playback if they cannot be satisfied. Parameters in a best-effort dictionary are applied when possible but do not prevent playback if unsatisfied.
 
-`System.Object`  
-`    `[`WebSupergoo.ABCpdf14.Elements.Element`](../../01-base/1086-element/index.md)  
-`       WebSupergoo.ABCpdf14.Elements.RenditionMhBeElement`
+- System.Object
+  - [WebSupergoo.ABCpdf14.Elements.Element](../../01-base/1086-element/index.md)
+    - **WebSupergoo.ABCpdf14.Elements.RenditionMhBeElement**
 
 ## Methods
 
 | Method | Description |
 | --- | --- |
 | [RenditionMhBeElement](1-methods/01-renditionmhbeelement.md) | Create a new RenditionMhBeElement. |
-|  | [inherited methods...](../../01-base/1086-element/index.md) |
+
+Inherited methods: [Element](../../01-base/1086-element/index.md).
 
 ## Properties
 
 | Property | Description |
 | --- | --- |
 | [EntryC](2-properties/01-entryc.md) | Represents the "C" entry of the rendition mh/be dictionary object. |
-|  | [inherited properties...](../../01-base/1086-element/index.md) |
+
+Inherited properties: [Element](../../01-base/1086-element/index.md).

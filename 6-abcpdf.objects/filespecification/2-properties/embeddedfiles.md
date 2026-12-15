@@ -2,7 +2,7 @@
 
 | Type | Default Value | Read Only | Description |
 | --- | --- | --- | --- |
-| `Tuple<string, `[`EmbeddedFile`](../../embeddedfile/index.md)`>[]` | null | No | The set of embedded files if a set has been embedded in the PDF |
+| Tuple\<string, [`EmbeddedFile`](../../embeddedfile/index.md)>\[\] | null | No | The set of embedded files if a set has been embedded in the PDF |
 
 ## Notes
 

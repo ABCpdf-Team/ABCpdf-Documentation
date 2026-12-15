@@ -8,14 +8,12 @@ Rotates the page by a multiple of ninety degrees.
 void Rotate(int angle)
 ```
 
-*C#*
-
-⚠ `may throw Exception()`
+Throws: Exception.
 
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | angle | The number of degrees clockwise by which to rotate the page. |
 
 ## Notes

@@ -2,7 +2,7 @@
 
 | Type | Default Value | Read Only | Description |
 | --- | --- | --- | --- |
-| `IDictionary<`[`IndirectObject`](../../../6-abcpdf.objects/1-indirectobject/index.md)`, `[`ArrayAtom`](../../../7-abcpdf.atoms/arrayatom/index.md)`>` | An IDictionary. | Yes | The content streams for the items that have been found. |
+| IDictionary<[`IndirectObject`](../../../6-abcpdf.objects/1-indirectobject/index.md), [`ArrayAtom`](../../../7-abcpdf.atoms/arrayatom/index.md)> | An IDictionary. | Yes | The content streams for the items that have been found. |
 
 ## Notes
 

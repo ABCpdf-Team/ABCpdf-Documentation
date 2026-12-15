@@ -4,14 +4,16 @@ Determines whether the array contains a specific Atom.
 
 ## Syntax
 
-*C#*
+```csharp
+bool Contains(Atom value)
+```
 
-`bool Contains(`[`Atom`](../../1-atom/index.md)` value)`
+Types: [Atom](../../1-atom/index.md)
 
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | value | The object to locate. |
 | return | True if the object is found, otherwise false. |
 

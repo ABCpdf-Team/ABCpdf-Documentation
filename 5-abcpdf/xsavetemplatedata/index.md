@@ -2,10 +2,8 @@
 
 Represents some format-specific data not obtained from a template file.
 
-```
-System.Object
-    WebSupergoo.ABCpdf14.XSaveTemplateData
-```
+- System.Object
+  - **WebSupergoo.ABCpdf14.XSaveTemplateData**
 
 ## Methods
 

@@ -2,7 +2,7 @@
 
 | Type | Default Value | Read Only | Description |
 | --- | --- | --- | --- |
-| `SortedDictionary<int, `[`XRect`](../../../5-abcpdf/xrect/index.md)`>` | n/a | Yes | A mapping between MCIDs in the content stream, and the area they occupy. |
+| SortedDictionary\<int, [`XRect`](../../../5-abcpdf/xrect/index.md)> | n/a | Yes | A mapping between MCIDs in the content stream, and the area they occupy. |
 
 ## Notes
 

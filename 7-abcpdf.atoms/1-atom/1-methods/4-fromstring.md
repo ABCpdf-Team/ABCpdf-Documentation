@@ -11,7 +11,7 @@ static Atom FromString(string value)
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | value | The string representing the value of the object. |
 | return | The resulting Atom. |
 

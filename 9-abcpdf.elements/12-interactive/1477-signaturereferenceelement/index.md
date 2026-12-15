@@ -6,9 +6,9 @@ This class represents the signature reference dictionary. This is definitively d
 
 [The ISO PDF Specification, ISO 32000-2:2017 PDF 2.0; Table: 256, page 568.](https://www.iso.org/standard/63534.html)
 
-`System.Object`  
-`    `[`WebSupergoo.ABCpdf14.Elements.Element`](../../01-base/1086-element/index.md)  
-`       WebSupergoo.ABCpdf14.Elements.SignatureReferenceElement`
+- System.Object
+  - [WebSupergoo.ABCpdf14.Elements.Element](../../01-base/1086-element/index.md)
+    - **WebSupergoo.ABCpdf14.Elements.SignatureReferenceElement**
 
 A signature reference dictionary describes a transform applied to document content before hashing. The TransformMethod entry names the transform type (DocMDP, UR, FieldMDP, or Identity). TransformParams holds type-specific configuration. The DigestMethod entry names the hash algorithm.
 
@@ -17,7 +17,8 @@ A signature reference dictionary describes a transform applied to document conte
 | Method | Description |
 | --- | --- |
 | [SignatureReferenceElement](1-methods/01-signaturereferenceelement.md) | Create a new SignatureReferenceElement. |
-|  | [inherited methods...](../../01-base/1086-element/index.md) |
+
+Inherited methods: [Element](../../01-base/1086-element/index.md).
 
 ## Properties
 
@@ -28,4 +29,5 @@ A signature reference dictionary describes a transform applied to document conte
 | [EntryTransformParams](2-properties/03-entrytransformparams.md) | Represents the "TransformParams" entry of the signature reference dictionary object. |
 | [EntryData](2-properties/04-entrydata.md) | Represents the "Data" entry of the signature reference dictionary object. |
 | [EntryDigestMethod](2-properties/05-entrydigestmethod.md) | Represents the "DigestMethod" entry of the signature reference dictionary object. |
-|  | [inherited properties...](../../01-base/1086-element/index.md) |
+
+Inherited properties: [Element](../../01-base/1086-element/index.md).

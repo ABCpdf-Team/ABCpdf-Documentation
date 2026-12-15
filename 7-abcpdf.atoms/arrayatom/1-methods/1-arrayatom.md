@@ -4,14 +4,16 @@ ArrayAtom Constructor.
 
 ## Syntax
 
-*C#*
+```csharp
+ArrayAtom()
+```
 
-[`ArrayAtom`](../index.md)`()`
+Types: [ArrayAtom](../index.md)
 
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | none |  |
 
 ## Notes

@@ -16,17 +16,18 @@ The AuthEvent entry specifies when the reader should prompt for a password to au
 
 The Length entry gives the key length in bytes for this specific filter. Different filters in the same document may use different key lengths.
 
-`System.Object`  
-`    `[`WebSupergoo.ABCpdf14.Elements.Element`](../../01-base/1086-element/index.md)  
-`       WebSupergoo.ABCpdf14.Elements.CryptFilterElement`  
-`          `[`WebSupergoo.ABCpdf14.Elements.PublicKeyCryptFilterElement`](../1077-publickeycryptfilterelement/index.md)
+- System.Object
+  - [WebSupergoo.ABCpdf14.Elements.Element](../../01-base/1086-element/index.md)
+    - **WebSupergoo.ABCpdf14.Elements.CryptFilterElement**
+      - [WebSupergoo.ABCpdf14.Elements.PublicKeyCryptFilterElement](../1077-publickeycryptfilterelement/index.md)
 
 ## Methods
 
 | Method | Description |
 | --- | --- |
 | [CryptFilterElement](1-methods/01-cryptfilterelement.md) | Create a new CryptFilterElement. |
-|  | [inherited methods...](../../01-base/1086-element/index.md) |
+
+Inherited methods: [Element](../../01-base/1086-element/index.md).
 
 ## Properties
 
@@ -36,4 +37,5 @@ The Length entry gives the key length in bytes for this specific filter. Differe
 | [EntryCFM](2-properties/02-entrycfm.md) | Represents the "CFM" entry of the crypt filter dictionary object. |
 | [EntryAuthEvent](2-properties/03-entryauthevent.md) | Represents the "AuthEvent" entry of the crypt filter dictionary object. |
 | [EntryLength](2-properties/04-entrylength.md) | Represents the "Length" entry of the crypt filter dictionary object. |
-|  | [inherited properties...](../../01-base/1086-element/index.md) |
+
+Inherited properties: [Element](../../01-base/1086-element/index.md).

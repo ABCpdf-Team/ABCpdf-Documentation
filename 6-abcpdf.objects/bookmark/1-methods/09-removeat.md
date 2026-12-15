@@ -11,7 +11,7 @@ void RemoveAt(int index)
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | index | The zero based index specifying the Bookmark to be removed. |
 
 ## Notes

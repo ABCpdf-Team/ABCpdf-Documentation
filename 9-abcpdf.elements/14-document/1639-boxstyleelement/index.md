@@ -10,16 +10,17 @@ A box style dictionary defines the visual appearance of a page boundary guide li
 
 The C entry holds the color as a three-element DeviceRGB array. The W entry gives the line width in user space units. The S entry names the style: S for solid, D for dashed. The D entry holds the dash array and phase when a dashed style is used.
 
-`System.Object`  
-`    `[`WebSupergoo.ABCpdf14.Elements.Element`](../../01-base/1086-element/index.md)  
-`       WebSupergoo.ABCpdf14.Elements.BoxStyleElement`
+- System.Object
+  - [WebSupergoo.ABCpdf14.Elements.Element](../../01-base/1086-element/index.md)
+    - **WebSupergoo.ABCpdf14.Elements.BoxStyleElement**
 
 ## Methods
 
 | Method | Description |
 | --- | --- |
 | [BoxStyleElement](1-methods/01-boxstyleelement.md) | Create a new BoxStyleElement. |
-|  | [inherited methods...](../../01-base/1086-element/index.md) |
+
+Inherited methods: [Element](../../01-base/1086-element/index.md).
 
 ## Properties
 
@@ -29,4 +30,5 @@ The C entry holds the color as a three-element DeviceRGB array. The W entry give
 | [EntryW](2-properties/02-entryw.md) | Represents the "W" entry of the box style dictionary object. |
 | [EntryS](2-properties/03-entrys.md) | Represents the "S" entry of the box style dictionary object. |
 | [EntryD](2-properties/04-entryd.md) | Represents the "D" entry of the box style dictionary object. |
-|  | [inherited properties...](../../01-base/1086-element/index.md) |
+
+Inherited properties: [Element](../../01-base/1086-element/index.md).

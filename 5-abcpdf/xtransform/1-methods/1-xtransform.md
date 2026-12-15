@@ -4,19 +4,21 @@ XTransform Constructor.
 
 ## Syntax
 
-*C#*
+```csharp
+XTransform()
+XTransform(string text)
+XTransform(double[] entries)
+XTransform(Matrix matrix)
+XTransform(double m11, double m12, double m21, double m22, double tx, double ty)
+XTransform(XRect src, XRect dst)
+```
 
-[`XTransform`](../index.md)`()`  
-[`XTransform`](../index.md)`(string text)`  
-[`XTransform`](../index.md)`(double[] entries)`  
-[`XTransform`](../index.md)`(Matrix matrix)`  
-[`XTransform`](../index.md)`(double m11, double m12, double m21, double m22, double tx, double ty)`  
-[`XTransform`](../index.md)`(XRect src, XRect dst)`
+Types: [XTransform](../index.md)
 
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | text | A string defining the initial rectangle in the format returned by the [String](../2-properties/string.md) property. |
 | matrix | A System.Drawing.Drawing2D Matrix object specifying the values for the transform. |
 | entries | An array of doubles specifying the values for the matrix. These are in the order m11, m12, m21, m22, tx and ty. |

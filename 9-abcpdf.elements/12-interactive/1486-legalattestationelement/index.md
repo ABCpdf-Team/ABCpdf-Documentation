@@ -6,9 +6,9 @@ This class represents the legal attestation dictionary. This is definitively det
 
 [The ISO PDF Specification, ISO 32000-2:2017 PDF 2.0; Table: 264, page 590.](https://www.iso.org/standard/63534.html)
 
-`System.Object`  
-`    `[`WebSupergoo.ABCpdf14.Elements.Element`](../../01-base/1086-element/index.md)  
-`       WebSupergoo.ABCpdf14.Elements.LegalAttestationElement`
+- System.Object
+  - [WebSupergoo.ABCpdf14.Elements.Element](../../01-base/1086-element/index.md)
+    - **WebSupergoo.ABCpdf14.Elements.LegalAttestationElement**
 
 A legal attestation dictionary records information about document features that could affect how the document is interpreted legally. Integer-valued entries count occurrences of potentially contentious features such as JavaScript actions, external streams, non-embedded fonts, and device-dependent graphics state parameters.
 
@@ -19,7 +19,8 @@ The Attestation entry carries the human-readable legal statement summarising wha
 | Method | Description |
 | --- | --- |
 | [LegalAttestationElement](1-methods/01-legalattestationelement.md) | Create a new LegalAttestationElement. |
-|  | [inherited methods...](../../01-base/1086-element/index.md) |
+
+Inherited methods: [Element](../../01-base/1086-element/index.md).
 
 ## Properties
 
@@ -47,4 +48,5 @@ The Attestation entry carries the human-readable legal statement summarising wha
 | [EntryAnnotations](2-properties/20-entryannotations.md) | Represents the "Annotations" entry of the legal attestation dictionary object. |
 | [EntryOptionalContent](2-properties/21-entryoptionalcontent.md) | Represents the "OptionalContent" entry of the legal attestation dictionary object. |
 | [EntryAttestation](2-properties/22-entryattestation.md) | Represents the "Attestation" entry of the legal attestation dictionary object. |
-|  | [inherited properties...](../../01-base/1086-element/index.md) |
+
+Inherited properties: [Element](../../01-base/1086-element/index.md).

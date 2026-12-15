@@ -4,14 +4,16 @@ Gets an array of the locations of tagged visible items before [Doc.Transform](..
 
 ## Syntax
 
-*C#*
+```csharp
+XRect[] GetTagUntransformedRects(int id)
+```
 
-[`XRect`](../../xrect/index.md)`[] GetTagUntransformedRects(int id)`
+Types: [XRect](../../xrect/index.md)
 
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | id | The Object ID of the object. |
 | return | The location (before Doc.Transform is applied) of tagged visible HTML objects. |
 

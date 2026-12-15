@@ -4,15 +4,17 @@ Adds a font from a file to this font store.
 
 ## Syntax
 
-*C#*
+```csharp
+XFont AddFont(string path, bool autoDeleteFile)
+XFont AddFont(XFont font)
+```
 
-[`XFont`](../../xfont/index.md)` AddFont(string path, bool autoDeleteFile)`  
-[`XFont`](../../xfont/index.md)` AddFont(`[`XFont`](../../xfont/index.md)` font)`
+Types: [XFont](../../xfont/index.md)
 
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | path | The path to the font file. |
 | autoDeleteFile | Whether to delete the file when the font is no longer referenced. |
 | font | The font to add. |

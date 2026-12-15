@@ -4,15 +4,17 @@ Test whether the two colors are effectively the same
 
 ## Syntax
 
-*C#*
+```csharp
+bool Equals(XColor other)
+override bool Equals(object obj)
+```
 
-`bool Equals(`[`XColor`](../index.md)` other)`  
-`override bool Equals(object obj)`
+Types: [XColor](../index.md)
 
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | other | The color to test against. |
 | obj | The object to test against. |
 | return | Whether the two colors are the same. |

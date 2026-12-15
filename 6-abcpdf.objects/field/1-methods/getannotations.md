@@ -4,14 +4,16 @@ Gets all the Annotations referenced by this field or its children
 
 ## Syntax
 
-*C#*
+```csharp
+Annotation[] GetAnnotations()
+```
 
-[`Annotation`](../../annotation/index.md)`[] GetAnnotations()`
+Types: [Annotation](../../annotation/index.md)
 
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | none |  |
 
 ## Notes

@@ -9,14 +9,12 @@ int AddImageFile(string path)
 int AddImageFile(string path, int frame)
 ```
 
-*C#*
-
-⚠ `may throw Exception()`
+Throws: Exception.
 
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | path | A file path, URL or html string to be added to the page. |
 | frame | Some image types support multiple frames or pages. This is the one based index specifying the required frame (default one). |
 | return | The Object ID of the newly added Image Object. |
@@ -61,7 +59,7 @@ doc.AddImageFile(path, 1);
 doc.Save("docaddimage.pdf");
 ```
 
-![docaddimage.pdf](../../../images/pdf/docaddimage.pdf.png)  
+![docaddimage.pdf](../../../images/pdf/docaddimage.pdf.png)\
 docaddimage.pdf
 
 Also see example code in: [PixMap SetAlpha Function](../../../6-abcpdf.objects/pixmap/1-methods/setalpha.md), [PixMap ToGrayscale Function](../../../6-abcpdf.objects/pixmap/1-methods/tograyscale.md).

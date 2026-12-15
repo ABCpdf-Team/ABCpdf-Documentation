@@ -18,16 +18,17 @@ The TB entry, when true, causes a toolbar to be displayed when the annotation is
 
 The Style entry names the rendering style for the activation. The Window entry controls the window type used for display. The Transparent entry, when true, causes the annotation background to be transparent.
 
-`System.Object`  
-`    `[`WebSupergoo.ABCpdf14.Elements.Element`](../../01-base/1086-element/index.md)  
-`       WebSupergoo.ABCpdf14.Elements.D3DActivationElement`
+- System.Object
+  - [WebSupergoo.ABCpdf14.Elements.Element](../../01-base/1086-element/index.md)
+    - **WebSupergoo.ABCpdf14.Elements.D3DActivationElement**
 
 ## Methods
 
 | Method | Description |
 | --- | --- |
 | [D3DActivationElement](1-methods/01-d3dactivationelement.md) | Create a new D3DActivationElement. |
-|  | [inherited methods...](../../01-base/1086-element/index.md) |
+
+Inherited methods: [Element](../../01-base/1086-element/index.md).
 
 ## Properties
 
@@ -42,4 +43,5 @@ The Style entry names the rendering style for the activation. The Window entry c
 | [EntryStyle](2-properties/07-entrystyle.md) | Represents the "Style" entry of the 3d activation dictionary object. |
 | [EntryWindow](2-properties/08-entrywindow.md) | Represents the "Window" entry of the 3d activation dictionary object. |
 | [EntryTransparent](2-properties/09-entrytransparent.md) | Represents the "Transparent" entry of the 3d activation dictionary object. |
-|  | [inherited properties...](../../01-base/1086-element/index.md) |
+
+Inherited properties: [Element](../../01-base/1086-element/index.md).

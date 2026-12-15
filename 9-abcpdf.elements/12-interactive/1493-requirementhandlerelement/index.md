@@ -6,9 +6,9 @@ This class represents the requirement handler dictionary. This is definitively d
 
 [The ISO PDF Specification, ISO 32000-2:2017 PDF 2.0; Table: 276, page 608.](https://www.iso.org/standard/63534.html)
 
-`System.Object`  
-`    `[`WebSupergoo.ABCpdf14.Elements.Element`](../../01-base/1086-element/index.md)  
-`       WebSupergoo.ABCpdf14.Elements.RequirementHandlerElement`
+- System.Object
+  - [WebSupergoo.ABCpdf14.Elements.Element](../../01-base/1086-element/index.md)
+    - **WebSupergoo.ABCpdf14.Elements.RequirementHandlerElement**
 
 A requirement handler dictionary provides viewer-specific instructions for satisfying a document requirement. The S entry names the handler subtype. The Script entry holds a JavaScript string the viewer evaluates to check or satisfy the requirement.
 
@@ -17,7 +17,8 @@ A requirement handler dictionary provides viewer-specific instructions for satis
 | Method | Description |
 | --- | --- |
 | [RequirementHandlerElement](1-methods/01-requirementhandlerelement.md) | Create a new RequirementHandlerElement. |
-|  | [inherited methods...](../../01-base/1086-element/index.md) |
+
+Inherited methods: [Element](../../01-base/1086-element/index.md).
 
 ## Properties
 
@@ -26,4 +27,5 @@ A requirement handler dictionary provides viewer-specific instructions for satis
 | [EntryType](2-properties/01-entrytype.md) | Represents the "Type" entry of the requirement handler dictionary object. |
 | [EntryS](2-properties/02-entrys.md) | Represents the "S" entry of the requirement handler dictionary object. |
 | [EntryScript](2-properties/03-entryscript.md) | Represents the "Script" entry of the requirement handler dictionary object. |
-|  | [inherited properties...](../../01-base/1086-element/index.md) |
+
+Inherited properties: [Element](../../01-base/1086-element/index.md).

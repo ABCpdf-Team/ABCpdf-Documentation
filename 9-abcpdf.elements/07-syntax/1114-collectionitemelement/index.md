@@ -12,20 +12,22 @@ A collection item dictionary carries the field values for one file in a PDF port
 
 Each entry in the dictionary maps a field name to a collection subitem dictionary that holds the field's value and optionally a flag indicating whether the field is present for this item.
 
-`System.Object`  
-`    `[`WebSupergoo.ABCpdf14.Elements.Element`](../../01-base/1086-element/index.md)  
-`       WebSupergoo.ABCpdf14.Elements.CollectionItemElement`
+- System.Object
+  - [WebSupergoo.ABCpdf14.Elements.Element](../../01-base/1086-element/index.md)
+    - **WebSupergoo.ABCpdf14.Elements.CollectionItemElement**
 
 ## Methods
 
 | Method | Description |
 | --- | --- |
 | [CollectionItemElement](1-methods/01-collectionitemelement.md) | Create a new CollectionItemElement. |
-|  | [inherited methods...](../../01-base/1086-element/index.md) |
+
+Inherited methods: [Element](../../01-base/1086-element/index.md).
 
 ## Properties
 
 | Property | Description |
 | --- | --- |
 | [EntryType](2-properties/01-entrytype.md) | Represents the "Type" entry of the collection item dictionary object. |
-|  | [inherited properties...](../../01-base/1086-element/index.md) |
+
+Inherited properties: [Element](../../01-base/1086-element/index.md).

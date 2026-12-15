@@ -28,8 +28,8 @@ for (int i = 1; i <= img.FrameCount; i++) {
 doc.Save("imageframe.pdf");
 ```
 
-![imageframe.pdf - \[Page 1\]](../../../images/pdf/imageframe.pdf2.png)  
+![imageframe.pdf - \[Page 1\]](../../../images/pdf/imageframe.pdf2.png)\
 imageframe.pdf - \[Page 1\]
 
-![imageframe.pdf - \[Page 2\]](../../../images/pdf/imageframe.pdf3.png)  
+![imageframe.pdf - \[Page 2\]](../../../images/pdf/imageframe.pdf3.png)\
 imageframe.pdf - \[Page 2\]

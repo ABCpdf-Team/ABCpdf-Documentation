@@ -75,12 +75,12 @@ File.WriteAllText("taggedtext.txt", txt.ToString());
 
 ## Results
 
-![taggedtext.pdf](../images/pdf/taggedtext.pdf.png)  
+![taggedtext.pdf](../images/pdf/taggedtext.pdf.png)\
 taggedtext.pdf
 
 The output tag structure from the ExtractStructure call will be something like this,
 
-```
+```html
 <Root ObjID="4">
         <Document ObjID="7">
                 <H1 PageNumber="1" ObjID="47">

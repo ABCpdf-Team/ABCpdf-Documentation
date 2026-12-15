@@ -8,14 +8,12 @@ Saves a document to memory.
 byte[] GetData()
 ```
 
-*C#*
-
-⚠ `may throw Exception()`
+Throws: Exception.
 
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | return | The PDF document as an array of bytes. |
 
 ## Notes
@@ -70,5 +68,5 @@ Response.End();
 %>
 ```
 
-![hello.asp](../../../images/pdf/docsave.pdf.png)  
+![hello.asp](../../../images/pdf/docsave.pdf.png)\
 hello.asp

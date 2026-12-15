@@ -10,21 +10,23 @@ A web capture image set dictionary is a specialisation of the web capture conten
 
 The R entry holds an array of reference dictionaries, each mapping a URL to the image XObject captured from it. This preserves the association between each image and its original web address.
 
-`System.Object`  
-`    `[`WebSupergoo.ABCpdf14.Elements.Element`](../../01-base/1086-element/index.md)  
-`       `[`WebSupergoo.ABCpdf14.Elements.WebCaptureContentSetElement`](../1629-webcapturecontentsetelement/index.md)  
-`          WebSupergoo.ABCpdf14.Elements.WebCaptureImageSetElement`
+- System.Object
+  - [WebSupergoo.ABCpdf14.Elements.Element](../../01-base/1086-element/index.md)
+    - [WebSupergoo.ABCpdf14.Elements.WebCaptureContentSetElement](../1629-webcapturecontentsetelement/index.md)
+      - **WebSupergoo.ABCpdf14.Elements.WebCaptureImageSetElement**
 
 ## Methods
 
 | Method | Description |
 | --- | --- |
 | [WebCaptureImageSetElement](1-methods/01-webcaptureimagesetelement.md) | Create a new WebCaptureImageSetElement. |
-|  | [inherited methods...](../1629-webcapturecontentsetelement/index.md) |
+
+Inherited methods: [WebCaptureContentSetElement](../1629-webcapturecontentsetelement/index.md).
 
 ## Properties
 
 | Property | Description |
 | --- | --- |
 | [EntryR](2-properties/01-entryr.md) | Represents the "R" entry of the web capture image set object. |
-|  | [inherited properties...](../1629-webcapturecontentsetelement/index.md) |
+
+Inherited properties: [WebCaptureContentSetElement](../1629-webcapturecontentsetelement/index.md).

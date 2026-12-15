@@ -11,7 +11,7 @@ void Magnify(double scaleX, double scaleY, double anchorX, double anchorY)
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | scaleX | The amount of horizontal scaling to apply. |
 | scaleY | The amount of vertical scaling to apply. |
 | anchorX | The horizontal coordinate about which the stretch should be applied. |
@@ -41,7 +41,7 @@ doc.FrameRect();
 doc.Save("transformmagnify.pdf");
 ```
 
-![transformmagnify.pdf](../../../images/pdf/transformmagnify.pdf.png)  
+![transformmagnify.pdf](../../../images/pdf/transformmagnify.pdf.png)\
 transformmagnify.pdf
 
 Also see example code in: [Page GetBitmap Function](../../../6-abcpdf.objects/page/1-methods/getbitmap.md), [Page MakeFormXObject Function](../../../6-abcpdf.objects/page/1-methods/makeformxobject.md).

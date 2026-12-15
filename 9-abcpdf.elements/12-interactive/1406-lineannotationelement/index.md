@@ -8,11 +8,11 @@ This class represents the line annotation. This is definitively detailed in:.
 
 This class is always an indirect object because it inherits from MarkupAnnotationElement which is always an indirect object.
 
-`System.Object`  
-`    `[`WebSupergoo.ABCpdf14.Elements.Element`](../../01-base/1086-element/index.md)  
-`       `[`WebSupergoo.ABCpdf14.Elements.AnnotationElement`](../1391-annotationelement/index.md)  
-`          `[`WebSupergoo.ABCpdf14.Elements.MarkupAnnotationElement`](../1399-markupannotationelement/index.md)  
-`             WebSupergoo.ABCpdf14.Elements.LineAnnotationElement`
+- System.Object
+  - [WebSupergoo.ABCpdf14.Elements.Element](../../01-base/1086-element/index.md)
+    - [WebSupergoo.ABCpdf14.Elements.AnnotationElement](../1391-annotationelement/index.md)
+      - [WebSupergoo.ABCpdf14.Elements.MarkupAnnotationElement](../1399-markupannotationelement/index.md)
+        - **WebSupergoo.ABCpdf14.Elements.LineAnnotationElement**
 
 A line annotation draws a straight line between two points on the page and may display a label near the midpoint. It is used both for graphical markup and for dimension measurements.
 
@@ -25,7 +25,8 @@ The Cap entry controls whether the Contents text is shown as a label. The Measur
 | Method | Description |
 | --- | --- |
 | [LineAnnotationElement](1-methods/01-lineannotationelement.md) | Create a new LineAnnotationElement. |
-|  | [inherited methods...](../1399-markupannotationelement/index.md) |
+
+Inherited methods: [MarkupAnnotationElement](../1399-markupannotationelement/index.md).
 
 ## Properties
 
@@ -43,4 +44,5 @@ The Cap entry controls whether the Contents text is shown as a label. The Measur
 | [EntryCP](2-properties/10-entrycp.md) | Represents the "CP" entry of the line annotation object. |
 | [EntryMeasure](2-properties/11-entrymeasure.md) | Represents the "Measure" entry of the line annotation object. |
 | [EntryCO](2-properties/12-entryco.md) | Represents the "CO" entry of the line annotation object. |
-|  | [inherited properties...](../1399-markupannotationelement/index.md) |
+
+Inherited properties: [MarkupAnnotationElement](../1399-markupannotationelement/index.md).

@@ -9,14 +9,12 @@ int AddImageHtml(string html)
 int AddImageHtml(string html, bool paged, int width, bool disableCache)
 ```
 
-*C#*
-
-⚠ `may throw Exception()`
+Throws: Exception.
 
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | html | The HTML to be rendered. |
 | paged | Allows you to override the default [XHtmlOptions.Paged](../../xhtmloptions/2-properties/paged.md) property. |
 | width | Allows you to override the default [XHtmlOptions.BrowserWidth](../../xhtmloptions/2-properties/browserwidth.md) property. |

@@ -11,7 +11,7 @@ byte[] GetSubsectionsAsBytes()
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | return | The byte array containing the cross-reference subsections. |
 
 ## Notes

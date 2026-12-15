@@ -4,15 +4,17 @@ Get a dictionary mapping the names of a particular type of resource to Atoms.
 
 ## Syntax
 
-*C#*
+```csharp
+IDictionary<string, Atom> GetResourceMap(int id, string type)
+IDictionary<string, Atom> GetResourceMap(int id, string type, bool includeAnnots, bool includeXObj, bool includePatterns, bool includeParents, ISet<int> skip, ISet<Atom> set)
+```
 
-`IDictionary<string, `[`Atom`](../../../7-abcpdf.atoms/1-atom/index.md)`> GetResourceMap(int id, string type)`  
-`IDictionary<string, `[`Atom`](../../../7-abcpdf.atoms/1-atom/index.md)`> GetResourceMap(int id, string type, bool includeAnnots, bool includeXObj, bool includePatterns, bool includeParents, ISet<int> skip, ISet<`[`Atom`](../../../7-abcpdf.atoms/1-atom/index.md)`> set)`
+Types: [Atom](../../../7-abcpdf.atoms/1-atom/index.md)
 
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | id | The ID of the resource containing object. This is typically the Page ID but you may also use a Form XObject ID. |
 | type | The type of resource to be found - Font, XObject, ExtGState, ColorSpace, Pattern, Shading or ProcSet. |
 | includeAnnots | Whether to include resources from Annotations on the page (assuming the containing object is a page). |

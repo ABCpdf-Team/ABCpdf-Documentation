@@ -4,17 +4,19 @@ Create a new [D3DNodeElement](../index.md).
 
 ## Syntax
 
-*C#*
+```csharp
+D3DNodeElement()
+D3DNodeElement(Atom atom, IndirectObject host)
+D3DNodeElement(IndirectObject obj)
+D3DNodeElement(Element relation, CreationOptions options = CreationOptions.Default)
+```
 
-[`D3DNodeElement`](../index.md)`()`  
-[`D3DNodeElement`](../index.md)`(Atom atom, IndirectObject host)`  
-[`D3DNodeElement`](../index.md)`(IndirectObject obj)`  
-[`D3DNodeElement`](../index.md)`(`[`Element`](../../../01-base/1086-element/index.md)` relation, CreationOptions options = CreationOptions.Default)`
+Types: [D3DNodeElement](../index.md), [Element](../../../01-base/1086-element/index.md)
 
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | atom | The Atom to be assigned to this [Element](../../../01-base/1086-element/index.md). |
 | host | An IndirectObject. This can be any IndirectObject from the Soup but ideally should be one closely associated with the Atom. |
 | obj | The IndirectObject to be assigned to this [Element](../../../01-base/1086-element/index.md). |

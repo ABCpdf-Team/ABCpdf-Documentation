@@ -14,17 +14,18 @@ The Encode array maps each subdomain's input range to the domain of the correspo
 
 Type 3 functions are commonly used in shadings where a color gradient changes character at one or more points in the gradient, requiring different mathematical descriptions for different portions.
 
-`System.Object`  
-`    `[`WebSupergoo.ABCpdf14.Elements.Element`](../../01-base/1086-element/index.md)  
-`       `[`WebSupergoo.ABCpdf14.Elements.FunctionElement`](../1101-functionelement/index.md)  
-`          WebSupergoo.ABCpdf14.Elements.Type3FunctionElement`
+- System.Object
+  - [WebSupergoo.ABCpdf14.Elements.Element](../../01-base/1086-element/index.md)
+    - [WebSupergoo.ABCpdf14.Elements.FunctionElement](../1101-functionelement/index.md)
+      - **WebSupergoo.ABCpdf14.Elements.Type3FunctionElement**
 
 ## Methods
 
 | Method | Description |
 | --- | --- |
 | [Type3FunctionElement](1-methods/01-type3functionelement.md) | Create a new Type3FunctionElement. |
-|  | [inherited methods...](../1101-functionelement/index.md) |
+
+Inherited methods: [FunctionElement](../1101-functionelement/index.md).
 
 ## Properties
 
@@ -33,4 +34,5 @@ Type 3 functions are commonly used in shadings where a color gradient changes ch
 | [EntryFunctions](2-properties/01-entryfunctions.md) | Represents the "Functions" entry of the type 3 function dictionary object. |
 | [EntryBounds](2-properties/02-entrybounds.md) | Represents the "Bounds" entry of the type 3 function dictionary object. |
 | [EntryEncode](2-properties/03-entryencode.md) | Represents the "Encode" entry of the type 3 function dictionary object. |
-|  | [inherited properties...](../1101-functionelement/index.md) |
+
+Inherited properties: [FunctionElement](../1101-functionelement/index.md).

@@ -11,7 +11,7 @@ FormXObject GetFormXObject()
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | return | The FormXObject. |
 
 ## Notes

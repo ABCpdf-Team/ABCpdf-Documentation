@@ -48,14 +48,14 @@ void function() {
 }
 ```
 
-![Original Image before Gaussian Blur](images/astroflag.jpg)  
+![Original Image before Gaussian Blur](images/astroflag.jpg)\
 Original Image before Gaussian Blur
 
-![After Gaussian Blur Radius 1.2 pixels](images/gaussianblur/r12.jpg)  
+![After Gaussian Blur Radius 1.2 pixels](images/gaussianblur/r12.jpg)\
 After Gaussian Blur Radius 1.2 pixels
 
-![After Gaussian Blur Radius 2.5 pixels](images/gaussianblur/r25.jpg)  
+![After Gaussian Blur Radius 2.5 pixels](images/gaussianblur/r25.jpg)\
 After Gaussian Blur Radius 2.5 pixels
 
-![After Gaussian Blur Radius 5.0 pixels](images/gaussianblur/r50.jpg)  
+![After Gaussian Blur Radius 5.0 pixels](images/gaussianblur/r50.jpg)\
 After Gaussian Blur Radius 5.0 pixels

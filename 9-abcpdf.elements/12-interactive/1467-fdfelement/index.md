@@ -6,9 +6,9 @@ This class represents the FDF dictionary. This is definitively detailed in:.
 
 [The ISO PDF Specification, ISO 32000-2:2017 PDF 2.0; Table: 246, page 556.](https://www.iso.org/standard/63534.html)
 
-`System.Object`  
-`    `[`WebSupergoo.ABCpdf14.Elements.Element`](../../01-base/1086-element/index.md)  
-`       WebSupergoo.ABCpdf14.Elements.FDFElement`
+- System.Object
+  - [WebSupergoo.ABCpdf14.Elements.Element](../../01-base/1086-element/index.md)
+    - **WebSupergoo.ABCpdf14.Elements.FDFElement**
 
 An FDF (Forms Data Format) dictionary is the root of an FDF file, a compact format for exchanging form data between a PDF form and a server or other application.
 
@@ -21,7 +21,8 @@ The JavaScript entry references an FDF JavaScript dictionary whose scripts execu
 | Method | Description |
 | --- | --- |
 | [FDFElement](1-methods/01-fdfelement.md) | Create a new FDFElement. |
-|  | [inherited methods...](../../01-base/1086-element/index.md) |
+
+Inherited methods: [Element](../../01-base/1086-element/index.md).
 
 ## Properties
 
@@ -38,4 +39,5 @@ The JavaScript entry references an FDF JavaScript dictionary whose scripts execu
 | [EntryTarget](2-properties/09-entrytarget.md) | Represents the "Target" entry of the fdf dictionary object. |
 | [EntryEmbeddedFDFs](2-properties/10-entryembeddedfdfs.md) | Represents the "EmbeddedFDFs" entry of the fdf dictionary object. |
 | [EntryJavaScript](2-properties/11-entryjavascript.md) | Represents the "JavaScript" entry of the fdf dictionary object. |
-|  | [inherited properties...](../../01-base/1086-element/index.md) |
+
+Inherited properties: [Element](../../01-base/1086-element/index.md).

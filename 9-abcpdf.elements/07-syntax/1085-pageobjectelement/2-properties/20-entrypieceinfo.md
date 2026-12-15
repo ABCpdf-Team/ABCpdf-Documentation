@@ -2,7 +2,7 @@
 
 | Type | Default Value | Read Only | Description |
 | --- | --- | --- | --- |
-| [`DictElement`](../../../01-base/0003-dictelement_t_/index.md)`<`[`PagePieceDataElement`](../../../14-document/1560-pagepiecedataelement/index.md)`>` | null | No | Represents the "PieceInfo" entry of the page object object. |
+| [`DictElement`](../../../01-base/0003-dictelement_t_/index.md)<[`PagePieceDataElement`](../../../14-document/1560-pagepiecedataelement/index.md)> | null | No | Represents the "PieceInfo" entry of the page object object. |
 
 ## Notes
 

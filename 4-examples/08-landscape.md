@@ -39,5 +39,5 @@ doc.Save("landscape.pdf");
 
 ## Results
 
-![landscape.pdf](../images/pdf/landscape.pdf.png)  
+![landscape.pdf](../images/pdf/landscape.pdf.png)\
 landscape.pdf

@@ -11,7 +11,7 @@ virtual PDFVersion GetEntryVersion(string entry)
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | entry | The name of the entry. |
 | return | The PDF version. |
 

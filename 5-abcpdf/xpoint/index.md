@@ -4,12 +4,10 @@ Represents a point in two-dimensional space. When first created the object defau
 
 ABCpdf uses the standard Adobe PDF coordinate space. The origin of this space is at the bottom left of the document. Distances are measured up and right in points. Points are a traditional measure for print work and there are 72 points in an inch. For further details see the [Coordinates](../../2-getting_started/3-coordinates.md) section of the documentation.
 
-```
-System.Object
-    WebSupergoo.ABCpdf14.XPoint
+- System.Object
+  - **WebSupergoo.ABCpdf14.XPoint**
 
-Implements: IDisposable, IEquatable<XPoint>, IComparable<XPoint>
-```
+Implements: IDisposable, IEquatable\<XPoint>, IComparable\<XPoint>
 
 ## Methods
 

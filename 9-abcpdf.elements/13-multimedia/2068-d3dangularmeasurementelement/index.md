@@ -12,17 +12,18 @@ The AP, A1, A2, N1, N2, TP, TY, TS, C, V, U, P, UT, and S entries have the same 
 
 The DR entry specifies the display radius for the arc used to illustrate the angle visually.
 
-`System.Object`  
-`    `[`WebSupergoo.ABCpdf14.Elements.Element`](../../01-base/1086-element/index.md)  
-`       `[`WebSupergoo.ABCpdf14.Elements.D3DMeasurementElement`](../2062-d3dmeasurementelement/index.md)  
-`          WebSupergoo.ABCpdf14.Elements.D3DAngularMeasurementElement`
+- System.Object
+  - [WebSupergoo.ABCpdf14.Elements.Element](../../01-base/1086-element/index.md)
+    - [WebSupergoo.ABCpdf14.Elements.D3DMeasurementElement](../2062-d3dmeasurementelement/index.md)
+      - **WebSupergoo.ABCpdf14.Elements.D3DAngularMeasurementElement**
 
 ## Methods
 
 | Method | Description |
 | --- | --- |
 | [D3DAngularMeasurementElement](1-methods/01-d3dangularmeasurementelement.md) | Create a new D3DAngularMeasurementElement. |
-|  | [inherited methods...](../2062-d3dmeasurementelement/index.md) |
+
+Inherited methods: [D3DMeasurementElement](../2062-d3dmeasurementelement/index.md).
 
 ## Properties
 
@@ -45,4 +46,5 @@ The DR entry specifies the display radius for the arc used to illustrate the ang
 | [EntryUT](2-properties/15-entryut.md) | Represents the "UT" entry of the 3d angular dimension measurement object. |
 | [EntryDR](2-properties/16-entrydr.md) | Represents the "DR" entry of the 3d angular dimension measurement object. |
 | [EntryS](2-properties/17-entrys.md) | Represents the "S" entry of the 3d angular dimension measurement object. |
-|  | [inherited properties...](../2062-d3dmeasurementelement/index.md) |
+
+Inherited properties: [D3DMeasurementElement](../2062-d3dmeasurementelement/index.md).

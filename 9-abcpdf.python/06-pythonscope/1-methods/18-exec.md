@@ -4,17 +4,21 @@ Execute Python code.
 
 ## Syntax
 
-*C#*
+```csharp
+void Exec(string code, in PythonRunOptions options = new())
+```
 
-`void Exec(string code, in `[`PythonRunOptions`](../../05-pythonrunoptions/index.md)` options = new())`
+Types: [PythonRunOptions](../../05-pythonrunoptions/index.md)
 
-⚠ `ObjectDisposedException: Thrown when this PythonScope has been disposed of.`  
-⚠ `ArgumentNullException: Thrown when code is null.`
+Throws:
+
+- ObjectDisposedException: Thrown when this PythonScope has been disposed of.
+- ArgumentNullException: Thrown when code is null.
 
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | code | Python code to be executed. |
 | options | Options for running Python code. |
 

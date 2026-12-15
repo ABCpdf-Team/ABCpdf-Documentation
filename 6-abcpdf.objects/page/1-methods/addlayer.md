@@ -4,19 +4,21 @@ Add a content layer to the page
 
 ## Syntax
 
-*C#*
+```csharp
+int AddLayer(string text)
+int AddLayer(byte[] data)
+int AddLayer(StreamObject stream)
+int AddLayer(string text, int index)
+int AddLayer(byte[] data, int index)
+int AddLayer(StreamObject stream, int index)
+```
 
-`int AddLayer(string text)`  
-`int AddLayer(byte[] data)`  
-`int AddLayer(`[`StreamObject`](../../streamobject/index.md)` stream)`  
-`int AddLayer(string text, int index)`  
-`int AddLayer(byte[] data, int index)`  
-`int AddLayer(`[`StreamObject`](../../streamobject/index.md)` stream, int index)`
+Types: [StreamObject](../../streamobject/index.md)
 
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | text | The ASCII text to be added - typically a set of PDF drawing operators. |
 | data | The data to be added - typically an ASCII representation of a set of PDF drawing operators. |
 | stream | The stream that should be added as a new layer on page. |

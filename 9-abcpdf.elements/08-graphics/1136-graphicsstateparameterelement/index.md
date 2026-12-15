@@ -26,16 +26,17 @@ Transparency-related entries - blend mode (BM), soft mask (SMask), alpha constan
 
 The UseBlackPtComp entry, added in PDF 2.0, controls whether black point compensation is applied during color conversions, which can affect shadow detail and tonal range on output.
 
-`System.Object`  
-`    `[`WebSupergoo.ABCpdf14.Elements.Element`](../../01-base/1086-element/index.md)  
-`       WebSupergoo.ABCpdf14.Elements.GraphicsStateParameterElement`
+- System.Object
+  - [WebSupergoo.ABCpdf14.Elements.Element](../../01-base/1086-element/index.md)
+    - **WebSupergoo.ABCpdf14.Elements.GraphicsStateParameterElement**
 
 ## Methods
 
 | Method | Description |
 | --- | --- |
 | [GraphicsStateParameterElement](1-methods/01-graphicsstateparameterelement.md) | Create a new GraphicsStateParameterElement. |
-|  | [inherited methods...](../../01-base/1086-element/index.md) |
+
+Inherited methods: [Element](../../01-base/1086-element/index.md).
 
 ## Properties
 
@@ -70,4 +71,5 @@ The UseBlackPtComp entry, added in PDF 2.0, controls whether black point compens
 | [EntryTK](2-properties/27-entrytk.md) | Represents the "TK" entry of the graphics state parameter dictionary object. |
 | [EntryUseBlackPtComp](2-properties/28-entryuseblackptcomp.md) | Represents the "UseBlackPtComp" entry of the graphics state parameter dictionary object. |
 | [EntryHTO](2-properties/29-entryhto.md) | Represents the "HTO" entry of the graphics state parameter dictionary object. |
-|  | [inherited properties...](../../01-base/1086-element/index.md) |
+
+Inherited properties: [Element](../../01-base/1086-element/index.md).

@@ -4,17 +4,19 @@ Create a new [PolygonAnnotationElement](../index.md).
 
 ## Syntax
 
-*C#*
+```csharp
+PolygonAnnotationElement()
+PolygonAnnotationElement(Atom atom, IndirectObject host)
+PolygonAnnotationElement(IndirectObject obj)
+PolygonAnnotationElement(Element relation, CreationOptions options = CreationOptions.Default)
+```
 
-[`PolygonAnnotationElement`](../index.md)`()`  
-[`PolygonAnnotationElement`](../index.md)`(Atom atom, IndirectObject host)`  
-[`PolygonAnnotationElement`](../index.md)`(IndirectObject obj)`  
-[`PolygonAnnotationElement`](../index.md)`(`[`Element`](../../../01-base/1086-element/index.md)` relation, CreationOptions options = CreationOptions.Default)`
+Types: [PolygonAnnotationElement](../index.md), [Element](../../../01-base/1086-element/index.md)
 
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | atom | The Atom to be assigned to this [Element](../../../01-base/1086-element/index.md). |
 | host | An IndirectObject. This can be any IndirectObject from the Soup but ideally should be one closely associated with the Atom. |
 | obj | The IndirectObject to be assigned to this [Element](../../../01-base/1086-element/index.md). |
@@ -45,11 +47,15 @@ The CreationOptions enumeration may take the following values:
 
 This code snippet is taken from Annotations.cs line 1326 in the Annotations example project.
 
-[`PolygonAnnotationElement`](../index.md)` annot = new `[`PolygonAnnotationElement`](../index.md)`(AnnotationElement.Object);`  
-`double[] vertices = Array.ConvertAll(polygon.Split(new char[] { ' ' }), s => double.Parse(s, NumberFormatInfo.InvariantInfo));`  
-`annot.EntrySubtype = "Polygon";`  
-`annot.EntryVertices = vertices;`  
-`annot.EntryRect = new `[`RectangleElement`](../../../07-syntax/0017-rectangleelement/index.md)`(ArrayAtom.FromXRect(InteractiveForm.GetBoundingRect(vertices)), annot.Host);`  
-`annot.EntryC = Array.ConvertAll(borderColor.Split(new char[] { ' ' }), s => double.Parse(s, NumberFormatInfo.InvariantInfo) / 255);`  
-`annot.EntryIC = Array.ConvertAll(fillColor.Split(new char[] { ' ' }), s => double.Parse(s, NumberFormatInfo.InvariantInfo) / 255);`  
-[`AnnotationElement`](../../1391-annotationelement/index.md)` = annot;`
+```csharp
+PolygonAnnotationElement annot = new PolygonAnnotationElement(AnnotationElement.Object);
+double[] vertices = Array.ConvertAll(polygon.Split(new char[] { ' ' }), s => double.Parse(s, NumberFormatInfo.InvariantInfo));
+annot.EntrySubtype = "Polygon";
+annot.EntryVertices = vertices;
+annot.EntryRect = new RectangleElement(ArrayAtom.FromXRect(InteractiveForm.GetBoundingRect(vertices)), annot.Host);
+annot.EntryC = Array.ConvertAll(borderColor.Split(new char[] { ' ' }), s => double.Parse(s, NumberFormatInfo.InvariantInfo) / 255);
+annot.EntryIC = Array.ConvertAll(fillColor.Split(new char[] { ' ' }), s => double.Parse(s, NumberFormatInfo.InvariantInfo) / 255);
+AnnotationElement = annot;
+```
+
+Types: [PolygonAnnotationElement](../index.md), [RectangleElement](../../../07-syntax/0017-rectangleelement/index.md), [AnnotationElement](../../1391-annotationelement/index.md)

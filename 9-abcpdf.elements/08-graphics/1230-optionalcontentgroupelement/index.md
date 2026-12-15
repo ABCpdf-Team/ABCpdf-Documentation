@@ -16,16 +16,17 @@ The Intent entry constrains how the group is used. A group intended for View may
 
 The Usage entry holds a dictionary that describes the real-world conditions under which the group should be on or off, such as a zoom level range, a print condition, or a language preference. Viewers and processors use this information to set group states automatically.
 
-`System.Object`  
-`    `[`WebSupergoo.ABCpdf14.Elements.Element`](../../01-base/1086-element/index.md)  
-`       WebSupergoo.ABCpdf14.Elements.OptionalContentGroupElement`
+- System.Object
+  - [WebSupergoo.ABCpdf14.Elements.Element](../../01-base/1086-element/index.md)
+    - **WebSupergoo.ABCpdf14.Elements.OptionalContentGroupElement**
 
 ## Methods
 
 | Method | Description |
 | --- | --- |
 | [OptionalContentGroupElement](1-methods/01-optionalcontentgroupelement.md) | Create a new OptionalContentGroupElement. |
-|  | [inherited methods...](../../01-base/1086-element/index.md) |
+
+Inherited methods: [Element](../../01-base/1086-element/index.md).
 
 ## Properties
 
@@ -35,4 +36,5 @@ The Usage entry holds a dictionary that describes the real-world conditions unde
 | [EntryName](2-properties/02-entryname.md) | Represents the "Name" entry of the optional content group dictionary object. |
 | [EntryIntent](2-properties/03-entryintent.md) | Represents the "Intent" entry of the optional content group dictionary object. |
 | [EntryUsage](2-properties/04-entryusage.md) | Represents the "Usage" entry of the optional content group dictionary object. |
-|  | [inherited properties...](../../01-base/1086-element/index.md) |
+
+Inherited properties: [Element](../../01-base/1086-element/index.md).

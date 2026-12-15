@@ -11,7 +11,7 @@ void Invert()
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | None |  |
 
 ## Notes
@@ -39,5 +39,5 @@ doc.AddText("Inverted");
 doc.Save("transforminvert.pdf");
 ```
 
-![transforminvert.pdf](../../../images/pdf/transforminvert.pdf.png)  
+![transforminvert.pdf](../../../images/pdf/transforminvert.pdf.png)\
 transforminvert.pdf

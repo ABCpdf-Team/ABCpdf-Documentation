@@ -4,7 +4,7 @@
 | --- | --- | --- | --- |
 | [`XRect`](../../../5-abcpdf/xrect/index.md) | n/a | No | The MediaBox for the page - the page size (width and height). |
 
-⚠ `may throw NullReferenceException()`
+Throws: NullReferenceException.
 
 ## Notes
 

@@ -4,14 +4,16 @@
 
 ## Syntax
 
-*C#*
+```csharp
+NameOrNumberTree<TKey, TVal>(TreeNodeElement root)
+```
 
-[`NameOrNumberTree`](../index.md)`<TKey, TVal>(`[`TreeNodeElement`](../../../07-syntax/0019-treenodeelement/index.md)` root)`
+Types: [NameOrNumberTree](../index.md), [TreeNodeElement](../../../07-syntax/0019-treenodeelement/index.md)
 
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | root | The root node for the tree. |
 
 ## Notes

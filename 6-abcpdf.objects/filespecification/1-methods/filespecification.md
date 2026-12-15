@@ -4,15 +4,17 @@ FileSpecification Constructor
 
 ## Syntax
 
-*C#*
+```csharp
+FileSpecification(ObjectSoup soup)
+FileSpecification(ObjectSoup soup, string path)
+```
 
-[`FileSpecification`](../index.md)`(`[`ObjectSoup`](../../2-objectsoup/index.md)` soup)`  
-[`FileSpecification`](../index.md)`(`[`ObjectSoup`](../../2-objectsoup/index.md)` soup, string path)`
+Types: [FileSpecification](../index.md), [ObjectSoup](../../2-objectsoup/index.md)
 
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | soup | The ObjectSoup to contain the newly created FileSpecification. |
 | path | A file to embed within the file specification. |
 

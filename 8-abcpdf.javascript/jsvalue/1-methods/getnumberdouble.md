@@ -8,14 +8,12 @@ Gets the Double value of this number.
 double GetNumberDouble()
 ```
 
-*C#*
-
-⚠ `may throw Exception()`
+Throws: Exception.
 
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | return | The Double value. |
 
 ## Notes

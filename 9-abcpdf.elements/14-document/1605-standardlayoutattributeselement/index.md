@@ -38,18 +38,19 @@ The BBox attribute gives the bounding box of the element in default user space, 
 
 The Width and Height attributes declare fixed dimensions. BlockAlign and InlineAlign control content alignment within a block.
 
-`System.Object`  
-`    `[`WebSupergoo.ABCpdf14.Elements.Element`](../../01-base/1086-element/index.md)  
-`       `[`WebSupergoo.ABCpdf14.Elements.AttributesElement`](../1575-attributeselement/index.md)  
-`          `[`WebSupergoo.ABCpdf14.Elements.StandardStructureAttributesElement`](../1601-standardstructureattributeselement/index.md)  
-`             WebSupergoo.ABCpdf14.Elements.StandardLayoutAttributesElement`
+- System.Object
+  - [WebSupergoo.ABCpdf14.Elements.Element](../../01-base/1086-element/index.md)
+    - [WebSupergoo.ABCpdf14.Elements.AttributesElement](../1575-attributeselement/index.md)
+      - [WebSupergoo.ABCpdf14.Elements.StandardStructureAttributesElement](../1601-standardstructureattributeselement/index.md)
+        - **WebSupergoo.ABCpdf14.Elements.StandardLayoutAttributesElement**
 
 ## Methods
 
 | Method | Description |
 | --- | --- |
 | [StandardLayoutAttributesElement](1-methods/01-standardlayoutattributeselement.md) | Create a new StandardLayoutAttributesElement. |
-|  | [inherited methods...](../1601-standardstructureattributeselement/index.md) |
+
+Inherited methods: [StandardStructureAttributesElement](../1601-standardstructureattributeselement/index.md).
 
 ## Properties
 
@@ -88,4 +89,5 @@ The Width and Height attributes declare fixed dimensions. BlockAlign and InlineA
 | [EntryColumnCount](2-properties/31-entrycolumncount.md) | Represents the "ColumnCount" entry of the standard layout attributes object. |
 | [EntryColumnGap](2-properties/32-entrycolumngap.md) | Represents the "ColumnGap" entry of the standard layout attributes object. |
 | [EntryColumnWidths](2-properties/33-entrycolumnwidths.md) | Represents the "ColumnWidths" entry of the standard layout attributes object. |
-|  | [inherited properties...](../1601-standardstructureattributeselement/index.md) |
+
+Inherited properties: [StandardStructureAttributesElement](../1601-standardstructureattributeselement/index.md).

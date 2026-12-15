@@ -11,7 +11,7 @@ bool Remove(T value)
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | value | The value to remove. |
 | return | True if the value is removed, otherwise false. |
 

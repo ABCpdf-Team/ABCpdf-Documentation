@@ -11,7 +11,7 @@ static void LoadColorBooks(string path)
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | path | The file to load or directory to scan. |
 | return | None. |
 

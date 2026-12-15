@@ -28,7 +28,7 @@ doc.AddText("Courier Text.");
 doc.Save("docfont.pdf");
 ```
 
-![docfont.pdf](../../../images/pdf/docfont.pdf.png)  
+![docfont.pdf](../../../images/pdf/docfont.pdf.png)\
 docfont.pdf
 
 Also see example code in: [ABCpdf Tagged Text Example](../../../4-examples/02-texttagged.md), [ABCpdf Unicode Example](../../../4-examples/12-unicode.md), [ABCpdf eForm Placeholder Example](../../../4-examples/15-eform2.md), [ABCpdf eForm Stamp Example](../../../4-examples/15-eform3.md), [ABCpdf eForm FDF Example](../../../4-examples/16-eformfdf.md), [ABCpdf Fields, Markup and Movies Example](../../../4-examples/18-annotations.md), [Doc AddFont Function](../1-methods/addfont.md), [Doc AddText Function](../1-methods/addtext.md), [Doc EmbedFont Function](../1-methods/embedfont.md), [Doc String Property](string.md), [XTagging Open Function](../../xtagging/1-methods/04-open.md), [XTagging Close Function](../../xtagging/1-methods/05-close.md), [FontObject RuneWidths Property](../../../6-abcpdf.objects/fontobject/2-properties/runewidths.md), [FontObject Widths Property](../../../6-abcpdf.objects/fontobject/2-properties/widths.md), [Signature MaxSignatureLength Property](../../../6-abcpdf.objects/signature/2-properties/maxsignaturelength.md), [ArrayAtom FromContentStream Function](../../../7-abcpdf.atoms/arrayatom/1-methods/fromcontentstream.md).

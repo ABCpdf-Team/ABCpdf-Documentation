@@ -4,16 +4,18 @@ Add just this object ignoring any objects it may refer to.
 
 ## Syntax
 
-*C#*
+```csharp
+bool AddOnlyOne(IndirectObject io)
+```
 
-`bool AddOnlyOne(`[`IndirectObject`](../../1-indirectobject/index.md)` io)`
+Types: [IndirectObject](../../1-indirectobject/index.md)
 
-⚠ `may throw Exception()`
+Throws: Exception.
 
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | io | The IndirectObject to be added. |
 | return | True if the item was added. |
 

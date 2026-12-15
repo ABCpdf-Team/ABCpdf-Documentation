@@ -4,14 +4,16 @@ Add button annotation to the current page of the doc.
 
 ## Syntax
 
-*C#*
+```csharp
+ButtonAnnotation(Doc doc, XRect rect, string caption)
+```
 
-[`ButtonAnnotation`](../index.md)`(Doc doc, XRect rect, string caption)`
+Types: [ButtonAnnotation](../index.md)
 
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | doc | Doc |
 | rect | Location for the annotation |
 | caption | Caption for button |

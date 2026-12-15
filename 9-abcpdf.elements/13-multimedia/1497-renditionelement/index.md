@@ -14,18 +14,19 @@ The N entry holds a human-readable name for the rendition. This name is used in 
 
 The MH and BE entries carry must-honour and best-effort parameter dictionaries that apply to the rendition. Must-honour parameters must be satisfied for playback to proceed; best-effort parameters are applied when possible but are not required.
 
-`System.Object`  
-`    `[`WebSupergoo.ABCpdf14.Elements.Element`](../../01-base/1086-element/index.md)  
-`       WebSupergoo.ABCpdf14.Elements.RenditionElement`  
-`          `[`WebSupergoo.ABCpdf14.Elements.MediaRenditionElement`](../1499-mediarenditionelement/index.md)  
-`          `[`WebSupergoo.ABCpdf14.Elements.SelectorRenditionElement`](../1500-selectorrenditionelement/index.md)
+- System.Object
+  - [WebSupergoo.ABCpdf14.Elements.Element](../../01-base/1086-element/index.md)
+    - **WebSupergoo.ABCpdf14.Elements.RenditionElement**
+      - [WebSupergoo.ABCpdf14.Elements.MediaRenditionElement](../1499-mediarenditionelement/index.md)
+      - [WebSupergoo.ABCpdf14.Elements.SelectorRenditionElement](../1500-selectorrenditionelement/index.md)
 
 ## Methods
 
 | Method | Description |
 | --- | --- |
 | [RenditionElement](1-methods/01-renditionelement.md) | Create a new RenditionElement. |
-|  | [inherited methods...](../../01-base/1086-element/index.md) |
+
+Inherited methods: [Element](../../01-base/1086-element/index.md).
 
 ## Properties
 
@@ -36,4 +37,5 @@ The MH and BE entries carry must-honour and best-effort parameter dictionaries t
 | [EntryN](2-properties/03-entryn.md) | Represents the "N" entry of the rendition dictionary object. |
 | [EntryMH](2-properties/04-entrymh.md) | Represents the "MH" entry of the rendition dictionary object. |
 | [EntryBE](2-properties/05-entrybe.md) | Represents the "BE" entry of the rendition dictionary object. |
-|  | [inherited properties...](../../01-base/1086-element/index.md) |
+
+Inherited properties: [Element](../../01-base/1086-element/index.md).

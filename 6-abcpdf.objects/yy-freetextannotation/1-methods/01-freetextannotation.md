@@ -4,14 +4,16 @@ Add free text annotation to the current page of the doc.
 
 ## Syntax
 
-*C#*
+```csharp
+FreeTextAnnotation(Doc doc, XRect rect)
+```
 
-[`FreeTextAnnotation`](../index.md)`(Doc doc, XRect rect)`
+Types: [FreeTextAnnotation](../index.md)
 
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | doc | Doc |
 | rect | Annotation rectangle |
 

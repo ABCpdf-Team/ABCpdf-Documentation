@@ -4,16 +4,18 @@
 
 ## Syntax
 
-*C#*
+```csharp
+MeasureTextOperation()
+MeasureTextOperation(XTextStyle style)
+MeasureTextOperation(XTextStyle style, double fontSize, double charSpacing, double wordSpacing, bool italic, bool bold, double outline)
+```
 
-[`MeasureTextOperation`](../index.md)`()`  
-[`MeasureTextOperation`](../index.md)`(XTextStyle style)`  
-[`MeasureTextOperation`](../index.md)`(XTextStyle style, double fontSize, double charSpacing, double wordSpacing, bool italic, bool bold, double outline)`
+Types: [MeasureTextOperation](../index.md)
 
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | style | The text style. |
 | fontSize | The size of the font. |
 | charSpacing | The spacing to be applied between each character. |

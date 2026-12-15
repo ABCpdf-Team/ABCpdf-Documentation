@@ -4,14 +4,16 @@ Commit any changes that may be required as a result of moving between two pages.
 
 ## Syntax
 
-*C#*
+```csharp
+ void Commit()
+```
 
- [`void`](../../../8-abcpdf.operations/n-accessibility.structure/index.md)` Commit()`
+Types: [void](../../../8-abcpdf.operations/n-accessibility.structure/index.md)
 
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | none |  |
 
 ## Notes

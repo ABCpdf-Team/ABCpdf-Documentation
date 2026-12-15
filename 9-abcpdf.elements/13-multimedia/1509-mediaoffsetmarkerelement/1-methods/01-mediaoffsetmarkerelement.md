@@ -4,17 +4,19 @@ Create a new [MediaOffsetMarkerElement](../index.md).
 
 ## Syntax
 
-*C#*
+```csharp
+MediaOffsetMarkerElement()
+MediaOffsetMarkerElement(Atom atom, IndirectObject host)
+MediaOffsetMarkerElement(IndirectObject obj)
+MediaOffsetMarkerElement(Element relation, CreationOptions options = CreationOptions.Default)
+```
 
-[`MediaOffsetMarkerElement`](../index.md)`()`  
-[`MediaOffsetMarkerElement`](../index.md)`(Atom atom, IndirectObject host)`  
-[`MediaOffsetMarkerElement`](../index.md)`(IndirectObject obj)`  
-[`MediaOffsetMarkerElement`](../index.md)`(`[`Element`](../../../01-base/1086-element/index.md)` relation, CreationOptions options = CreationOptions.Default)`
+Types: [MediaOffsetMarkerElement](../index.md), [Element](../../../01-base/1086-element/index.md)
 
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | atom | The Atom to be assigned to this [Element](../../../01-base/1086-element/index.md). |
 | host | An IndirectObject. This can be any IndirectObject from the Soup but ideally should be one closely associated with the Atom. |
 | obj | The IndirectObject to be assigned to this [Element](../../../01-base/1086-element/index.md). |

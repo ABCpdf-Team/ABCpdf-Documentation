@@ -11,7 +11,7 @@ virtual void ReportEntryVersion(string entry, PDFVersion version)
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | entry | The entry name. |
 | version | The PDF version. |
 

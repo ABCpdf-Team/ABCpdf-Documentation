@@ -14,16 +14,17 @@ The F entry controls what the player does when playback finishes: keep the last 
 
 The A entry, when true, causes the media to start playing automatically when the annotation is activated. The RC entry specifies a repeat count for looping playback.
 
-`System.Object`  
-`    `[`WebSupergoo.ABCpdf14.Elements.Element`](../../01-base/1086-element/index.md)  
-`       WebSupergoo.ABCpdf14.Elements.MediaPlayParametersMhBeElement`
+- System.Object
+  - [WebSupergoo.ABCpdf14.Elements.Element](../../01-base/1086-element/index.md)
+    - **WebSupergoo.ABCpdf14.Elements.MediaPlayParametersMhBeElement**
 
 ## Methods
 
 | Method | Description |
 | --- | --- |
 | [MediaPlayParametersMhBeElement](1-methods/01-mediaplayparametersmhbeelement.md) | Create a new MediaPlayParametersMhBeElement. |
-|  | [inherited methods...](../../01-base/1086-element/index.md) |
+
+Inherited methods: [Element](../../01-base/1086-element/index.md).
 
 ## Properties
 
@@ -35,4 +36,5 @@ The A entry, when true, causes the media to start playing automatically when the
 | [EntryD](2-properties/04-entryd.md) | Represents the "D" entry of the media play parameters mh/be dictionary object. |
 | [EntryA](2-properties/05-entrya.md) | Represents the "A" entry of the media play parameters mh/be dictionary object. |
 | [EntryRC](2-properties/06-entryrc.md) | Represents the "RC" entry of the media play parameters mh/be dictionary object. |
-|  | [inherited properties...](../../01-base/1086-element/index.md) |
+
+Inherited properties: [Element](../../01-base/1086-element/index.md).

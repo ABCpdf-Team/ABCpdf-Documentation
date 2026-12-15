@@ -12,7 +12,7 @@ int GetPageNumber(int pageID)
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | page | The Page object. |
 | pageID | The Page IndirectObject ID. |
 | return | The page number. |

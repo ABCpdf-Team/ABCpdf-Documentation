@@ -2,9 +2,9 @@
 
 An operation used to flatten the transparency in PDF documents.
 
-`System.Object`  
-`    `[`WebSupergoo.ABCpdf14.Operations.Operation`](../1-operation/index.md)  
-`       WebSupergoo.ABCpdf14.Operations.FlattenTransparencyOperation`
+- System.Object
+  - [WebSupergoo.ABCpdf14.Operations.Operation](../1-operation/index.md)
+    - **WebSupergoo.ABCpdf14.Operations.FlattenTransparencyOperation**
 
 ## Methods
 
@@ -12,7 +12,8 @@ An operation used to flatten the transparency in PDF documents.
 | --- | --- |
 | [FlattenTransparencyOperation](1-methods/1-flattentransparencyoperation.md) | FlattenTransparencyOperation Constructor. |
 | ⚠ [Flatten](1-methods/flatten.md) | Flatten the transparency of pages in a document. |
-|  | [inherited methods...](../1-operation/index.md) |
+
+Inherited methods: [Operation](../1-operation/index.md).
 
 ## Properties
 
@@ -30,4 +31,5 @@ An operation used to flatten the transparency in PDF documents.
 | [Log](2-properties/log.md) | Returns information from the last call to Flatten method. |
 | [Similarity](2-properties/similarity.md) | A measure of the visual change introduced by the flattening operation. |
 | [SimilarityMetric](2-properties/similaritymetric.md) | The type of visual change metric to use. |
-|  | [inherited properties...](../1-operation/index.md) |
+
+Inherited properties: [Operation](../1-operation/index.md).

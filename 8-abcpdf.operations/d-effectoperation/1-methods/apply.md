@@ -8,14 +8,12 @@ Apply the effect to an image.
 void Apply(PixMap pixMap)
 ```
 
-*C#*
-
-⚠ `may throw Exception()`
+Throws: Exception.
 
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | pixMap | The PixMap to which the image should be applied. |
 
 ## Notes

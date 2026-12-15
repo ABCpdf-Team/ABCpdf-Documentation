@@ -2,7 +2,7 @@
 
 | Type | Default Value | Read Only | Description |
 | --- | --- | --- | --- |
-| `IList<`[`TextFragment`](../../../8-abcpdf.operations/8-textfragment/index.md)`>` | n/a | Yes | The TextFragments describing the precise layout of this text layer |
+| IList<[`TextFragment`](../../../8-abcpdf.operations/8-textfragment/index.md)> | n/a | Yes | The TextFragments describing the precise layout of this text layer |
 
 ## Notes
 

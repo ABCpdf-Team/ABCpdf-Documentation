@@ -11,7 +11,7 @@ XColor GetColor()
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | return | A new XColor with values corresponding to the contents of this [ColorElement](../index.md). |
 
 ## Notes

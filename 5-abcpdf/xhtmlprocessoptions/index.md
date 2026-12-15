@@ -2,10 +2,8 @@
 
 Represents the options for new HTML worker processes.
 
-```
-System.Object
-    WebSupergoo.ABCpdf14.XHtmlProcessOptions
-```
+- System.Object
+  - **WebSupergoo.ABCpdf14.XHtmlProcessOptions**
 
 ## Methods
 

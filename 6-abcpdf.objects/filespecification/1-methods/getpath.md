@@ -11,7 +11,7 @@ string GetPath(string platform)
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | platform | The platform name. |
 | return | The file path. |
 

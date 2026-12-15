@@ -12,16 +12,17 @@ The Lang entry holds a language tag in the format defined by RFC 3066, identifyi
 
 The Preferred entry, when set to ON, marks this language usage as the preferred state for the specified language. A viewer that finds no exact language match may fall back to preferred groups.
 
-`System.Object`  
-`    `[`WebSupergoo.ABCpdf14.Elements.Element`](../../01-base/1086-element/index.md)  
-`       WebSupergoo.ABCpdf14.Elements.OptionalContentUsageLanguageElement`
+- System.Object
+  - [WebSupergoo.ABCpdf14.Elements.Element](../../01-base/1086-element/index.md)
+    - **WebSupergoo.ABCpdf14.Elements.OptionalContentUsageLanguageElement**
 
 ## Methods
 
 | Method | Description |
 | --- | --- |
 | [OptionalContentUsageLanguageElement](1-methods/01-optionalcontentusagelanguageelement.md) | Create a new OptionalContentUsageLanguageElement. |
-|  | [inherited methods...](../../01-base/1086-element/index.md) |
+
+Inherited methods: [Element](../../01-base/1086-element/index.md).
 
 ## Properties
 
@@ -29,4 +30,5 @@ The Preferred entry, when set to ON, marks this language usage as the preferred 
 | --- | --- |
 | [EntryLang](2-properties/01-entrylang.md) | Represents the "Lang" entry of the optional content usage language dictionary object. |
 | [EntryPreferred](2-properties/02-entrypreferred.md) | Represents the "Preferred" entry of the optional content usage language dictionary object. |
-|  | [inherited properties...](../../01-base/1086-element/index.md) |
+
+Inherited properties: [Element](../../01-base/1086-element/index.md).

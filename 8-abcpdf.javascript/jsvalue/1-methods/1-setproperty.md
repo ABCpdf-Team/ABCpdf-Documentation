@@ -8,14 +8,12 @@ Sets this object's property.
 void SetProperty(string name, JSValue v)
 ```
 
-*C#*
-
-⚠ `may throw Exception()`
+Throws: Exception.
 
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | name | The name of the property. |
 | v | A new value of the property. |
 

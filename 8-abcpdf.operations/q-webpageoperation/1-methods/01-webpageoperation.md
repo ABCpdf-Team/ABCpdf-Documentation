@@ -11,7 +11,7 @@ WebPageOperation()
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | none |  |
 
 ## Notes

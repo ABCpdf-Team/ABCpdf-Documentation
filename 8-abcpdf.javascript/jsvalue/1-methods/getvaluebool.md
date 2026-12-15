@@ -8,14 +8,12 @@ Gets the Boolean value of this value converted to Boolean value using the standa
 bool GetValueBool()
 ```
 
-*C#*
-
-⚠ `may throw Exception()`
+Throws: Exception.
 
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | return | The Boolean value of the converted value. |
 
 ## Notes

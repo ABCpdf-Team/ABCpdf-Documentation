@@ -10,18 +10,19 @@ A media clip dictionary is the base type for objects that identify media content
 
 The N entry holds a human-readable name for the media clip, used in user interface elements and in rendition action references.
 
-`System.Object`  
-`    `[`WebSupergoo.ABCpdf14.Elements.Element`](../../01-base/1086-element/index.md)  
-`       WebSupergoo.ABCpdf14.Elements.MediaClipElement`  
-`          `[`WebSupergoo.ABCpdf14.Elements.MediaClipDataElement`](../1500-mediaclipdataelement/index.md)  
-`          `[`WebSupergoo.ABCpdf14.Elements.MediaClipSectionElement`](../1503-mediaclipsectionelement/index.md)
+- System.Object
+  - [WebSupergoo.ABCpdf14.Elements.Element](../../01-base/1086-element/index.md)
+    - **WebSupergoo.ABCpdf14.Elements.MediaClipElement**
+      - [WebSupergoo.ABCpdf14.Elements.MediaClipDataElement](../1500-mediaclipdataelement/index.md)
+      - [WebSupergoo.ABCpdf14.Elements.MediaClipSectionElement](../1503-mediaclipsectionelement/index.md)
 
 ## Methods
 
 | Method | Description |
 | --- | --- |
 | [MediaClipElement](1-methods/01-mediaclipelement.md) | Create a new MediaClipElement. |
-|  | [inherited methods...](../../01-base/1086-element/index.md) |
+
+Inherited methods: [Element](../../01-base/1086-element/index.md).
 
 ## Properties
 
@@ -30,4 +31,5 @@ The N entry holds a human-readable name for the media clip, used in user interfa
 | [EntryType](2-properties/01-entrytype.md) | Represents the "Type" entry of the media clip dictionary object. |
 | [EntryS](2-properties/02-entrys.md) | Represents the "S" entry of the media clip dictionary object. |
 | [EntryN](2-properties/03-entryn.md) | Represents the "N" entry of the media clip dictionary object. |
-|  | [inherited properties...](../../01-base/1086-element/index.md) |
+
+Inherited properties: [Element](../../01-base/1086-element/index.md).

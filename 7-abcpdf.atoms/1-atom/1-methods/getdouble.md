@@ -11,7 +11,7 @@ static double GetDouble(Atom atom)
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | atom | The Atom to get the double from. |
 | return | The returned double. |
 

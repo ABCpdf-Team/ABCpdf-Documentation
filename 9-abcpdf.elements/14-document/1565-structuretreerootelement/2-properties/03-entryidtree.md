@@ -2,7 +2,7 @@
 
 | Type | Default Value | Read Only | Description |
 | --- | --- | --- | --- |
-| [`NameTreeNodeElement`](../../../07-syntax/1097-nametreenodeelement_t_/index.md)`<`[`StructureElementElement`](../../1566-structureelementelement/index.md)`>` | null | No | Represents the "IDTree" entry of the structure tree root object. |
+| [`NameTreeNodeElement`](../../../07-syntax/1097-nametreenodeelement_t_/index.md)<[`StructureElementElement`](../../1566-structureelementelement/index.md)> | null | No | Represents the "IDTree" entry of the structure tree root object. |
 
 ## Notes
 

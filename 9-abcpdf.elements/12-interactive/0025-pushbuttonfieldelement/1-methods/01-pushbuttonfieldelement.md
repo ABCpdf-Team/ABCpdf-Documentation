@@ -4,17 +4,19 @@ Create a new [PushbuttonFieldElement](../index.md).
 
 ## Syntax
 
-*C#*
+```csharp
+PushbuttonFieldElement()
+PushbuttonFieldElement(Atom atom, IndirectObject host)
+PushbuttonFieldElement(IndirectObject obj)
+PushbuttonFieldElement(Element relation, CreationOptions options = CreationOptions.Default)
+```
 
-[`PushbuttonFieldElement`](../index.md)`()`  
-[`PushbuttonFieldElement`](../index.md)`(Atom atom, IndirectObject host)`  
-[`PushbuttonFieldElement`](../index.md)`(IndirectObject obj)`  
-[`PushbuttonFieldElement`](../index.md)`(`[`Element`](../../../01-base/1086-element/index.md)` relation, CreationOptions options = CreationOptions.Default)`
+Types: [PushbuttonFieldElement](../index.md), [Element](../../../01-base/1086-element/index.md)
 
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | atom | The Atom to be assigned to this [Element](../../../01-base/1086-element/index.md). |
 | host | An IndirectObject. This can be any IndirectObject from the Soup but ideally should be one closely associated with the Atom. |
 | obj | The IndirectObject to be assigned to this [Element](../../../01-base/1086-element/index.md). |

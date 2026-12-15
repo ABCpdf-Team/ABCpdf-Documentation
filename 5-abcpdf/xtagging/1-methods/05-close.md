@@ -4,15 +4,17 @@ Closes a sequence of tags.
 
 ## Syntax
 
-*C#*
+```csharp
+Tag Close(Tag tag)
+Tag Close(params string[] types)
+```
 
-[`Tag`](../index.md)` Close(`[`Tag`](../index.md)` tag)`  
-[`Tag`](../index.md)` Close(params string[] types)`
+Types: [Tag](../index.md)
 
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | tag | The tag to be closed. |
 | types | The types of tags to be closed in sequence |
 | return | The last tag closed. |
@@ -44,7 +46,7 @@ doc.Tag.Close("Span", "P");
 doc.Save("addtagstotaggeddoc.pdf");
 ```
 
-![addtagstotaggeddoc.pdf](../../../images/pdf/addtagstotaggeddoc.pdf.png)  
+![addtagstotaggeddoc.pdf](../../../images/pdf/addtagstotaggeddoc.pdf.png)\
 addtagstotaggeddoc.pdf
 
 Also see example code in: [ABCpdf Tagged Text Example](../../../4-examples/02-texttagged.md), [XTagging Open Function](04-open.md), [XTextStyle AutoTag Property](../../xtextstyle/2-properties/autotag.md).

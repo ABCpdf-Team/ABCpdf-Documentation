@@ -2,9 +2,9 @@
 
 | Type | Default | Read Only | Description |
 | --- | --- | --- | --- |
-| [`IndirectObject`](../../1-indirectobject/index.md)` this[int index]` | n/a | No | Gets or sets the object at the specified index. |
+| [`IndirectObject`](../../1-indirectobject/index.md) this\[int index\] | n/a | No | Gets or sets the object at the specified index. |
 
-⚠ `may throw ArgumentOutOfRangeException()`
+Throws: ArgumentOutOfRangeException.
 
 ## Notes
 

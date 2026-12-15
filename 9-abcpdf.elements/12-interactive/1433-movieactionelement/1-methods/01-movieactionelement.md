@@ -4,17 +4,19 @@ Create a new [MovieActionElement](../index.md).
 
 ## Syntax
 
-*C#*
+```csharp
+MovieActionElement()
+MovieActionElement(Atom atom, IndirectObject host)
+MovieActionElement(IndirectObject obj)
+MovieActionElement(Element relation, CreationOptions options = CreationOptions.Default)
+```
 
-[`MovieActionElement`](../index.md)`()`  
-[`MovieActionElement`](../index.md)`(Atom atom, IndirectObject host)`  
-[`MovieActionElement`](../index.md)`(IndirectObject obj)`  
-[`MovieActionElement`](../index.md)`(`[`Element`](../../../01-base/1086-element/index.md)` relation, CreationOptions options = CreationOptions.Default)`
+Types: [MovieActionElement](../index.md), [Element](../../../01-base/1086-element/index.md)
 
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | atom | The Atom to be assigned to this [Element](../../../01-base/1086-element/index.md). |
 | host | An IndirectObject. This can be any IndirectObject from the Soup but ideally should be one closely associated with the Atom. |
 | obj | The IndirectObject to be assigned to this [Element](../../../01-base/1086-element/index.md). |

@@ -47,14 +47,14 @@ void function() {
 }
 ```
 
-![Original Image before Pinch](images/astroflag.jpg)  
+![Original Image before Pinch](images/astroflag.jpg)\
 Original Image before Pinch
 
-![After Pinch with default settings](images/pinch/default.jpg)  
+![After Pinch with default settings](images/pinch/default.jpg)\
 After Pinch with default settings
 
-![Amount = 75](images/pinch/a75.jpg)  
+![Amount = 75](images/pinch/a75.jpg)\
 Amount = 75
 
-![Extent = 100](images/pinch/e100.jpg)  
+![Extent = 100](images/pinch/e100.jpg)\
 Extent = 100

@@ -11,7 +11,7 @@ void Inset(double x, double y)
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | x | The amount to inset the left and right edges. |
 | y | The amount to inset the top and bottom edges. |
 
@@ -34,7 +34,7 @@ Response.Write("Inset = " + rc.String);
 
 Produces the following output.
 
-```
+```text
 Rect = 0 0 200 100
 Inset = 10 20 190 80
 ```

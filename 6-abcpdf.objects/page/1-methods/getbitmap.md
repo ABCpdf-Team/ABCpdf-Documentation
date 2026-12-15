@@ -8,14 +8,12 @@ Render one or more layers on the current page
 System.Drawing.Bitmap GetBitmap(Layer[] layers)
 ```
 
-*C#*
-
-⚠ `may throw Exception()`
+Throws: Exception.
 
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | layers | The layers to be rendered. |
 | return | The System.Drawing.Bitmap containing the image of the layers. |
 
@@ -140,5 +138,5 @@ void AddDropShadow(Doc doc, int id, double gaussianBlurRadius, double shadowHori
 }
 ```
 
-![dropshadows.pdf](../../../images/pdf/dropshadows.pdf.png)  
+![dropshadows.pdf](../../../images/pdf/dropshadows.pdf.png)\
 dropshadows.pdf

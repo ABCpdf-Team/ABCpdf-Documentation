@@ -14,16 +14,17 @@ The E entry records the MIME encoding. The S entry holds an array of source info
 
 The C entry references the web capture command dictionary used to capture this content, linking source information back to the capture parameters.
 
-`System.Object`  
-`    `[`WebSupergoo.ABCpdf14.Elements.Element`](../../01-base/1086-element/index.md)  
-`       WebSupergoo.ABCpdf14.Elements.SourceInformationElement`
+- System.Object
+  - [WebSupergoo.ABCpdf14.Elements.Element](../../01-base/1086-element/index.md)
+    - **WebSupergoo.ABCpdf14.Elements.SourceInformationElement**
 
 ## Methods
 
 | Method | Description |
 | --- | --- |
 | [SourceInformationElement](1-methods/01-sourceinformationelement.md) | Create a new SourceInformationElement. |
-|  | [inherited methods...](../../01-base/1086-element/index.md) |
+
+Inherited methods: [Element](../../01-base/1086-element/index.md).
 
 ## Properties
 
@@ -34,4 +35,5 @@ The C entry references the web capture command dictionary used to capture this c
 | [EntryE](2-properties/03-entrye.md) | Represents the "E" entry of the source information dictionary object. |
 | [EntryS](2-properties/04-entrys.md) | Represents the "S" entry of the source information dictionary object. |
 | [EntryC](2-properties/05-entryc.md) | Represents the "C" entry of the source information dictionary object. |
-|  | [inherited properties...](../../01-base/1086-element/index.md) |
+
+Inherited properties: [Element](../../01-base/1086-element/index.md).

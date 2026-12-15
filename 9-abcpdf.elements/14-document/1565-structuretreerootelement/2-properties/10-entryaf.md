@@ -2,7 +2,7 @@
 
 | Type | Default Value | Read Only | Description |
 | --- | --- | --- | --- |
-| [`ArrayElement`](../../../01-base/0001-arrayelement_t_/index.md)`<`[`FileSpecificationElement`](../../../07-syntax/0011-filespecificationelement/index.md)`>` | null | No | Represents the "AF" entry of the structure tree root object. |
+| [`ArrayElement`](../../../01-base/0001-arrayelement_t_/index.md)<[`FileSpecificationElement`](../../../07-syntax/0011-filespecificationelement/index.md)> | null | No | Represents the "AF" entry of the structure tree root object. |
 
 ## Notes
 

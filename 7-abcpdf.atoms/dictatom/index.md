@@ -2,11 +2,11 @@
 
 An Atom containing a dictionary of other Atoms indexed by name.
 
-`System.Object`  
-`    `[`WebSupergoo.ABCpdf14.Atoms.Atom`](../1-atom/index.md)  
-`       WebSupergoo.ABCpdf14.Atoms.DictAtom`
+- System.Object
+  - [WebSupergoo.ABCpdf14.Atoms.Atom](../1-atom/index.md)
+    - **WebSupergoo.ABCpdf14.Atoms.DictAtom**
 
-`Implements: IDictionary<string, Atom>, ICollection<KeyValuePair<string, Atom>>, IEnumerable<KeyValuePair<string, Atom>>, IDictionary, ICollection, IEnumerable, IEquatable<DictAtom>, IComparable<DictAtom>`
+Implements: IDictionary\<string, Atom>, ICollection\<KeyValuePair\<string, Atom>>, IEnumerable\<KeyValuePair\<string, Atom>>, IDictionary, ICollection, IEnumerable, IEquatable\<DictAtom>, IComparable\<DictAtom>
 
 ## Methods
 
@@ -22,7 +22,8 @@ An Atom containing a dictionary of other Atoms indexed by name.
 | [GetValues](1-methods/8-getvalues.md) | Get an array of all the Atoms in the dictionary. |
 | [GetEnumerator](1-methods/9-getenumerator.md) | Get an enumerator for the dictionary. |
 | [Equals](1-methods/equals.md) | Test whether the two DictAtoms are the same. |
-|  | [inherited methods...](../1-atom/index.md) |
+
+Inherited methods: [Atom](../1-atom/index.md).
 
 ## Properties
 
@@ -32,4 +33,5 @@ An Atom containing a dictionary of other Atoms indexed by name.
 | ⚠ [Item](2-properties/item.md) | Get or set the entry with the specified name. |
 | [Keys](2-properties/keys.md) | Get the collection of the keys in the dictionary. |
 | [Values](2-properties/values.md) | Get the collection of the Atoms in the dictionary. |
-|  | [inherited properties...](../1-atom/index.md) |
+
+Inherited properties: [Atom](../1-atom/index.md).

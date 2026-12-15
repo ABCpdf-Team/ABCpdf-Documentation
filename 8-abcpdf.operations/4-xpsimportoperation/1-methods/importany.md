@@ -9,14 +9,12 @@ void ImportAny(Doc doc, string path)
 void ImportAny(Doc doc, string path, int timeout)
 ```
 
-*C#*
-
-⚠ `may throw Exception()`
+Throws: Exception.
 
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | doc | The target PDF document. |
 | path | The file path to the source document. |
 | timeout | The timeout in milliseconds for the XPS printer driver. The default is 15500 milliseconds. |

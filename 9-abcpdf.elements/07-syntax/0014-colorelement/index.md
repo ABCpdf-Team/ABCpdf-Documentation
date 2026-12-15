@@ -16,9 +16,9 @@ The color element represents a color value as an array of numeric components. Th
 
 Color values are used throughout PDF for specifying stroke and fill colors, background colors in annotation appearances, and default colors in various dictionary entries.
 
-`System.Object`  
-`    `[`WebSupergoo.ABCpdf14.Elements.Element`](../../01-base/1086-element/index.md)  
-`       WebSupergoo.ABCpdf14.Elements.ColorElement`
+- System.Object
+  - [WebSupergoo.ABCpdf14.Elements.Element](../../01-base/1086-element/index.md)
+    - **WebSupergoo.ABCpdf14.Elements.ColorElement**
 
 ## Methods
 
@@ -27,11 +27,13 @@ Color values are used throughout PDF for specifying stroke and fill colors, back
 | [ColorElement](1-methods/01-colorelement.md) | Create a new ColorElement. |
 | [GetColor](1-methods/02-getcolor.md) | Get the contents of this ColorElement as an XColor. |
 | [SetColor](1-methods/03-setcolor.md) | Set the contents of this ColorElement using an XColor. |
-|  | [inherited methods...](../../01-base/1086-element/index.md) |
+
+Inherited methods: [Element](../../01-base/1086-element/index.md).
 
 ## Properties
 
 | Property | Description |
 | --- | --- |
 | [Components](2-properties/01-components.md) | The component intensities for the color. |
-|  | [inherited properties...](../../01-base/1086-element/index.md) |
+
+Inherited properties: [Element](../../01-base/1086-element/index.md).

@@ -10,16 +10,17 @@ A minimum bit depth dictionary specifies the minimum colour bit depth required f
 
 The V entry holds the minimum bit depth value as an integer. The M entry specifies the monitor type to which this requirement applies, allowing different minimum depths to be set for different monitor configurations.
 
-`System.Object`  
-`    `[`WebSupergoo.ABCpdf14.Elements.Element`](../../01-base/1086-element/index.md)  
-`       WebSupergoo.ABCpdf14.Elements.MinimumBitDepthElement`
+- System.Object
+  - [WebSupergoo.ABCpdf14.Elements.Element](../../01-base/1086-element/index.md)
+    - **WebSupergoo.ABCpdf14.Elements.MinimumBitDepthElement**
 
 ## Methods
 
 | Method | Description |
 | --- | --- |
 | [MinimumBitDepthElement](1-methods/01-minimumbitdepthelement.md) | Create a new MinimumBitDepthElement. |
-|  | [inherited methods...](../../01-base/1086-element/index.md) |
+
+Inherited methods: [Element](../../01-base/1086-element/index.md).
 
 ## Properties
 
@@ -28,4 +29,5 @@ The V entry holds the minimum bit depth value as an integer. The M entry specifi
 | [EntryType](2-properties/01-entrytype.md) | Represents the "Type" entry of the minimum bit depth dictionary object. |
 | [EntryV](2-properties/02-entryv.md) | Represents the "V" entry of the minimum bit depth dictionary object. |
 | [EntryM](2-properties/03-entrym.md) | Represents the "M" entry of the minimum bit depth dictionary object. |
-|  | [inherited properties...](../../01-base/1086-element/index.md) |
+
+Inherited properties: [Element](../../01-base/1086-element/index.md).

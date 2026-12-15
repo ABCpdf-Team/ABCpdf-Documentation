@@ -11,7 +11,7 @@ bool StartPool()
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | return | Whether the process pool is started anew. |
 
 ## Notes

@@ -4,14 +4,16 @@ VectorizeTextOperation Constructor.
 
 ## Syntax
 
-*C#*
+```csharp
+VectorizeTextOperation()
+```
 
-[`VectorizeTextOperation`](../index.md)`()`
+Types: [VectorizeTextOperation](../index.md)
 
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | none |  |
 
 ## Notes

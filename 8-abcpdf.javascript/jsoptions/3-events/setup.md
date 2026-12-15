@@ -11,7 +11,7 @@ event Func<JSCallInfo, object> SetUp;
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | arg | A JSCallInfo providing only the context in [JSCallInfo.Context](../../jscallinfo/2-properties/1-context.md). |
 | return | The return value is ignored. |
 

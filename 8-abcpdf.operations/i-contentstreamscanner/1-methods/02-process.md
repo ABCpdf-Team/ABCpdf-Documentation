@@ -12,7 +12,7 @@ void Process(IndirectObject owner, ArrayAtom contents, IList<Tuple<string, int>>
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | owner | The owner of the stream - either a Page or Form XObject. |
 | contents | The contents of the stream as obtained from a call to ArrayAtom.FromContentStream or similar. |
 | ops | The operators to process as obtained from a call to OpAtom.Find or similar. |

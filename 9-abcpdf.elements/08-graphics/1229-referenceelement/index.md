@@ -14,16 +14,17 @@ The Page entry selects which page of the external file the form represents. It m
 
 The ID entry carries the document identifier of the external file. A conforming reader may use this to verify that the correct version of the file is being accessed.
 
-`System.Object`  
-`    `[`WebSupergoo.ABCpdf14.Elements.Element`](../../01-base/1086-element/index.md)  
-`       WebSupergoo.ABCpdf14.Elements.ReferenceElement`
+- System.Object
+  - [WebSupergoo.ABCpdf14.Elements.Element](../../01-base/1086-element/index.md)
+    - **WebSupergoo.ABCpdf14.Elements.ReferenceElement**
 
 ## Methods
 
 | Method | Description |
 | --- | --- |
 | [ReferenceElement](1-methods/01-referenceelement.md) | Create a new ReferenceElement. |
-|  | [inherited methods...](../../01-base/1086-element/index.md) |
+
+Inherited methods: [Element](../../01-base/1086-element/index.md).
 
 ## Properties
 
@@ -32,4 +33,5 @@ The ID entry carries the document identifier of the external file. A conforming 
 | [EntryF](2-properties/01-entryf.md) | Represents the "F" entry of the reference dictionary object. |
 | [EntryPage](2-properties/02-entrypage.md) | Represents the "Page" entry of the reference dictionary object. |
 | [EntryID](2-properties/03-entryid.md) | Represents the "ID" entry of the reference dictionary object. |
-|  | [inherited properties...](../../01-base/1086-element/index.md) |
+
+Inherited properties: [Element](../../01-base/1086-element/index.md).

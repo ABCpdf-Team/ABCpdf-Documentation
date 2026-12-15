@@ -2,7 +2,7 @@
 
 | Type | Default Value | Read Only | Description |
 | --- | --- | --- | --- |
-| [`ArrayElement`](../../../01-base/0001-arrayelement_t_/index.md)`<`[`FunctionElement`](../../../07-syntax/1101-functionelement/index.md)`>` | null | No | Represents the "Function" entry of the type 2 shading dictionary object. |
+| [`ArrayElement`](../../../01-base/0001-arrayelement_t_/index.md)<[`FunctionElement`](../../../07-syntax/1101-functionelement/index.md)> | null | No | Represents the "Function" entry of the type 2 shading dictionary object. |
 
 ## Notes
 

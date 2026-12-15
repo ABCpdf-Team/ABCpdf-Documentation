@@ -2,15 +2,13 @@
 
 JSValue represents a value or an object reference inside the JavaScript engine.
 
-```
-System.Object
-    WebSupergoo.ABCpdf14.JavaScript.JSValue
-```
+- System.Object
+  - **WebSupergoo.ABCpdf14.JavaScript.JSValue**
 
 ## Methods
 
 | Method | Description |
-| :---: | --- |
+| --- | --- |
 | ⚠ [DefineProperties](1-methods/1-defineproperties.md) | Defines a list of this object's own properties. |
 | ⚠ [DefineProperty](1-methods/1-defineproperty.md) | Defines this object's own property. |
 | ⚠ [GetProperty](1-methods/1-getproperty.md) | Gets this object's property. |
@@ -38,5 +36,5 @@ System.Object
 ## Properties
 
 | Property | Description |
-| :---: | --- |
+| --- | --- |
 | [ValueType](2-properties/1-valuetype.md) | The type of the value. |

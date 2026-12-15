@@ -6,10 +6,10 @@ This class represents the type 5 halftone dictionary. This is definitively detai
 
 [The ISO PDF Specification, ISO 32000-2:2017 PDF 2.0; Table: 132, page 377.](https://www.iso.org/standard/63534.html)
 
-`System.Object`  
-`    `[`WebSupergoo.ABCpdf14.Elements.Element`](../../01-base/1086-element/index.md)  
-`       `[`WebSupergoo.ABCpdf14.Elements.HalftoneElement`](../1316-halftoneelement/index.md)  
-`          WebSupergoo.ABCpdf14.Elements.Type5HalftoneElement`
+- System.Object
+  - [WebSupergoo.ABCpdf14.Elements.Element](../../01-base/1086-element/index.md)
+    - [WebSupergoo.ABCpdf14.Elements.HalftoneElement](../1316-halftoneelement/index.md)
+      - **WebSupergoo.ABCpdf14.Elements.Type5HalftoneElement**
 
 A type 5 halftone is a container that groups separate halftone dictionaries together, one for each colorant the output device uses. This makes it possible to assign different screen rulings, angles, or dot shapes to different ink channels within a single halftone object.
 
@@ -24,7 +24,8 @@ Type 5 is the standard mechanism for avoiding moire in multi-ink printing. Offse
 | Method | Description |
 | --- | --- |
 | [Type5HalftoneElement](1-methods/01-type5halftoneelement.md) | Create a new Type5HalftoneElement. |
-|  | [inherited methods...](../1316-halftoneelement/index.md) |
+
+Inherited methods: [HalftoneElement](../1316-halftoneelement/index.md).
 
 ## Properties
 
@@ -32,4 +33,5 @@ Type 5 is the standard mechanism for avoiding moire in multi-ink printing. Offse
 | --- | --- |
 | [EntryHalftoneName](2-properties/01-entryhalftonename.md) | Represents the "HalftoneName" entry of the type 5 halftone dictionary object. |
 | [EntryDefault](2-properties/02-entrydefault.md) | Represents the "Default" entry of the type 5 halftone dictionary object. |
-|  | [inherited properties...](../1316-halftoneelement/index.md) |
+
+Inherited properties: [HalftoneElement](../1316-halftoneelement/index.md).

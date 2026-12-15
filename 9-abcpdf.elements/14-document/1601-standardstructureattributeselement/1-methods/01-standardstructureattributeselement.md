@@ -4,17 +4,19 @@ Create a new [StandardStructureAttributesElement](../index.md).
 
 ## Syntax
 
-*C#*
+```csharp
+StandardStructureAttributesElement()
+StandardStructureAttributesElement(Atom atom, IndirectObject host)
+StandardStructureAttributesElement(IndirectObject obj)
+StandardStructureAttributesElement(Element relation, CreationOptions options = CreationOptions.Default)
+```
 
-[`StandardStructureAttributesElement`](../index.md)`()`  
-[`StandardStructureAttributesElement`](../index.md)`(Atom atom, IndirectObject host)`  
-[`StandardStructureAttributesElement`](../index.md)`(IndirectObject obj)`  
-[`StandardStructureAttributesElement`](../index.md)`(`[`Element`](../../../01-base/1086-element/index.md)` relation, CreationOptions options = CreationOptions.Default)`
+Types: [StandardStructureAttributesElement](../index.md), [Element](../../../01-base/1086-element/index.md)
 
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | atom | The Atom to be assigned to this [Element](../../../01-base/1086-element/index.md). |
 | host | An IndirectObject. This can be any IndirectObject from the Soup but ideally should be one closely associated with the Atom. |
 | obj | The IndirectObject to be assigned to this [Element](../../../01-base/1086-element/index.md). |

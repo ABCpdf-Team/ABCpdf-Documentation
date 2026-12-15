@@ -2,10 +2,8 @@
 
 Parameters to initialize the SWF machine.
 
-```
-System.Object
-    WebSupergoo.ABCpdf14.Operations.SwfParameters
-```
+- System.Object
+  - **WebSupergoo.ABCpdf14.Operations.SwfParameters**
 
 ## Properties
 

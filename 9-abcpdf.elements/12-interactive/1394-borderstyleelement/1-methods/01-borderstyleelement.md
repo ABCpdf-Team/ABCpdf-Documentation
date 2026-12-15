@@ -4,17 +4,19 @@ Create a new [BorderStyleElement](../index.md).
 
 ## Syntax
 
-*C#*
+```csharp
+BorderStyleElement()
+BorderStyleElement(Atom atom, IndirectObject host)
+BorderStyleElement(IndirectObject obj)
+BorderStyleElement(Element relation, CreationOptions options = CreationOptions.Default)
+```
 
-[`BorderStyleElement`](../index.md)`()`  
-[`BorderStyleElement`](../index.md)`(Atom atom, IndirectObject host)`  
-[`BorderStyleElement`](../index.md)`(IndirectObject obj)`  
-[`BorderStyleElement`](../index.md)`(`[`Element`](../../../01-base/1086-element/index.md)` relation, CreationOptions options = CreationOptions.Default)`
+Types: [BorderStyleElement](../index.md), [Element](../../../01-base/1086-element/index.md)
 
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | atom | The Atom to be assigned to this [Element](../../../01-base/1086-element/index.md). |
 | host | An IndirectObject. This can be any IndirectObject from the Soup but ideally should be one closely associated with the Atom. |
 | obj | The IndirectObject to be assigned to this [Element](../../../01-base/1086-element/index.md). |
@@ -45,8 +47,12 @@ The CreationOptions enumeration may take the following values:
 
 This code snippet is taken from Annotations.cs line 90 in the Annotations example project.
 
-`// The BS entry is not applicable for all Annotation types. However we coerce it into a type which supports it.`  
-[`CircleAnnotationElement`](../../1409-circleannotationelement/index.md)` element = new `[`CircleAnnotationElement`](../../1409-circleannotationelement/index.md)`(AnnotationElement.Object);`  
-`if (element.EntryBS == null)`  
-`  element.EntryBS = new `[`BorderStyleElement`](../index.md)`(`[`AnnotationElement`](../../1391-annotationelement/index.md)`);`  
-`return element.EntryBS;`
+```csharp
+// The BS entry is not applicable for all Annotation types. However we coerce it into a type which supports it.
+CircleAnnotationElement element = new CircleAnnotationElement(AnnotationElement.Object);
+if (element.EntryBS == null)
+  element.EntryBS = new BorderStyleElement(AnnotationElement);
+return element.EntryBS;
+```
+
+Types: [CircleAnnotationElement](../../1409-circleannotationelement/index.md), [BorderStyleElement](../index.md), [AnnotationElement](../../1391-annotationelement/index.md)

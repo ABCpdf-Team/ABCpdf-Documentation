@@ -4,17 +4,21 @@ Initializes the Python runtime.
 
 ## Syntax
 
-*C#*
+```csharp
+bool InitializeRuntime(PythonScope scope, bool updateNames = false, bool alwaysUseProvidedNames = false)
+```
 
-`bool InitializeRuntime(`[`PythonScope`](../../06-pythonscope/index.md)` scope, bool updateNames = false, bool alwaysUseProvidedNames = false)`
+Types: [PythonScope](../../06-pythonscope/index.md)
 
-⚠ `ArgumentNullException: Thrown when scope is null.`  
-⚠ `ArgumentException: Thrown when a provided variable/class name is not a valid identifier or when alwaysUseProvidedNames is true and there is a name conflict in the provided variable/class names.`
+Throws:
+
+- ArgumentNullException: Thrown when scope is null.
+- ArgumentException: Thrown when a provided variable/class name is not a valid identifier or when alwaysUseProvidedNames is true and there is a name conflict in the provided variable/class names.
 
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | scope | The scope for running the initialization code. |
 | updateNames | Specifies whether the actual, corresponding values used in the code are assigned back to [VarVEnvPath](../2-properties/04-varvenvpath.md), [VarStdOutCallback](../2-properties/05-varstdoutcallback.md), [VarStdErrCallback](../2-properties/06-varstderrcallback.md), and [ConsoleClassName](../2-properties/07-consoleclassname.md). |
 | alwaysUseProvidedNames | Specifies that an ArgumentException is thrown when provided variable/class names are identical where distinct values are required. If the value is false, some of the names in the name conflict will be set to a default distinct value. |

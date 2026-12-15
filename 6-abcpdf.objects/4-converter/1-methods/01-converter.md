@@ -4,14 +4,16 @@ Create an Atom converter for a particular ObjectSoup.
 
 ## Syntax
 
-*C#*
+```csharp
+Converter(ObjectSoup soup)
+```
 
-[`Converter`](../index.md)`(`[`ObjectSoup`](../../2-objectsoup/index.md)` soup)`
+Types: [Converter](../index.md), [ObjectSoup](../../2-objectsoup/index.md)
 
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | soup | The soup to use. |
 
 ## Notes

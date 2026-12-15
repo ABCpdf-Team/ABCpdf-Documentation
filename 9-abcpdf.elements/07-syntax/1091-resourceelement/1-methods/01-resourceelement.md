@@ -4,17 +4,19 @@ Create a new [ResourceElement](../index.md).
 
 ## Syntax
 
-*C#*
+```csharp
+ResourceElement()
+ResourceElement(Atom atom, IndirectObject host)
+ResourceElement(IndirectObject obj)
+ResourceElement(Element relation, CreationOptions options = CreationOptions.Default)
+```
 
-[`ResourceElement`](../index.md)`()`  
-[`ResourceElement`](../index.md)`(Atom atom, IndirectObject host)`  
-[`ResourceElement`](../index.md)`(IndirectObject obj)`  
-[`ResourceElement`](../index.md)`(`[`Element`](../../../01-base/1086-element/index.md)` relation, CreationOptions options = CreationOptions.Default)`
+Types: [ResourceElement](../index.md), [Element](../../../01-base/1086-element/index.md)
 
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | atom | The Atom to be assigned to this [Element](../../../01-base/1086-element/index.md). |
 | host | An IndirectObject. This can be any IndirectObject from the Soup but ideally should be one closely associated with the Atom. |
 | obj | The IndirectObject to be assigned to this [Element](../../../01-base/1086-element/index.md). |
@@ -45,21 +47,25 @@ The CreationOptions enumeration may take the following values:
 
 This code snippet is taken from Annotations.cs line 373 in the Annotations example project.
 
-`Doc = inDoc;`  
-[`CatalogElement`](../../1081-catalogelement/index.md)` cat = new `[`CatalogElement`](../../1081-catalogelement/index.md)`(Doc.ObjectSoup.Catalog);`  
-`if (cat.EntryAcroForm == null) {`  
-`  cat.EntryAcroForm = new `[`InteractiveFormElement`](../../../12-interactive/1439-interactiveformelement/index.md)`(cat, CreationOptions.Indirect);`  
-`  cat.EntryAcroForm.EntryFields = new `[`ArrayElement`](../../../01-base/0001-arrayelement_t_/index.md)`<`[`FieldElement`](../../../12-interactive/1440-fieldelement/index.md)`>(cat);`  
-`}`  
-`else { // convert indirect reference to direct one`  
-`  if (cat.EntryAcroForm.EntryFields.Ref != null)`  
-`    cat.EntryAcroForm.EntryFields = cat.EntryAcroForm.EntryFields;`  
-`}`  
-`// add font for text fields`  
-`IndirectObject times = Doc.ObjectSoup[Doc.AddFont("Times-Roman")];`  
-`if (cat.EntryAcroForm.EntryDR == null)`  
-`  cat.EntryAcroForm.EntryDR = new `[`ResourceElement`](../index.md)`(cat);`  
-`if (cat.EntryAcroForm.EntryDR.EntryFont == null)`  
-`  cat.EntryAcroForm.EntryDR.EntryFont = new `[`DictElement`](../../../01-base/0003-dictelement_t_/index.md)`<`[`FontElement`](../../../09-text/1262-fontelement/index.md)`>(cat);`  
-`cat.EntryAcroForm.EntryDR.EntryFont["TimesRoman"] = new `[`FontElement`](../../../09-text/1262-fontelement/index.md)`(times);`  
-`FormElement = cat.EntryAcroForm;`
+```csharp
+Doc = inDoc;
+CatalogElement cat = new CatalogElement(Doc.ObjectSoup.Catalog);
+if (cat.EntryAcroForm == null) {
+  cat.EntryAcroForm = new InteractiveFormElement(cat, CreationOptions.Indirect);
+  cat.EntryAcroForm.EntryFields = new ArrayElement<FieldElement>(cat);
+}
+else { // convert indirect reference to direct one
+  if (cat.EntryAcroForm.EntryFields.Ref != null)
+    cat.EntryAcroForm.EntryFields = cat.EntryAcroForm.EntryFields;
+}
+// add font for text fields
+IndirectObject times = Doc.ObjectSoup[Doc.AddFont("Times-Roman")];
+if (cat.EntryAcroForm.EntryDR == null)
+  cat.EntryAcroForm.EntryDR = new ResourceElement(cat);
+if (cat.EntryAcroForm.EntryDR.EntryFont == null)
+  cat.EntryAcroForm.EntryDR.EntryFont = new DictElement<FontElement>(cat);
+cat.EntryAcroForm.EntryDR.EntryFont["TimesRoman"] = new FontElement(times);
+FormElement = cat.EntryAcroForm;
+```
+
+Types: [CatalogElement](../../1081-catalogelement/index.md), [InteractiveFormElement](../../../12-interactive/1439-interactiveformelement/index.md), [ArrayElement](../../../01-base/0001-arrayelement_t_/index.md), [FieldElement](../../../12-interactive/1440-fieldelement/index.md), [ResourceElement](../index.md), [DictElement](../../../01-base/0003-dictelement_t_/index.md), [FontElement](../../../09-text/1262-fontelement/index.md)

@@ -4,18 +4,20 @@ Adds the certificate objects to this collection for those whose values are not a
 
 ## Syntax
 
-*C#*
+```csharp
+int AddRange(X509Certificate2[] certs)
+int AddRange(Signature.CertificateCollection certs)
+int AddRange(Signature.CertificateCollection certs, int startIndex, int count)
+```
 
-`int AddRange(X509Certificate2[] certs)`  
-`int AddRange(`[`Signature.CertificateCollection`](../index.md)` certs)`  
-`int AddRange(`[`Signature.CertificateCollection`](../index.md)` certs, int startIndex, int count)`
+Types: [Signature.CertificateCollection](../index.md)
 
-⚠ `may throw Exception()`
+Throws: Exception.
 
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | certs | An array of System.Security.Cryptography X509Certificates.X509Certificate2 objects; or a Signature.CertificateCollection object. |
 | startIndex | The index of the first certificate object in certs to add. |
 | count | The number of certificate objects in certs to add. |

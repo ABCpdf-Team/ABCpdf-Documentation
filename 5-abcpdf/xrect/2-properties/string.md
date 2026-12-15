@@ -13,7 +13,7 @@ When working in standard PDF coordinates the format of the string is "left botto
 You can use the following page sizes as shortcuts when assigning a string value to an XRect:
 
 | Paper Size | Width in Points | Height in Points |
-| :---: | :---: | :---: |
+| --- | --- | --- |
 | A3 | 842 | 1190 |
 | A4 | 595 | 842 |
 | A5 | 420 | 595 |
@@ -43,7 +43,7 @@ Response.Write($"Height = {rc.Height}");
 
 Produces the following output.
 
-```
+```text
 Width = 190
 Height = 90
 ```

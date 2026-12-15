@@ -2,7 +2,7 @@
 
 | Type | Default Value | Read Only | Description |
 | --- | --- | --- | --- |
-| [`ArrayElement`](../../../01-base/0001-arrayelement_t_/index.md)`<`[`FieldElement`](../index.md)`>` | null | No | Represents the "Kids" entry of the field dictionary object. |
+| [`ArrayElement`](../../../01-base/0001-arrayelement_t_/index.md)<[`FieldElement`](../index.md)> | null | No | Represents the "Kids" entry of the field dictionary object. |
 
 ## Notes
 

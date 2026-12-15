@@ -18,16 +18,17 @@ The Resources entry holds a resources dictionary for assets referenced by the 3D
 
 The AN entry references a 3D animation style dictionary that controls how the model animates. The ColorSpace entry specifies the colour space used for lighting and rendering calculations.
 
-`System.Object`  
-`    `[`WebSupergoo.ABCpdf14.Elements.Element`](../../01-base/1086-element/index.md)  
-`       WebSupergoo.ABCpdf14.Elements.D3DStreamElement`
+- System.Object
+  - [WebSupergoo.ABCpdf14.Elements.Element](../../01-base/1086-element/index.md)
+    - **WebSupergoo.ABCpdf14.Elements.D3DStreamElement**
 
 ## Methods
 
 | Method | Description |
 | --- | --- |
 | [D3DStreamElement](1-methods/01-d3dstreamelement.md) | Create a new D3DStreamElement. |
-|  | [inherited methods...](../../01-base/1086-element/index.md) |
+
+Inherited methods: [Element](../../01-base/1086-element/index.md).
 
 ## Properties
 
@@ -42,4 +43,5 @@ The AN entry references a 3D animation style dictionary that controls how the mo
 | [EntryOnInstantiate](2-properties/07-entryoninstantiate.md) | Represents the "OnInstantiate" entry of the 3d stream dictionary object. |
 | [EntryAN](2-properties/08-entryan.md) | Represents the "AN" entry of the 3d stream dictionary object. |
 | [EntryColorSpace](2-properties/09-entrycolorspace.md) | Represents the "ColorSpace" entry of the 3d stream dictionary object. |
-|  | [inherited properties...](../../01-base/1086-element/index.md) |
+
+Inherited properties: [Element](../../01-base/1086-element/index.md).

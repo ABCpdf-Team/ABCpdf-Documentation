@@ -4,12 +4,10 @@ This object represents a color. Colors may be expressed in RGB, CMYK, Grayscale 
 
 When first created, the color defaults to RGB black - "0 0 0".
 
-```
-System.Object
-    WebSupergoo.ABCpdf14.XColor
+- System.Object
+  - **WebSupergoo.ABCpdf14.XColor**
 
-Implements: IDisposable, IEquatable<XColor>, IComparable<XColor>
-```
+Implements: IDisposable, IEquatable\<XColor>, IComparable\<XColor>
 
 ## Methods
 

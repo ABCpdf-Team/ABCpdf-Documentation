@@ -12,7 +12,7 @@ void Save(Stream stream, string name)
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | path | The destination file path. |
 | stream | The destination output stream. |
 | name | A dummy file name used to determine the type of image required. |

@@ -2,7 +2,7 @@
 
 | Type | Default Value | Read Only | Description |
 | --- | --- | --- | --- |
-| [`ArrayElement`](../../../01-base/0001-arrayelement_t_/index.md)`<`[`SignatureReferenceElement`](../../1477-signaturereferenceelement/index.md)`>` | null | No | Represents the "Reference" entry of the signature dictionary object. |
+| [`ArrayElement`](../../../01-base/0001-arrayelement_t_/index.md)<[`SignatureReferenceElement`](../../1477-signaturereferenceelement/index.md)> | null | No | Represents the "Reference" entry of the signature dictionary object. |
 
 ## Notes
 

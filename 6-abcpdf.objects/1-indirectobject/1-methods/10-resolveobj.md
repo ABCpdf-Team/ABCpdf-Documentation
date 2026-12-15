@@ -4,14 +4,16 @@ Resolves any indirect references and returns the final IndirectObject.
 
 ## Syntax
 
-*C#*
+```csharp
+IndirectObject ResolveObj(Atom atom)
+```
 
-[`IndirectObject`](../index.md)` ResolveObj(Atom atom)`
+Types: [IndirectObject](../index.md)
 
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | atom | The Atom to resolve. |
 | return | The final IndirectObject or null if no valid object could be found. |
 

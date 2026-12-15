@@ -10,16 +10,17 @@ A 3D animation style dictionary controls how animations within a 3D model are pl
 
 The PC entry names the play count: how many times the animation plays. A value of 0 means the animation loops indefinitely. The TM entry gives a time multiplier applied to the animation playback speed, where 1.0 is normal speed.
 
-`System.Object`  
-`    `[`WebSupergoo.ABCpdf14.Elements.Element`](../../01-base/1086-element/index.md)  
-`       WebSupergoo.ABCpdf14.Elements.D3DAnimationStyleElement`
+- System.Object
+  - [WebSupergoo.ABCpdf14.Elements.Element](../../01-base/1086-element/index.md)
+    - **WebSupergoo.ABCpdf14.Elements.D3DAnimationStyleElement**
 
 ## Methods
 
 | Method | Description |
 | --- | --- |
 | [D3DAnimationStyleElement](1-methods/01-d3danimationstyleelement.md) | Create a new D3DAnimationStyleElement. |
-|  | [inherited methods...](../../01-base/1086-element/index.md) |
+
+Inherited methods: [Element](../../01-base/1086-element/index.md).
 
 ## Properties
 
@@ -29,4 +30,5 @@ The PC entry names the play count: how many times the animation plays. A value o
 | [EntrySubtype](2-properties/02-entrysubtype.md) | Represents the "Subtype" entry of the 3d animation style dictionary object. |
 | [EntryPC](2-properties/03-entrypc.md) | Represents the "PC" entry of the 3d animation style dictionary object. |
 | [EntryTM](2-properties/04-entrytm.md) | Represents the "TM" entry of the 3d animation style dictionary object. |
-|  | [inherited properties...](../../01-base/1086-element/index.md) |
+
+Inherited properties: [Element](../../01-base/1086-element/index.md).

@@ -16,16 +16,17 @@ The ProcSet entry holds an array of procedure set names for compatibility with P
 
 The Properties entry maps names to property list dictionaries used with marked-content operators. This supports tagged PDF and optional content group references within the content stream.
 
-`System.Object`  
-`    `[`WebSupergoo.ABCpdf14.Elements.Element`](../../01-base/1086-element/index.md)  
-`       WebSupergoo.ABCpdf14.Elements.ResourceElement`
+- System.Object
+  - [WebSupergoo.ABCpdf14.Elements.Element](../../01-base/1086-element/index.md)
+    - **WebSupergoo.ABCpdf14.Elements.ResourceElement**
 
 ## Methods
 
 | Method | Description |
 | --- | --- |
 | [ResourceElement](1-methods/01-resourceelement.md) | Create a new ResourceElement. |
-|  | [inherited methods...](../../01-base/1086-element/index.md) |
+
+Inherited methods: [Element](../../01-base/1086-element/index.md).
 
 ## Properties
 
@@ -39,4 +40,5 @@ The Properties entry maps names to property list dictionaries used with marked-c
 | [EntryFont](2-properties/06-entryfont.md) | Represents the "Font" entry of the resource dictionary object. |
 | [EntryProcSet](2-properties/07-entryprocset.md) | Represents the "ProcSet" entry of the resource dictionary object. |
 | [EntryProperties](2-properties/08-entryproperties.md) | Represents the "Properties" entry of the resource dictionary object. |
-|  | [inherited properties...](../../01-base/1086-element/index.md) |
+
+Inherited properties: [Element](../../01-base/1086-element/index.md).

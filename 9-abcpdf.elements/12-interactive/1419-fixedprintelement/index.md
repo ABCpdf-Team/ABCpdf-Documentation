@@ -6,9 +6,9 @@ This class represents the fixed print dictionary. This is definitively detailed 
 
 [The ISO PDF Specification, ISO 32000-2:2017 PDF 2.0; Table: 194, page 498.](https://www.iso.org/standard/63534.html)
 
-`System.Object`  
-`    `[`WebSupergoo.ABCpdf14.Elements.Element`](../../01-base/1086-element/index.md)  
-`       WebSupergoo.ABCpdf14.Elements.FixedPrintElement`
+- System.Object
+  - [WebSupergoo.ABCpdf14.Elements.Element](../../01-base/1086-element/index.md)
+    - **WebSupergoo.ABCpdf14.Elements.FixedPrintElement**
 
 A fixed print dictionary controls the size and position of a watermark annotation on printed output, independently of the current page size. The Matrix entry positions the watermark content. The H and V entries anchor it at a fixed fraction of page dimensions.
 
@@ -17,7 +17,8 @@ A fixed print dictionary controls the size and position of a watermark annotatio
 | Method | Description |
 | --- | --- |
 | [FixedPrintElement](1-methods/01-fixedprintelement.md) | Create a new FixedPrintElement. |
-|  | [inherited methods...](../../01-base/1086-element/index.md) |
+
+Inherited methods: [Element](../../01-base/1086-element/index.md).
 
 ## Properties
 
@@ -27,4 +28,5 @@ A fixed print dictionary controls the size and position of a watermark annotatio
 | [EntryMatrix](2-properties/02-entrymatrix.md) | Represents the "Matrix" entry of the fixed print dictionary object. |
 | [EntryH](2-properties/03-entryh.md) | Represents the "H" entry of the fixed print dictionary object. |
 | [EntryV](2-properties/04-entryv.md) | Represents the "V" entry of the fixed print dictionary object. |
-|  | [inherited properties...](../../01-base/1086-element/index.md) |
+
+Inherited properties: [Element](../../01-base/1086-element/index.md).

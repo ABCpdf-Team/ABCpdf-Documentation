@@ -2,7 +2,7 @@
 
 | Type | Default Value | Read Only | Description |
 | --- | --- | --- | --- |
-| [`ArrayElement`](../../../01-base/0001-arrayelement_t_/index.md)`<`[`OutputIntentElement`](../../../14-document/1641-outputintentelement/index.md)`>` | null | No | Represents the "OutputIntents" entry of the page object object. |
+| [`ArrayElement`](../../../01-base/0001-arrayelement_t_/index.md)<[`OutputIntentElement`](../../../14-document/1641-outputintentelement/index.md)> | null | No | Represents the "OutputIntents" entry of the page object object. |
 
 ## Notes
 

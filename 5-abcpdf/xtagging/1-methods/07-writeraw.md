@@ -4,14 +4,16 @@ Writes a raw tag to the content stream.
 
 ## Syntax
 
-*C#*
+```csharp
+void WriteRaw(string tag)
+```
 
-[`void`](../index.md)` WriteRaw(string tag)`
+Types: [void](../index.md)
 
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | tag | The raw tag to be inserted. |
 
 ## Notes

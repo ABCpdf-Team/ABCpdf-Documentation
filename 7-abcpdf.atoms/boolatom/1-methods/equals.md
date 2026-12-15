@@ -4,14 +4,16 @@ Test whether the two BoolAtoms are the same
 
 ## Syntax
 
-*C#*
+```csharp
+bool Equals(BoolAtom other)
+```
 
-`bool Equals(`[`BoolAtom`](../index.md)` other)`
+Types: [BoolAtom](../index.md)
 
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | other | The BoolAtom to test against. |
 
 ## Notes

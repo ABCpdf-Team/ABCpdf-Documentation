@@ -4,14 +4,16 @@ Performs a fast lookup to retrieve a particular Page from this node tree
 
 ## Syntax
 
-*C#*
+```csharp
+Page GetPage(int pageNumber)
+```
 
-[`Page`](../../page/index.md)` GetPage(int pageNumber)`
+Types: [Page](../../page/index.md)
 
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | pageNumber | The page number - a one based index |
 | returns | The specified Page object or null if one could not be found. |
 

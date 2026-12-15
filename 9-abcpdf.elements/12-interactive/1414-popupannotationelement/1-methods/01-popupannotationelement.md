@@ -4,17 +4,19 @@ Create a new [PopUpAnnotationElement](../index.md).
 
 ## Syntax
 
-*C#*
+```csharp
+PopUpAnnotationElement()
+PopUpAnnotationElement(Atom atom, IndirectObject host)
+PopUpAnnotationElement(IndirectObject obj)
+PopUpAnnotationElement(Element relation, CreationOptions options = CreationOptions.Default)
+```
 
-[`PopUpAnnotationElement`](../index.md)`()`  
-[`PopUpAnnotationElement`](../index.md)`(Atom atom, IndirectObject host)`  
-[`PopUpAnnotationElement`](../index.md)`(IndirectObject obj)`  
-[`PopUpAnnotationElement`](../index.md)`(`[`Element`](../../../01-base/1086-element/index.md)` relation, CreationOptions options = CreationOptions.Default)`
+Types: [PopUpAnnotationElement](../index.md), [Element](../../../01-base/1086-element/index.md)
 
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | atom | The Atom to be assigned to this [Element](../../../01-base/1086-element/index.md). |
 | host | An IndirectObject. This can be any IndirectObject from the Soup but ideally should be one closely associated with the Atom. |
 | obj | The IndirectObject to be assigned to this [Element](../../../01-base/1086-element/index.md). |
@@ -45,9 +47,13 @@ The CreationOptions enumeration may take the following values:
 
 This code snippet is taken from Annotations.cs line 1688 in the Annotations example project.
 
-[`PopUpAnnotationElement`](../index.md)` annot = new `[`PopUpAnnotationElement`](../index.md)`(AnnotationElement.Object);`  
-`annot.EntrySubtype = "Popup";`  
-`annot.EntryRect = new `[`RectangleElement`](../../../07-syntax/0017-rectangleelement/index.md)`(ArrayAtom.FromXRect(new XRect(rect)), annot.Host);`  
-`annot.EntryParent = parentID != 0 ? new `[`AnnotationElement`](../../1391-annotationelement/index.md)`(form.Doc.ObjectSoup[parentID]) : null;`  
-`annot.EntryOpen = true;`  
-[`AnnotationElement`](../../1391-annotationelement/index.md)` = annot;`
+```csharp
+PopUpAnnotationElement annot = new PopUpAnnotationElement(AnnotationElement.Object);
+annot.EntrySubtype = "Popup";
+annot.EntryRect = new RectangleElement(ArrayAtom.FromXRect(new XRect(rect)), annot.Host);
+annot.EntryParent = parentID != 0 ? new AnnotationElement(form.Doc.ObjectSoup[parentID]) : null;
+annot.EntryOpen = true;
+AnnotationElement = annot;
+```
+
+Types: [PopUpAnnotationElement](../index.md), [RectangleElement](../../../07-syntax/0017-rectangleelement/index.md), [AnnotationElement](../../1391-annotationelement/index.md)

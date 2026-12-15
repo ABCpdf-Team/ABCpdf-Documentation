@@ -10,16 +10,17 @@ A media clip section must-honour or best-effort dictionary specifies the start a
 
 Offsets may be specified as a time value in seconds, as a frame number, or as a named marker in the media file. The offset type is determined by the subtype of the media offset dictionary referenced.
 
-`System.Object`  
-`    `[`WebSupergoo.ABCpdf14.Elements.Element`](../../01-base/1086-element/index.md)  
-`       WebSupergoo.ABCpdf14.Elements.MediaClipSectionMhBeElement`
+- System.Object
+  - [WebSupergoo.ABCpdf14.Elements.Element](../../01-base/1086-element/index.md)
+    - **WebSupergoo.ABCpdf14.Elements.MediaClipSectionMhBeElement**
 
 ## Methods
 
 | Method | Description |
 | --- | --- |
 | [MediaClipSectionMhBeElement](1-methods/01-mediaclipsectionmhbeelement.md) | Create a new MediaClipSectionMhBeElement. |
-|  | [inherited methods...](../../01-base/1086-element/index.md) |
+
+Inherited methods: [Element](../../01-base/1086-element/index.md).
 
 ## Properties
 
@@ -27,4 +28,5 @@ Offsets may be specified as a time value in seconds, as a frame number, or as a 
 | --- | --- |
 | [EntryB](2-properties/01-entryb.md) | Represents the "B" entry of the media clip section mh/be dictionary object. |
 | [EntryE](2-properties/02-entrye.md) | Represents the "E" entry of the media clip section mh/be dictionary object. |
-|  | [inherited properties...](../../01-base/1086-element/index.md) |
+
+Inherited properties: [Element](../../01-base/1086-element/index.md).

@@ -11,7 +11,7 @@ static StringBuilder DecodeDoubleByte(string text, StringBuilder builder)
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | text | The text to be decoded. |
 | builder | The StringBuilder to which the encoded representation should be appended. If null then one will be created. |
 | return | The StringBuilder supplied or created. |

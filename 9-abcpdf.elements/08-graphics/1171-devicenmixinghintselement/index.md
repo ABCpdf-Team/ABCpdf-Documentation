@@ -14,16 +14,17 @@ The PrintingOrder entry lists the colorant names in the sequence they are applie
 
 The DotGain entry provides one or more transfer functions describing how the printed dot area grows relative to the requested tint. Dot gain compensation is important for accurate tone reproduction in halftone printing.
 
-`System.Object`  
-`    `[`WebSupergoo.ABCpdf14.Elements.Element`](../../01-base/1086-element/index.md)  
-`       WebSupergoo.ABCpdf14.Elements.DeviceNMixingHintsElement`
+- System.Object
+  - [WebSupergoo.ABCpdf14.Elements.Element](../../01-base/1086-element/index.md)
+    - **WebSupergoo.ABCpdf14.Elements.DeviceNMixingHintsElement**
 
 ## Methods
 
 | Method | Description |
 | --- | --- |
 | [DeviceNMixingHintsElement](1-methods/01-devicenmixinghintselement.md) | Create a new DeviceNMixingHintsElement. |
-|  | [inherited methods...](../../01-base/1086-element/index.md) |
+
+Inherited methods: [Element](../../01-base/1086-element/index.md).
 
 ## Properties
 
@@ -32,4 +33,5 @@ The DotGain entry provides one or more transfer functions describing how the pri
 | [EntrySolidities](2-properties/01-entrysolidities.md) | Represents the "Solidities" entry of the devicen mixing hints dictionary object. |
 | [EntryPrintingOrder](2-properties/02-entryprintingorder.md) | Represents the "PrintingOrder" entry of the devicen mixing hints dictionary object. |
 | [EntryDotGain](2-properties/03-entrydotgain.md) | Represents the "DotGain" entry of the devicen mixing hints dictionary object. |
-|  | [inherited properties...](../../01-base/1086-element/index.md) |
+
+Inherited properties: [Element](../../01-base/1086-element/index.md).

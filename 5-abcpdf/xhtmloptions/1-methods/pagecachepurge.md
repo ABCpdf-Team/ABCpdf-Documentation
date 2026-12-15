@@ -11,7 +11,7 @@ void PageCachePurge()
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | return | n/a. |
 
 ## Notes

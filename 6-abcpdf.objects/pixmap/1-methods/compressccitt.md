@@ -8,14 +8,12 @@ Compresses the image using CCITT compression.
 void CompressCcitt()
 ```
 
-*C#*
-
-⚠ `may throw Exception()`
+Throws: Exception.
 
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | none |  |
 
 ## Notes

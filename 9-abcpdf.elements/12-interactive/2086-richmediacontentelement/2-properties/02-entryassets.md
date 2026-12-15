@@ -2,7 +2,7 @@
 
 | Type | Default Value | Read Only | Description |
 | --- | --- | --- | --- |
-| [`NameTreeNodeElement`](../../../07-syntax/1097-nametreenodeelement_t_/index.md)`<`[`FileSpecificationElement`](../../../07-syntax/0011-filespecificationelement/index.md)`>` | null | No | Represents the "Assets" entry of the richmediacontent dictionary object. |
+| [`NameTreeNodeElement`](../../../07-syntax/1097-nametreenodeelement_t_/index.md)<[`FileSpecificationElement`](../../../07-syntax/0011-filespecificationelement/index.md)> | null | No | Represents the "Assets" entry of the richmediacontent dictionary object. |
 
 ## Notes
 

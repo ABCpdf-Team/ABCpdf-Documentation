@@ -10,20 +10,22 @@ The page element usage dictionary marks an optional content group as representin
 
 The Subtype entry names the element type. Layout applications use this information to identify and manage recurring structural components across pages.
 
-`System.Object`  
-`    `[`WebSupergoo.ABCpdf14.Elements.Element`](../../01-base/1086-element/index.md)  
-`       WebSupergoo.ABCpdf14.Elements.OptionalContentUsagePageElement`
+- System.Object
+  - [WebSupergoo.ABCpdf14.Elements.Element](../../01-base/1086-element/index.md)
+    - **WebSupergoo.ABCpdf14.Elements.OptionalContentUsagePageElement**
 
 ## Methods
 
 | Method | Description |
 | --- | --- |
 | [OptionalContentUsagePageElement](1-methods/01-optionalcontentusagepageelement.md) | Create a new OptionalContentUsagePageElement. |
-|  | [inherited methods...](../../01-base/1086-element/index.md) |
+
+Inherited methods: [Element](../../01-base/1086-element/index.md).
 
 ## Properties
 
 | Property | Description |
 | --- | --- |
 | [EntrySubtype](2-properties/01-entrysubtype.md) | Represents the "Subtype" entry of the optional content usage page dictionary object. |
-|  | [inherited properties...](../../01-base/1086-element/index.md) |
+
+Inherited properties: [Element](../../01-base/1086-element/index.md).

@@ -4,17 +4,19 @@ Create a new [RenderModeElement](../index.md).
 
 ## Syntax
 
-*C#*
+```csharp
+RenderModeElement()
+RenderModeElement(Atom atom, IndirectObject host)
+RenderModeElement(IndirectObject obj)
+RenderModeElement(Element relation, CreationOptions options = CreationOptions.Default)
+```
 
-[`RenderModeElement`](../index.md)`()`  
-[`RenderModeElement`](../index.md)`(Atom atom, IndirectObject host)`  
-[`RenderModeElement`](../index.md)`(IndirectObject obj)`  
-[`RenderModeElement`](../index.md)`(`[`Element`](../../../01-base/1086-element/index.md)` relation, CreationOptions options = CreationOptions.Default)`
+Types: [RenderModeElement](../index.md), [Element](../../../01-base/1086-element/index.md)
 
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | atom | The Atom to be assigned to this [Element](../../../01-base/1086-element/index.md). |
 | host | An IndirectObject. This can be any IndirectObject from the Soup but ideally should be one closely associated with the Atom. |
 | obj | The IndirectObject to be assigned to this [Element](../../../01-base/1086-element/index.md). |

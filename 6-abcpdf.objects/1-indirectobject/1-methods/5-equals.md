@@ -13,7 +13,7 @@ bool Equals(IndirectObject other, ComparisonType type)
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | other | The object to test against. |
 | obj | The object to test against. |
 | type | The type of comparison to perform. |

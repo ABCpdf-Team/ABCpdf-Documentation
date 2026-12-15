@@ -4,14 +4,16 @@ Gets an enumerator for the Collection.
 
 ## Syntax
 
-*C#*
+```csharp
+IEnumerator<Bookmark> GetEnumerator()
+```
 
-`IEnumerator<`[`Bookmark`](../index.md)`> GetEnumerator()`
+Types: [Bookmark](../index.md)
 
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | return | The enumerator for the collection. |
 
 ## Notes

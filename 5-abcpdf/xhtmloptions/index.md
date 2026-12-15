@@ -8,10 +8,8 @@ The methods of this object operate on objects added using the [Doc.AddImageUrl](
 
 HTML documents can be imported using different HTML engines. The current supported ones are the MSHTML engine (used in Microsoft Internet Explorer) and a modified version of Mozilla Firefox's Gecko engine tailored to work with ABCpdf. Different engines interpret HTML documents in different ways and support a different set of HTML options, please see the [Engine](2-properties/1-engine.md) property for details.
 
-```
-System.Object
-    WebSupergoo.ABCpdf14.XHtmlOptions
-```
+- System.Object
+  - **WebSupergoo.ABCpdf14.XHtmlOptions**
 
 ## Methods
 

@@ -11,7 +11,7 @@ static string GetApplicationFolder(ImportApplicationType app)
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | app | The import [application](../2-properties/application.md). |
 | return | The installation folder of the application. |
 

@@ -4,14 +4,16 @@ RecolorOperation Constructor.
 
 ## Syntax
 
-*C#*
+```csharp
+RecolorOperation()
+```
 
-[`RecolorOperation`](../index.md)`()`
+Types: [RecolorOperation](../index.md)
 
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | none |  |
 
 ## Notes

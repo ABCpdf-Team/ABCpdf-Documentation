@@ -14,17 +14,18 @@ The Decode array maps encoded integers to the working coordinate and color range
 
 The optional Function entry allows per-corner tint values instead of full color components, converted by the function to the shading's color space.
 
-`System.Object`  
-`    `[`WebSupergoo.ABCpdf14.Elements.Element`](../../01-base/1086-element/index.md)  
-`       `[`WebSupergoo.ABCpdf14.Elements.ShadingElement`](../1191-shadingelement/index.md)  
-`          WebSupergoo.ABCpdf14.Elements.Type7ShadingElement`
+- System.Object
+  - [WebSupergoo.ABCpdf14.Elements.Element](../../01-base/1086-element/index.md)
+    - [WebSupergoo.ABCpdf14.Elements.ShadingElement](../1191-shadingelement/index.md)
+      - **WebSupergoo.ABCpdf14.Elements.Type7ShadingElement**
 
 ## Methods
 
 | Method | Description |
 | --- | --- |
 | [Type7ShadingElement](1-methods/01-type7shadingelement.md) | Create a new Type7ShadingElement. |
-|  | [inherited methods...](../1191-shadingelement/index.md) |
+
+Inherited methods: [ShadingElement](../1191-shadingelement/index.md).
 
 ## Properties
 
@@ -36,4 +37,5 @@ The optional Function entry allows per-corner tint values instead of full color 
 | [EntryDecode](2-properties/04-entrydecode.md) | Represents the "Decode" entry of the type 7 shading dictionary object. |
 | [EntryFunction](2-properties/05-entryfunction.md) | Represents the "Function" entry of the type 7 shading dictionary object. |
 | [EntryBitsPerFlag](2-properties/06-entrybitsperflag.md) | Represents the "BitsPerFlag" entry of the type 7 shading dictionary object. |
-|  | [inherited properties...](../1191-shadingelement/index.md) |
+
+Inherited properties: [ShadingElement](../1191-shadingelement/index.md).

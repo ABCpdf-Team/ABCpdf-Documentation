@@ -22,17 +22,18 @@ A conforming writer must not write any bytes between the stream keyword and the 
 
 Stream filters defined in PDF include FlateDecode (zlib/deflate compression), LZWDecode, ASCIIHexDecode, ASCII85Decode, RunLengthDecode, CCITTFaxDecode, JBIG2Decode, DCTDecode, and JPXDecode. PDF 2.0 adds no new filters but deprecates LZWDecode for new content.
 
-`System.Object`  
-`    `[`WebSupergoo.ABCpdf14.Elements.Element`](../../01-base/1086-element/index.md)  
-`       WebSupergoo.ABCpdf14.Elements.StreamElement`  
-`          `[`WebSupergoo.ABCpdf14.Elements.TextStreamElement`](../0018-textstreamelement/index.md)
+- System.Object
+  - [WebSupergoo.ABCpdf14.Elements.Element](../../01-base/1086-element/index.md)
+    - **WebSupergoo.ABCpdf14.Elements.StreamElement**
+      - [WebSupergoo.ABCpdf14.Elements.TextStreamElement](../0018-textstreamelement/index.md)
 
 ## Methods
 
 | Method | Description |
 | --- | --- |
 | [StreamElement](1-methods/01-streamelement.md) | Create a new StreamElement. |
-|  | [inherited methods...](../../01-base/1086-element/index.md) |
+
+Inherited methods: [Element](../../01-base/1086-element/index.md).
 
 ## Properties
 
@@ -45,4 +46,5 @@ Stream filters defined in PDF include FlateDecode (zlib/deflate compression), LZ
 | [EntryFFilter](2-properties/05-entryffilter.md) | Represents the "FFilter" entry of the stream object. |
 | [EntryFDecodeParms](2-properties/06-entryfdecodeparms.md) | Represents the "FDecodeParms" entry of the stream object. |
 | [EntryDL](2-properties/07-entrydl.md) | Represents the "DL" entry of the stream object. |
-|  | [inherited properties...](../../01-base/1086-element/index.md) |
+
+Inherited properties: [Element](../../01-base/1086-element/index.md).

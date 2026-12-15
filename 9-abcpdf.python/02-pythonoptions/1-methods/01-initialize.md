@@ -4,14 +4,16 @@ Initializes the Python engine.
 
 ## Syntax
 
-*C#*
+```csharp
+bool Initialize(PythonEnvironment env, string pythonDLL)
+```
 
-`bool Initialize(`[`PythonEnvironment`](../../01-pythonenvironment/index.md)` env, string pythonDLL)`
+Types: [PythonEnvironment](../../01-pythonenvironment/index.md)
 
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | env | The Python environment. |
 | pythonDLL | The file path to the Python DLL/shared library for setting up the Python environment. Pass null for auto-detection. |
 | return | Whether the engine is newly set up. It returns false if the engine has already been set up. |

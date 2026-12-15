@@ -11,7 +11,7 @@ void ToGrayscale()
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | none |  |
 
 ## Notes
@@ -37,5 +37,5 @@ im.PixMap.ToGrayscale();
 doc.Save("pixmaptograyscale.pdf");
 ```
 
-![pixmaptograyscale.pdf](../../../images/pdf/pixmaptograyscale.pdf.png)  
+![pixmaptograyscale.pdf](../../../images/pdf/pixmaptograyscale.pdf.png)\
 pixmaptograyscale.pdf

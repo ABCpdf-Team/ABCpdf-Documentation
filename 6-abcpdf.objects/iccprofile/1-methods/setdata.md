@@ -8,14 +8,12 @@ Set the raw binary content of the stream.
 override void SetData(byte[] value)
 ```
 
-*C#*
-
-⚠ `may throw Exception()`
+Throws: Exception.
 
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | value | The raw binary content of the stream. |
 
 ## Notes

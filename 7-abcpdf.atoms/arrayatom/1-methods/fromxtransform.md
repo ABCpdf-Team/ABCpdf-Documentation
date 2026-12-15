@@ -4,14 +4,16 @@ Create an ArrayAtom from a XTransform representation
 
 ## Syntax
 
-*C#*
+```csharp
+static ArrayAtom FromXTransform(XTransform value)
+```
 
-`static `[`ArrayAtom`](../index.md)` FromXTransform(`[`XTransform`](../../../5-abcpdf/xtransform/index.md)` value)`
+Types: [ArrayAtom](../index.md), [XTransform](../../../5-abcpdf/xtransform/index.md)
 
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | value | The XTransform representing the value of the object. |
 
 ## Notes

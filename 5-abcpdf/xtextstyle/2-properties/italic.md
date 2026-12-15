@@ -25,5 +25,5 @@ doc.AddText(text);
 doc.Save("styleitalic.pdf");
 ```
 
-![styleitalic.pdf](../../../images/pdf/styleitalic.pdf.png)  
+![styleitalic.pdf](../../../images/pdf/styleitalic.pdf.png)\
 styleitalic.pdf

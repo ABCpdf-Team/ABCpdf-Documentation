@@ -4,14 +4,16 @@ Get all the eForm fields in the document.
 
 ## Syntax
 
-*C#*
+```csharp
+IndirectObject[] GetFields()
+```
 
-[`IndirectObject`](../../1-indirectobject/index.md)`[] GetFields()`
+Types: [IndirectObject](../../1-indirectobject/index.md)
 
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | return | All the eForm fields in the document. |
 
 ## Notes

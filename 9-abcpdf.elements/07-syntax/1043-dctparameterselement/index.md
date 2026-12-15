@@ -12,21 +12,23 @@ The ColorTransform entry controls the color space transformation applied before 
 
 Most JPEG images embedded in PDFs do not require an explicit DCT parameter dictionary because the JPEG data stream itself carries the necessary metadata. The parameter dictionary is needed only when the default color transform behaviour must be overridden.
 
-`System.Object`  
-`    `[`WebSupergoo.ABCpdf14.Elements.Element`](../../01-base/1086-element/index.md)  
-`       `[`WebSupergoo.ABCpdf14.Elements.ParameterElement`](../0012-parameterelement/index.md)  
-`          WebSupergoo.ABCpdf14.Elements.DctParametersElement`
+- System.Object
+  - [WebSupergoo.ABCpdf14.Elements.Element](../../01-base/1086-element/index.md)
+    - [WebSupergoo.ABCpdf14.Elements.ParameterElement](../0012-parameterelement/index.md)
+      - **WebSupergoo.ABCpdf14.Elements.DctParametersElement**
 
 ## Methods
 
 | Method | Description |
 | --- | --- |
 | [DctParametersElement](1-methods/01-dctparameterselement.md) | Create a new DctParametersElement. |
-|  | [inherited methods...](../0012-parameterelement/index.md) |
+
+Inherited methods: [ParameterElement](../0012-parameterelement/index.md).
 
 ## Properties
 
 | Property | Description |
 | --- | --- |
 | [EntryColorTransform](2-properties/01-entrycolortransform.md) | Represents the "ColorTransform" entry of the dct parameters object. |
-|  | [inherited properties...](../0012-parameterelement/index.md) |
+
+Inherited properties: [ParameterElement](../0012-parameterelement/index.md).

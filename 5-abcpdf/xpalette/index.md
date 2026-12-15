@@ -4,10 +4,8 @@ A palette of different colors that may be used.
 
 This class allows you to specify how to select colors when image colors are reduced, for example when exporting as an indexed color image.
 
-```
-System.Object
-    WebSupergoo.ABCpdf14.XPalette
-```
+- System.Object
+  - **WebSupergoo.ABCpdf14.XPalette**
 
 ## Methods
 

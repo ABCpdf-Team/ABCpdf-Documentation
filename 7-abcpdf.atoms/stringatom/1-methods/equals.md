@@ -4,14 +4,16 @@ Test whether the two StringAtoms are the same
 
 ## Syntax
 
-*C#*
+```csharp
+bool Equals(StringAtom other)
+```
 
-`bool Equals(`[`StringAtom`](../index.md)` other)`
+Types: [StringAtom](../index.md)
 
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | other | The StringAtom to test against. |
 
 ## Notes

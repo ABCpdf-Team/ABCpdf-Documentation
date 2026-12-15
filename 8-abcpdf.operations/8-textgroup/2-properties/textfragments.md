@@ -2,7 +2,7 @@
 
 | Type | Default | Read Only | Description |
 | --- | --- | --- | --- |
-| `IList<`[`TextFragment`](../../8-textfragment/index.md)`>` | n/a | Yes | The text fragments in the group. |
+| IList<[`TextFragment`](../../8-textfragment/index.md)> | n/a | Yes | The text fragments in the group. |
 
 ## Notes
 

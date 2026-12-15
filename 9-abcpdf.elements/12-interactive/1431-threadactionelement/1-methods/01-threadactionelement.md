@@ -4,17 +4,19 @@ Create a new [ThreadActionElement](../index.md).
 
 ## Syntax
 
-*C#*
+```csharp
+ThreadActionElement()
+ThreadActionElement(Atom atom, IndirectObject host)
+ThreadActionElement(IndirectObject obj)
+ThreadActionElement(Element relation, CreationOptions options = CreationOptions.Default)
+```
 
-[`ThreadActionElement`](../index.md)`()`  
-[`ThreadActionElement`](../index.md)`(Atom atom, IndirectObject host)`  
-[`ThreadActionElement`](../index.md)`(IndirectObject obj)`  
-[`ThreadActionElement`](../index.md)`(`[`Element`](../../../01-base/1086-element/index.md)` relation, CreationOptions options = CreationOptions.Default)`
+Types: [ThreadActionElement](../index.md), [Element](../../../01-base/1086-element/index.md)
 
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | atom | The Atom to be assigned to this [Element](../../../01-base/1086-element/index.md). |
 | host | An IndirectObject. This can be any IndirectObject from the Soup but ideally should be one closely associated with the Atom. |
 | obj | The IndirectObject to be assigned to this [Element](../../../01-base/1086-element/index.md). |

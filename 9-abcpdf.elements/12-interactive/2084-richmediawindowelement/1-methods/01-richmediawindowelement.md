@@ -4,17 +4,19 @@ Create a new [RichMediaWindowElement](../index.md).
 
 ## Syntax
 
-*C#*
+```csharp
+RichMediaWindowElement()
+RichMediaWindowElement(Atom atom, IndirectObject host)
+RichMediaWindowElement(IndirectObject obj)
+RichMediaWindowElement(Element relation, CreationOptions options = CreationOptions.Default)
+```
 
-[`RichMediaWindowElement`](../index.md)`()`  
-[`RichMediaWindowElement`](../index.md)`(Atom atom, IndirectObject host)`  
-[`RichMediaWindowElement`](../index.md)`(IndirectObject obj)`  
-[`RichMediaWindowElement`](../index.md)`(`[`Element`](../../../01-base/1086-element/index.md)` relation, CreationOptions options = CreationOptions.Default)`
+Types: [RichMediaWindowElement](../index.md), [Element](../../../01-base/1086-element/index.md)
 
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | atom | The Atom to be assigned to this [Element](../../../01-base/1086-element/index.md). |
 | host | An IndirectObject. This can be any IndirectObject from the Soup but ideally should be one closely associated with the Atom. |
 | obj | The IndirectObject to be assigned to this [Element](../../../01-base/1086-element/index.md). |

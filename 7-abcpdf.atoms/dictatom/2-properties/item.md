@@ -2,9 +2,9 @@
 
 | Type | Default | Read Only | Description |
 | --- | --- | --- | --- |
-| [`Atom`](../../1-atom/index.md)` this[string name]`<br>`int this[string name, int def]`<br>`double this[string name, double def]`<br>`string this[string name, string def]`<br>`string this[string name, Enum def]` | n/a | No | Get or set the entry with the specified name. |
+| `Atom this[string name]`<br>`int this[string name, int def]`<br>`double this[string name, double def]`<br>`string this[string name, string def]`<br>`string this[string name, Enum def]`<br>Types: [Atom](../../1-atom/index.md) | n/a | No | Get or set the entry with the specified name. |
 
-⚠ `may throw ArgumentNullException()`
+Throws: ArgumentNullException.
 
 ## Notes
 

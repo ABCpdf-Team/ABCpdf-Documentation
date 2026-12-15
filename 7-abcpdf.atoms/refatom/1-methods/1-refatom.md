@@ -4,15 +4,17 @@ Construct a RefAtom.
 
 ## Syntax
 
-*C#*
+```csharp
+RefAtom()
+RefAtom(IndirectObject value)
+```
 
-[`RefAtom`](../index.md)`()`  
-[`RefAtom`](../index.md)`(IndirectObject value)`
+Types: [RefAtom](../index.md)
 
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | value | The initial IndirectObject that the Atom should point to. |
 
 ## Notes

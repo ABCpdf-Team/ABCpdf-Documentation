@@ -8,9 +8,9 @@ This class represents the embedded font stream dictionary. This is definitively 
 
 This class is always an indirect object because it is also a StreamElement and these are always indirect objects.
 
-`System.Object`  
-`    `[`WebSupergoo.ABCpdf14.Elements.Element`](../../01-base/1086-element/index.md)  
-`       WebSupergoo.ABCpdf14.Elements.EmbeddedFontStreamElement`
+- System.Object
+  - [WebSupergoo.ABCpdf14.Elements.Element](../../01-base/1086-element/index.md)
+    - **WebSupergoo.ABCpdf14.Elements.EmbeddedFontStreamElement**
 
 An embedded font stream carries the binary data of a font program. The stream dictionary extends the standard stream structure with entries that describe the internal layout of the font data.
 
@@ -25,7 +25,8 @@ The stream body may be compressed using any standard PDF filter. The Length entr
 | Method | Description |
 | --- | --- |
 | [EmbeddedFontStreamElement](1-methods/01-embeddedfontstreamelement.md) | Create a new EmbeddedFontStreamElement. |
-|  | [inherited methods...](../../01-base/1086-element/index.md) |
+
+Inherited methods: [Element](../../01-base/1086-element/index.md).
 
 ## Properties
 
@@ -36,4 +37,5 @@ The stream body may be compressed using any standard PDF filter. The Length entr
 | [EntryLength2](2-properties/03-entrylength2.md) | Represents the "Length2" entry of the embedded font stream dictionary object. |
 | [EntryLength3](2-properties/04-entrylength3.md) | Represents the "Length3" entry of the embedded font stream dictionary object. |
 | [EntrySubtype](2-properties/05-entrysubtype.md) | Represents the "Subtype" entry of the embedded font stream dictionary object. |
-|  | [inherited properties...](../../01-base/1086-element/index.md) |
+
+Inherited properties: [Element](../../01-base/1086-element/index.md).

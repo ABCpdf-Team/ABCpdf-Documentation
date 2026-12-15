@@ -31,5 +31,5 @@ doc.AddText("Negative CharSpacing");
 doc.Save("stylecspace.pdf");
 ```
 
-![stylecspace.pdf](../../../images/pdf/stylecspace.pdf.png)  
+![stylecspace.pdf](../../../images/pdf/stylecspace.pdf.png)\
 stylecspace.pdf

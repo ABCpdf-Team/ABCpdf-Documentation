@@ -75,34 +75,34 @@ void function() {
 }
 ```
 
-![Original Image](images/astroflag.jpg)  
+![Original Image](images/astroflag.jpg)\
 Original Image
 
-![Unsharp Mask Default Settings](images/unsharp/default.jpg)  
+![Unsharp Mask Default Settings](images/unsharp/default.jpg)\
 Unsharp Mask Default Settings
 
-![Original Image](images/bouy2.jpg)  
+![Original Image](images/bouy2.jpg)\
 Original Image
 
-![Unsharp Mask Default Settings](images/unsharp/bouy.jpg)  
+![Unsharp Mask Default Settings](images/unsharp/bouy.jpg)\
 Unsharp Mask Default Settings
 
-![Original Image](images/bouy.jpg)  
+![Original Image](images/bouy.jpg)\
 Original Image
 
-![Unsharp Mask Default Settings](images/unsharp/noisybouy.jpg)  
+![Unsharp Mask Default Settings](images/unsharp/noisybouy.jpg)\
 Unsharp Mask Default Settings
 
 The following examples show how the parameters can change the effect produced.
 
-![Unsharp Mask Default Settings](images/unsharp/default.jpg)  
+![Unsharp Mask Default Settings](images/unsharp/default.jpg)\
 Unsharp Mask Default Settings
 
-![Unsharp Mask Amount =140](images/unsharp/a140.jpg)  
+![Unsharp Mask Amount =140](images/unsharp/a140.jpg)\
 Unsharp Mask Amount =140
 
-![Unsharp Mask Amount =140 Radius = 6](images/unsharp/a140r6.jpg)  
+![Unsharp Mask Amount =140 Radius = 6](images/unsharp/a140r6.jpg)\
 Unsharp Mask Amount =140 Radius = 6
 
-![Unsharp Mask Amount =140 Radius = 6 Threshold = 40](images/unsharp/a140r6t40.jpg)  
+![Unsharp Mask Amount =140 Radius = 6 Threshold = 40](images/unsharp/a140r6t40.jpg)\
 Unsharp Mask Amount =140 Radius = 6 Threshold = 40

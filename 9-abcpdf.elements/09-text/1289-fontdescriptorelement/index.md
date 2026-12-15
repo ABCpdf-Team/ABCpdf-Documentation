@@ -12,9 +12,9 @@ This class represents the font descriptor. This is definitively detailed in:.
 
 This class is always an indirect object because CIDFontElement.EntryFontDescriptor, TrueTypeFontElement.EntryFontDescriptor, Type1FontElement.EntryFontDescriptor and Type3FontElement.EntryFontDescriptor require it to be so.
 
-`System.Object`  
-`    `[`WebSupergoo.ABCpdf14.Elements.Element`](../../01-base/1086-element/index.md)  
-`       WebSupergoo.ABCpdf14.Elements.FontDescriptorElement`
+- System.Object
+  - [WebSupergoo.ABCpdf14.Elements.Element](../../01-base/1086-element/index.md)
+    - **WebSupergoo.ABCpdf14.Elements.FontDescriptorElement**
 
 A font descriptor carries the metric and structural properties of a font as a whole. It complements the per-glyph width data in the font dictionary with font-level measurements that viewers use for layout, substitution, and text extraction.
 
@@ -35,7 +35,8 @@ CharSet lists the glyph names present in a Type 1 font subset. It is a PDF strin
 | Method | Description |
 | --- | --- |
 | [FontDescriptorElement](1-methods/01-fontdescriptorelement.md) | Create a new FontDescriptorElement. |
-|  | [inherited methods...](../../01-base/1086-element/index.md) |
+
+Inherited methods: [Element](../../01-base/1086-element/index.md).
 
 ## Properties
 
@@ -67,4 +68,5 @@ CharSet lists the glyph names present in a Type 1 font subset. It is a PDF strin
 | [EntryLang](2-properties/24-entrylang.md) | Represents the "Lang" entry of the font descriptor object. |
 | [EntryFD](2-properties/25-entryfd.md) | Represents the "FD" entry of the font descriptor object. |
 | [EntryCIDSet](2-properties/26-entrycidset.md) | Represents the "CIDSet" entry of the font descriptor object. |
-|  | [inherited properties...](../../01-base/1086-element/index.md) |
+
+Inherited properties: [Element](../../01-base/1086-element/index.md).

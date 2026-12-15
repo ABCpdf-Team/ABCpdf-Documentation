@@ -11,7 +11,7 @@ int TextWidth(string text)
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | text | The text |
 | return | The width of the text in 1000ths. |
 

@@ -11,7 +11,7 @@ bool ReusesApplication(ImportApplicationType app)
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | app | The import [application](../2-properties/application.md). |
 | return | Whether the application process is to be kept running and reused. |
 

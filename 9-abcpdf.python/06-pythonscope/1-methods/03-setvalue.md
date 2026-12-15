@@ -13,16 +13,16 @@ void SetValue(string name, ulong value)
 void SetValue(string name, double value)
 ```
 
-*C#*
+Throws:
 
-⚠ `ObjectDisposedException: Thrown when this PythonScope has been disposed of.`  
-⚠ `ArgumentNullException: Thrown when name is null.`  
-⚠ `ArgumentException: Thrown when name is not a valid Python identifier.`
+- ObjectDisposedException: Thrown when this PythonScope has been disposed of.
+- ArgumentNullException: Thrown when name is null.
+- ArgumentException: Thrown when name is not a valid Python identifier.
 
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | name | The name of the variable. |
 | value | The value of the variable. If it is null, None is used. |
 

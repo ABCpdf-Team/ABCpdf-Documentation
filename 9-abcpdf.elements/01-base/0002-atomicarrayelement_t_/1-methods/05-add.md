@@ -11,7 +11,7 @@ void Add(T value)
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | value | The value. |
 
 ## Notes

@@ -4,10 +4,8 @@ Web page operation used to import HTML or URLs into a complete multi-page docume
 
 Only the ABCChrome engines support this functionality. Later versions of ABCChrome are much superior to earlier ones.
 
-```
-System.Object
-   WebSupergoo.ABCpdf14.Operations.WebPageOperation
-```
+- System.Object
+  - **WebSupergoo.ABCpdf14.Operations.WebPageOperation**
 
 ## Methods
 

@@ -4,14 +4,16 @@ Add a particular type of resource
 
 ## Syntax
 
-*C#*
+```csharp
+string AddResource(IndirectObject resource, string type, string name)
+```
 
-`string AddResource(`[`IndirectObject`](../../1-indirectobject/index.md)` resource, string type, string name)`
+Types: [IndirectObject](../../1-indirectobject/index.md)
 
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | resource | The resource to be added. |
 | type | The type of resource. |
 | name | The format of the name that should be used. |

@@ -4,16 +4,18 @@ Create a [VirtualPageOperation](../index.md).
 
 ## Syntax
 
-*C#*
+```csharp
+VirtualPageOperation(Doc doc)
+VirtualPageOperation(Doc doc, double width, double height)
+VirtualPageOperation(Doc doc, XRect rect)
+```
 
-[`VirtualPageOperation`](../index.md)`(Doc doc)`  
-[`VirtualPageOperation`](../index.md)`(Doc doc, double width, double height)`  
-[`VirtualPageOperation`](../index.md)`(Doc doc, XRect rect)`
+Types: [VirtualPageOperation](../index.md)
 
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | doc | The Doc for which the page is intended. |
 | width | The width of the page in points. |
 | height | The height of the page in points. |

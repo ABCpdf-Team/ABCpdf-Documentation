@@ -4,15 +4,17 @@ Get a dictionary mapping the names of a particular type of resource to Atoms.
 
 ## Syntax
 
-*C#*
+```csharp
+IDictionary<string, Atom> GetResourceMap(string type)
+IDictionary<string, Atom> GetResourceMap(string type, bool includeXObj, bool includePatterns, ISet<int> skip, ISet<Atom> set)
+```
 
-`IDictionary<string, `[`Atom`](../../../7-abcpdf.atoms/1-atom/index.md)`> GetResourceMap(string type)`  
-`IDictionary<string, `[`Atom`](../../../7-abcpdf.atoms/1-atom/index.md)`> GetResourceMap(string type, bool includeXObj, bool includePatterns, ISet<int> skip, ISet<`[`Atom`](../../../7-abcpdf.atoms/1-atom/index.md)`> set)`
+Types: [Atom](../../../7-abcpdf.atoms/1-atom/index.md)
 
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | type | The type of resource to be indexed. |
 | includeXObj | Whether to include resources from other Form XObjects referenced from this one. |
 | includePatterns | Whether to include resources from Patterns referenced from this Form XObject. |

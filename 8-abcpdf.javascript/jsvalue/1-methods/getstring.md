@@ -8,14 +8,12 @@ Gets the String value of this string.
 string GetString()
 ```
 
-*C#*
-
-⚠ `may throw Exception()`
+Throws: Exception.
 
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | return | The String value. |
 
 ## Notes

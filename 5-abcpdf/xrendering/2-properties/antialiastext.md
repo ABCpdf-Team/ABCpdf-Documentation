@@ -49,5 +49,5 @@ doc.Rendering.DotsPerInch = 36;
 doc.Rendering.Save("RenderingAntiAliasText.png");
 ```
 
-![RenderingAntiAliasText.png](../../../images/pdf/RenderingAntiAliasText.png)  
+![RenderingAntiAliasText.png](../../../images/pdf/RenderingAntiAliasText.png)\
 RenderingAntiAliasText.png

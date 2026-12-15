@@ -8,14 +8,12 @@ Gets the Boolean value of this Boolean value.
 bool GetBooleanBool()
 ```
 
-*C#*
-
-⚠ `may throw Exception()`
+Throws: Exception.
 
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | return | The Boolean value. |
 
 ## Notes

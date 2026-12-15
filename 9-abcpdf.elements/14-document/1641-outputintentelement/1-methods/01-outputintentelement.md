@@ -4,17 +4,19 @@ Create a new [OutputIntentElement](../index.md).
 
 ## Syntax
 
-*C#*
+```csharp
+OutputIntentElement()
+OutputIntentElement(Atom atom, IndirectObject host)
+OutputIntentElement(IndirectObject obj)
+OutputIntentElement(Element relation, CreationOptions options = CreationOptions.Default)
+```
 
-[`OutputIntentElement`](../index.md)`()`  
-[`OutputIntentElement`](../index.md)`(Atom atom, IndirectObject host)`  
-[`OutputIntentElement`](../index.md)`(IndirectObject obj)`  
-[`OutputIntentElement`](../index.md)`(`[`Element`](../../../01-base/1086-element/index.md)` relation, CreationOptions options = CreationOptions.Default)`
+Types: [OutputIntentElement](../index.md), [Element](../../../01-base/1086-element/index.md)
 
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | atom | The Atom to be assigned to this [Element](../../../01-base/1086-element/index.md). |
 | host | An IndirectObject. This can be any IndirectObject from the Soup but ideally should be one closely associated with the Atom. |
 | obj | The IndirectObject to be assigned to this [Element](../../../01-base/1086-element/index.md). |

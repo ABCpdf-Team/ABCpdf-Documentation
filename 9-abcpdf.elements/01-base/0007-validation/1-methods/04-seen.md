@@ -11,7 +11,7 @@ virtual void Seen(RefAtom refAtom)
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | refAtom | The RefAtom. |
 
 ## Notes

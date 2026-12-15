@@ -4,17 +4,19 @@ Create a new [MediaClipElement](../index.md).
 
 ## Syntax
 
-*C#*
+```csharp
+MediaClipElement()
+MediaClipElement(Atom atom, IndirectObject host)
+MediaClipElement(IndirectObject obj)
+MediaClipElement(Element relation, CreationOptions options = CreationOptions.Default)
+```
 
-[`MediaClipElement`](../index.md)`()`  
-[`MediaClipElement`](../index.md)`(Atom atom, IndirectObject host)`  
-[`MediaClipElement`](../index.md)`(IndirectObject obj)`  
-[`MediaClipElement`](../index.md)`(`[`Element`](../../../01-base/1086-element/index.md)` relation, CreationOptions options = CreationOptions.Default)`
+Types: [MediaClipElement](../index.md), [Element](../../../01-base/1086-element/index.md)
 
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | atom | The Atom to be assigned to this [Element](../../../01-base/1086-element/index.md). |
 | host | An IndirectObject. This can be any IndirectObject from the Soup but ideally should be one closely associated with the Atom. |
 | obj | The IndirectObject to be assigned to this [Element](../../../01-base/1086-element/index.md). |

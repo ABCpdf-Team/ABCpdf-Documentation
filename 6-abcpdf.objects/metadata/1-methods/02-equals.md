@@ -4,14 +4,16 @@ Test whether the two [Metadata](../index.md) objects are the same
 
 ## Syntax
 
-*C#*
+```csharp
+bool Equals(Metadata other)
+```
 
-`bool Equals(`[`Metadata`](../index.md)` other)`
+Types: [Metadata](../index.md)
 
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | other | The [Metadata](../index.md) to test against. |
 | return | Whether the [Metadata](../index.md) objects are equal. |
 

@@ -2,7 +2,7 @@
 
 | Type | Default Value | Read Only | Description |
 | --- | --- | --- | --- |
-| [`ArrayElement`](../../../01-base/0001-arrayelement_t_/index.md)`<`[`MediaPlayerInfoElement`](../../1511-mediaplayerinfoelement/index.md)`>` | null | No | Represents the "A" entry of the media players dictionary object. |
+| [`ArrayElement`](../../../01-base/0001-arrayelement_t_/index.md)<[`MediaPlayerInfoElement`](../../1511-mediaplayerinfoelement/index.md)> | null | No | Represents the "A" entry of the media players dictionary object. |
 
 ## Notes
 

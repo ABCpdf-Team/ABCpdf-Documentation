@@ -6,15 +6,13 @@ Each TextFragment spans a part of a PDF stream drawing operator. The part may be
 
 For example the PDF text drawing operator "(Once upon a time) Tj" draws that text. If you search for the word "upon" the TextFragment which is returned will reference the complete operator via the [StreamOffset](2-properties/streamoffset.md) and [StreamLength](2-properties/streamlength.md) properties but properties like the [Text](2-properties/text.md) and [Rect](2-properties/rect.md) will span only the word "upon" within that operator.
 
-```
-System.Object
-    WebSupergoo.ABCpdf14.Operations.TextFragment
-```
+- System.Object
+  - **WebSupergoo.ABCpdf14.Operations.TextFragment**
 
 ## Methods
 
 | Method | Description |
-| :---: | --- |
+| --- | --- |
 | [Focus](1-methods/focus.md) | Prepare document for drawing at the fragment location. |
 
 ## Properties

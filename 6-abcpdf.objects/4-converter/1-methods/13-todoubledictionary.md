@@ -4,14 +4,16 @@ Attempts to convert a DictAtom into a Dictionary of doubles, resolving any refer
 
 ## Syntax
 
-*C#*
+```csharp
+Dictionary<string, double> ToDoubleDictionary(Atom atom, double def)
+```
 
-`Dictionary<string, double> ToDoubleDictionary(`[`Atom`](../../../7-abcpdf.atoms/1-atom/index.md)` atom, double def)`
+Types: [Atom](../../../7-abcpdf.atoms/1-atom/index.md)
 
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | atom | The [DictAtom](../../../7-abcpdf.atoms/dictatom/index.md) from which to obtain the values. |
 | def | A default value for any entries which could not be converted to the correct type. |
 | return | The dictionary. |

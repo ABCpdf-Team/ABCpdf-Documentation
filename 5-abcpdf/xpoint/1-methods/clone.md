@@ -4,14 +4,16 @@ Creates a deep copy of the current XPoint.
 
 ## Syntax
 
-*C#*
+```csharp
+XPoint Clone()
+```
 
-[`XPoint`](../index.md)` Clone()`
+Types: [XPoint](../index.md)
 
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | return | The newly created copy. |
 
 ## Notes

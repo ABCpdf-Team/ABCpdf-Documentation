@@ -12,21 +12,23 @@ JBIG2 can achieve significantly better compression than CCITT Group 4 for text a
 
 The JBIG2Globals entry references a stream containing global segments that are shared across multiple JBIG2 streams in the document. Using a global segment avoids repeating the symbol dictionary in every page stream.
 
-`System.Object`  
-`    `[`WebSupergoo.ABCpdf14.Elements.Element`](../../01-base/1086-element/index.md)  
-`       `[`WebSupergoo.ABCpdf14.Elements.ParameterElement`](../0012-parameterelement/index.md)  
-`          WebSupergoo.ABCpdf14.Elements.Jbig2ParametersElement`
+- System.Object
+  - [WebSupergoo.ABCpdf14.Elements.Element](../../01-base/1086-element/index.md)
+    - [WebSupergoo.ABCpdf14.Elements.ParameterElement](../0012-parameterelement/index.md)
+      - **WebSupergoo.ABCpdf14.Elements.Jbig2ParametersElement**
 
 ## Methods
 
 | Method | Description |
 | --- | --- |
 | [Jbig2ParametersElement](1-methods/01-jbig2parameterselement.md) | Create a new Jbig2ParametersElement. |
-|  | [inherited methods...](../0012-parameterelement/index.md) |
+
+Inherited methods: [ParameterElement](../0012-parameterelement/index.md).
 
 ## Properties
 
 | Property | Description |
 | --- | --- |
 | [EntryJBIG2Globals](2-properties/01-entryjbig2globals.md) | Represents the "JBIG2Globals" entry of the jbig2 parameters object. |
-|  | [inherited properties...](../0012-parameterelement/index.md) |
+
+Inherited properties: [ParameterElement](../0012-parameterelement/index.md).

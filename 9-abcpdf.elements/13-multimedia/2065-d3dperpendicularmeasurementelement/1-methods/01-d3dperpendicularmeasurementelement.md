@@ -4,17 +4,19 @@ Create a new [D3DPerpendicularMeasurementElement](../index.md).
 
 ## Syntax
 
-*C#*
+```csharp
+D3DPerpendicularMeasurementElement()
+D3DPerpendicularMeasurementElement(Atom atom, IndirectObject host)
+D3DPerpendicularMeasurementElement(IndirectObject obj)
+D3DPerpendicularMeasurementElement(Element relation, CreationOptions options = CreationOptions.Default)
+```
 
-[`D3DPerpendicularMeasurementElement`](../index.md)`()`  
-[`D3DPerpendicularMeasurementElement`](../index.md)`(Atom atom, IndirectObject host)`  
-[`D3DPerpendicularMeasurementElement`](../index.md)`(IndirectObject obj)`  
-[`D3DPerpendicularMeasurementElement`](../index.md)`(`[`Element`](../../../01-base/1086-element/index.md)` relation, CreationOptions options = CreationOptions.Default)`
+Types: [D3DPerpendicularMeasurementElement](../index.md), [Element](../../../01-base/1086-element/index.md)
 
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | atom | The Atom to be assigned to this [Element](../../../01-base/1086-element/index.md). |
 | host | An IndirectObject. This can be any IndirectObject from the Soup but ideally should be one closely associated with the Atom. |
 | obj | The IndirectObject to be assigned to this [Element](../../../01-base/1086-element/index.md). |

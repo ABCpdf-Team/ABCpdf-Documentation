@@ -18,17 +18,18 @@ The 3DA entry references a 3D activation dictionary that controls when and how t
 
 The 3DB entry holds the default background colour for the 3D viewport. The 3DU entry controls whether the measurement and markup tools are available. The GEO entry references geospatial data associated with the 3D model.
 
-`System.Object`  
-`    `[`WebSupergoo.ABCpdf14.Elements.Element`](../../01-base/1086-element/index.md)  
-`       `[`WebSupergoo.ABCpdf14.Elements.AnnotationElement`](../../12-interactive/1391-annotationelement/index.md)  
-`          WebSupergoo.ABCpdf14.Elements.D3DAnnotationElement`
+- System.Object
+  - [WebSupergoo.ABCpdf14.Elements.Element](../../01-base/1086-element/index.md)
+    - [WebSupergoo.ABCpdf14.Elements.AnnotationElement](../../12-interactive/1391-annotationelement/index.md)
+      - **WebSupergoo.ABCpdf14.Elements.D3DAnnotationElement**
 
 ## Methods
 
 | Method | Description |
 | --- | --- |
 | [D3DAnnotationElement](1-methods/01-d3dannotationelement.md) | Create a new D3DAnnotationElement. |
-|  | [inherited methods...](../../12-interactive/1391-annotationelement/index.md) |
+
+Inherited methods: [AnnotationElement](../../12-interactive/1391-annotationelement/index.md).
 
 ## Properties
 
@@ -41,4 +42,5 @@ The 3DB entry holds the default background colour for the 3D viewport. The 3DU e
 | [Entry3DB](2-properties/05-entry3db.md) | Represents the "3DB" entry of the 3d annotation object. |
 | [Entry3DU](2-properties/06-entry3du.md) | Represents the "3DU" entry of the 3d annotation object. |
 | [EntryGEO](2-properties/07-entrygeo.md) | Represents the "GEO" entry of the 3d annotation object. |
-|  | [inherited properties...](../../12-interactive/1391-annotationelement/index.md) |
+
+Inherited properties: [AnnotationElement](../../12-interactive/1391-annotationelement/index.md).

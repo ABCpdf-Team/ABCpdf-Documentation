@@ -2,12 +2,10 @@
 
 Allows access to images stored in files or in data. XImages can be added to a document using the [Doc.AddImageObject](../doc/1-methods/addimageobject.md) method.
 
-```
-System.Object
-    WebSupergoo.ABCpdf14.XImage
+- System.Object
+  - **WebSupergoo.ABCpdf14.XImage**
 
 Implements: IDisposable
-```
 
 ## Methods
 

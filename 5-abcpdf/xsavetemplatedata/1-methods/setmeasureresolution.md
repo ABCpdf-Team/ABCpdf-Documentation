@@ -12,7 +12,7 @@ void SetMeasureResolution(double dpiX, double dpiY)
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | dpi | The new measurement resolution in DPI. |
 | dpiX | The new horizontal measurement resolution in DPI. |
 | dpiY | The new vertical measurement resolution in DPI. |

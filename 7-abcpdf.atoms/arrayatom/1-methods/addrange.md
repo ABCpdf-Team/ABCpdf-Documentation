@@ -4,17 +4,19 @@ Adds the elements in the supplied array at the end of this array
 
 ## Syntax
 
-*C#*
+```csharp
+void AddRange(ArrayAtom array)
+void AddRange(ICollection<Atom> collection)
+```
 
-`void AddRange(`[`ArrayAtom`](../index.md)` array)`  
-`void AddRange(ICollection<Atom> collection)`
+Types: [ArrayAtom](../index.md)
 
-⚠ `may throw Exception()`
+Throws: Exception.
 
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | array | The array whose elements should be added. |
 | collection | The collection whose elements shall be added. |
 

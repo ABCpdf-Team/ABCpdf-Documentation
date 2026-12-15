@@ -6,10 +6,10 @@ This class represents the ur transform parameters dictionary. This is definitive
 
 [The ISO PDF Specification, ISO 32000-2:2017 PDF 2.0; Table: 258, page 571.](https://www.iso.org/standard/63534.html)
 
-`System.Object`  
-`    `[`WebSupergoo.ABCpdf14.Elements.Element`](../../01-base/1086-element/index.md)  
-`       `[`WebSupergoo.ABCpdf14.Elements.TransformParametersElement`](../1478-transformparameterselement/index.md)  
-`          WebSupergoo.ABCpdf14.Elements.UrTransformParametersElement`
+- System.Object
+  - [WebSupergoo.ABCpdf14.Elements.Element](../../01-base/1086-element/index.md)
+    - [WebSupergoo.ABCpdf14.Elements.TransformParametersElement](../1478-transformparameterselement/index.md)
+      - **WebSupergoo.ABCpdf14.Elements.UrTransformParametersElement**
 
 A UR transform parameters dictionary describes the usage rights enabled by a UR signature. The Document, Annots, Form, Signature, EF, and P entries each carry arrays of names specifying the rights enabled in that category.
 
@@ -20,7 +20,8 @@ The Msg entry provides a human-readable explanation of the rights granted. The V
 | Method | Description |
 | --- | --- |
 | [UrTransformParametersElement](1-methods/01-urtransformparameterselement.md) | Create a new UrTransformParametersElement. |
-|  | [inherited methods...](../1478-transformparameterselement/index.md) |
+
+Inherited methods: [TransformParametersElement](../1478-transformparameterselement/index.md).
 
 ## Properties
 
@@ -34,4 +35,5 @@ The Msg entry provides a human-readable explanation of the rights granted. The V
 | [EntrySignature](2-properties/06-entrysignature.md) | Represents the "Signature" entry of the ur transform parameters dictionary object. |
 | [EntryEF](2-properties/07-entryef.md) | Represents the "EF" entry of the ur transform parameters dictionary object. |
 | [EntryP](2-properties/08-entryp.md) | Represents the "P" entry of the ur transform parameters dictionary object. |
-|  | [inherited properties...](../1478-transformparameterselement/index.md) |
+
+Inherited properties: [TransformParametersElement](../1478-transformparameterselement/index.md).

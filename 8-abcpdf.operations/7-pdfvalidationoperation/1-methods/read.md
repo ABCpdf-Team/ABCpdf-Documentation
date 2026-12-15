@@ -10,14 +10,12 @@ Doc Read(byte[] data, XReadOptions options)
 Doc Read(Stream stream, XReadOptions options)
 ```
 
-*C#*
-
-⚠ `may throw Exception()`
+Throws: Exception.
 
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | path | The file path to PDF document. |
 | data | The source PDF data. |
 | stream | The source PDF stream. |

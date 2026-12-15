@@ -4,14 +4,16 @@ SwfImportOperation Constructor.
 
 ## Syntax
 
-*C#*
+```csharp
+SwfImportOperation()
+```
 
-[`SwfImportOperation`](../index.md)`()`
+Types: [SwfImportOperation](../index.md)
 
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | none |  |
 
 ## Notes

@@ -8,14 +8,12 @@ Renders a page into a bitmap.
 System.Drawing.Bitmap GetBitmap()
 ```
 
-*C#*
-
-⚠ `may throw Exception()`
+Throws: Exception.
 
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | return | The Bitmap containing the image. |
 
 ## Notes

@@ -16,17 +16,18 @@ The Inks entry describes the image colorants, supporting multi-ink workflows. Th
 
 The Tags entry holds application-specific key-value metadata.
 
-`System.Object`  
-`    `[`WebSupergoo.ABCpdf14.Elements.Element`](../../01-base/1086-element/index.md)  
-`       `[`WebSupergoo.ABCpdf14.Elements.OpiElement`](../1647-opielement/index.md)  
-`          WebSupergoo.ABCpdf14.Elements.Version20OpiElement`
+- System.Object
+  - [WebSupergoo.ABCpdf14.Elements.Element](../../01-base/1086-element/index.md)
+    - [WebSupergoo.ABCpdf14.Elements.OpiElement](../1647-opielement/index.md)
+      - **WebSupergoo.ABCpdf14.Elements.Version20OpiElement**
 
 ## Methods
 
 | Method | Description |
 | --- | --- |
 | [Version20OpiElement](1-methods/01-version20opielement.md) | Create a new Version20OpiElement. |
-|  | [inherited methods...](../1647-opielement/index.md) |
+
+Inherited methods: [OpiElement](../1647-opielement/index.md).
 
 ## Properties
 
@@ -41,4 +42,5 @@ The Tags entry holds application-specific key-value metadata.
 | [EntryInks](2-properties/07-entryinks.md) | Represents the "Inks" entry of the version 2. |
 | [EntryIncludedImageDimensions](2-properties/08-entryincludedimagedimensions.md) | Represents the "IncludedImageDimensions" entry of the version 2. |
 | [EntryIncludedImageQuality](2-properties/09-entryincludedimagequality.md) | Represents the "IncludedImageQuality" entry of the version 2. |
-|  | [inherited properties...](../1647-opielement/index.md) |
+
+Inherited properties: [OpiElement](../1647-opielement/index.md).

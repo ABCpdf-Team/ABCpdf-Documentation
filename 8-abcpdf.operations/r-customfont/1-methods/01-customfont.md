@@ -4,17 +4,19 @@ Create a [CustomFont](../index.md) from a Doc containing one icon per page.
 
 ## Syntax
 
-*C#*
+```csharp
+CustomFont()
+CustomFont(Doc icons, char first)
+```
 
-[`CustomFont`](../index.md)`()`  
-[`CustomFont`](../index.md)`(Doc icons, char first)`
+Types: [CustomFont](../index.md)
 
-⚠ `Exception:`
+Throws: Exception.
 
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | icons | The doc containing the icons |
 | first | The character to be used for the first page. The character is incremented for subsequent pages. |
 
@@ -82,5 +84,5 @@ class CustomFontMaker {
 }
 ```
 
-![emojis.pdf](../../../images/pdf/emojis.pdf.png)  
+![emojis.pdf](../../../images/pdf/emojis.pdf.png)\
 emojis.pdf

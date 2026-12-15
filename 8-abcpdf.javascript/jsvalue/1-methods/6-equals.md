@@ -8,14 +8,12 @@ Determines whether the specified object is strictly equal to this object.
 override bool Equals(object obj)
 ```
 
-*C#*
-
-⚠ `may throw Exception()`
+Throws: Exception.
 
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | obj | The object to compare with this object. |
 | return | Whether the objects are strictly equal. |
 

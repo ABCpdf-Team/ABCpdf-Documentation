@@ -45,10 +45,10 @@ doc.Save("eform.pdf");
 
 Given the following document.
 
-![form.pdf](../images/pdf/form.pdf.png)  
+![form.pdf](../images/pdf/form.pdf.png)\
 form.pdf
 
 This is the kind of output you might expect.
 
-![eform.pdf](../images/pdf/eform.pdf.png)  
+![eform.pdf](../images/pdf/eform.pdf.png)\
 eform.pdf

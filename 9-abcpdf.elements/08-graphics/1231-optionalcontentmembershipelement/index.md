@@ -14,16 +14,17 @@ The P entry defines the policy applied to the listed groups. Policies include Al
 
 The VE entry, added in PDF 2.0, provides a visibility expression tree. This allows arbitrary Boolean combinations of group states using AND, OR, and NOT operators, extending the simpler P-based policy.
 
-`System.Object`  
-`    `[`WebSupergoo.ABCpdf14.Elements.Element`](../../01-base/1086-element/index.md)  
-`       WebSupergoo.ABCpdf14.Elements.OptionalContentMembershipElement`
+- System.Object
+  - [WebSupergoo.ABCpdf14.Elements.Element](../../01-base/1086-element/index.md)
+    - **WebSupergoo.ABCpdf14.Elements.OptionalContentMembershipElement**
 
 ## Methods
 
 | Method | Description |
 | --- | --- |
 | [OptionalContentMembershipElement](1-methods/01-optionalcontentmembershipelement.md) | Create a new OptionalContentMembershipElement. |
-|  | [inherited methods...](../../01-base/1086-element/index.md) |
+
+Inherited methods: [Element](../../01-base/1086-element/index.md).
 
 ## Properties
 
@@ -33,4 +34,5 @@ The VE entry, added in PDF 2.0, provides a visibility expression tree. This allo
 | [EntryOCGs](2-properties/02-entryocgs.md) | Represents the "OCGs" entry of the optional content membership dictionary object. |
 | [EntryP](2-properties/03-entryp.md) | Represents the "P" entry of the optional content membership dictionary object. |
 | [EntryVE](2-properties/04-entryve.md) | Represents the "VE" entry of the optional content membership dictionary object. |
-|  | [inherited properties...](../../01-base/1086-element/index.md) |
+
+Inherited properties: [Element](../../01-base/1086-element/index.md).

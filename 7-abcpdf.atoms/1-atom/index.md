@@ -36,19 +36,19 @@ If you are going to be using Atoms then you will want to download the [Adobe PDF
 > Atom.SetItem(io.Atom, "Border", Atom.FromString("[ 0 0 1 ]"));
 > ```
 
-`System.Object`  
-`    WebSupergoo.ABCpdf14.Atoms.Atom`  
-`       `[`WebSupergoo.ABCpdf14.Atoms.ArrayAtom`](../arrayatom/index.md)  
-`       `[`WebSupergoo.ABCpdf14.Atoms.BoolAtom`](../boolatom/index.md)  
-`       `[`WebSupergoo.ABCpdf14.Atoms.DictAtom`](../dictatom/index.md)  
-`       `[`WebSupergoo.ABCpdf14.Atoms.NameAtom`](../nameatom/index.md)  
-`       `[`WebSupergoo.ABCpdf14.Atoms.NullAtom`](../nullatom/index.md)  
-`       `[`WebSupergoo.ABCpdf14.Atoms.NumAtom`](../numatom/index.md)  
-`       `[`WebSupergoo.ABCpdf14.Atoms.RefAtom`](../refatom/index.md)  
-`       `[`WebSupergoo.ABCpdf14.Atoms.OpAtom`](../opatom/index.md)  
-`       `[`WebSupergoo.ABCpdf14.Atoms.StringAtom`](../stringatom/index.md)
+- System.Object
+  - **WebSupergoo.ABCpdf14.Atoms.Atom**
+    - [WebSupergoo.ABCpdf14.Atoms.ArrayAtom](../arrayatom/index.md)
+    - [WebSupergoo.ABCpdf14.Atoms.BoolAtom](../boolatom/index.md)
+    - [WebSupergoo.ABCpdf14.Atoms.DictAtom](../dictatom/index.md)
+    - [WebSupergoo.ABCpdf14.Atoms.NameAtom](../nameatom/index.md)
+    - [WebSupergoo.ABCpdf14.Atoms.NullAtom](../nullatom/index.md)
+    - [WebSupergoo.ABCpdf14.Atoms.NumAtom](../numatom/index.md)
+    - [WebSupergoo.ABCpdf14.Atoms.RefAtom](../refatom/index.md)
+    - [WebSupergoo.ABCpdf14.Atoms.OpAtom](../opatom/index.md)
+    - [WebSupergoo.ABCpdf14.Atoms.StringAtom](../stringatom/index.md)
 
-`Implements: ICloneable, IDisposable, IEquatable<Atom>, IComparable<Atom>`
+Implements: ICloneable, IDisposable, IEquatable\<Atom>, IComparable\<Atom>
 
 ## Methods
 
@@ -69,9 +69,3 @@ If you are going to be using Atoms then you will want to download the [Adobe PDF
 | [Equals](1-methods/3-equals.md) | Test whether the two Atoms are the same. |
 | [GetHashCode](1-methods/5-gethashcode.md) | A hash code for the Atom. |
 | [ToString](1-methods/tostring.md) | The string representation of the Atom as it would appear in a PDF. |
-
-## Properties
-
-| Property | Description |
-| :---: | --- |
-| none |  |

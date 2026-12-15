@@ -9,14 +9,12 @@ IccProfile(ObjectSoup soup, byte[] data)
 IccProfile(ObjectSoup soup, string path)
 ```
 
-*C#*
-
-⚠ `may throw Exception()`
+Throws: Exception.
 
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | soup | The ObjectSoup to contain the newly created IccProfile. |
 | data | An ICC profile stored in an array of bytes. |
 | path | A path to an ICC file. |

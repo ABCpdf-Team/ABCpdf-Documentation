@@ -2,12 +2,12 @@
 
 A bitmap based image.
 
-`System.Object`  
-`    `[`WebSupergoo.ABCpdf14.Objects.IndirectObject`](../1-indirectobject/index.md)  
-`       `[`WebSupergoo.ABCpdf14.Objects.StreamObject`](../streamobject/index.md)  
-`          WebSupergoo.ABCpdf14.Objects.PixMap`
+- System.Object
+  - [WebSupergoo.ABCpdf14.Objects.IndirectObject](../1-indirectobject/index.md)
+    - [WebSupergoo.ABCpdf14.Objects.StreamObject](../streamobject/index.md)
+      - **WebSupergoo.ABCpdf14.Objects.PixMap**
 
-`Implements: IEquatable<PixMap>`
+Implements: IEquatable\<PixMap>
 
 ## Methods
 

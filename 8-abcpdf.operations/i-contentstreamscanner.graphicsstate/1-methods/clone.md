@@ -4,14 +4,16 @@ Create a deep copy of this graphics state.
 
 ## Syntax
 
-*C#*
+```csharp
+GraphicsState Clone()
+```
 
-[`GraphicsState`](../index.md)` Clone()`
+Types: [GraphicsState](../index.md)
 
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | return | The copy. |
 
 ## Notes

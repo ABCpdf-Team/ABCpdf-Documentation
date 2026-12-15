@@ -11,7 +11,7 @@ int EndTasks(TaskState condition)
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | condition | The way in which to select threads or processes that should be ended. See the notes below for the possible values. |
 | return | The number of selected threads or processes. |
 

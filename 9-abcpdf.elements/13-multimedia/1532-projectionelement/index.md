@@ -12,16 +12,17 @@ For perspective projections, the F and N entries give the far and near clipping 
 
 For orthographic projections, the OS entry gives the orthographic scale factor. The OB entry names the orthographic bounding behaviour.
 
-`System.Object`  
-`    `[`WebSupergoo.ABCpdf14.Elements.Element`](../../01-base/1086-element/index.md)  
-`       WebSupergoo.ABCpdf14.Elements.ProjectionElement`
+- System.Object
+  - [WebSupergoo.ABCpdf14.Elements.Element](../../01-base/1086-element/index.md)
+    - **WebSupergoo.ABCpdf14.Elements.ProjectionElement**
 
 ## Methods
 
 | Method | Description |
 | --- | --- |
 | [ProjectionElement](1-methods/01-projectionelement.md) | Create a new ProjectionElement. |
-|  | [inherited methods...](../../01-base/1086-element/index.md) |
+
+Inherited methods: [Element](../../01-base/1086-element/index.md).
 
 ## Properties
 
@@ -35,4 +36,5 @@ For orthographic projections, the OS entry gives the orthographic scale factor. 
 | [EntryPS](2-properties/06-entryps.md) | Represents the "PS" entry of the projection dictionary object. |
 | [EntryOS](2-properties/07-entryos.md) | Represents the "OS" entry of the projection dictionary object. |
 | [EntryOB](2-properties/08-entryob.md) | Represents the "OB" entry of the projection dictionary object. |
-|  | [inherited properties...](../../01-base/1086-element/index.md) |
+
+Inherited properties: [Element](../../01-base/1086-element/index.md).

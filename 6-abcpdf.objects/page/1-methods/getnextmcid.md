@@ -11,7 +11,7 @@ int GetNextMcid()
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | return | The next MCID. |
 
 ## Notes

@@ -4,7 +4,7 @@
 | --- | --- | --- | --- |
 | `bool` | false | No | Whether to include color information in the output. |
 
-⚠ `may throw Exception()`
+Throws: Exception.
 
 ## Notes
 

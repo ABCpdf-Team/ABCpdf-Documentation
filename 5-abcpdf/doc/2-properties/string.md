@@ -30,5 +30,5 @@ doc.AddText("Black Helvetica again\r\n\r\n");
 doc.Save("savestate.pdf");
 ```
 
-![savestate.pdf](../../../images/pdf/savestate.pdf.png)  
+![savestate.pdf](../../../images/pdf/savestate.pdf.png)\
 savestate.pdf

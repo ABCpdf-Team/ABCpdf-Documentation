@@ -2,7 +2,7 @@
 
 | Type | Default Value | Read Only | Description |
 | --- | --- | --- | --- |
-| [`ArrayElement`](../../../01-base/0001-arrayelement_t_/index.md)`<`[`SourceInformationElement`](../../1631-sourceinformationelement/index.md)`>` | null | No | Represents the "SI" entry of the web capture content set object. |
+| [`ArrayElement`](../../../01-base/0001-arrayelement_t_/index.md)<[`SourceInformationElement`](../../1631-sourceinformationelement/index.md)> | null | No | Represents the "SI" entry of the web capture content set object. |
 
 ## Notes
 

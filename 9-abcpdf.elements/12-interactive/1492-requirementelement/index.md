@@ -6,9 +6,9 @@ This class represents the requirement dictionary. This is definitively detailed 
 
 [The ISO PDF Specification, ISO 32000-2:2017 PDF 2.0; Table: 274, page 603.](https://www.iso.org/standard/63534.html)
 
-`System.Object`  
-`    `[`WebSupergoo.ABCpdf14.Elements.Element`](../../01-base/1086-element/index.md)  
-`       WebSupergoo.ABCpdf14.Elements.RequirementElement`
+- System.Object
+  - [WebSupergoo.ABCpdf14.Elements.Element](../../01-base/1086-element/index.md)
+    - **WebSupergoo.ABCpdf14.Elements.RequirementElement**
 
 A requirement dictionary declares that a PDF file requires a conforming reader to support a specific capability before it can be processed correctly.
 
@@ -19,7 +19,8 @@ The S entry names the requirement subtype. The Penalty entry indicates severity:
 | Method | Description |
 | --- | --- |
 | [RequirementElement](1-methods/01-requirementelement.md) | Create a new RequirementElement. |
-|  | [inherited methods...](../../01-base/1086-element/index.md) |
+
+Inherited methods: [Element](../../01-base/1086-element/index.md).
 
 ## Properties
 
@@ -32,4 +33,5 @@ The S entry names the requirement subtype. The Penalty entry indicates severity:
 | [EntryPenalty](2-properties/05-entrypenalty.md) | Represents the "Penalty" entry of the requirement dictionary object. |
 | [EntryEncrypt](2-properties/06-entryencrypt.md) | Represents the "Encrypt" entry of the requirement dictionary object. |
 | [EntryDigSig](2-properties/07-entrydigsig.md) | Represents the "DigSig" entry of the requirement dictionary object. |
-|  | [inherited properties...](../../01-base/1086-element/index.md) |
+
+Inherited properties: [Element](../../01-base/1086-element/index.md).

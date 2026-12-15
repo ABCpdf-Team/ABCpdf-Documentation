@@ -6,14 +6,10 @@ You can obtain the Python environment using [PythonEnvironment.Current](2-proper
 
 Members are thread-safe as long as this struct is not overwritten asynchronously.
 
-```
-System.ValueType
-   WebSupergoo.ABCpdf14.Python.PythonEnvironment
-```
+- System.ValueType
+  - **WebSupergoo.ABCpdf14.Python.PythonEnvironment**
 
-```
-Implements: IEquatable<PythonEnvironment>, IComparable<PythonEnvironment>
-```
+Implements: IEquatable\<PythonEnvironment>, IComparable\<PythonEnvironment>
 
 ## Methods
 

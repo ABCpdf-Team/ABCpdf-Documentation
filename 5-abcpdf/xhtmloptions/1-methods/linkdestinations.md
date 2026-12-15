@@ -12,7 +12,7 @@ int LinkDestinations(IEnumerable<int> linkIDs, IEnumerable<int> destIDs, bool li
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | ids | Specifies both linkIDs and destIDs. |
 | linkIDs | The list of IDs of view objects containing links (anchor tags with href attributes). |
 | destIDs | The list of IDs of view objects containing destinations (anchor tags with name attributes). |
@@ -71,6 +71,8 @@ doc.Save("linkdestinations.pdf");
 
 We get the following output. The links work within the PDF.
 
-|  |  |
-| --- | --- |
-| ![linkpages.pdf \[Page 1\]](../../../images/pdf/linkpages.pdf.png)<br>linkpages.pdf \[Page 1\] | ![linkpages.pdf \[Page 2\]](../../../images/pdf/linkpages.pdf2.png)<br>linkpages.pdf \[Page 2\] |
+![linkpages.pdf \[Page 1\]](../../../images/pdf/linkpages.pdf.png)\
+linkpages.pdf \[Page 1\]
+
+![linkpages.pdf \[Page 2\]](../../../images/pdf/linkpages.pdf2.png)\
+linkpages.pdf \[Page 2\]

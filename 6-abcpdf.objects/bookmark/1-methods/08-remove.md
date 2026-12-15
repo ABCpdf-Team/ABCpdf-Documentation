@@ -4,14 +4,16 @@ Removes a Bookmark from the list.
 
 ## Syntax
 
-*C#*
+```csharp
+bool Remove(Bookmark value)
+```
 
-`bool Remove(`[`Bookmark`](../index.md)` value)`
+Types: [Bookmark](../index.md)
 
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | value | The Bookmark to be removed. |
 | return | True if the Bookmark is removed, otherwise false. |
 

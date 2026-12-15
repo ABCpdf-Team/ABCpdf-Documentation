@@ -47,8 +47,8 @@ doc.AddImageUrl(url);
 doc.Save("HtmlOptionsBrowserWidth300.pdf");
 ```
 
-![HtmlOptionsBrowserWidth0.pdf](../../../images/pdf/HtmlOptionsBrowserWidth0.pdf.png)  
+![HtmlOptionsBrowserWidth0.pdf](../../../images/pdf/HtmlOptionsBrowserWidth0.pdf.png)\
 HtmlOptionsBrowserWidth0.pdf
 
-![HtmlOptionsBrowserWidth300.pdf](../../../images/pdf/HtmlOptionsBrowserWidth300.pdf.png)  
+![HtmlOptionsBrowserWidth300.pdf](../../../images/pdf/HtmlOptionsBrowserWidth300.pdf.png)\
 HtmlOptionsBrowserWidth300.pdf

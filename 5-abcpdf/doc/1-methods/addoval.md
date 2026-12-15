@@ -11,7 +11,7 @@ int AddOval(bool filled)
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | filled | Whether to fill the oval rather than simply outline it. |
 | return | The Object ID of the newly added Graphic Object. |
 
@@ -36,7 +36,7 @@ doc.AddOval(false);
 doc.Save("docaddoval.pdf");
 ```
 
-![docaddoval.pdf](../../../images/pdf/docaddoval.pdf.png)  
+![docaddoval.pdf](../../../images/pdf/docaddoval.pdf.png)\
 docaddoval.pdf
 
 Also see example code in: [XColor Components Property](../../xcolor/2-properties/components.md), [ColorSpace Gamma Property](../../../6-abcpdf.objects/colorspace/2-properties/gamma.md), [ColorSpace WhitePoint Property](../../../6-abcpdf.objects/colorspace/2-properties/whitepoint.md), [SwfImportOperation Import Function](../../../8-abcpdf.operations/5-swfimportoperation/1-methods/import.md).

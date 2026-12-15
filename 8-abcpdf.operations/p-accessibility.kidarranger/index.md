@@ -2,10 +2,8 @@
 
 A class to reorder a logical structure based item position on the page.
 
-```
-System.Object
-    WebSupergoo.ABCpdf14.Operations.Accessibility.KidArranger
-```
+- System.Object
+  - **WebSupergoo.ABCpdf14.Operations.Accessibility.KidArranger**
 
 ## Methods
 
@@ -18,4 +16,4 @@ System.Object
 ## Properties
 
 | Property | Description |
-| :---: | --- |
+| --- | --- |

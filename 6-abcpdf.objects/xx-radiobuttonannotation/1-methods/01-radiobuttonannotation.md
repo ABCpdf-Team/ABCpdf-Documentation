@@ -4,14 +4,16 @@ Add radio button annotation to the current page of the doc.
 
 ## Syntax
 
-*C#*
+```csharp
+RadioButtonAnnotation(Doc doc, XRect rect, string name, bool selected)
+```
 
-[`RadioButtonAnnotation`](../index.md)`(Doc doc, XRect rect, string name, bool selected)`
+Types: [RadioButtonAnnotation](../index.md)
 
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | doc | Doc |
 | rect | Location for the annotation |
 | name | Name of the annotation |

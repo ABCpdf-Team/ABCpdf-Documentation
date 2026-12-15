@@ -8,14 +8,12 @@ Removes an object at a specified position from the Soup.
 void RemoveAt(int index)
 ```
 
-*C#*
-
-⚠ `may throw ArgumentOutOfRangeException()`
+Throws: ArgumentOutOfRangeException.
 
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | index | The zero-based index of the item to remove. |
 
 ## Notes

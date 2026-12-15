@@ -4,16 +4,18 @@ PageContents Constructor.
 
 ## Syntax
 
-*C#*
+```csharp
+PageContents(Doc doc)
+```
 
-[`PageContents`](../index.md)`(Doc doc)`
+Types: [PageContents](../index.md)
 
-⚠ `may throw NullReferenceException()`
+Throws: NullReferenceException.
 
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | doc | The PDF Document |
 
 ## Notes

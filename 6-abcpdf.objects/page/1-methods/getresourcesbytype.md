@@ -4,14 +4,16 @@ Get all the resources of a named type, optionally including any used by referenc
 
 ## Syntax
 
-*C#*
+```csharp
+ISet<Atom> GetResourcesByType(string type, bool annotations, bool xobjects, bool patterns, bool parents, ISet<int> skip)
+```
 
-`ISet<`[`Atom`](../../../7-abcpdf.atoms/1-atom/index.md)`> GetResourcesByType(string type, bool annotations, bool xobjects, bool patterns, bool parents, ISet<int> skip)`
+Types: [Atom](../../../7-abcpdf.atoms/1-atom/index.md)
 
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | type | The type of resource to be found. |
 | annotations | Whether to include resources in annotations. |
 | xobjects | Whether to include resources in referenced Form XObjects. |

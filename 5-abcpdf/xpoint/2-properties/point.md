@@ -34,5 +34,5 @@ doc.AddText("Three");
 doc.Save("xptpt.pdf");
 ```
 
-![xptpt.pdf](../../../images/pdf/xptpt.pdf.png)  
+![xptpt.pdf](../../../images/pdf/xptpt.pdf.png)\
 xptpt.pdf

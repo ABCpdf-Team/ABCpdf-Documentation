@@ -11,7 +11,7 @@ int AddRect(bool filled)
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | filled | Whether to fill the rectangle rather than simply outline it. |
 | return | The Object ID of the newly added Graphic Object. |
 

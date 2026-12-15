@@ -2,7 +2,7 @@
 
 | Type | Default Value | Read Only | Description |
 | --- | --- | --- | --- |
-| [`ArrayElement`](../../../01-base/0001-arrayelement_t_/index.md)`<`[`AnnotationElement`](../../1391-annotationelement/index.md)`>` | null | No | Represents the "Annots" entry of the fdf dictionary object. |
+| [`ArrayElement`](../../../01-base/0001-arrayelement_t_/index.md)<[`AnnotationElement`](../../1391-annotationelement/index.md)> | null | No | Represents the "Annots" entry of the fdf dictionary object. |
 
 ## Notes
 

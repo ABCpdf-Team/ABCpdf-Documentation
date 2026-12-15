@@ -4,14 +4,16 @@ Get the current Text Rendering Matrix (Trm).
 
 ## Syntax
 
-*C#*
+```csharp
+XTransform GetTextRenderingMatrix(GraphicsState state)
+```
 
-[`XTransform`](../../../5-abcpdf/xtransform/index.md)` GetTextRenderingMatrix(`[`GraphicsState`](../../i-contentstreamscanner.graphicsstate/index.md)` state)`
+Types: [XTransform](../../../5-abcpdf/xtransform/index.md), [GraphicsState](../../i-contentstreamscanner.graphicsstate/index.md)
 
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | state | The current graphics state. |
 | return | The Text Rendering Matrix. |
 

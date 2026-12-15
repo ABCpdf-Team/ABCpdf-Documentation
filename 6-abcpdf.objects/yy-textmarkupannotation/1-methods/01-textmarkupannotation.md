@@ -4,16 +4,18 @@ Add text markup annotation to the current rect of the current page of the doc.
 
 ## Syntax
 
-*C#*
+```csharp
+TextMarkupAnnotation(Doc doc, string quadPoints, TextMarkupType markupType, XColor color)
+TextMarkupAnnotation(Doc doc, int id, TextMarkupType markupType, XColor color, TextMarkupAdjust adjust = TextMarkupAdjust.None)
+TextMarkupAnnotation(Doc doc, TextMarkupType markupType, XColor color, TextMarkupAdjust adjust = TextMarkupAdjust.None)
+```
 
-[`TextMarkupAnnotation`](../index.md)`(Doc doc, string quadPoints, TextMarkupType markupType, XColor color)`  
-[`TextMarkupAnnotation`](../index.md)`(Doc doc, int id, TextMarkupType markupType, XColor color, TextMarkupAdjust adjust = TextMarkupAdjust.None)`  
-[`TextMarkupAnnotation`](../index.md)`(Doc doc, TextMarkupType markupType, XColor color, TextMarkupAdjust adjust = TextMarkupAdjust.None)`
+Types: [TextMarkupAnnotation](../index.md)
 
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | doc | Doc |
 | quadPoints | Quad points of the text |
 | markupType | Type of the markup annotation |

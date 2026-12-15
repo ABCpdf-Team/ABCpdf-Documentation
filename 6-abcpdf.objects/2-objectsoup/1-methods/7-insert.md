@@ -4,16 +4,18 @@ Inserts an object into the Soup at the specified position.
 
 ## Syntax
 
-*C#*
+```csharp
+void Insert(int index, IndirectObject value)
+```
 
-`void Insert(int index, `[`IndirectObject`](../../1-indirectobject/index.md)` value)`
+Types: [IndirectObject](../../1-indirectobject/index.md)
 
-⚠ `may throw NotSupportedException()`
+Throws: NotSupportedException.
 
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | index | The zero-based index at which value should be inserted. |
 | value | The Object to insert into the Soup. |
 

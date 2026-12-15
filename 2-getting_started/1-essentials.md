@@ -32,7 +32,7 @@ WindowsBase is required for parts of ABCpdf which make use of WPF and XPS. To re
 
 Currently Visual Studio does not support adding this tag so it has to be done by hand using a text editor. You need to insert it into your csproj file as follows.
 
-```
+```html
 <Project Sdk="Microsoft.NET.Sdk">
 
   <PropertyGroup>

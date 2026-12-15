@@ -2,7 +2,7 @@
 
 | Type | Default Value | Read Only | Description |
 | --- | --- | --- | --- |
-| [`NameTreeNodeElement`](../../../07-syntax/1097-nametreenodeelement_t_/index.md)`<`[`Element`](../../../01-base/1086-element/index.md)`>` | null | No | Represents the "Resources" entry of the slideshow dictionary object. |
+| [`NameTreeNodeElement`](../../../07-syntax/1097-nametreenodeelement_t_/index.md)<[`Element`](../../../01-base/1086-element/index.md)> | null | No | Represents the "Resources" entry of the slideshow dictionary object. |
 
 ## Notes
 

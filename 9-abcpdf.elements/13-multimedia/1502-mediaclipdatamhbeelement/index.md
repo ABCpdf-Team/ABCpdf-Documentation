@@ -10,20 +10,22 @@ A media clip data must-honour or best-effort dictionary carries parameters that 
 
 Parameters in a must-honour dictionary block playback if they cannot be satisfied. The BU base URL is particularly important for media that references relative resources such as stylesheets or sub-clips.
 
-`System.Object`  
-`    `[`WebSupergoo.ABCpdf14.Elements.Element`](../../01-base/1086-element/index.md)  
-`       WebSupergoo.ABCpdf14.Elements.MediaClipDataMhBeElement`
+- System.Object
+  - [WebSupergoo.ABCpdf14.Elements.Element](../../01-base/1086-element/index.md)
+    - **WebSupergoo.ABCpdf14.Elements.MediaClipDataMhBeElement**
 
 ## Methods
 
 | Method | Description |
 | --- | --- |
 | [MediaClipDataMhBeElement](1-methods/01-mediaclipdatamhbeelement.md) | Create a new MediaClipDataMhBeElement. |
-|  | [inherited methods...](../../01-base/1086-element/index.md) |
+
+Inherited methods: [Element](../../01-base/1086-element/index.md).
 
 ## Properties
 
 | Property | Description |
 | --- | --- |
 | [EntryBU](2-properties/01-entrybu.md) | Represents the "BU" entry of the media clip data mh/be dictionary object. |
-|  | [inherited properties...](../../01-base/1086-element/index.md) |
+
+Inherited properties: [Element](../../01-base/1086-element/index.md).

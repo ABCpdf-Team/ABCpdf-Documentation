@@ -6,9 +6,9 @@ This class represents the interactive form dictionary. This is definitively deta
 
 [The ISO PDF Specification, ISO 32000-2:2017 PDF 2.0; Table: 224, page 525.](https://www.iso.org/standard/63534.html)
 
-`System.Object`  
-`    `[`WebSupergoo.ABCpdf14.Elements.Element`](../../01-base/1086-element/index.md)  
-`       WebSupergoo.ABCpdf14.Elements.InteractiveFormElement`
+- System.Object
+  - [WebSupergoo.ABCpdf14.Elements.Element](../../01-base/1086-element/index.md)
+    - **WebSupergoo.ABCpdf14.Elements.InteractiveFormElement**
 
 An interactive form dictionary (AcroForm) is the root of a document's interactive form structure. It lists all top-level fields and supplies document-wide defaults for appearance and submission behaviour.
 
@@ -21,7 +21,8 @@ The NeedAppearances flag delegates appearance generation to the viewer. SigFlags
 | Method | Description |
 | --- | --- |
 | [InteractiveFormElement](1-methods/01-interactiveformelement.md) | Create a new InteractiveFormElement. |
-|  | [inherited methods...](../../01-base/1086-element/index.md) |
+
+Inherited methods: [Element](../../01-base/1086-element/index.md).
 
 ## Properties
 
@@ -35,4 +36,5 @@ The NeedAppearances flag delegates appearance generation to the viewer. SigFlags
 | [EntryDA](2-properties/06-entryda.md) | Represents the "DA" entry of the interactive form dictionary object. |
 | [EntryQ](2-properties/07-entryq.md) | Represents the "Q" entry of the interactive form dictionary object. |
 | [EntryXFA](2-properties/08-entryxfa.md) | Represents the "XFA" entry of the interactive form dictionary object. |
-|  | [inherited properties...](../../01-base/1086-element/index.md) |
+
+Inherited properties: [Element](../../01-base/1086-element/index.md).

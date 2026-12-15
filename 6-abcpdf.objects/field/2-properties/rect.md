@@ -4,9 +4,10 @@
 | --- | --- | --- | --- |
 | [`XRect`](../../../5-abcpdf/xrect/index.md) | See description. | No | The location and size of the field. |
 
-⚠ `may throw NullReferenceException()`
+Throws:
 
-⚠ `may throw ArgumentOutOfRangeException()`
+- NullReferenceException.
+- ArgumentOutOfRangeException.
 
 ## Notes
 

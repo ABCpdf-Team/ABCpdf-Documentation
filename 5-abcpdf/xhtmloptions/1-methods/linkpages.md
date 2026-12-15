@@ -12,7 +12,7 @@ void LinkPages(bool inPageNavigation)
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | inPageNavigation | If true then links will target particular locations on the destination page, if false then they will target just the page. Default false. |
 | return | n/a. |
 
@@ -66,8 +66,10 @@ doc.Save("linkpages.pdf");
 
 We get the following output. The links work – where possible – within the PDF.
 
-|  |  |
-| --- | --- |
-| ![linkpages.pdf \[Page 1\]](../../../images/pdf/linkpages.pdf.png)<br>linkpages.pdf \[Page 1\] | ![linkpages.pdf \[Page 2\]](../../../images/pdf/linkpages.pdf2.png)<br>linkpages.pdf \[Page 2\] |
+![linkpages.pdf \[Page 1\]](../../../images/pdf/linkpages.pdf.png)\
+linkpages.pdf \[Page 1\]
+
+![linkpages.pdf \[Page 2\]](../../../images/pdf/linkpages.pdf2.png)\
+linkpages.pdf \[Page 2\]
 
 Also see example code in: [XHtmlOptions UseScript Property](../2-properties/usescript.md).

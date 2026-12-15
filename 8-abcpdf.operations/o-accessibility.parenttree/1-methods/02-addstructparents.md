@@ -11,7 +11,7 @@ int AddStructParents(IndirectObject parent, ArrayAtom target, bool commit = true
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | parent | The parent object to be added. |
 | target | An array which indexes from each MCID to the structure item which contains it. |
 | commit | Whether to commit changes to the document. |

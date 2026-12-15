@@ -11,7 +11,7 @@ bool UpdateProfile()
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | return | Whether the operation was successful. |
 
 ## Notes

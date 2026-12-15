@@ -11,7 +11,7 @@ void SetAlpha(double alpha)
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | alpha | A constant alpha value to assign to this image. |
 
 ## Notes
@@ -37,5 +37,5 @@ im.PixMap.SetAlpha(128);
 doc.Save("pixmapsetalpha.pdf");
 ```
 
-![pixmapsetalpha.pdf](../../../images/pdf/pixmapsetalpha.pdf.png)  
+![pixmapsetalpha.pdf](../../../images/pdf/pixmapsetalpha.pdf.png)\
 pixmapsetalpha.pdf

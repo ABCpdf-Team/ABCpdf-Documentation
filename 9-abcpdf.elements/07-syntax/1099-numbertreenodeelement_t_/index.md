@@ -20,17 +20,18 @@ An intermediate node holds a Kids array and a Limits array containing the smalle
 
 A leaf node holds a Nums array of alternating key-value pairs. Keys are integers in ascending order; values are the corresponding PDF objects.
 
-`System.Object`  
-`    `[`WebSupergoo.ABCpdf14.Elements.Element`](../../01-base/1086-element/index.md)  
-`       `[`WebSupergoo.ABCpdf14.Elements.TreeNodeElement`](../0019-treenodeelement/index.md)  
-`          WebSupergoo.ABCpdf14.Elements.NumberTreeNodeElement<T>`
+- System.Object
+  - [WebSupergoo.ABCpdf14.Elements.Element](../../01-base/1086-element/index.md)
+    - [WebSupergoo.ABCpdf14.Elements.TreeNodeElement](../0019-treenodeelement/index.md)
+      - **WebSupergoo.ABCpdf14.Elements.NumberTreeNodeElement\<T>**
 
 ## Methods
 
 | Method | Description |
 | --- | --- |
 | [NumberTreeNodeElement\<T>](1-methods/01-numbertreenodeelement_t_.md) | Create a new NumberTreeNodeElement. |
-|  | [inherited methods...](../0019-treenodeelement/index.md) |
+
+Inherited methods: [TreeNodeElement](../0019-treenodeelement/index.md).
 
 ## Properties
 
@@ -39,4 +40,5 @@ A leaf node holds a Nums array of alternating key-value pairs. Keys are integers
 | [EntryKids](2-properties/01-entrykids.md) | This property represents the "Kids" entry of the number tree node dictionary object. |
 | [EntryNums](2-properties/02-entrynums.md) | This property represents the "Nums" entry of the number tree node dictionary object. |
 | [EntryLimits](2-properties/03-entrylimits.md) | This property represents the "Limits" entry of the number tree node dictionary object. |
-|  | [inherited properties...](../0019-treenodeelement/index.md) |
+
+Inherited properties: [TreeNodeElement](../0019-treenodeelement/index.md).

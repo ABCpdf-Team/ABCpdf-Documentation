@@ -2,7 +2,7 @@
 
 | Type | Default Value | Read Only | Description |
 | --- | --- | --- | --- |
-| [`ArrayElement`](../../../01-base/0001-arrayelement_t_/index.md)`<`[`NumberFormatElement`](../../1490-numberformatelement/index.md)`>` | null | No | Represents the "D" entry of the rectilinear measure dictionary object. |
+| [`ArrayElement`](../../../01-base/0001-arrayelement_t_/index.md)<[`NumberFormatElement`](../../1490-numberformatelement/index.md)> | null | No | Represents the "D" entry of the rectilinear measure dictionary object. |
 
 ## Notes
 

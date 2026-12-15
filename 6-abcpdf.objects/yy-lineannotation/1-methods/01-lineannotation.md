@@ -4,14 +4,16 @@ Add line annotation to the current page of the doc.
 
 ## Syntax
 
-*C#*
+```csharp
+LineAnnotation(Doc doc, XPoint p1, XPoint p2, XColor color)
+```
 
-[`LineAnnotation`](../index.md)`(Doc doc, XPoint p1, XPoint p2, XColor color)`
+Types: [LineAnnotation](../index.md)
 
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | doc | Doc. |
 | p1 | Line start point. |
 | p2 | Line end point. |

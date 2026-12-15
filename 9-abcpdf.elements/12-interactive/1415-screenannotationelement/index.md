@@ -8,10 +8,10 @@ This class represents the screen annotation. This is definitively detailed in:.
 
 This class is always an indirect object because RenditionActionElement.EntryAN requires it to be so.
 
-`System.Object`  
-`    `[`WebSupergoo.ABCpdf14.Elements.Element`](../../01-base/1086-element/index.md)  
-`       `[`WebSupergoo.ABCpdf14.Elements.AnnotationElement`](../1391-annotationelement/index.md)  
-`          WebSupergoo.ABCpdf14.Elements.ScreenAnnotationElement`
+- System.Object
+  - [WebSupergoo.ABCpdf14.Elements.Element](../../01-base/1086-element/index.md)
+    - [WebSupergoo.ABCpdf14.Elements.AnnotationElement](../1391-annotationelement/index.md)
+      - **WebSupergoo.ABCpdf14.Elements.ScreenAnnotationElement**
 
 A screen annotation defines a region on a page that can display media content such as video, audio, or a 3D scene. It works with rendition actions and is the current approach for rich media in PDF 2.0.
 
@@ -22,7 +22,8 @@ The MK entry provides visual properties for the annotation area when media is no
 | Method | Description |
 | --- | --- |
 | [ScreenAnnotationElement](1-methods/01-screenannotationelement.md) | Create a new ScreenAnnotationElement. |
-|  | [inherited methods...](../1391-annotationelement/index.md) |
+
+Inherited methods: [AnnotationElement](../1391-annotationelement/index.md).
 
 ## Properties
 
@@ -32,4 +33,5 @@ The MK entry provides visual properties for the annotation area when media is no
 | [EntryMK](2-properties/02-entrymk.md) | Represents the "MK" entry of the screen annotation object. |
 | [EntryA](2-properties/03-entrya.md) | Represents the "A" entry of the screen annotation object. |
 | [EntryAA](2-properties/04-entryaa.md) | Represents the "AA" entry of the screen annotation object. |
-|  | [inherited properties...](../1391-annotationelement/index.md) |
+
+Inherited properties: [AnnotationElement](../1391-annotationelement/index.md).

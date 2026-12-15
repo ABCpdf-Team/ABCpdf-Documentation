@@ -4,7 +4,7 @@
 | --- | --- | --- | --- |
 | `HtmlRenderConditions` | Default | No | The conditions under which to disable vector-output coercion. |
 
-⚠ `may throw Exception()`
+Throws: Exception.
 
 ## Notes
 

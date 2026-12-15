@@ -4,17 +4,19 @@ Create a new [D3DAngularMeasurementElement](../index.md).
 
 ## Syntax
 
-*C#*
+```csharp
+D3DAngularMeasurementElement()
+D3DAngularMeasurementElement(Atom atom, IndirectObject host)
+D3DAngularMeasurementElement(IndirectObject obj)
+D3DAngularMeasurementElement(Element relation, CreationOptions options = CreationOptions.Default)
+```
 
-[`D3DAngularMeasurementElement`](../index.md)`()`  
-[`D3DAngularMeasurementElement`](../index.md)`(Atom atom, IndirectObject host)`  
-[`D3DAngularMeasurementElement`](../index.md)`(IndirectObject obj)`  
-[`D3DAngularMeasurementElement`](../index.md)`(`[`Element`](../../../01-base/1086-element/index.md)` relation, CreationOptions options = CreationOptions.Default)`
+Types: [D3DAngularMeasurementElement](../index.md), [Element](../../../01-base/1086-element/index.md)
 
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | atom | The Atom to be assigned to this [Element](../../../01-base/1086-element/index.md). |
 | host | An IndirectObject. This can be any IndirectObject from the Soup but ideally should be one closely associated with the Atom. |
 | obj | The IndirectObject to be assigned to this [Element](../../../01-base/1086-element/index.md). |

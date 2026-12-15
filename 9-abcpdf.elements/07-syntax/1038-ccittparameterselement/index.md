@@ -16,17 +16,18 @@ The Columns and Rows entries define the image dimensions. The EndOfBlock entry c
 
 The DamagedRowsBeforeError entry allows a decoder to tolerate a limited number of corrupted scan lines before treating the stream as an error. This supports recovery from transmission errors in legacy fax data.
 
-`System.Object`  
-`    `[`WebSupergoo.ABCpdf14.Elements.Element`](../../01-base/1086-element/index.md)  
-`       `[`WebSupergoo.ABCpdf14.Elements.ParameterElement`](../0012-parameterelement/index.md)  
-`          WebSupergoo.ABCpdf14.Elements.CcittParametersElement`
+- System.Object
+  - [WebSupergoo.ABCpdf14.Elements.Element](../../01-base/1086-element/index.md)
+    - [WebSupergoo.ABCpdf14.Elements.ParameterElement](../0012-parameterelement/index.md)
+      - **WebSupergoo.ABCpdf14.Elements.CcittParametersElement**
 
 ## Methods
 
 | Method | Description |
 | --- | --- |
 | [CcittParametersElement](1-methods/01-ccittparameterselement.md) | Create a new CcittParametersElement. |
-|  | [inherited methods...](../0012-parameterelement/index.md) |
+
+Inherited methods: [ParameterElement](../0012-parameterelement/index.md).
 
 ## Properties
 
@@ -40,4 +41,5 @@ The DamagedRowsBeforeError entry allows a decoder to tolerate a limited number o
 | [EntryEndOfBlock](2-properties/06-entryendofblock.md) | Represents the "EndOfBlock" entry of the ccittfax parameters object. |
 | [EntryBlackIs1](2-properties/07-entryblackis1.md) | Represents the "BlackIs1" entry of the ccittfax parameters object. |
 | [EntryDamagedRowsBeforeError](2-properties/08-entrydamagedrowsbeforeerror.md) | Represents the "DamagedRowsBeforeError" entry of the ccittfax parameters object. |
-|  | [inherited properties...](../0012-parameterelement/index.md) |
+
+Inherited properties: [ParameterElement](../0012-parameterelement/index.md).

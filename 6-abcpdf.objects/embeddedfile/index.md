@@ -4,12 +4,12 @@ An EmbeddedFile represents a file stream embedded inside a PDF document.
 
 It includees a small amount of metadata such as, optionally, the file creation and modification date. However it is primarily related to file data..
 
-`System.Object`  
-`    `[`WebSupergoo.ABCpdf14.Objects.IndirectObject`](../1-indirectobject/index.md)  
-`       `[`WebSupergoo.ABCpdf14.Objects.StreamObject`](../streamobject/index.md)  
-`          WebSupergoo.ABCpdf14.Objects.EmbeddedFile`
+- System.Object
+  - [WebSupergoo.ABCpdf14.Objects.IndirectObject](../1-indirectobject/index.md)
+    - [WebSupergoo.ABCpdf14.Objects.StreamObject](../streamobject/index.md)
+      - **WebSupergoo.ABCpdf14.Objects.EmbeddedFile**
 
-`Implements: IEquatable<EmbeddedFile>`
+Implements: IEquatable\<EmbeddedFile>
 
 ## Methods
 
@@ -17,7 +17,8 @@ It includees a small amount of metadata such as, optionally, the file creation a
 | --- | --- |
 | [EmbeddedFile](1-methods/embeddedfile.md) | EmbeddedFile Constructor. |
 | ⚠ [UpdateMetadata](1-methods/updatemetadata.md) | Update metadata for the embedded file. |
-|  | [inherited methods...](../streamobject/index.md) |
+
+Inherited methods: [StreamObject](../streamobject/index.md).
 
 ## Properties
 
@@ -31,4 +32,5 @@ It includees a small amount of metadata such as, optionally, the file creation a
 | [ModificationDate](2-properties/modificationdate.md) | The modification date of the embedded file. |
 | [Size](2-properties/size.md) | The size of the embedded file. |
 | [Subtype](2-properties/subtype.md) | The subtype of the embedded file. |
-|  | [inherited properties...](../streamobject/index.md) |
+
+Inherited properties: [StreamObject](../streamobject/index.md).

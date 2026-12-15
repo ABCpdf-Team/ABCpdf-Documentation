@@ -4,14 +4,16 @@ Create the smallest XRect that encloses all the points supplied.
 
 ## Syntax
 
-*C#*
+```csharp
+static XRect FromPoints(XPoint[] points)
+```
 
-`static `[`XRect`](../index.md)` FromPoints(`[`XPoint`](../../xpoint/index.md)`[] points)`
+Types: [XRect](../index.md), [XPoint](../../xpoint/index.md)
 
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | points | The points that should be enclosed. |
 
 ## Notes

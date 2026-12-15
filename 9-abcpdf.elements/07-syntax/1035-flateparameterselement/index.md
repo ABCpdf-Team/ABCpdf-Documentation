@@ -14,17 +14,18 @@ Predictor value 1 means no prediction. Values 2 through 15 select TIFF predictor
 
 When a predictor is used, the Colors, BitsPerComponent, and Columns entries describe the sample structure of the data so the predictor can operate correctly row by row.
 
-`System.Object`  
-`    `[`WebSupergoo.ABCpdf14.Elements.Element`](../../01-base/1086-element/index.md)  
-`       `[`WebSupergoo.ABCpdf14.Elements.ParameterElement`](../0012-parameterelement/index.md)  
-`          WebSupergoo.ABCpdf14.Elements.FlateParametersElement`
+- System.Object
+  - [WebSupergoo.ABCpdf14.Elements.Element](../../01-base/1086-element/index.md)
+    - [WebSupergoo.ABCpdf14.Elements.ParameterElement](../0012-parameterelement/index.md)
+      - **WebSupergoo.ABCpdf14.Elements.FlateParametersElement**
 
 ## Methods
 
 | Method | Description |
 | --- | --- |
 | [FlateParametersElement](1-methods/01-flateparameterselement.md) | Create a new FlateParametersElement. |
-|  | [inherited methods...](../0012-parameterelement/index.md) |
+
+Inherited methods: [ParameterElement](../0012-parameterelement/index.md).
 
 ## Properties
 
@@ -34,4 +35,5 @@ When a predictor is used, the Colors, BitsPerComponent, and Columns entries desc
 | [EntryColors](2-properties/02-entrycolors.md) | Represents the "Colors" entry of the flate parameters object. |
 | [EntryBitsPerComponent](2-properties/03-entrybitspercomponent.md) | Represents the "BitsPerComponent" entry of the flate parameters object. |
 | [EntryColumns](2-properties/04-entrycolumns.md) | Represents the "Columns" entry of the flate parameters object. |
-|  | [inherited properties...](../0012-parameterelement/index.md) |
+
+Inherited properties: [ParameterElement](../0012-parameterelement/index.md).

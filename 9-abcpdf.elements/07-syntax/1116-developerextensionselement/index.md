@@ -16,16 +16,17 @@ A conforming reader that does not understand a developer extension should still 
 
 The URL entry provides a URI where documentation for the extension can be found. This helps readers and developers identify and understand the extension.
 
-`System.Object`  
-`    `[`WebSupergoo.ABCpdf14.Elements.Element`](../../01-base/1086-element/index.md)  
-`       WebSupergoo.ABCpdf14.Elements.DeveloperExtensionsElement`
+- System.Object
+  - [WebSupergoo.ABCpdf14.Elements.Element](../../01-base/1086-element/index.md)
+    - **WebSupergoo.ABCpdf14.Elements.DeveloperExtensionsElement**
 
 ## Methods
 
 | Method | Description |
 | --- | --- |
 | [DeveloperExtensionsElement](1-methods/01-developerextensionselement.md) | Create a new DeveloperExtensionsElement. |
-|  | [inherited methods...](../../01-base/1086-element/index.md) |
+
+Inherited methods: [Element](../../01-base/1086-element/index.md).
 
 ## Properties
 
@@ -35,4 +36,5 @@ The URL entry provides a URI where documentation for the extension can be found.
 | [EntryBaseVersion](2-properties/02-entrybaseversion.md) | Represents the "BaseVersion" entry of the developer extensions dictionary object. |
 | [EntryExtensionLevel](2-properties/03-entryextensionlevel.md) | Represents the "ExtensionLevel" entry of the developer extensions dictionary object. |
 | [EntryURL](2-properties/04-entryurl.md) | Represents the "URL" entry of the developer extensions dictionary object. |
-|  | [inherited properties...](../../01-base/1086-element/index.md) |
+
+Inherited properties: [Element](../../01-base/1086-element/index.md).

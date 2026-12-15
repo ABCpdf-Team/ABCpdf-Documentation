@@ -14,10 +14,8 @@ Using a factory method allows the structure of the object to be examined and a s
 
 Different factory methods are appropriate at different times. For example the creation of annotations may require a different logic to the creation of actions.
 
-```
-System.Object
-    WebSupergoo.ABCpdf14.Elements.ElementFactories
-```
+- System.Object
+  - **WebSupergoo.ABCpdf14.Elements.ElementFactories**
 
 ## Methods
 
@@ -28,4 +26,4 @@ System.Object
 ## Properties
 
 | Property | Description |
-| :---: | --- |
+| --- | --- |

@@ -2,9 +2,9 @@
 
 An operation used to convert text glyphs to polygons in PDF documents. This is also known as converting text to outlines or curves.
 
-`System.Object`  
-`    `[`WebSupergoo.ABCpdf14.Operations.Operation`](../1-operation/index.md)  
-`       WebSupergoo.ABCpdf14.Operations.VectorizeTextOperation`
+- System.Object
+  - [WebSupergoo.ABCpdf14.Operations.Operation](../1-operation/index.md)
+    - **WebSupergoo.ABCpdf14.Operations.VectorizeTextOperation**
 
 ## Methods
 
@@ -12,10 +12,9 @@ An operation used to convert text glyphs to polygons in PDF documents. This is a
 | --- | --- |
 | [VectorizeTextOperation](1-methods/1-vectorizetextoperation.md) | VectorizeTextOperation Constructor. |
 | ⚠ [Vectorize](1-methods/vectorize.md) | Vectorize the text in the pages of a document. |
-|  | [inherited methods...](../1-operation/index.md) |
+
+Inherited methods: [Operation](../1-operation/index.md).
 
 ## Properties
 
-| Property | Description |
-| :---: | --- |
-|  | [inherited properties...](../1-operation/index.md) |
+Inherited properties: [Operation](../1-operation/index.md).

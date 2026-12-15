@@ -8,11 +8,11 @@ This class represents the free text annotation. This is definitively detailed in
 
 This class is always an indirect object because it inherits from MarkupAnnotationElement which is always an indirect object.
 
-`System.Object`  
-`    `[`WebSupergoo.ABCpdf14.Elements.Element`](../../01-base/1086-element/index.md)  
-`       `[`WebSupergoo.ABCpdf14.Elements.AnnotationElement`](../1391-annotationelement/index.md)  
-`          `[`WebSupergoo.ABCpdf14.Elements.MarkupAnnotationElement`](../1399-markupannotationelement/index.md)  
-`             WebSupergoo.ABCpdf14.Elements.FreeTextAnnotationElement`
+- System.Object
+  - [WebSupergoo.ABCpdf14.Elements.Element](../../01-base/1086-element/index.md)
+    - [WebSupergoo.ABCpdf14.Elements.AnnotationElement](../1391-annotationelement/index.md)
+      - [WebSupergoo.ABCpdf14.Elements.MarkupAnnotationElement](../1399-markupannotationelement/index.md)
+        - **WebSupergoo.ABCpdf14.Elements.FreeTextAnnotationElement**
 
 A free-text annotation displays text directly on the page at a specified location without an icon or separate pop-up window. The text is rendered using the default appearance string in the DA entry.
 
@@ -25,7 +25,8 @@ The IT entry classifies the annotation as a plain free-text annotation, a callou
 | Method | Description |
 | --- | --- |
 | [FreeTextAnnotationElement](1-methods/01-freetextannotationelement.md) | Create a new FreeTextAnnotationElement. |
-|  | [inherited methods...](../1399-markupannotationelement/index.md) |
+
+Inherited methods: [MarkupAnnotationElement](../1399-markupannotationelement/index.md).
 
 ## Properties
 
@@ -40,4 +41,5 @@ The IT entry classifies the annotation as a plain free-text annotation, a callou
 | [EntryRD](2-properties/07-entryrd.md) | Represents the "RD" entry of the free text annotation object. |
 | [EntryBS](2-properties/08-entrybs.md) | Represents the "BS" entry of the free text annotation object. |
 | [EntryLE](2-properties/09-entryle.md) | Represents the "LE" entry of the free text annotation object. |
-|  | [inherited properties...](../1399-markupannotationelement/index.md) |
+
+Inherited properties: [MarkupAnnotationElement](../1399-markupannotationelement/index.md).

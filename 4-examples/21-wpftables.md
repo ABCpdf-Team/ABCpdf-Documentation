@@ -178,7 +178,7 @@ Each table item is mapped to an XML item so we can count the XML items and add a
 
 We get output very similar to that from the Tables Example project. For example.
 
-![table2.pdf - \[Page 1\]](../images/pdf/table2.pdf.png)  
+![table2.pdf - \[Page 1\]](../images/pdf/table2.pdf.png)\
 table2.pdf - \[Page 1\]
 
 |  |  |

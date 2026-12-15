@@ -11,7 +11,7 @@ static int GetInt(Atom atom)
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | atom | The Atom to get the integer from. |
 | return | The returned integer. |
 

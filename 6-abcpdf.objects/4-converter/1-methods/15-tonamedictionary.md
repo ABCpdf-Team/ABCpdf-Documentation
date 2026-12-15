@@ -4,14 +4,16 @@ Attempts to convert a DictAtom into a Dictionary of names, resolving any referen
 
 ## Syntax
 
-*C#*
+```csharp
+Dictionary<string, string> ToNameDictionary(Atom atom)
+```
 
-`Dictionary<string, string> ToNameDictionary(`[`Atom`](../../../7-abcpdf.atoms/1-atom/index.md)` atom)`
+Types: [Atom](../../../7-abcpdf.atoms/1-atom/index.md)
 
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | atom | The [DictAtom](../../../7-abcpdf.atoms/dictatom/index.md) from which to obtain the values. |
 | return | The dictionary. |
 

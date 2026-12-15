@@ -4,18 +4,20 @@ Get all the text in the page contents.
 
 ## Syntax
 
-*C#*
+```csharp
+string GetText()
+string GetText(XRect rect, int pageNumber)
+string GetText(XRect[] rects, int[] pageNumbers)
+```
 
-`string GetText()`  
-`string GetText(`[`XRect`](../../../5-abcpdf/xrect/index.md)` rect, int pageNumber)`  
-`string GetText(`[`XRect`](../../../5-abcpdf/xrect/index.md)`[] rects, int[] pageNumbers)`
+Types: [XRect](../../../5-abcpdf/xrect/index.md)
 
-⚠ `may throw Exception()`
+Throws: Exception.
 
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | rect | The rectangle from which to return text. |
 | rects | A set of rectangles forming a union from which to return text. |
 | pageNumber | The page number - a one based index. |

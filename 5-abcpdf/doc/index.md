@@ -2,12 +2,10 @@
 
 This is the top level object that represents a PDF document.
 
-```
-System.Object
-    WebSupergoo.ABCpdf14.Doc
+- System.Object
+  - **WebSupergoo.ABCpdf14.Doc**
 
 Implements: IDisposable
-```
 
 ## Methods
 

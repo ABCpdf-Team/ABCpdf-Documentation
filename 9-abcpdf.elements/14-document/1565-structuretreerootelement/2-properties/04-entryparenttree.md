@@ -2,7 +2,7 @@
 
 | Type | Default Value | Read Only | Description |
 | --- | --- | --- | --- |
-| [`NumberTreeNodeElement`](../../../07-syntax/1099-numbertreenodeelement_t_/index.md)`<`[`Element`](../../../01-base/1086-element/index.md)`>` | null | No | Represents the "ParentTree" entry of the structure tree root object. |
+| [`NumberTreeNodeElement`](../../../07-syntax/1099-numbertreenodeelement_t_/index.md)<[`Element`](../../../01-base/1086-element/index.md)> | null | No | Represents the "ParentTree" entry of the structure tree root object. |
 
 ## Notes
 

@@ -8,14 +8,12 @@ Defines a list of this object's own properties.
 void DefineProperties(IEnumerable<KeyValuePair<string, object>> props)
 ```
 
-*C#*
-
-⚠ `may throw Exception()`
+Throws: Exception.
 
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | props | A list of name-value pairs of new properties. Each value is a new value of the property, a JSDataDescriptor, or a JSAccessorDescriptor. |
 
 ## Notes

@@ -11,7 +11,7 @@ string[] GetFieldNames()
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | return | The names of all the eForm fields in the document. |
 
 ## Notes

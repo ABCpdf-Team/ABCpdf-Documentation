@@ -11,7 +11,7 @@ Tuple<int, int> GetPositionAndLength(IndirectObject owner, ArrayAtom array, int 
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | owner | The owner of the operator. |
 | array | The content stream ArrayAtom. |
 | index | The index of the operator within the array. |

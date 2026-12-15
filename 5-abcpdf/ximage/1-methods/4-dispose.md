@@ -4,15 +4,17 @@ Dispose of the object.
 
 ## Syntax
 
-*C#*
+```csharp
+void Dispose()
+void Dispose(out XReadOptions outOptions, out Stream outStream)
+```
 
-`void Dispose()`  
-`void Dispose(out `[`XReadOptions`](../../xreadoptions/index.md)` outOptions, out Stream outStream)`
+Types: [XReadOptions](../../xreadoptions/index.md)
 
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | outOptions | The [XReadOptions](../../xreadoptions/index.md) used to create the object. |
 | outStream | The Stream used to create the object if [NeedsStream](../2-properties/needsstream.md) is true. |
 

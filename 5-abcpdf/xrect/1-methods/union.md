@@ -4,15 +4,17 @@ Union this rectangle with another rectangle.
 
 ## Syntax
 
-*C#*
+```csharp
+void Union(XRect rect)
+void Union(XRect rect, bool ignoreNoArea)
+```
 
-`void Union(`[`XRect`](../index.md)` rect)`  
-`void Union(`[`XRect`](../index.md)` rect, bool ignoreNoArea)`
+Types: [XRect](../index.md)
 
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | rect | The rectangle to add to this one. The supplied rectangle is left unchanged by this function. |
 | ignoreNoArea | Whether to treat rectangles with no area as empty - default true. |
 

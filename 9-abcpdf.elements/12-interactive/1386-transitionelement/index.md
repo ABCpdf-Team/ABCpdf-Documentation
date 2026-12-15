@@ -6,9 +6,9 @@ This class represents the transition dictionary. This is definitively detailed i
 
 [The ISO PDF Specification, ISO 32000-2:2017 PDF 2.0; Table: 164, page 459.](https://www.iso.org/standard/63534.html)
 
-`System.Object`  
-`    `[`WebSupergoo.ABCpdf14.Elements.Element`](../../01-base/1086-element/index.md)  
-`       WebSupergoo.ABCpdf14.Elements.TransitionElement`
+- System.Object
+  - [WebSupergoo.ABCpdf14.Elements.Element](../../01-base/1086-element/index.md)
+    - **WebSupergoo.ABCpdf14.Elements.TransitionElement**
 
 A transition dictionary describes the visual effect used to move between pages in full-screen presentation mode. The effect applies when advancing from the page that owns the transition to the next page.
 
@@ -21,7 +21,8 @@ The D entry sets the duration in seconds. SS is specific to the Fly transition a
 | Method | Description |
 | --- | --- |
 | [TransitionElement](1-methods/01-transitionelement.md) | Create a new TransitionElement. |
-|  | [inherited methods...](../../01-base/1086-element/index.md) |
+
+Inherited methods: [Element](../../01-base/1086-element/index.md).
 
 ## Properties
 
@@ -35,4 +36,5 @@ The D entry sets the duration in seconds. SS is specific to the Fly transition a
 | [EntryDi](2-properties/06-entrydi.md) | Represents the "Di" entry of the transition dictionary object. |
 | [EntrySS](2-properties/07-entryss.md) | Represents the "SS" entry of the transition dictionary object. |
 | [EntryB](2-properties/08-entryb.md) | Represents the "B" entry of the transition dictionary object. |
-|  | [inherited properties...](../../01-base/1086-element/index.md) |
+
+Inherited properties: [Element](../../01-base/1086-element/index.md).

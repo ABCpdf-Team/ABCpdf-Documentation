@@ -47,7 +47,7 @@ doc.Save("TableOfContentsWithLeaders.pdf");
 
 Using the following input text.
 
-```
+```text
 Chapter 1: Getting Started ~1
 Introduction ~2
 Next Steps ~3
@@ -61,7 +61,7 @@ Endword ~23
 
 We get the following output.
 
-![TableOfContentsWithLeaders.pdf](../../../images/pdf/TableOfContentsWithLeaders.pdf.png)  
+![TableOfContentsWithLeaders.pdf](../../../images/pdf/TableOfContentsWithLeaders.pdf.png)\
 TableOfContentsWithLeaders.pdf
 
 Also see example code in: [FontObject RuneWidths Property](../../../6-abcpdf.objects/fontobject/2-properties/runewidths.md), [FontObject Widths Property](../../../6-abcpdf.objects/fontobject/2-properties/widths.md).

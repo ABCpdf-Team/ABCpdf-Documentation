@@ -10,16 +10,17 @@ A collection subitem dictionary holds the value of a single field in a PDF portf
 
 The D entry holds the actual data value: a string for text or date fields, a number for numeric fields, or a boolean. The P entry, when false, indicates that the field data is not present for this item even though the entry exists in the dictionary.
 
-`System.Object`  
-`    `[`WebSupergoo.ABCpdf14.Elements.Element`](../../01-base/1086-element/index.md)  
-`       WebSupergoo.ABCpdf14.Elements.CollectionSubItemElement`
+- System.Object
+  - [WebSupergoo.ABCpdf14.Elements.Element](../../01-base/1086-element/index.md)
+    - **WebSupergoo.ABCpdf14.Elements.CollectionSubItemElement**
 
 ## Methods
 
 | Method | Description |
 | --- | --- |
 | [CollectionSubItemElement](1-methods/01-collectionsubitemelement.md) | Create a new CollectionSubItemElement. |
-|  | [inherited methods...](../../01-base/1086-element/index.md) |
+
+Inherited methods: [Element](../../01-base/1086-element/index.md).
 
 ## Properties
 
@@ -28,4 +29,5 @@ The D entry holds the actual data value: a string for text or date fields, a num
 | [EntryType](2-properties/01-entrytype.md) | Represents the "Type" entry of the collection subitem dictionary object. |
 | [EntryD](2-properties/02-entryd.md) | Represents the "D" entry of the collection subitem dictionary object. |
 | [EntryP](2-properties/03-entryp.md) | Represents the "P" entry of the collection subitem dictionary object. |
-|  | [inherited properties...](../../01-base/1086-element/index.md) |
+
+Inherited properties: [Element](../../01-base/1086-element/index.md).

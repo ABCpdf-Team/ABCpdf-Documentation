@@ -11,7 +11,7 @@ void Refresh()
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | return | n/a. |
 
 ## Notes

@@ -31,7 +31,7 @@ Response.Write($"Outlines ID {outlines}<br>");
 
 This might result in the following output.
 
-```
+```text
 Version /1.4
 Names 12 0 R
 Pages ID 618

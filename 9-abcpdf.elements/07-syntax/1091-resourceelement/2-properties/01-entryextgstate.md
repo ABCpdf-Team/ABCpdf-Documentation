@@ -2,7 +2,7 @@
 
 | Type | Default Value | Read Only | Description |
 | --- | --- | --- | --- |
-| [`DictElement`](../../../01-base/0003-dictelement_t_/index.md)`<`[`GraphicsStateParameterElement`](../../../08-graphics/1136-graphicsstateparameterelement/index.md)`>` | null | No | Represents the "ExtGState" entry of the resource dictionary object. |
+| [`DictElement`](../../../01-base/0003-dictelement_t_/index.md)<[`GraphicsStateParameterElement`](../../../08-graphics/1136-graphicsstateparameterelement/index.md)> | null | No | Represents the "ExtGState" entry of the resource dictionary object. |
 
 ## Notes
 

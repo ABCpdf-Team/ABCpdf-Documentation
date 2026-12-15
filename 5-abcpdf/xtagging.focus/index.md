@@ -2,10 +2,8 @@
 
 The focus for a particular structure on a particular area of a specific page.
 
-```
-System.Object
-   WebSupergoo.ABCpdf14.XTagging.Focus
-```
+- System.Object
+  - **WebSupergoo.ABCpdf14.XTagging.Focus**
 
 ## Methods
 

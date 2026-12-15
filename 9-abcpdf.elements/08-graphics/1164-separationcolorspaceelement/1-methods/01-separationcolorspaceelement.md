@@ -4,17 +4,19 @@ Create a new [SeparationColorSpaceElement](../index.md).
 
 ## Syntax
 
-*C#*
+```csharp
+SeparationColorSpaceElement()
+SeparationColorSpaceElement(Atom atom, IndirectObject host)
+SeparationColorSpaceElement(IndirectObject obj)
+SeparationColorSpaceElement(Element relation, CreationOptions options = CreationOptions.Default)
+```
 
-[`SeparationColorSpaceElement`](../index.md)`()`  
-[`SeparationColorSpaceElement`](../index.md)`(Atom atom, IndirectObject host)`  
-[`SeparationColorSpaceElement`](../index.md)`(IndirectObject obj)`  
-[`SeparationColorSpaceElement`](../index.md)`(`[`Element`](../../../01-base/1086-element/index.md)` relation, CreationOptions options = CreationOptions.Default)`
+Types: [SeparationColorSpaceElement](../index.md), [Element](../../../01-base/1086-element/index.md)
 
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | atom | The Atom to be assigned to this [Element](../../../01-base/1086-element/index.md). |
 | host | An IndirectObject. This can be any IndirectObject from the Soup but ideally should be one closely associated with the Atom. |
 | obj | The IndirectObject to be assigned to this [Element](../../../01-base/1086-element/index.md). |

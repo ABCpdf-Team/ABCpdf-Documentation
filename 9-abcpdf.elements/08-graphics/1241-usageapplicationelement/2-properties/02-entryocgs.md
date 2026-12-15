@@ -2,7 +2,7 @@
 
 | Type | Default Value | Read Only | Description |
 | --- | --- | --- | --- |
-| [`ArrayElement`](../../../01-base/0001-arrayelement_t_/index.md)`<`[`OptionalContentGroupElement`](../../1230-optionalcontentgroupelement/index.md)`>` | null | No | Represents the "OCGs" entry of the usage application dictionary object. |
+| [`ArrayElement`](../../../01-base/0001-arrayelement_t_/index.md)<[`OptionalContentGroupElement`](../../1230-optionalcontentgroupelement/index.md)> | null | No | Represents the "OCGs" entry of the usage application dictionary object. |
 
 ## Notes
 

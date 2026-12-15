@@ -8,14 +8,12 @@ Renders the current area of the current page to memory.
 byte[] GetData(string name)
 ```
 
-*C#*
-
-⚠ `may throw Exception()`
+Throws: Exception.
 
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | name | A dummy file name used to determine the type of image required. |
 | return | The image as an array of bytes. |
 

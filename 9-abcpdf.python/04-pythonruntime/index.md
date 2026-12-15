@@ -6,14 +6,10 @@ The runtime object holds the Python GIL. The Python GIL, or Global Interpreter L
 
 This makes memory management simpler and safer for Python, but it also means that using multiple threads will not speed up heavy number-crunching tasks. However, for tasks that involve waiting, like reading files or fetching web pages, threads can still work well because they give up the token while waiting.
 
-```
-System.Object
-   WebSupergoo.ABCpdf14.Python.PythonRuntime
-```
+- System.Object
+  - **WebSupergoo.ABCpdf14.Python.PythonRuntime**
 
-```
 Implements: IDisposable
-```
 
 ## Methods
 

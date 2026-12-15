@@ -11,7 +11,7 @@ virtual void ReportUnknownEntryName(string entry)
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | entry | The entry name. |
 
 ## Notes

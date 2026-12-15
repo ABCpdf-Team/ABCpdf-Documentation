@@ -9,14 +9,12 @@ void Certify()
 void Certify(PermittedChanges changes)
 ```
 
-*C#*
-
-⚠ `may throw Exception()`
+Throws: Exception.
 
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | changes | The document changes which will be permitted after the signature is signed. |
 
 ## Notes

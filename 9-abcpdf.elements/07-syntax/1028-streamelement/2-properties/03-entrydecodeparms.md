@@ -2,7 +2,7 @@
 
 | Type | Default Value | Read Only | Description |
 | --- | --- | --- | --- |
-| [`ArrayElement`](../../../01-base/0001-arrayelement_t_/index.md)`<`[`ParameterElement`](../../0012-parameterelement/index.md)`>` | null | No | Represents the "DecodeParms" entry of the stream object. |
+| [`ArrayElement`](../../../01-base/0001-arrayelement_t_/index.md)<[`ParameterElement`](../../0012-parameterelement/index.md)> | null | No | Represents the "DecodeParms" entry of the stream object. |
 
 ## Notes
 

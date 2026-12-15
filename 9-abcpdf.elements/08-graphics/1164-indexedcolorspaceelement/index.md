@@ -20,17 +20,18 @@ The lookup table is stored as either a string or a stream. Its total byte length
 
 Indexed color spaces are compact: each pixel requires only one byte rather than the three or four bytes needed for full RGB or CMYK samples. This makes them efficient for images with limited palettes.
 
-`System.Object`  
-`    `[`WebSupergoo.ABCpdf14.Elements.Element`](../../01-base/1086-element/index.md)  
-`       `[`WebSupergoo.ABCpdf14.Elements.ColorSpaceElement`](../0020-colorspaceelement/index.md)  
-`          WebSupergoo.ABCpdf14.Elements.IndexedColorSpaceElement`
+- System.Object
+  - [WebSupergoo.ABCpdf14.Elements.Element](../../01-base/1086-element/index.md)
+    - [WebSupergoo.ABCpdf14.Elements.ColorSpaceElement](../0020-colorspaceelement/index.md)
+      - **WebSupergoo.ABCpdf14.Elements.IndexedColorSpaceElement**
 
 ## Methods
 
 | Method | Description |
 | --- | --- |
 | [IndexedColorSpaceElement](1-methods/01-indexedcolorspaceelement.md) | Create a new IndexedColorSpaceElement. |
-|  | [inherited methods...](../0020-colorspaceelement/index.md) |
+
+Inherited methods: [ColorSpaceElement](../0020-colorspaceelement/index.md).
 
 ## Properties
 
@@ -39,4 +40,5 @@ Indexed color spaces are compact: each pixel requires only one byte rather than 
 | [EntryBaseColorSpace](2-properties/01-entrybasecolorspace.md) | This property represents the underlying color space for this Indexed color space. |
 | [EntryHiVal](2-properties/02-entryhival.md) | This property represents the highest number used to index into the palette. |
 | [EntryLookup](2-properties/03-entrylookup.md) | This property represents the lookup table for the palette. |
-|  | [inherited properties...](../0020-colorspaceelement/index.md) |
+
+Inherited properties: [ColorSpaceElement](../0020-colorspaceelement/index.md).

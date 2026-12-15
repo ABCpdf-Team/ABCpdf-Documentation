@@ -14,7 +14,7 @@ int FrameRect(double radiusX, double radiusY, bool inside)
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | radiusX | The horizontal radius to use for rounded corners. |
 | radiusY | The vertical radius to use for rounded corners. |
 | inside | Whether to draw the frame inside the rectangle. |
@@ -43,7 +43,7 @@ doc.FrameRect();
 doc.Save("docframerect.pdf");
 ```
 
-![docframerect.pdf](../../../images/pdf/docframerect.pdf.png)  
+![docframerect.pdf](../../../images/pdf/docframerect.pdf.png)\
 docframerect.pdf
 
 Also see example code in: [ABCpdf Text Flow Example](../../../4-examples/02-textflow.md), [ABCpdf Text Flow Round Image Example](../../../4-examples/02-textflow2.md), [ABCpdf Multistyle Example](../../../4-examples/03-multistyled.md), [ABCpdf Headers and Footers Example](../../../4-examples/06-headers.md), [ABCpdf Paged HTML Example](../../../4-examples/13-pagedhtml.md), [Doc AddImageDoc Function](addimagedoc.md), [Doc AddImageToChain Function](addimagetochain.md), [Doc Rect Property](../2-properties/rect.md), [Doc Transform Property](../2-properties/transform.md), [XHtmlOptions GetTagRects Function](../../xhtmloptions/1-methods/gettagrects.md), [XHtmlOptions UseScript Property](../../xhtmloptions/2-properties/usescript.md), [XRect Rectangle Property](../../xrect/2-properties/rectangle.md), [XTagging Open Function](../../xtagging/1-methods/04-open.md), [XTextStyle HPos Property](../../xtextstyle/2-properties/hpos.md), [XTextStyle VPos Property](../../xtextstyle/2-properties/vpos.md), [XTransform Magnify Function](../../xtransform/1-methods/magnify.md), [XTransform Reset Function](../../xtransform/1-methods/reset.md), [XTransform Skew Function](../../xtransform/1-methods/skew.md), [XTransform Translate Function](../../xtransform/1-methods/translate.md), [FontObject RuneWidths Property](../../../6-abcpdf.objects/fontobject/2-properties/runewidths.md), [FontObject Widths Property](../../../6-abcpdf.objects/fontobject/2-properties/widths.md), [XpsImportOperation Import Function](../../../8-abcpdf.operations/4-xpsimportoperation/1-methods/import.md), [TextOperation Group Function](../../../8-abcpdf.operations/8-textoperation/1-methods/group.md), [ImageOperation GetImageProperties Function](../../../8-abcpdf.operations/9-imageoperation/1-methods/getimageproperties.md), [WebPageOperation Doc Property](../../../8-abcpdf.operations/q-webpageoperation/2-properties/01-doc.md), [CustomFont Embed Function](../../../8-abcpdf.operations/r-customfont/1-methods/02-embed.md).

@@ -2,7 +2,7 @@
 
 | Type | Default Value | Read Only | Description |
 | --- | --- | --- | --- |
-| [`ArrayElement`](../../../01-base/0001-arrayelement_t_/index.md)`<`[`StructureElementElement`](../../1566-structureelementelement/index.md)`>` | null | No | Represents the "K" entry of the structure tree root object. |
+| [`ArrayElement`](../../../01-base/0001-arrayelement_t_/index.md)<[`StructureElementElement`](../../1566-structureelementelement/index.md)> | null | No | Represents the "K" entry of the structure tree root object. |
 
 ## Notes
 

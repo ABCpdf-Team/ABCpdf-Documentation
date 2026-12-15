@@ -4,14 +4,16 @@ Make a tag with a unique ID.
 
 ## Syntax
 
-*C#*
+```csharp
+Tag MakeTag(string type)
+```
 
-[`Tag`](../../xtagging.tag/index.md)` MakeTag(string type)`
+Types: [Tag](../../xtagging.tag/index.md)
 
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | type | The type of structure element. For example P is a paragraph. |
 
 ## Notes

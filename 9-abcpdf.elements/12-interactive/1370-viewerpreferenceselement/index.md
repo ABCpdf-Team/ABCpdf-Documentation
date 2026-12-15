@@ -8,9 +8,9 @@ This class represents the viewer preferences dictionary. This is definitively de
 
 [Adobe Supplement to the ISO 32000, BaseVersion: 1.7, ExtensionLevel: 3; Table: 8.1, page 28.](http://www.adobe.com/content/dam/Adobe/en/devnet/acrobat/pdfs/adobe_supplement_iso32000.pdf#page=28)
 
-`System.Object`  
-`    `[`WebSupergoo.ABCpdf14.Elements.Element`](../../01-base/1086-element/index.md)  
-`       WebSupergoo.ABCpdf14.Elements.ViewerPreferencesElement`
+- System.Object
+  - [WebSupergoo.ABCpdf14.Elements.Element](../../01-base/1086-element/index.md)
+    - **WebSupergoo.ABCpdf14.Elements.ViewerPreferencesElement**
 
 A viewer preferences dictionary allows a PDF file to specify how a conforming viewer should present it when first opened. The settings cover window layout, user-interface chrome visibility, printing behaviour, and page navigation direction.
 
@@ -27,7 +27,8 @@ The area and clip entries - ViewArea, ViewClip, PrintArea, and PrintClip - speci
 | Method | Description |
 | --- | --- |
 | [ViewerPreferencesElement](1-methods/01-viewerpreferenceselement.md) | Create a new ViewerPreferencesElement. |
-|  | [inherited methods...](../../01-base/1086-element/index.md) |
+
+Inherited methods: [Element](../../01-base/1086-element/index.md).
 
 ## Properties
 
@@ -51,4 +52,5 @@ The area and clip entries - ViewArea, ViewClip, PrintArea, and PrintClip - speci
 | [EntryPrintPageRange](2-properties/16-entryprintpagerange.md) | Represents the "PrintPageRange" entry of the viewer preferences dictionary object. |
 | [EntryNumCopies](2-properties/17-entrynumcopies.md) | Represents the "NumCopies" entry of the viewer preferences dictionary object. |
 | [EntryEnforce](2-properties/18-entryenforce.md) | Represents the "Enforce" entry of the viewer preferences dictionary object. |
-|  | [inherited properties...](../../01-base/1086-element/index.md) |
+
+Inherited properties: [Element](../../01-base/1086-element/index.md).

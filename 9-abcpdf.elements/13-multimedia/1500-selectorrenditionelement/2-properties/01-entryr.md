@@ -2,7 +2,7 @@
 
 | Type | Default Value | Read Only | Description |
 | --- | --- | --- | --- |
-| [`ArrayElement`](../../../01-base/0001-arrayelement_t_/index.md)`<`[`RenditionElement`](../../1497-renditionelement/index.md)`>` | null | No | Represents the "R" entry of the selector rendition dictionary object. |
+| [`ArrayElement`](../../../01-base/0001-arrayelement_t_/index.md)<[`RenditionElement`](../../1497-renditionelement/index.md)> | null | No | Represents the "R" entry of the selector rendition dictionary object. |
 
 ## Notes
 

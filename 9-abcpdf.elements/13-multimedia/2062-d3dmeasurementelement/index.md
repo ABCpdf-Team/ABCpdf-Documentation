@@ -10,21 +10,22 @@ A 3D measurement dictionary is the base type for 3D annotation measurements atta
 
 The TRL entry holds the transformation matrix defining the coordinate space in which the measurement is expressed. This matrix maps from the measurement coordinate space to the model coordinate space, allowing measurements to remain correct when the model is transformed.
 
-`System.Object`  
-`    `[`WebSupergoo.ABCpdf14.Elements.Element`](../../01-base/1086-element/index.md)  
-`       WebSupergoo.ABCpdf14.Elements.D3DMeasurementElement`  
-`          `[`WebSupergoo.ABCpdf14.Elements.D3DAngularMeasurementElement`](../2068-d3dangularmeasurementelement/index.md)  
-`          `[`WebSupergoo.ABCpdf14.Elements.D3DCommentNoteElement`](../2074-d3dcommentnoteelement/index.md)  
-`          `[`WebSupergoo.ABCpdf14.Elements.D3DLinearMeasurementElement`](../2063-d3dlinearmeasurementelement/index.md)  
-`          `[`WebSupergoo.ABCpdf14.Elements.D3DPerpendicularMeasurementElement`](../2065-d3dperpendicularmeasurementelement/index.md)  
-`          `[`WebSupergoo.ABCpdf14.Elements.D3DRadialMeasurementElement`](../2071-d3dradialmeasurementelement/index.md)
+- System.Object
+  - [WebSupergoo.ABCpdf14.Elements.Element](../../01-base/1086-element/index.md)
+    - **WebSupergoo.ABCpdf14.Elements.D3DMeasurementElement**
+      - [WebSupergoo.ABCpdf14.Elements.D3DAngularMeasurementElement](../2068-d3dangularmeasurementelement/index.md)
+      - [WebSupergoo.ABCpdf14.Elements.D3DCommentNoteElement](../2074-d3dcommentnoteelement/index.md)
+      - [WebSupergoo.ABCpdf14.Elements.D3DLinearMeasurementElement](../2063-d3dlinearmeasurementelement/index.md)
+      - [WebSupergoo.ABCpdf14.Elements.D3DPerpendicularMeasurementElement](../2065-d3dperpendicularmeasurementelement/index.md)
+      - [WebSupergoo.ABCpdf14.Elements.D3DRadialMeasurementElement](../2071-d3dradialmeasurementelement/index.md)
 
 ## Methods
 
 | Method | Description |
 | --- | --- |
 | [D3DMeasurementElement](1-methods/01-d3dmeasurementelement.md) | Create a new D3DMeasurementElement. |
-|  | [inherited methods...](../../01-base/1086-element/index.md) |
+
+Inherited methods: [Element](../../01-base/1086-element/index.md).
 
 ## Properties
 
@@ -33,4 +34,5 @@ The TRL entry holds the transformation matrix defining the coordinate space in w
 | [EntryType](2-properties/01-entrytype.md) | Represents the "Type" entry of the 3d measurement dictionary object. |
 | [EntrySubtype](2-properties/02-entrysubtype.md) | Represents the "Subtype" entry of the 3d measurement dictionary object. |
 | [EntryTRL](2-properties/03-entrytrl.md) | Represents the "TRL" entry of the 3d measurement dictionary object. |
-|  | [inherited properties...](../../01-base/1086-element/index.md) |
+
+Inherited properties: [Element](../../01-base/1086-element/index.md).

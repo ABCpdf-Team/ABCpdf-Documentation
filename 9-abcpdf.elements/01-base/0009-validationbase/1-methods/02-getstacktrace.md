@@ -11,7 +11,7 @@ string GetStackTrace()
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | return | A string containing the stack trace. |
 
 ## Notes

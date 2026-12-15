@@ -2,10 +2,8 @@
 
 Represents the PDF tagged structure.
 
-```
-System.Object
-    WebSupergoo.ABCpdf14.Operations.Accessibility.Structure
-```
+- System.Object
+  - **WebSupergoo.ABCpdf14.Operations.Accessibility.Structure**
 
 ## Methods
 

@@ -4,14 +4,16 @@ Add polyline annotation to the current page of the doc.
 
 ## Syntax
 
-*C#*
+```csharp
+PolylineAnnotation(Doc doc, double[] vertices, XColor borderColor)
+```
 
-[`PolylineAnnotation`](../index.md)`(Doc doc, double[] vertices, XColor borderColor)`
+Types: [PolylineAnnotation](../index.md)
 
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | doc | Doc |
 | vertices | Polyline vertices |
 | borderColor | Line color |

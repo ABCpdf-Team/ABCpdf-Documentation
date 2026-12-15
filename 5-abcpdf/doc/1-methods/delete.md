@@ -11,7 +11,7 @@ void Delete(int id)
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | id | The Object ID of the object to be deleted. |
 
 ## Notes
@@ -40,7 +40,7 @@ if (comps == 4) doc.Delete(id1);
 doc.Save("docdelete.pdf");
 ```
 
-![docdelete.pdf](../../../images/pdf/docdelete.pdf.png)  
+![docdelete.pdf](../../../images/pdf/docdelete.pdf.png)\
 docdelete.pdf
 
 Also see example code in: [ABCpdf Deletion Example](../../../4-examples/05-deletion.md), [ABCpdf eForm Placeholder Example](../../../4-examples/15-eform2.md).

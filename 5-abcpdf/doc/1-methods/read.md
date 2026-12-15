@@ -16,14 +16,12 @@ void Read(byte[] data, XReadOptions options)
 void Read(Stream stream, XReadOptions options)
 ```
 
-*C#*
-
-⚠ `may throw Exception()`
+Throws: Exception.
 
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | path | The file path to the PDF, OpenOffice.org, SVG, RTF, XPS or other supported document type. |
 | data | The source PDF data. |
 | stream | The source PDF or document stream. |

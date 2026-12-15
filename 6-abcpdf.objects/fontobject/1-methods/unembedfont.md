@@ -11,7 +11,7 @@ int UnembedFont()
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | return | The number of bytes of font data that were removed as a result of this call. |
 
 ## Notes

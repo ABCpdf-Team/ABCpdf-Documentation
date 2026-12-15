@@ -16,18 +16,19 @@ The Version entry identifies the OPI specification version: 1.3 or 2.0. Each ver
 
 At output time, an OPI-aware processor reads the dictionary, locates the high-resolution original using the file specification, and substitutes it according to the placement parameters.
 
-`System.Object`  
-`    `[`WebSupergoo.ABCpdf14.Elements.Element`](../../01-base/1086-element/index.md)  
-`       WebSupergoo.ABCpdf14.Elements.OpiElement`  
-`          `[`WebSupergoo.ABCpdf14.Elements.Version13OpiElement`](../1647-version13opielement/index.md)  
-`          `[`WebSupergoo.ABCpdf14.Elements.Version20OpiElement`](../1649-version20opielement/index.md)
+- System.Object
+  - [WebSupergoo.ABCpdf14.Elements.Element](../../01-base/1086-element/index.md)
+    - **WebSupergoo.ABCpdf14.Elements.OpiElement**
+      - [WebSupergoo.ABCpdf14.Elements.Version13OpiElement](../1647-version13opielement/index.md)
+      - [WebSupergoo.ABCpdf14.Elements.Version20OpiElement](../1649-version20opielement/index.md)
 
 ## Methods
 
 | Method | Description |
 | --- | --- |
 | [OpiElement](1-methods/01-opielement.md) | Create a new OpiElement. |
-|  | [inherited methods...](../../01-base/1086-element/index.md) |
+
+Inherited methods: [Element](../../01-base/1086-element/index.md).
 
 ## Properties
 
@@ -35,4 +36,5 @@ At output time, an OPI-aware processor reads the dictionary, locates the high-re
 | --- | --- |
 | [EntryType](2-properties/01-entrytype.md) | Represents the "Type" entry of the opi dictionary object. |
 | [EntryVersion](2-properties/02-entryversion.md) | Represents the "Version" entry of the opi dictionary object. |
-|  | [inherited properties...](../../01-base/1086-element/index.md) |
+
+Inherited properties: [Element](../../01-base/1086-element/index.md).

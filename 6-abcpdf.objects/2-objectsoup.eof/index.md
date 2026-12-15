@@ -2,14 +2,10 @@
 
 Object representing file trailer and PDF end-of-file marker.
 
-```
-System.Object
-   WebSupergoo.ABCpdf14.Objects.ObjectSoup.Eof
-```
+- System.Object
+  - **WebSupergoo.ABCpdf14.Objects.ObjectSoup.Eof**
 
-```
 Implements: IDisposable
-```
 
 ## Methods
 

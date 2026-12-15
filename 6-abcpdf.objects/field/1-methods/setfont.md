@@ -4,14 +4,16 @@ Sets the font and font size to be used for text
 
 ## Syntax
 
-*C#*
+```csharp
+void SetFont(FontObject font, double size)
+```
 
-`void SetFont(`[`FontObject`](../../fontobject/index.md)` font, double size)`
+Types: [FontObject](../../fontobject/index.md)
 
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | font | The font to be assigned to the field. |
 | size | The font size to be assigned to the field. |
 

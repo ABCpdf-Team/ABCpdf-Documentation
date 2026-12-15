@@ -4,14 +4,16 @@ Removes an Atom from the array.
 
 ## Syntax
 
-*C#*
+```csharp
+bool Remove(Atom value)
+```
 
-`bool Remove(`[`Atom`](../../1-atom/index.md)` value)`
+Types: [Atom](../../1-atom/index.md)
 
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | value | The Atom to be removed. |
 | return | True if the Atom is removed, otherwise false. |
 

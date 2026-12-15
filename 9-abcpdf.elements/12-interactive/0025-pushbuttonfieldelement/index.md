@@ -6,10 +6,10 @@ This class represents the pushbutton field dictionary. This is definitively deta
 
 This class is always an indirect object because it inherits from FieldElement which is always an indirect object.
 
-`System.Object`  
-`    `[`WebSupergoo.ABCpdf14.Elements.Element`](../../01-base/1086-element/index.md)  
-`       `[`WebSupergoo.ABCpdf14.Elements.FieldElement`](../1440-fieldelement/index.md)  
-`          WebSupergoo.ABCpdf14.Elements.PushbuttonFieldElement`
+- System.Object
+  - [WebSupergoo.ABCpdf14.Elements.Element](../../01-base/1086-element/index.md)
+    - [WebSupergoo.ABCpdf14.Elements.FieldElement](../1440-fieldelement/index.md)
+      - **WebSupergoo.ABCpdf14.Elements.PushbuttonFieldElement**
 
 A pushbutton field has no persistent value and triggers an action when activated. It uses its appearance characteristics dictionary to define the label and icon shown in its normal, rollover, and down states.
 
@@ -20,10 +20,9 @@ Because the class inherits from FieldElement it participates in the full field h
 | Method | Description |
 | --- | --- |
 | [PushbuttonFieldElement](1-methods/01-pushbuttonfieldelement.md) | Create a new PushbuttonFieldElement. |
-|  | [inherited methods...](../1440-fieldelement/index.md) |
+
+Inherited methods: [FieldElement](../1440-fieldelement/index.md).
 
 ## Properties
 
-| Property | Description |
-| :---: | --- |
-|  | [inherited properties...](../1440-fieldelement/index.md) |
+Inherited properties: [FieldElement](../1440-fieldelement/index.md).

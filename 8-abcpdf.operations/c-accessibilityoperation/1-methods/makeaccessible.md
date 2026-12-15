@@ -8,14 +8,12 @@ Tags the document for accessibility.
 void MakeAccessible()
 ```
 
-*C#*
-
-⚠ `may throw Exception()`
+Throws: Exception.
 
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | Return | The text. |
 
 ## Notes

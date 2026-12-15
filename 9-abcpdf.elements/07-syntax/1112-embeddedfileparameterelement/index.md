@@ -16,16 +16,17 @@ The CheckSum entry holds a 16-byte MD5 digest of the uncompressed file data. A r
 
 The Mac entry references a MacOS file information dictionary carrying creator and file type codes for compatibility with classic MacOS applications.
 
-`System.Object`  
-`    `[`WebSupergoo.ABCpdf14.Elements.Element`](../../01-base/1086-element/index.md)  
-`       WebSupergoo.ABCpdf14.Elements.EmbeddedFileParameterElement`
+- System.Object
+  - [WebSupergoo.ABCpdf14.Elements.Element](../../01-base/1086-element/index.md)
+    - **WebSupergoo.ABCpdf14.Elements.EmbeddedFileParameterElement**
 
 ## Methods
 
 | Method | Description |
 | --- | --- |
 | [EmbeddedFileParameterElement](1-methods/01-embeddedfileparameterelement.md) | Create a new EmbeddedFileParameterElement. |
-|  | [inherited methods...](../../01-base/1086-element/index.md) |
+
+Inherited methods: [Element](../../01-base/1086-element/index.md).
 
 ## Properties
 
@@ -36,4 +37,5 @@ The Mac entry references a MacOS file information dictionary carrying creator an
 | [EntryModDate](2-properties/03-entrymoddate.md) | Represents the "ModDate" entry of the embedded file parameter dictionary object. |
 | [EntryMac](2-properties/04-entrymac.md) | Represents the "Mac" entry of the embedded file parameter dictionary object. |
 | [EntryCheckSum](2-properties/05-entrychecksum.md) | Represents the "CheckSum" entry of the embedded file parameter dictionary object. |
-|  | [inherited properties...](../../01-base/1086-element/index.md) |
+
+Inherited properties: [Element](../../01-base/1086-element/index.md).

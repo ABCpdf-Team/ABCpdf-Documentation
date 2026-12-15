@@ -14,16 +14,17 @@ The PO entry specifies the plane opacity: how transparent the cutting plane itse
 
 The IV entry, when true, makes the intersecting geometry visible. The IC entry holds the colour of the intersecting geometry. The ST entry, when true, causes the model to be cut and the cross-section to show solid material. The SC entry controls the colour shown on the cut surfaces.
 
-`System.Object`  
-`    `[`WebSupergoo.ABCpdf14.Elements.Element`](../../01-base/1086-element/index.md)  
-`       WebSupergoo.ABCpdf14.Elements.D3DCrossSectionElement`
+- System.Object
+  - [WebSupergoo.ABCpdf14.Elements.Element](../../01-base/1086-element/index.md)
+    - **WebSupergoo.ABCpdf14.Elements.D3DCrossSectionElement**
 
 ## Methods
 
 | Method | Description |
 | --- | --- |
 | [D3DCrossSectionElement](1-methods/01-d3dcrosssectionelement.md) | Create a new D3DCrossSectionElement. |
-|  | [inherited methods...](../../01-base/1086-element/index.md) |
+
+Inherited methods: [Element](../../01-base/1086-element/index.md).
 
 ## Properties
 
@@ -38,4 +39,5 @@ The IV entry, when true, makes the intersecting geometry visible. The IC entry h
 | [EntryIC](2-properties/07-entryic.md) | Represents the "IC" entry of the 3d cross section dictionary object. |
 | [EntryST](2-properties/08-entryst.md) | Represents the "ST" entry of the 3d cross section dictionary object. |
 | [EntrySC](2-properties/09-entrysc.md) | Represents the "SC" entry of the 3d cross section dictionary object. |
-|  | [inherited properties...](../../01-base/1086-element/index.md) |
+
+Inherited properties: [Element](../../01-base/1086-element/index.md).

@@ -2,16 +2,8 @@
 
 A named parameter to be applied to an effect.
 
-```
-System.Object
-    WebSupergoo.ABCpdf14.Operations.EffectParameter
-```
-
-## Methods
-
-| Method | Description |
-| :---: | --- |
-|  | None |
+- System.Object
+  - WebSupergoo.ABCpdf14.Operations.EffectParameter
 
 ## Properties
 

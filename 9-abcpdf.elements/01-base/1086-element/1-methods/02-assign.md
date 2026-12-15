@@ -4,17 +4,19 @@ Assign an IndirectObject to this [Element](../index.md).
 
 ## Syntax
 
-*C#*
+```csharp
+virtual bool Assign(IndirectObject obj)
+virtual bool Assign(Atom atom, IndirectObject host)
+```
 
-`virtual bool Assign(IndirectObject obj)`  
-`virtual bool Assign(`[`Atom`](../2-properties/03-atom.md)` atom, IndirectObject host)`
+Types: [Atom](../2-properties/03-atom.md)
 
-⚠ `NullReferenceException: Thrown if the atom or host provided is null.`
+Throws: NullReferenceException: Thrown if the atom or host provided is null.
 
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | obj | The IndirectObject to be assigned to this [Element](../index.md). |
 | host | An IndirectObject closely associated with this [Atom](../2-properties/03-atom.md) - ideally the one that contains it. |
 | atom | The [Atom](../2-properties/03-atom.md) to be assigned to this [Element](../index.md). |

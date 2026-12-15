@@ -2,7 +2,7 @@
 
 | Type | Default Value | Read Only | Description |
 | --- | --- | --- | --- |
-| [`ArrayElement`](../../../01-base/0001-arrayelement_t_/index.md)`<`[`FDFPageElement`](../../1471-fdfpageelement/index.md)`>` | null | No | Represents the "Pages" entry of the fdf dictionary object. |
+| [`ArrayElement`](../../../01-base/0001-arrayelement_t_/index.md)<[`FDFPageElement`](../../1471-fdfpageelement/index.md)> | null | No | Represents the "Pages" entry of the fdf dictionary object. |
 
 ## Notes
 

@@ -8,16 +8,16 @@ Determines whether the module contains the variable.
 bool Contains(string name)
 ```
 
-*C#*
+Throws:
 
-⚠ `ObjectDisposedException: Thrown when this PythonScope has been disposed of.`  
-⚠ `ArgumentNullException: Thrown when name is null.`  
-⚠ `ArgumentException: Thrown when name is not a valid Python identifier.`
+- ObjectDisposedException: Thrown when this PythonScope has been disposed of.
+- ArgumentNullException: Thrown when name is null.
+- ArgumentException: Thrown when name is not a valid Python identifier.
 
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | name | The name of the variable. |
 | return | Whether the module contains the variable. |
 

@@ -4,19 +4,21 @@ Create a new [AtomicArrayElement](../index.md).
 
 ## Syntax
 
-*C#*
+```csharp
+AtomicArrayElement<T>()
+AtomicArrayElement<T>(Atom atom, IndirectObject host)
+AtomicArrayElement<T>(IndirectObject obj)
+AtomicArrayElement<T>(Element relation, CreationOptions options = CreationOptions.Default)
+```
 
-[`AtomicArrayElement`](../index.md)`<T>()`  
-[`AtomicArrayElement`](../index.md)`<T>(Atom atom, IndirectObject host)`  
-[`AtomicArrayElement`](../index.md)`<T>(IndirectObject obj)`  
-[`AtomicArrayElement`](../index.md)`<T>(`[`Element`](../../1086-element/index.md)` relation, CreationOptions options = CreationOptions.Default)`
+Types: [AtomicArrayElement](../index.md), [Element](../../1086-element/index.md)
 
-⚠ `ArgumentException: Thrown if the Atom provided is not an ArrayAtom or a RefAtom pointing to an ArrayAtom.`
+Throws: ArgumentException: Thrown if the Atom provided is not an ArrayAtom or a RefAtom pointing to an ArrayAtom.
 
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | atom | The Atom to be assigned to this [Element](../../1086-element/index.md). |
 | host | An IndirectObject. This can be any IndirectObject from the Soup but ideally should be one closely associated with the Atom. |
 | obj | The IndirectObject to be assigned to this [Element](../../1086-element/index.md). |

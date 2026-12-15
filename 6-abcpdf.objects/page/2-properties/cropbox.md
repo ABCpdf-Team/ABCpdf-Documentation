@@ -4,7 +4,7 @@
 | --- | --- | --- | --- |
 | [`XRect`](../../../5-abcpdf/xrect/index.md) | n/a | No | The CropBox for the page |
 
-⚠ `may throw NullReferenceException()`
+Throws: NullReferenceException.
 
 ## Notes
 

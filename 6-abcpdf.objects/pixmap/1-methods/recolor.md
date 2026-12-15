@@ -4,17 +4,19 @@ Converts the image from one color space to another.
 
 ## Syntax
 
-*C#*
+```csharp
+void Recolor(ColorSpace newSpace)
+void Recolor(ColorSpace newSpace, RenderingIntent intent)
+```
 
-`void Recolor(`[`ColorSpace`](../../colorspace/index.md)` newSpace)`  
-`void Recolor(`[`ColorSpace`](../../colorspace/index.md)` newSpace, RenderingIntent intent)`
+Types: [ColorSpace](../../colorspace/index.md)
 
-⚠ `may throw Exception()`
+Throws: Exception.
 
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | newSpace | The destination color space. |
 | intent | The rendering intent enumeration. If no intent is provided the default for the image (typically RelativeColorimetric) is used. |
 
@@ -62,8 +64,8 @@ for (int i = 0; i < theList.Count; i++) {
 doc.Save("pixmaprecolor.pdf");
 ```
 
-![spaceshuttle.pdf \[page 1\]](../../../images/pdf/shuttle_p1.png)  
+![spaceshuttle.pdf \[page 1\]](../../../images/pdf/shuttle_p1.png)\
 spaceshuttle.pdf \[page 1\]
 
-![pixmaprecolor.pdf \[page 1\]](../../../images/pdf/pixmaprecolor.pdf.png)  
+![pixmaprecolor.pdf \[page 1\]](../../../images/pdf/pixmaprecolor.pdf.png)\
 pixmaprecolor.pdf \[page 1\]

@@ -4,16 +4,18 @@ Removes an item from the collection.
 
 ## Syntax
 
-*C#*
+```csharp
+bool Remove(Field value)
+```
 
-`bool Remove(`[`Field`](../../field/index.md)` value)`
+Types: [Field](../../field/index.md)
 
-⚠ `may throw NotSupportedException()`
+Throws: NotSupportedException.
 
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | value | The item to be removed. |
 | return | True if the item is removed, otherwise false. |
 

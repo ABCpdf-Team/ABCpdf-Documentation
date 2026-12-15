@@ -2,7 +2,7 @@
 
 | Type | Default Value | Read Only | Description |
 | --- | --- | --- | --- |
-| [`NumberTreeNodeElement`](../../1099-numbertreenodeelement_t_/index.md)`<`[`PageLabelElement`](../../../12-interactive/1383-pagelabelelement/index.md)`>` | null | No | Represents the "PageLabels" entry of the catalog dictionary object. |
+| [`NumberTreeNodeElement`](../../1099-numbertreenodeelement_t_/index.md)<[`PageLabelElement`](../../../12-interactive/1383-pagelabelelement/index.md)> | null | No | Represents the "PageLabels" entry of the catalog dictionary object. |
 
 ## Notes
 

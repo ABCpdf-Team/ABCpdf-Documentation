@@ -11,7 +11,7 @@ int FitText(string text)
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | text | The text to be added to the page. |
 | return | The Object ID of the newly added Text Object. |
 

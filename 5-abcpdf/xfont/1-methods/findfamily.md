@@ -4,15 +4,17 @@ Find all the fonts belonging to a particular family.
 
 ## Syntax
 
-*C#*
+```csharp
+static XFont[] FindFamily(string family)
+static XFont[] FindFamily(string family, Store store)
+```
 
-`static `[`XFont`](../index.md)`[] FindFamily(string family)`  
-`static `[`XFont`](../index.md)`[] FindFamily(string family, `[`Store`](../../xfont.store/index.md)` store)`
+Types: [XFont](../index.md), [Store](../../xfont.store/index.md)
 
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | family | The name of the font family. |
 | store | A font store to use in addition to the fonts installed on the system. Null values are ignored. |
 | return | The set of matching fonts. |

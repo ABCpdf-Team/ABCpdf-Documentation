@@ -11,7 +11,7 @@ void UpdateAppearance()
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | none | n/a. |
 
 ## Notes

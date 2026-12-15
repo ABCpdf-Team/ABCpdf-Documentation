@@ -4,17 +4,19 @@ Create a new [PolylineAnnotationElement](../index.md).
 
 ## Syntax
 
-*C#*
+```csharp
+PolylineAnnotationElement()
+PolylineAnnotationElement(Atom atom, IndirectObject host)
+PolylineAnnotationElement(IndirectObject obj)
+PolylineAnnotationElement(Element relation, CreationOptions options = CreationOptions.Default)
+```
 
-[`PolylineAnnotationElement`](../index.md)`()`  
-[`PolylineAnnotationElement`](../index.md)`(Atom atom, IndirectObject host)`  
-[`PolylineAnnotationElement`](../index.md)`(IndirectObject obj)`  
-[`PolylineAnnotationElement`](../index.md)`(`[`Element`](../../../01-base/1086-element/index.md)` relation, CreationOptions options = CreationOptions.Default)`
+Types: [PolylineAnnotationElement](../index.md), [Element](../../../01-base/1086-element/index.md)
 
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | atom | The Atom to be assigned to this [Element](../../../01-base/1086-element/index.md). |
 | host | An IndirectObject. This can be any IndirectObject from the Soup but ideally should be one closely associated with the Atom. |
 | obj | The IndirectObject to be assigned to this [Element](../../../01-base/1086-element/index.md). |
@@ -45,10 +47,14 @@ The CreationOptions enumeration may take the following values:
 
 This code snippet is taken from Annotations.cs line 1298 in the Annotations example project.
 
-[`PolylineAnnotationElement`](../index.md)` annot = new `[`PolylineAnnotationElement`](../index.md)`(AnnotationElement.Object);`  
-`double[] vertices = Array.ConvertAll(polygon.Split(new char[] { ' ' }), s => double.Parse(s, NumberFormatInfo.InvariantInfo));`  
-`annot.EntrySubtype = "PolyLine";`  
-`annot.EntryVertices = vertices;`  
-`annot.EntryRect = new `[`RectangleElement`](../../../07-syntax/0017-rectangleelement/index.md)`(ArrayAtom.FromXRect(InteractiveForm.GetBoundingRect(vertices)), annot.Host);`  
-`annot.EntryC = Array.ConvertAll(borderColor.Split(new char[] { ' ' }), s => double.Parse(s, NumberFormatInfo.InvariantInfo) / 255);`  
-[`AnnotationElement`](../../1391-annotationelement/index.md)` = annot;`
+```csharp
+PolylineAnnotationElement annot = new PolylineAnnotationElement(AnnotationElement.Object);
+double[] vertices = Array.ConvertAll(polygon.Split(new char[] { ' ' }), s => double.Parse(s, NumberFormatInfo.InvariantInfo));
+annot.EntrySubtype = "PolyLine";
+annot.EntryVertices = vertices;
+annot.EntryRect = new RectangleElement(ArrayAtom.FromXRect(InteractiveForm.GetBoundingRect(vertices)), annot.Host);
+annot.EntryC = Array.ConvertAll(borderColor.Split(new char[] { ' ' }), s => double.Parse(s, NumberFormatInfo.InvariantInfo) / 255);
+AnnotationElement = annot;
+```
+
+Types: [PolylineAnnotationElement](../index.md), [RectangleElement](../../../07-syntax/0017-rectangleelement/index.md), [AnnotationElement](../../1391-annotationelement/index.md)

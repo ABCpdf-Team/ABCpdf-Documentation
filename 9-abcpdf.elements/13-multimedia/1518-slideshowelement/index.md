@@ -10,16 +10,17 @@ A slideshow dictionary defines a slideshow presentation attached to a slideshow 
 
 The Resources entry references a resource dictionary. The StartResource entry names the initial resource in the Resources dictionary to display when the slideshow begins.
 
-`System.Object`  
-`    `[`WebSupergoo.ABCpdf14.Elements.Element`](../../01-base/1086-element/index.md)  
-`       WebSupergoo.ABCpdf14.Elements.SlideshowElement`
+- System.Object
+  - [WebSupergoo.ABCpdf14.Elements.Element](../../01-base/1086-element/index.md)
+    - **WebSupergoo.ABCpdf14.Elements.SlideshowElement**
 
 ## Methods
 
 | Method | Description |
 | --- | --- |
 | [SlideshowElement](1-methods/01-slideshowelement.md) | Create a new SlideshowElement. |
-|  | [inherited methods...](../../01-base/1086-element/index.md) |
+
+Inherited methods: [Element](../../01-base/1086-element/index.md).
 
 ## Properties
 
@@ -29,4 +30,5 @@ The Resources entry references a resource dictionary. The StartResource entry na
 | [EntrySubtype](2-properties/02-entrysubtype.md) | Represents the "Subtype" entry of the slideshow dictionary object. |
 | [EntryResources](2-properties/03-entryresources.md) | Represents the "Resources" entry of the slideshow dictionary object. |
 | [EntryStartResource](2-properties/04-entrystartresource.md) | Represents the "StartResource" entry of the slideshow dictionary object. |
-|  | [inherited properties...](../../01-base/1086-element/index.md) |
+
+Inherited properties: [Element](../../01-base/1086-element/index.md).

@@ -4,17 +4,19 @@ Create a new [MediaClipDataElement](../index.md).
 
 ## Syntax
 
-*C#*
+```csharp
+MediaClipDataElement()
+MediaClipDataElement(Atom atom, IndirectObject host)
+MediaClipDataElement(IndirectObject obj)
+MediaClipDataElement(Element relation, CreationOptions options = CreationOptions.Default)
+```
 
-[`MediaClipDataElement`](../index.md)`()`  
-[`MediaClipDataElement`](../index.md)`(Atom atom, IndirectObject host)`  
-[`MediaClipDataElement`](../index.md)`(IndirectObject obj)`  
-[`MediaClipDataElement`](../index.md)`(`[`Element`](../../../01-base/1086-element/index.md)` relation, CreationOptions options = CreationOptions.Default)`
+Types: [MediaClipDataElement](../index.md), [Element](../../../01-base/1086-element/index.md)
 
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | atom | The Atom to be assigned to this [Element](../../../01-base/1086-element/index.md). |
 | host | An IndirectObject. This can be any IndirectObject from the Soup but ideally should be one closely associated with the Atom. |
 | obj | The IndirectObject to be assigned to this [Element](../../../01-base/1086-element/index.md). |
@@ -45,55 +47,59 @@ The CreationOptions enumeration may take the following values:
 
 This code snippet is taken from Annotations.cs line 1584 in the Annotations example project.
 
-`bool isUrl = filePathOrUrl.StartsWith("http://", StringComparison.OrdinalIgnoreCase)`  
-`  || filePathOrUrl.StartsWith("https://", StringComparison.OrdinalIgnoreCase)`  
-`  || filePathOrUrl.StartsWith("rtmp://", StringComparison.OrdinalIgnoreCase);`  
-`if (contentType == null) {`  
-`  int end = -1;`  
-`  if (isUrl)`  
-`    end = filePathOrUrl.IndexOfAny(new char[] { '?', '#' });`  
-`  if (end < 0)`  
-`    end = filePathOrUrl.Length;`  
-`  contentType = GetContentType(filePathOrUrl, end);`  
-`  if (contentType == null)`  
-`    throw new NotSupportedException("Movie content type is not supported.");`  
-`}`
+```csharp
+bool isUrl = filePathOrUrl.StartsWith("http://", StringComparison.OrdinalIgnoreCase)
+  || filePathOrUrl.StartsWith("https://", StringComparison.OrdinalIgnoreCase)
+  || filePathOrUrl.StartsWith("rtmp://", StringComparison.OrdinalIgnoreCase);
+if (contentType == null) {
+  int end = -1;
+  if (isUrl)
+    end = filePathOrUrl.IndexOfAny(new char[] { '?', '#' });
+  if (end < 0)
+    end = filePathOrUrl.Length;
+  contentType = GetContentType(filePathOrUrl, end);
+  if (contentType == null)
+    throw new NotSupportedException("Movie content type is not supported.");
+}
 
-[`ScreenAnnotationElement`](../../../12-interactive/1415-screenannotationelement/index.md)` annot = new `[`ScreenAnnotationElement`](../../../12-interactive/1415-screenannotationelement/index.md)`(AnnotationElement.Object);`  
-`annot.EntrySubtype = "Screen";`  
-`annot.EntryRect = new `[`RectangleElement`](../../../07-syntax/0017-rectangleelement/index.md)`(ArrayAtom.FromXRect(new XRect(rect)), annot.Host);`
+ScreenAnnotationElement annot = new ScreenAnnotationElement(AnnotationElement.Object);
+annot.EntrySubtype = "Screen";
+annot.EntryRect = new RectangleElement(ArrayAtom.FromXRect(new XRect(rect)), annot.Host);
 
-[`FullFileSpecificationElement`](../../../07-syntax/1110-fullfilespecificationelement/index.md)` fileSpec = new `[`FullFileSpecificationElement`](../../../07-syntax/1110-fullfilespecificationelement/index.md)`(annot);`  
-`fileSpec.EntryType = "Filespec";`  
-`if (isUrl) {`  
-`  fileSpec.EntryFS = "URL";`  
-`  fileSpec.EntryF = filePathOrUrl;`  
-`}`  
-`else {`  
-`  FileInfo fileInfo = new FileInfo(filePathOrUrl);`  
-`  fileSpec.EntryF = fileInfo.Name;`  
-`  fileSpec.EntryUF = fileInfo.Name;`  
-`  fileSpec.EntryEF = new `[`EmbeddedFileSetElement`](../../../07-syntax/1111-embeddedfilesetelement/index.md)`(annot);`  
-`  fileSpec.EntryEF.EntryF = EmbedFileStream(fileInfo);`  
-`}`
+FullFileSpecificationElement fileSpec = new FullFileSpecificationElement(annot);
+fileSpec.EntryType = "Filespec";
+if (isUrl) {
+  fileSpec.EntryFS = "URL";
+  fileSpec.EntryF = filePathOrUrl;
+}
+else {
+  FileInfo fileInfo = new FileInfo(filePathOrUrl);
+  fileSpec.EntryF = fileInfo.Name;
+  fileSpec.EntryUF = fileInfo.Name;
+  fileSpec.EntryEF = new EmbeddedFileSetElement(annot);
+  fileSpec.EntryEF.EntryF = EmbedFileStream(fileInfo);
+}
 
-[`MediaClipDataElement`](../index.md)` mediaClip = new `[`MediaClipDataElement`](../index.md)`(annot, CreationOptions.Indirect);`  
-`mediaClip.EntryS = "MCD";`  
-`mediaClip.EntryP = new `[`MediaPermissionsElement`](../../1502-mediapermissionselement/index.md)`(annot);`  
-`mediaClip.EntryP.EntryTF = "TEMPACCESS";`  
-`mediaClip.EntryCT = contentType;`  
-`mediaClip.EntryD = fileSpec;`
+MediaClipDataElement mediaClip = new MediaClipDataElement(annot, CreationOptions.Indirect);
+mediaClip.EntryS = "MCD";
+mediaClip.EntryP = new MediaPermissionsElement(annot);
+mediaClip.EntryP.EntryTF = "TEMPACCESS";
+mediaClip.EntryCT = contentType;
+mediaClip.EntryD = fileSpec;
 
-[`MediaRenditionElement`](../../1499-mediarenditionelement/index.md)` rendition = new `[`MediaRenditionElement`](../../1499-mediarenditionelement/index.md)`(annot, CreationOptions.Indirect);`  
-`rendition.EntryS = "MR";`  
-`rendition.EntryC = mediaClip;`
+MediaRenditionElement rendition = new MediaRenditionElement(annot, CreationOptions.Indirect);
+rendition.EntryS = "MR";
+rendition.EntryC = mediaClip;
 
-[`RenditionActionElement`](../../../12-interactive/1436-renditionactionelement/index.md)` pageVisibleAction = new `[`RenditionActionElement`](../../../12-interactive/1436-renditionactionelement/index.md)`(annot, CreationOptions.Indirect);`  
-`pageVisibleAction.EntryS = "Rendition";`  
-`pageVisibleAction.EntryOP = 4;`  
-`pageVisibleAction.EntryAN = annot;`  
-`pageVisibleAction.EntryR = rendition;`
+RenditionActionElement pageVisibleAction = new RenditionActionElement(annot, CreationOptions.Indirect);
+pageVisibleAction.EntryS = "Rendition";
+pageVisibleAction.EntryOP = 4;
+pageVisibleAction.EntryAN = annot;
+pageVisibleAction.EntryR = rendition;
 
-`annot.EntryAA = new `[`AnnotationAdditionalActionsElement`](../../../12-interactive/1423-annotationadditionalactionselement/index.md)`(annot);`  
-`annot.EntryAA.EntryPV = pageVisibleAction;`  
-[`AnnotationElement`](../../../12-interactive/1391-annotationelement/index.md)` = annot;`
+annot.EntryAA = new AnnotationAdditionalActionsElement(annot);
+annot.EntryAA.EntryPV = pageVisibleAction;
+AnnotationElement = annot;
+```
+
+Types: [ScreenAnnotationElement](../../../12-interactive/1415-screenannotationelement/index.md), [RectangleElement](../../../07-syntax/0017-rectangleelement/index.md), [FullFileSpecificationElement](../../../07-syntax/1110-fullfilespecificationelement/index.md), [EmbeddedFileSetElement](../../../07-syntax/1111-embeddedfilesetelement/index.md), [MediaClipDataElement](../index.md), [MediaPermissionsElement](../../1502-mediapermissionselement/index.md), [MediaRenditionElement](../../1499-mediarenditionelement/index.md), [RenditionActionElement](../../../12-interactive/1436-renditionactionelement/index.md), [AnnotationAdditionalActionsElement](../../../12-interactive/1423-annotationadditionalactionselement/index.md), [AnnotationElement](../../../12-interactive/1391-annotationelement/index.md)

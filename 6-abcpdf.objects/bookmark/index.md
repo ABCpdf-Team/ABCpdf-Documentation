@@ -8,14 +8,12 @@ The document outline comprises of a hierarchy of bookmarks. The bookmark at the 
 
 Every bookmark holds a collection of all its child bookmarks. As with all collections you can use the Count property to determine the number of items contained and you can iterate through the collection using the standard methods appropriate to the language you are coding in.
 
-`System.Object`  
-`    `[`WebSupergoo.ABCpdf14.Objects.IndirectObject`](../1-indirectobject/index.md)  
-`       WebSupergoo.ABCpdf14.Objects.Bookmark`  
-`          `[`WebSupergoo.ABCpdf14.Objects.Outline`](../outline/index.md)
+- System.Object
+  - [WebSupergoo.ABCpdf14.Objects.IndirectObject](../1-indirectobject/index.md)
+    - **WebSupergoo.ABCpdf14.Objects.Bookmark**
+      - [WebSupergoo.ABCpdf14.Objects.Outline](../outline/index.md)
 
-```
-Implements: IList<Bookmark>, ICollection<Bookmark>, IEnumerable<Bookmark>, IList, ICollection, IEnumerable, IEquatable<Bookmark>
-```
+Implements: IList\<Bookmark>, ICollection\<Bookmark>, IEnumerable\<Bookmark>, IList, ICollection, IEnumerable, IEquatable\<Bookmark>
 
 ## Methods
 
@@ -32,7 +30,8 @@ Implements: IList<Bookmark>, ICollection<Bookmark>, IEnumerable<Bookmark>, IList
 | [GetEnumerator](1-methods/10-getenumerator.md) | Gets an enumerator for the Collection. |
 | ⚠ [Adopt](1-methods/11-adopt.md) | Adopt a specified Bookmark. |
 | [Refresh](1-methods/12-refresh.md) | Refresh and reload the document Bookmarks. |
-|  | [inherited methods...](../1-indirectobject/index.md) |
+
+Inherited methods: [IndirectObject](../1-indirectobject/index.md).
 
 ## Properties
 
@@ -45,4 +44,5 @@ Implements: IList<Bookmark>, ICollection<Bookmark>, IEnumerable<Bookmark>, IList
 | [PageID](2-properties/pageid.md) | The destination Page ID associated with this bookmark. |
 | [Parent](2-properties/parent.md) | The parent of this Bookmark. |
 | [Title](2-properties/title.md) | The bookmark title to be displayed on screen. |
-|  | [inherited properties...](../1-indirectobject/index.md) |
+
+Inherited properties: [IndirectObject](../1-indirectobject/index.md).

@@ -4,14 +4,16 @@ Test whether the two [Signatures](../index.md) are the same.
 
 ## Syntax
 
-*C#*
+```csharp
+bool Equals(Signature other)
+```
 
-`bool Equals(`[`Signature`](../index.md)` other)`
+Types: [Signature](../index.md)
 
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | other | The [Signature](../index.md) to test against. |
 | return | Whether the [Signatures](../index.md) are equal. |
 

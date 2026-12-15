@@ -2,7 +2,7 @@
 
 | Type | Default Value | Read Only | Description |
 | --- | --- | --- | --- |
-| [`ArrayElement`](../../../01-base/0001-arrayelement_t_/index.md)`<`[`FieldElement`](../../1440-fieldelement/index.md)`>` | null | No | Represents the "Fields" entry of the reset-form action object. |
+| [`ArrayElement`](../../../01-base/0001-arrayelement_t_/index.md)<[`FieldElement`](../../1440-fieldelement/index.md)> | null | No | Represents the "Fields" entry of the reset-form action object. |
 
 ## Notes
 

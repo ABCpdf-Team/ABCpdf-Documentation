@@ -22,5 +22,5 @@ doc.AddText(text);
 doc.Save("stylestrike2.pdf");
 ```
 
-![stylestrike2.pdf](../../../images/pdf/stylestrike2.pdf.png)  
+![stylestrike2.pdf](../../../images/pdf/stylestrike2.pdf.png)\
 stylestrike2.pdf

@@ -4,16 +4,18 @@ EmbeddedFile Constructor
 
 ## Syntax
 
-*C#*
+```csharp
+EmbeddedFile(ObjectSoup soup)
+EmbeddedFile(ObjectSoup soup, string path)
+EmbeddedFile(ObjectSoup soup, byte[] data)
+```
 
-`EmbeddedFile(`[`ObjectSoup`](../../2-objectsoup/index.md)` soup)`  
-`EmbeddedFile(`[`ObjectSoup`](../../2-objectsoup/index.md)` soup, string path)`  
-`EmbeddedFile(`[`ObjectSoup`](../../2-objectsoup/index.md)` soup, byte[] data)`
+Types: [ObjectSoup](../../2-objectsoup/index.md)
 
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | soup | The ObjectSoup to contain the newly created EmbeddedFile. |
 | path | A path to a file containing data which should be placed in the EmbeddedFile. |
 | data | An array of bytes which should be placed in the EmbeddedFile. |

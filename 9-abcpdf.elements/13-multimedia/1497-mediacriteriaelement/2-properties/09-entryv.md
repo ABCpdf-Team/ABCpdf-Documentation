@@ -2,7 +2,7 @@
 
 | Type | Default Value | Read Only | Description |
 | --- | --- | --- | --- |
-| [`ArrayElement`](../../../01-base/0001-arrayelement_t_/index.md)`<`[`SoftwareIdentifierElement`](../../1512-softwareidentifierelement/index.md)`>` | null | No | Represents the "V" entry of the media criteria dictionary object. |
+| [`ArrayElement`](../../../01-base/0001-arrayelement_t_/index.md)<[`SoftwareIdentifierElement`](../../1512-softwareidentifierelement/index.md)> | null | No | Represents the "V" entry of the media criteria dictionary object. |
 
 ## Notes
 

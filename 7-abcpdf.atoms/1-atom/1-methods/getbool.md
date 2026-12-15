@@ -11,7 +11,7 @@ static bool GetBool(Atom atom)
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | atom | The Atom to get the Boolean from. |
 | return | The returned Boolean. |
 

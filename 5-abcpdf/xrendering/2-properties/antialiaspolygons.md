@@ -48,8 +48,8 @@ doc.Rect.String = doc.MediaBox.String;
 doc.Rendering.Save("RenderingAntiAliasPolygonsTrue.png");
 ```
 
-![RenderingAntiAliasPolygonsTrue.png](../../../images/pdf/RenderingAntiAliasPolygonsTrue.png)  
+![RenderingAntiAliasPolygonsTrue.png](../../../images/pdf/RenderingAntiAliasPolygonsTrue.png)\
 RenderingAntiAliasPolygonsTrue.png
 
-![RenderingAntiAliasPolygonsFalse.png](../../../images/pdf/RenderingAntiAliasPolygonsFalse.png)  
+![RenderingAntiAliasPolygonsFalse.png](../../../images/pdf/RenderingAntiAliasPolygonsFalse.png)\
 RenderingAntiAliasPolygonsFalse.png

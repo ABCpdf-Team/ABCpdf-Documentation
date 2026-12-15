@@ -4,16 +4,18 @@ Creates an XImage from a Stream.
 
 ## Syntax
 
-*C#*
+```csharp
+static XImage FromStream(Stream stream, XReadOptions options)
+```
 
-`static `[`XImage`](../index.md)` FromStream(Stream stream, `[`XReadOptions`](../../xreadoptions/index.md)` options)`
+Types: [XImage](../index.md), [XReadOptions](../../xreadoptions/index.md)
 
-⚠ `may throw Exception()`
+Throws: Exception.
 
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | stream | The stream containing the graphic. |
 | options | The settings for the read. The XImage takes ownership of this parameter. This may be null. |
 | return | The resulting IndirectObject. |

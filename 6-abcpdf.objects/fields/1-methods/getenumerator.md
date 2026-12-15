@@ -4,14 +4,16 @@ Gets an enumerator for the Collection.
 
 ## Syntax
 
-*C#*
+```csharp
+IEnumerator<Field> GetEnumerator()
+```
 
-`IEnumerator<`[`Field`](../../field/index.md)`> GetEnumerator()`
+Types: [Field](../../field/index.md)
 
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | return | The enumerator for the collection. |
 
 ## Notes

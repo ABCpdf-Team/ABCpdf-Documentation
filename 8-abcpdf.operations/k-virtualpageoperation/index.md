@@ -2,10 +2,8 @@
 
 Operation to for drawing onto a virtual page.
 
-```
-System.Object
-    WebSupergoo.ABCpdf14.Operations.VirtualPageOperation
-```
+- System.Object
+  - **WebSupergoo.ABCpdf14.Operations.VirtualPageOperation**
 
 ## Methods
 

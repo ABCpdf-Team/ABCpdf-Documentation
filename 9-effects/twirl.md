@@ -47,14 +47,14 @@ void function() {
 }
 ```
 
-![Original Image before Twirl](images/astroflag.jpg)  
+![Original Image before Twirl](images/astroflag.jpg)\
 Original Image before Twirl
 
-![After Twirl with default settings](images/twirl/default.jpg)  
+![After Twirl with default settings](images/twirl/default.jpg)\
 After Twirl with default settings
 
-![Angle = 360](images/twirl/a360.jpg)  
+![Angle = 360](images/twirl/a360.jpg)\
 Angle = 360
 
-![Extent = 100](images/twirl/e100.jpg)  
+![Extent = 100](images/twirl/e100.jpg)\
 Extent = 100

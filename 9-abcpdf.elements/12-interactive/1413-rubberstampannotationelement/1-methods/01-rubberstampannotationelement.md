@@ -4,17 +4,19 @@ Create a new [RubberStampAnnotationElement](../index.md).
 
 ## Syntax
 
-*C#*
+```csharp
+RubberStampAnnotationElement()
+RubberStampAnnotationElement(Atom atom, IndirectObject host)
+RubberStampAnnotationElement(IndirectObject obj)
+RubberStampAnnotationElement(Element relation, CreationOptions options = CreationOptions.Default)
+```
 
-[`RubberStampAnnotationElement`](../index.md)`()`  
-[`RubberStampAnnotationElement`](../index.md)`(Atom atom, IndirectObject host)`  
-[`RubberStampAnnotationElement`](../index.md)`(IndirectObject obj)`  
-[`RubberStampAnnotationElement`](../index.md)`(`[`Element`](../../../01-base/1086-element/index.md)` relation, CreationOptions options = CreationOptions.Default)`
+Types: [RubberStampAnnotationElement](../index.md), [Element](../../../01-base/1086-element/index.md)
 
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | atom | The Atom to be assigned to this [Element](../../../01-base/1086-element/index.md). |
 | host | An IndirectObject. This can be any IndirectObject from the Soup but ideally should be one closely associated with the Atom. |
 | obj | The IndirectObject to be assigned to this [Element](../../../01-base/1086-element/index.md). |
@@ -45,14 +47,18 @@ The CreationOptions enumeration may take the following values:
 
 This code snippet is taken from Annotations.cs line 1370 in the Annotations example project.
 
-`double aspectRatio;`  
-`FormXObject formXObject = GenerateAppearanceStream(form.Doc, caption, color, out aspectRatio);`  
-`XRect xrect = new XRect(rect);`  
-`xrect.Width = xrect.Height * aspectRatio;`  
-[`RubberStampAnnotationElement`](../index.md)` annot = new `[`RubberStampAnnotationElement`](../index.md)`(AnnotationElement.Object);`  
-`annot.EntrySubtype = "Stamp";`  
-`annot.EntryRect = new `[`RectangleElement`](../../../07-syntax/0017-rectangleelement/index.md)`(ArrayAtom.FromXRect(xrect), annot.Host);`  
-`annot.EntryContents = caption;`  
-`annot.EntryAP = new `[`AppearanceElement`](../../1397-appearanceelement/index.md)`(annot);`  
-`annot.EntryAP.EntryN = new `[`FormXObjectElement`](../../../08-graphics/1226-formxobjectelement/index.md)`(formXObject);`  
-[`AnnotationElement`](../../1391-annotationelement/index.md)` = annot;`
+```csharp
+double aspectRatio;
+FormXObject formXObject = GenerateAppearanceStream(form.Doc, caption, color, out aspectRatio);
+XRect xrect = new XRect(rect);
+xrect.Width = xrect.Height * aspectRatio;
+RubberStampAnnotationElement annot = new RubberStampAnnotationElement(AnnotationElement.Object);
+annot.EntrySubtype = "Stamp";
+annot.EntryRect = new RectangleElement(ArrayAtom.FromXRect(xrect), annot.Host);
+annot.EntryContents = caption;
+annot.EntryAP = new AppearanceElement(annot);
+annot.EntryAP.EntryN = new FormXObjectElement(formXObject);
+AnnotationElement = annot;
+```
+
+Types: [RubberStampAnnotationElement](../index.md), [RectangleElement](../../../07-syntax/0017-rectangleelement/index.md), [AppearanceElement](../../1397-appearanceelement/index.md), [FormXObjectElement](../../../08-graphics/1226-formxobjectelement/index.md), [AnnotationElement](../../1391-annotationelement/index.md)

@@ -9,14 +9,12 @@ void Save(Doc doc, string path)
 void Save(Doc doc, Stream stream)
 ```
 
-*C#*
-
-⚠ `may throw Exception()`
+Throws: Exception.
 
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | doc | The document. |
 | path | The destination file path. |
 | stream | The destination stream. |

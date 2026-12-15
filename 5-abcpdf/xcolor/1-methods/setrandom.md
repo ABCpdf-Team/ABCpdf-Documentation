@@ -11,7 +11,7 @@ void SetRandom()
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | None |  |
 
 ## Notes

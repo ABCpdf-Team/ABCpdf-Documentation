@@ -8,9 +8,9 @@ For custom validation reports you may derive from this class and implement any a
 
 However generally you will want to derive from ValidationBase as it includes a number of useful housekeeping routines.
 
-`System.Object`  
-`    WebSupergoo.ABCpdf14.Elements.Validation`  
-`       `[`WebSupergoo.ABCpdf14.Elements.ValidationBase`](../0009-validationbase/index.md)
+- System.Object
+  - **WebSupergoo.ABCpdf14.Elements.Validation**
+    - [WebSupergoo.ABCpdf14.Elements.ValidationBase](../0009-validationbase/index.md)
 
 ## Methods
 
@@ -33,4 +33,4 @@ However generally you will want to derive from ValidationBase as it includes a n
 ## Properties
 
 | Property | Description |
-| :---: | --- |
+| --- | --- |

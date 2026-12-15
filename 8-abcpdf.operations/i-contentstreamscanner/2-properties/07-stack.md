@@ -2,7 +2,7 @@
 
 | Type | Default Value | Read Only | Description |
 | --- | --- | --- | --- |
-| `Stack<`[`GraphicsState`](../../i-contentstreamscanner.graphicsstate/index.md)`>` | n/a | No | The current graphics stack. |
+| Stack<[`GraphicsState`](../../i-contentstreamscanner.graphicsstate/index.md)> | n/a | No | The current graphics stack. |
 
 ## Notes
 

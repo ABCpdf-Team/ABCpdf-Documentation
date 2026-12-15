@@ -8,14 +8,12 @@ Gets a number from this value using the standard JavaScript conversion.
 JSValue ToJSNumber()
 ```
 
-*C#*
-
-⚠ `may throw Exception()`
+Throws: Exception.
 
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | return | The converted number. |
 
 ## Notes

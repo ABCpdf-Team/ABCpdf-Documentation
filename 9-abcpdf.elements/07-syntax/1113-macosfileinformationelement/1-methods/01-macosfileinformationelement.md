@@ -4,17 +4,19 @@ Create a new [MacOSFileInformationElement](../index.md).
 
 ## Syntax
 
-*C#*
+```csharp
+MacOSFileInformationElement()
+MacOSFileInformationElement(Atom atom, IndirectObject host)
+MacOSFileInformationElement(IndirectObject obj)
+MacOSFileInformationElement(Element relation, CreationOptions options = CreationOptions.Default)
+```
 
-[`MacOSFileInformationElement`](../index.md)`()`  
-[`MacOSFileInformationElement`](../index.md)`(Atom atom, IndirectObject host)`  
-[`MacOSFileInformationElement`](../index.md)`(IndirectObject obj)`  
-[`MacOSFileInformationElement`](../index.md)`(`[`Element`](../../../01-base/1086-element/index.md)` relation, CreationOptions options = CreationOptions.Default)`
+Types: [MacOSFileInformationElement](../index.md), [Element](../../../01-base/1086-element/index.md)
 
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | atom | The Atom to be assigned to this [Element](../../../01-base/1086-element/index.md). |
 | host | An IndirectObject. This can be any IndirectObject from the Soup but ideally should be one closely associated with the Atom. |
 | obj | The IndirectObject to be assigned to this [Element](../../../01-base/1086-element/index.md). |

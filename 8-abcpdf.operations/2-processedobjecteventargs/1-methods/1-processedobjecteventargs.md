@@ -4,14 +4,16 @@ ProcessedObjectEventArgs Constructor.
 
 ## Syntax
 
-*C#*
+```csharp
+ProcessedObjectEventArgs(IndirectObject obj, bool successful)
+```
 
-`ProcessedObjectEventArgs(`[`IndirectObject`](../../../6-abcpdf.objects/1-indirectobject/index.md)` obj, bool successful)`
+Types: [IndirectObject](../../../6-abcpdf.objects/1-indirectobject/index.md)
 
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | obj | The IndirectObject processed. |
 | successful | A value indicating whether the processing was successful. |
 

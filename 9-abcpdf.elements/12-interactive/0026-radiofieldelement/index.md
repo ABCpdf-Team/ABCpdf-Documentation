@@ -8,10 +8,10 @@ This class represents the radio field dictionary. This is definitively detailed 
 
 This class is always an indirect object because it inherits from FieldElement which is always an indirect object.
 
-`System.Object`  
-`    `[`WebSupergoo.ABCpdf14.Elements.Element`](../../01-base/1086-element/index.md)  
-`       `[`WebSupergoo.ABCpdf14.Elements.FieldElement`](../1440-fieldelement/index.md)  
-`          WebSupergoo.ABCpdf14.Elements.RadioFieldElement`
+- System.Object
+  - [WebSupergoo.ABCpdf14.Elements.Element](../../01-base/1086-element/index.md)
+    - [WebSupergoo.ABCpdf14.Elements.FieldElement](../1440-fieldelement/index.md)
+      - **WebSupergoo.ABCpdf14.Elements.RadioFieldElement**
 
 A radio button field is a button field where exactly one button in a group may be on at a time. The group is formed by all button field widgets sharing the same fully qualified field name.
 
@@ -22,10 +22,9 @@ Because the class inherits from FieldElement it participates in the full field h
 | Method | Description |
 | --- | --- |
 | [RadioFieldElement](1-methods/01-radiofieldelement.md) | Create a new RadioFieldElement. |
-|  | [inherited methods...](../1440-fieldelement/index.md) |
+
+Inherited methods: [FieldElement](../1440-fieldelement/index.md).
 
 ## Properties
 
-| Property | Description |
-| :---: | --- |
-|  | [inherited properties...](../1440-fieldelement/index.md) |
+Inherited properties: [FieldElement](../1440-fieldelement/index.md).

@@ -4,16 +4,18 @@ Determines if two transforms are effectively the same.
 
 ## Syntax
 
-*C#*
+```csharp
+bool Equals(XTransform transform, double epsilon)
+bool Equals(XTransform other)
+override bool Equals(object obj)
+```
 
-`bool Equals(`[`XTransform`](../index.md)` transform, double epsilon)`  
-`bool Equals(`[`XTransform`](../index.md)` other)`  
-`override bool Equals(object obj)`
+Types: [XTransform](../index.md)
 
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | other | The transform to be compared against this one |
 | epsilon | The largest difference in values which will still be defined as equal |
 | transform | The transform to be compared against this one |

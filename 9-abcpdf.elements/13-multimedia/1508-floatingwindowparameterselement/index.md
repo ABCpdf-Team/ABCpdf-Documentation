@@ -14,16 +14,17 @@ The O entry specifies the window offscreen behaviour: whether the window may be 
 
 The R entry specifies whether the window should be resizable by the user. The TT entry holds the title bar text as a PDF text string array with optional language entries.
 
-`System.Object`  
-`    `[`WebSupergoo.ABCpdf14.Elements.Element`](../../01-base/1086-element/index.md)  
-`       WebSupergoo.ABCpdf14.Elements.FloatingWindowParametersElement`
+- System.Object
+  - [WebSupergoo.ABCpdf14.Elements.Element](../../01-base/1086-element/index.md)
+    - **WebSupergoo.ABCpdf14.Elements.FloatingWindowParametersElement**
 
 ## Methods
 
 | Method | Description |
 | --- | --- |
 | [FloatingWindowParametersElement](1-methods/01-floatingwindowparameterselement.md) | Create a new FloatingWindowParametersElement. |
-|  | [inherited methods...](../../01-base/1086-element/index.md) |
+
+Inherited methods: [Element](../../01-base/1086-element/index.md).
 
 ## Properties
 
@@ -38,4 +39,5 @@ The R entry specifies whether the window should be resizable by the user. The TT
 | [EntryUC](2-properties/07-entryuc.md) | Represents the "UC" entry of the floating window parameters dictionary object. |
 | [EntryR](2-properties/08-entryr.md) | Represents the "R" entry of the floating window parameters dictionary object. |
 | [EntryTT](2-properties/09-entrytt.md) | Represents the "TT" entry of the floating window parameters dictionary object. |
-|  | [inherited properties...](../../01-base/1086-element/index.md) |
+
+Inherited properties: [Element](../../01-base/1086-element/index.md).

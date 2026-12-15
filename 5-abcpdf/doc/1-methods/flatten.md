@@ -12,7 +12,7 @@ int Flatten(int compressionLevelPercentage)
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | compressionLevelPercentage | The level of compression to apply as a percentage. Smaller numbers are faster but produce lower compression ratios. Pass -1 for a default choice. |
 | return | n/a. |
 

@@ -11,7 +11,7 @@ static void SetConfigFile(string path)
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | path | The path to the config file. |
 
 ## Notes
@@ -30,7 +30,7 @@ Finally if no value has been found then a default will be used.
 
 Here is an example of a .config file that contains a valid ABCpdf config section. The illustrated ABCpdf preferences are TempDirectory and MakeURLsUnique.
 
-```
+```text
 <?xml version="1.0" encoding="utf-8"?>
 <configuration>
   <configSections>

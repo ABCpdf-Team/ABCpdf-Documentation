@@ -4,16 +4,18 @@ Assign a soft mask to the image.
 
 ## Syntax
 
-*C#*
+```csharp
+void SetMask(XImage mask, bool invert)
+```
 
-`void SetMask(`[`XImage`](../index.md)` mask, bool invert)`
+Types: [XImage](../index.md)
 
-⚠ `may throw Exception()`
+Throws: Exception.
 
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | mask | The image containing the soft mask. |
 | invert | Whether to invert the mask. |
 
@@ -49,11 +51,13 @@ doc.Save("imagesetmask.pdf");
 
 Given the following input images.
 
-|  |  |
-| --- | --- |
-| ![mypic.jpg](../../../images/pdf/image.pdf.png)<br>mypic.jpg | ![mymask.jpg](../../../images/pdf/mask.jpg)<br>mymask.jpg |
+![mypic.jpg](../../../images/pdf/image.pdf.png)\
+mypic.jpg
+
+![mymask.jpg](../../../images/pdf/mask.jpg)\
+mymask.jpg
 
 This is the kind of output you might expect.
 
-![imagesetmask.pdf](../../../images/pdf/imagesetmask.pdf.png)  
+![imagesetmask.pdf](../../../images/pdf/imagesetmask.pdf.png)\
 imagesetmask.pdf

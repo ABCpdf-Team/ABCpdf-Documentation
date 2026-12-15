@@ -6,9 +6,9 @@ This class represents the richmediacommand dictionary. This is definitively deta
 
 [Adobe Supplement to the ISO 32000, BaseVersion: 1.7, ExtensionLevel: 3; Table: 8.48b, page 41.](http://www.adobe.com/content/dam/Adobe/en/devnet/acrobat/pdfs/adobe_supplement_iso32000.pdf#page=41)
 
-`System.Object`  
-`    `[`WebSupergoo.ABCpdf14.Elements.Element`](../../01-base/1086-element/index.md)  
-`       WebSupergoo.ABCpdf14.Elements.RichMediaCommandElement`
+- System.Object
+  - [WebSupergoo.ABCpdf14.Elements.Element](../../01-base/1086-element/index.md)
+    - **WebSupergoo.ABCpdf14.Elements.RichMediaCommandElement**
 
 A rich media command dictionary describes a command to be sent to a rich media player. The C entry names the command and the A entry holds a list of argument strings.
 
@@ -17,7 +17,8 @@ A rich media command dictionary describes a command to be sent to a rich media p
 | Method | Description |
 | --- | --- |
 | [RichMediaCommandElement](1-methods/01-richmediacommandelement.md) | Create a new RichMediaCommandElement. |
-|  | [inherited methods...](../../01-base/1086-element/index.md) |
+
+Inherited methods: [Element](../../01-base/1086-element/index.md).
 
 ## Properties
 
@@ -26,4 +27,5 @@ A rich media command dictionary describes a command to be sent to a rich media p
 | [EntryType](2-properties/01-entrytype.md) | Represents the "Type" entry of the richmediacommand dictionary object. |
 | [EntryC](2-properties/02-entryc.md) | Represents the "C" entry of the richmediacommand dictionary object. |
 | [EntryA](2-properties/03-entrya.md) | Represents the "A" entry of the richmediacommand dictionary object. |
-|  | [inherited properties...](../../01-base/1086-element/index.md) |
+
+Inherited properties: [Element](../../01-base/1086-element/index.md).

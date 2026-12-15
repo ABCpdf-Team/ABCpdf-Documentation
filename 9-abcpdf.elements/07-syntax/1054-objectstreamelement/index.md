@@ -18,16 +18,17 @@ Object streams cannot contain stream objects, the document catalog, encrypt dict
 
 The Extends entry references another object stream that this stream logically extends. This allows a large set of compressed objects to be spread across multiple streams while sharing a single set of compressed symbol tables.
 
-`System.Object`  
-`    `[`WebSupergoo.ABCpdf14.Elements.Element`](../../01-base/1086-element/index.md)  
-`       WebSupergoo.ABCpdf14.Elements.ObjectStreamElement`
+- System.Object
+  - [WebSupergoo.ABCpdf14.Elements.Element](../../01-base/1086-element/index.md)
+    - **WebSupergoo.ABCpdf14.Elements.ObjectStreamElement**
 
 ## Methods
 
 | Method | Description |
 | --- | --- |
 | [ObjectStreamElement](1-methods/01-objectstreamelement.md) | Create a new ObjectStreamElement. |
-|  | [inherited methods...](../../01-base/1086-element/index.md) |
+
+Inherited methods: [Element](../../01-base/1086-element/index.md).
 
 ## Properties
 
@@ -38,4 +39,5 @@ The Extends entry references another object stream that this stream logically ex
 | [EntryN](2-properties/03-entryn.md) | Represents the "N" entry of the object stream dictionary object. |
 | [EntryFirst](2-properties/04-entryfirst.md) | Represents the "First" entry of the object stream dictionary object. |
 | [EntryExtends](2-properties/05-entryextends.md) | Represents the "Extends" entry of the object stream dictionary object. |
-|  | [inherited properties...](../../01-base/1086-element/index.md) |
+
+Inherited properties: [Element](../../01-base/1086-element/index.md).

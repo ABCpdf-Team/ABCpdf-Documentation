@@ -11,7 +11,7 @@ string GetSubsectionsAsString()
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | return | The string for the cross-reference subsections. |
 
 ## Notes

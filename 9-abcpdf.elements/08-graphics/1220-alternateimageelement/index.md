@@ -14,16 +14,17 @@ The DefaultForPrinting flag marks this alternate as the preferred choice for pri
 
 The OC entry associates the alternate with an optional content group. When the group is off, the alternate is not used. This allows content authors to define alternates that activate under specific viewing or printing configurations.
 
-`System.Object`  
-`    `[`WebSupergoo.ABCpdf14.Elements.Element`](../../01-base/1086-element/index.md)  
-`       WebSupergoo.ABCpdf14.Elements.AlternateImageElement`
+- System.Object
+  - [WebSupergoo.ABCpdf14.Elements.Element](../../01-base/1086-element/index.md)
+    - **WebSupergoo.ABCpdf14.Elements.AlternateImageElement**
 
 ## Methods
 
 | Method | Description |
 | --- | --- |
 | [AlternateImageElement](1-methods/01-alternateimageelement.md) | Create a new AlternateImageElement. |
-|  | [inherited methods...](../../01-base/1086-element/index.md) |
+
+Inherited methods: [Element](../../01-base/1086-element/index.md).
 
 ## Properties
 
@@ -32,4 +33,5 @@ The OC entry associates the alternate with an optional content group. When the g
 | [EntryImage](2-properties/01-entryimage.md) | Represents the "Image" entry of the alternate image dictionary object. |
 | [EntryDefaultForPrinting](2-properties/02-entrydefaultforprinting.md) | Represents the "DefaultForPrinting" entry of the alternate image dictionary object. |
 | [EntryOC](2-properties/03-entryoc.md) | Represents the "OC" entry of the alternate image dictionary object. |
-|  | [inherited properties...](../../01-base/1086-element/index.md) |
+
+Inherited properties: [Element](../../01-base/1086-element/index.md).

@@ -10,16 +10,17 @@ A media play parameters dictionary carries parameters that control how media is 
 
 The PL entry references a player-list dictionary specifying which media players are acceptable. The MH and BE entries reference must-honour and best-effort play parameter dictionaries that carry volume, repeat count, duration, and other settings.
 
-`System.Object`  
-`    `[`WebSupergoo.ABCpdf14.Elements.Element`](../../01-base/1086-element/index.md)  
-`       WebSupergoo.ABCpdf14.Elements.MediaPlayParametersElement`
+- System.Object
+  - [WebSupergoo.ABCpdf14.Elements.Element](../../01-base/1086-element/index.md)
+    - **WebSupergoo.ABCpdf14.Elements.MediaPlayParametersElement**
 
 ## Methods
 
 | Method | Description |
 | --- | --- |
 | [MediaPlayParametersElement](1-methods/01-mediaplayparameterselement.md) | Create a new MediaPlayParametersElement. |
-|  | [inherited methods...](../../01-base/1086-element/index.md) |
+
+Inherited methods: [Element](../../01-base/1086-element/index.md).
 
 ## Properties
 
@@ -29,4 +30,5 @@ The PL entry references a player-list dictionary specifying which media players 
 | [EntryPL](2-properties/02-entrypl.md) | Represents the "PL" entry of the media play parameters dictionary object. |
 | [EntryMH](2-properties/03-entrymh.md) | Represents the "MH" entry of the media play parameters dictionary object. |
 | [EntryBE](2-properties/04-entrybe.md) | Represents the "BE" entry of the media play parameters dictionary object. |
-|  | [inherited properties...](../../01-base/1086-element/index.md) |
+
+Inherited properties: [Element](../../01-base/1086-element/index.md).

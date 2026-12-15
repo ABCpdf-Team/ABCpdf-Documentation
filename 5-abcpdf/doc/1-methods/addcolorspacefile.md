@@ -8,14 +8,12 @@ Adds an ICC based color space to the document.
 int AddColorSpaceFile(string path)
 ```
 
-*C#*
-
-⚠ `may throw Exception()`
+Throws: Exception.
 
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | path | The path to the ICC color space file. |
 | return | The Object ID of the newly added ColorSpace Object. |
 
@@ -47,5 +45,5 @@ doc.AddText(text);
 doc.Save("docaddcolorspacefile.pdf");
 ```
 
-![docaddcolorspacefile.pdf](../../../images/pdf/docaddcolorspacefile.pdf.png)  
+![docaddcolorspacefile.pdf](../../../images/pdf/docaddcolorspacefile.pdf.png)\
 docaddcolorspacefile.pdf

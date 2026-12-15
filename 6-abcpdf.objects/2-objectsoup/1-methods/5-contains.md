@@ -4,14 +4,16 @@ Determines whether the Soup contains a specific object.
 
 ## Syntax
 
-*C#*
+```csharp
+bool Contains(IndirectObject value)
+```
 
-`bool Contains(`[`IndirectObject`](../../1-indirectobject/index.md)` value)`
+Types: [IndirectObject](../../1-indirectobject/index.md)
 
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | value | The object to locate. |
 | return | True if the object is found, otherwise false. |
 

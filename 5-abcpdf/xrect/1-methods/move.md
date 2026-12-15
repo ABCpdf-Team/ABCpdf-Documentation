@@ -11,7 +11,7 @@ void Move(double x, double y)
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | x | The horizontal distance to move the rectangle. |
 | y | The vertical distance to move the rectangle. |
 
@@ -34,7 +34,7 @@ Response.Write($"Move = {rc}");
 
 Produces the following output.
 
-```
+```text
 Rect = 20 20 220 120
 Move = 70 70 270 170
 ```

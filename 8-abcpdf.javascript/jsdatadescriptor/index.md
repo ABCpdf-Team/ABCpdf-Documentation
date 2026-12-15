@@ -2,21 +2,13 @@
 
 JavaScript data descriptor class.
 
-```
-System.Object
-    WebSupergoo.ABCpdf14.JavaScript.JSDataDescriptor
-```
-
-## Methods
-
-| Method | Description |
-| :---: | --- |
-| none |  |
+- System.Object
+  - **WebSupergoo.ABCpdf14.JavaScript.JSDataDescriptor**
 
 ## Properties
 
 | Property | Description |
-| :---: | --- |
+| --- | --- |
 | [Configurable](2-properties/configurable.md) | Gets or sets whether the new property can be redefined or deleted. |
 | [Enumerable](2-properties/enumerable.md) | Gets or sets whether the new property shows up during enumeration of properties. |
 | [Value](2-properties/value.md) | Gets or sets the new property value. |

@@ -2,21 +2,19 @@
 
 JSCallInfo encapsulates the information of a JavaScript function call.
 
-```
-System.Object
-    WebSupergoo.ABCpdf14.JavaScript.JSCallInfo
-```
+- System.Object
+  - **WebSupergoo.ABCpdf14.JavaScript.JSCallInfo**
 
 ## Methods
 
 | Method | Description |
-| :---: | --- |
+| --- | --- |
 | ⚠ [JSCallInfo](1-methods/1-jscallinfo.md) | JSCallInfo constructor. |
 
 ## Properties
 
 | Property | Description |
-| :---: | --- |
+| --- | --- |
 | [Context](2-properties/1-context.md) | Gets the JavaScript context. |
 | [Callee](2-properties/2-callee.md) | Gets the callee. |
 | [IsConstructCall](2-properties/2-isconstructcall.md) | Indicates whether the call is a 'new' call. |

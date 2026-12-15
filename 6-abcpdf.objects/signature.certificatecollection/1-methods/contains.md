@@ -8,14 +8,12 @@ Determines whether this collection contains the certificate object's value.
 bool Contains(X509Certificate2 cert)
 ```
 
-*C#*
-
-⚠ `may throw Exception()`
+Throws: Exception.
 
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | cert | The certificate object. |
 | return | Whether the certificate object or its value is found in this collection. |
 

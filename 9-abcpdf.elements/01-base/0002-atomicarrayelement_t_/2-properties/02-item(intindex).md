@@ -4,7 +4,7 @@
 | --- | --- | --- | --- |
 | `T` | null | No | Gets or sets the items at the specified index. |
 
-⚠ `ArgumentOutOfRangeException: Thrown if the index provided is not valid.`
+Throws: ArgumentOutOfRangeException: Thrown if the index provided is not valid.
 
 ## Notes
 

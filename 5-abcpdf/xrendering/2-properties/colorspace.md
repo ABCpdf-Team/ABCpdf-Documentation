@@ -19,7 +19,7 @@ The XRendering.ColorSpaceType enumeration may take the following values:
 The following table shows the supported color spaces and valid [BitsPerChannel](bitsperchannel.md) for each output format:
 
 |  |  |  |  |  |  |
-| :---: | :---: | :---: | :---: | --- | --- |
+| --- | --- | --- | --- | --- | --- |
 | Output format | RGB | Gray | CMYK | Lab | Indexed |
 | TIFF | 8, 16 | 1, 8, 16 | 8, 16 | 8, 16 |  |
 | PSD (Photoshop) | 8, 16 | 8, 16 | 8, 16 | 8, 16 |  |
@@ -73,10 +73,10 @@ doc.Rendering.DotsPerInch = 36;
 doc.Rendering.Save("RenderingColorSpace.png");
 ```
 
-![Shuttle.jpg](../../../images/pdf/Shuttle.jpg)  
+![Shuttle.jpg](../../../images/pdf/Shuttle.jpg)\
 Shuttle.jpg
 
-![RenderingColorSpace.png](../../../images/pdf/RenderingColorSpace.png)  
+![RenderingColorSpace.png](../../../images/pdf/RenderingColorSpace.png)\
 RenderingColorSpace.png
 
 Also see example code in: [XRendering DefaultHalftone Property](defaulthalftone.md), [XRendering IccCmyk Property](icccmyk.md), [XRendering Overprint Property](overprint.md), [XRendering SaveCompression Property](savecompression.md).

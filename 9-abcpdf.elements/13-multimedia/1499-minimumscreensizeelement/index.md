@@ -10,16 +10,17 @@ A minimum screen size dictionary specifies the minimum screen dimensions require
 
 The V entry holds the minimum screen size as a two-element array giving width and height in pixels. The M entry specifies the monitor configuration to which this requirement applies.
 
-`System.Object`  
-`    `[`WebSupergoo.ABCpdf14.Elements.Element`](../../01-base/1086-element/index.md)  
-`       WebSupergoo.ABCpdf14.Elements.MinimumScreenSizeElement`
+- System.Object
+  - [WebSupergoo.ABCpdf14.Elements.Element](../../01-base/1086-element/index.md)
+    - **WebSupergoo.ABCpdf14.Elements.MinimumScreenSizeElement**
 
 ## Methods
 
 | Method | Description |
 | --- | --- |
 | [MinimumScreenSizeElement](1-methods/01-minimumscreensizeelement.md) | Create a new MinimumScreenSizeElement. |
-|  | [inherited methods...](../../01-base/1086-element/index.md) |
+
+Inherited methods: [Element](../../01-base/1086-element/index.md).
 
 ## Properties
 
@@ -28,4 +29,5 @@ The V entry holds the minimum screen size as a two-element array giving width an
 | [EntryType](2-properties/01-entrytype.md) | Represents the "Type" entry of the minimum screen size dictionary object. |
 | [EntryV](2-properties/02-entryv.md) | Represents the "V" entry of the minimum screen size dictionary object. |
 | [EntryM](2-properties/03-entrym.md) | Represents the "M" entry of the minimum screen size dictionary object. |
-|  | [inherited properties...](../../01-base/1086-element/index.md) |
+
+Inherited properties: [Element](../../01-base/1086-element/index.md).

@@ -4,14 +4,16 @@ Called at the point each [Element](../../1086-element/index.md) finishes validat
 
 ## Syntax
 
-*C#*
+```csharp
+virtual void Finish(Element element)
+```
 
-`virtual void Finish(`[`Element`](../../1086-element/index.md)` element)`
+Types: [Element](../../1086-element/index.md)
 
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | element | The element. |
 
 ## Notes

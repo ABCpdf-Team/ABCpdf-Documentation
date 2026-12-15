@@ -6,10 +6,10 @@ This class represents the fieldmdp transform parameters dictionary. This is defi
 
 [The ISO PDF Specification, ISO 32000-2:2017 PDF 2.0; Table: 259, page 572.](https://www.iso.org/standard/63534.html)
 
-`System.Object`  
-`    `[`WebSupergoo.ABCpdf14.Elements.Element`](../../01-base/1086-element/index.md)  
-`       `[`WebSupergoo.ABCpdf14.Elements.TransformParametersElement`](../1478-transformparameterselement/index.md)  
-`          WebSupergoo.ABCpdf14.Elements.FieldMDPTransformParametersElement`
+- System.Object
+  - [WebSupergoo.ABCpdf14.Elements.Element](../../01-base/1086-element/index.md)
+    - [WebSupergoo.ABCpdf14.Elements.TransformParametersElement](../1478-transformparameterselement/index.md)
+      - **WebSupergoo.ABCpdf14.Elements.FieldMDPTransformParametersElement**
 
 A FieldMDP transform parameters dictionary specifies which form fields are covered by the signature. The Action entry selects All, Include, or Exclude. The Fields array lists the targeted field names.
 
@@ -18,7 +18,8 @@ A FieldMDP transform parameters dictionary specifies which form fields are cover
 | Method | Description |
 | --- | --- |
 | [FieldMDPTransformParametersElement](1-methods/01-fieldmdptransformparameterselement.md) | Create a new FieldMDPTransformParametersElement. |
-|  | [inherited methods...](../1478-transformparameterselement/index.md) |
+
+Inherited methods: [TransformParametersElement](../1478-transformparameterselement/index.md).
 
 ## Properties
 
@@ -27,4 +28,5 @@ A FieldMDP transform parameters dictionary specifies which form fields are cover
 | [EntryAction](2-properties/01-entryaction.md) | Represents the "Action" entry of the fieldmdp transform parameters dictionary object. |
 | [EntryFields](2-properties/02-entryfields.md) | Represents the "Fields" entry of the fieldmdp transform parameters dictionary object. |
 | [EntryV](2-properties/03-entryv.md) | Represents the "V" entry of the fieldmdp transform parameters dictionary object. |
-|  | [inherited properties...](../1478-transformparameterselement/index.md) |
+
+Inherited properties: [TransformParametersElement](../1478-transformparameterselement/index.md).

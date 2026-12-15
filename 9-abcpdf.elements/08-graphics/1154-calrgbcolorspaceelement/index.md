@@ -16,21 +16,23 @@ The attached attributes dictionary supplies the gamma values, the 3×3 matrix, t
 
 CalRGB is suitable for representing display-referred content where the RGB primaries and viewing conditions are known. Its device-independent definition enables accurate color transformation to other spaces.
 
-`System.Object`  
-`    `[`WebSupergoo.ABCpdf14.Elements.Element`](../../01-base/1086-element/index.md)  
-`       `[`WebSupergoo.ABCpdf14.Elements.ColorSpaceElement`](../0020-colorspaceelement/index.md)  
-`          WebSupergoo.ABCpdf14.Elements.CalRGBColorSpaceElement`
+- System.Object
+  - [WebSupergoo.ABCpdf14.Elements.Element](../../01-base/1086-element/index.md)
+    - [WebSupergoo.ABCpdf14.Elements.ColorSpaceElement](../0020-colorspaceelement/index.md)
+      - **WebSupergoo.ABCpdf14.Elements.CalRGBColorSpaceElement**
 
 ## Methods
 
 | Method | Description |
 | --- | --- |
 | [CalRGBColorSpaceElement](1-methods/01-calrgbcolorspaceelement.md) | Create a new CalRGBColorSpaceElement. |
-|  | [inherited methods...](../0020-colorspaceelement/index.md) |
+
+Inherited methods: [ColorSpaceElement](../0020-colorspaceelement/index.md).
 
 ## Properties
 
 | Property | Description |
 | --- | --- |
 | [EntryAttributes](2-properties/01-entryattributes.md) | This property represents the parameters that characterize this device independent color space. |
-|  | [inherited properties...](../0020-colorspaceelement/index.md) |
+
+Inherited properties: [ColorSpaceElement](../0020-colorspaceelement/index.md).

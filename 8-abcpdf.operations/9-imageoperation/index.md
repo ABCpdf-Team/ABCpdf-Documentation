@@ -2,10 +2,8 @@
 
 Operation to analyze the placement of raster images (bitmaps) in a document. It can also be used to find and extract images from a document.
 
-```
-System.Object
-    WebSupergoo.ABCpdf14.Operations.ImageOperation
-```
+- System.Object
+  - **WebSupergoo.ABCpdf14.Operations.ImageOperation**
 
 ## Methods
 

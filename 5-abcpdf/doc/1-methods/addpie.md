@@ -11,7 +11,7 @@ int AddPie(double angleStart, double angleEnd, bool filled)
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | angleStart | The start angle of the pie slice in degrees. |
 | angleEnd | The end angle of the pie slice in degrees. |
 | filled | Whether to fill the pie slice rather than simply outline it. |
@@ -40,5 +40,5 @@ doc.AddPie(180, 270, false);
 doc.Save("docaddpie.pdf");
 ```
 
-![docaddpie.pdf](../../../images/pdf/docaddpie.pdf.png)  
+![docaddpie.pdf](../../../images/pdf/docaddpie.pdf.png)\
 docaddpie.pdf

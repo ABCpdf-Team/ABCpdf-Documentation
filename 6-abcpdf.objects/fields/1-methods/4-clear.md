@@ -8,14 +8,12 @@ Removes all items from the collection.
 void Clear()
 ```
 
-*C#*
-
-⚠ `may throw NotSupportedException()`
+Throws: NotSupportedException.
 
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | none |  |
 
 ## Notes

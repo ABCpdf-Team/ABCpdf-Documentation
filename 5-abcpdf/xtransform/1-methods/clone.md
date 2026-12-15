@@ -4,14 +4,16 @@ Creates a deep copy of the current XTransform.
 
 ## Syntax
 
-*C#*
+```csharp
+XTransform Clone()
+```
 
-[`XTransform`](../index.md)` Clone()`
+Types: [XTransform](../index.md)
 
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | return | The newly created copy. |
 
 ## Notes

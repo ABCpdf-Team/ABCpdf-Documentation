@@ -52,14 +52,14 @@ void function() {
 }
 ```
 
-![Original Image before Wave](images/astroflag.jpg)  
+![Original Image before Wave](images/astroflag.jpg)\
 Original Image before Wave
 
-![After Wave with default settings](images/wave/default.jpg)  
+![After Wave with default settings](images/wave/default.jpg)\
 After Wave with default settings
 
-![LengthMin = 15, LengthMax = 30](images/wave/l15-30.jpg)  
+![LengthMin = 15, LengthMax = 30](images/wave/l15-30.jpg)\
 LengthMin = 15, LengthMax = 30
 
-![HeightMin = 0, HeightMax = 5](images/wave/h0-5.jpg)  
+![HeightMin = 0, HeightMax = 5](images/wave/h0-5.jpg)\
 HeightMin = 0, HeightMax = 5

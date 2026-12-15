@@ -8,14 +8,12 @@ Get the conforming document as raw data.
 byte[] GetData(Doc doc)
 ```
 
-*C#*
-
-⚠ `may throw Exception()`
+Throws: Exception.
 
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | doc | The document. |
 | return | The PDF document as an array of bytes. |
 

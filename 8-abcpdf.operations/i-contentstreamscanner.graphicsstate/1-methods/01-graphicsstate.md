@@ -4,14 +4,16 @@ Create a new [GraphicsState](../index.md) initialized to default values.
 
 ## Syntax
 
-*C#*
+```csharp
+GraphicsState()
+```
 
-[`GraphicsState`](../index.md)`()`
+Types: [GraphicsState](../index.md)
 
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | none |  |
 
 ## Notes

@@ -8,14 +8,12 @@ Load an image from a file.
 void SetFile(string path)
 ```
 
-*C#*
-
-⚠ `may throw Exception()`
+Throws: Exception.
 
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | path | The path to the graphic file. |
 
 ## Notes
@@ -41,7 +39,7 @@ doc.AddImageObject(img, false);
 doc.Save("imagesetfile.pdf");
 ```
 
-![imagesetfile.pdf](../../../images/pdf/imagesetfile.pdf.png)  
+![imagesetfile.pdf](../../../images/pdf/imagesetfile.pdf.png)\
 imagesetfile.pdf
 
 Also see example code in: [ABCpdf Image Example](../../../4-examples/04-image.md), [Doc AddImageObject Function](../../doc/1-methods/addimageobject.md), [Doc ColorSpace Property](../../doc/2-properties/colorspace.md), [XImage SetMask Function](setmask.md), [XImage Frame Property](../2-properties/frame.md), [XImage Selection Property](../2-properties/selection.md), [XRendering DefaultHalftone Property](../../xrendering/2-properties/defaulthalftone.md).

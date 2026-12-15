@@ -24,17 +24,18 @@ On devices that support the named colorant, the tint value is passed directly to
 
 Spot color workflows rely on Separation color spaces to pass colorant identity through the PDF pipeline to a RIP or press, which can then use the correct physical ink.
 
-`System.Object`  
-`    `[`WebSupergoo.ABCpdf14.Elements.Element`](../../01-base/1086-element/index.md)  
-`       `[`WebSupergoo.ABCpdf14.Elements.ColorSpaceElement`](../0020-colorspaceelement/index.md)  
-`          WebSupergoo.ABCpdf14.Elements.SeparationColorSpaceElement`
+- System.Object
+  - [WebSupergoo.ABCpdf14.Elements.Element](../../01-base/1086-element/index.md)
+    - [WebSupergoo.ABCpdf14.Elements.ColorSpaceElement](../0020-colorspaceelement/index.md)
+      - **WebSupergoo.ABCpdf14.Elements.SeparationColorSpaceElement**
 
 ## Methods
 
 | Method | Description |
 | --- | --- |
 | [SeparationColorSpaceElement](1-methods/01-separationcolorspaceelement.md) | Create a new SeparationColorSpaceElement. |
-|  | [inherited methods...](../0020-colorspaceelement/index.md) |
+
+Inherited methods: [ColorSpaceElement](../0020-colorspaceelement/index.md).
 
 ## Properties
 
@@ -43,4 +44,5 @@ Spot color workflows rely on Separation color spaces to pass colorant identity t
 | [EntryName](2-properties/01-entryname.md) | This property represents the name of the separation color space. |
 | [EntryAlternateColorSpace](2-properties/02-entryalternatecolorspace.md) | This property represents the alternate color space for this Separation color space. |
 | [EntryTintTransform](2-properties/03-entrytinttransform.md) | This property represents the tint transform function. |
-|  | [inherited properties...](../0020-colorspaceelement/index.md) |
+
+Inherited properties: [ColorSpaceElement](../0020-colorspaceelement/index.md).

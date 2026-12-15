@@ -8,14 +8,12 @@ Gets internal information from the image.
 string GetInfo(string type)
 ```
 
-*C#*
-
-⚠ `may throw Exception()`
+Throws: Exception.
 
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | type | The type of information to get. |
 | returns | The information. |
 

@@ -13,7 +13,7 @@ int AddPoly(double[] points, int index, int count, bool filled)
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | points | The coordinates of the vertices of the polygon. |
 | index | The index of the first coordinate into the array points. |
 | count | The number of coordinates in the array points to use. |
@@ -42,7 +42,7 @@ doc.AddPoly("124 158 300 700 476 158 15 493 585 493 124 158", false);
 doc.Save("docaddpoly.pdf");
 ```
 
-![docaddpoly.pdf](../../../images/pdf/docaddpoly.pdf.png)  
+![docaddpoly.pdf](../../../images/pdf/docaddpoly.pdf.png)\
 docaddpoly.pdf
 
 Also see example code in: [XRendering AntiAliasPolygons Property](../../xrendering/2-properties/antialiaspolygons.md).

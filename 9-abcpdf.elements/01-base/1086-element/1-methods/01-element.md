@@ -4,19 +4,21 @@ Create a new [Element](../index.md).
 
 ## Syntax
 
-*C#*
+```csharp
+Element()
+Element(Atom atom, IndirectObject host)
+Element(IndirectObject obj)
+Element(Element relation, CreationOptions options = CreationOptions.Default)
+```
 
-[`Element`](../index.md)`()`  
-[`Element`](../index.md)`(`[`Atom`](../2-properties/03-atom.md)` atom, IndirectObject host)`  
-[`Element`](../index.md)`(IndirectObject obj)`  
-[`Element`](../index.md)`(`[`Element`](../index.md)` relation, CreationOptions options = CreationOptions.Default)`
+Types: [Element](../index.md), [Atom](../2-properties/03-atom.md)
 
-⚠ `ArgumentException: Thrown if the atom is not of correct type for this type of `[`Element`](../index.md)`.`
+Throws: ArgumentException: Thrown if the atom is not of correct type for this type of Element.
 
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | atom | The [Atom](../2-properties/03-atom.md) to be assigned to this [Element](../index.md). |
 | host | An IndirectObject. This can be any IndirectObject from the Soup but ideally should be one closely associated with the [Atom](../2-properties/03-atom.md). |
 | obj | The IndirectObject to be assigned to this [Element](../index.md). |
@@ -47,60 +49,84 @@ The CreationOptions enumeration may take the following values:
 
 This code snippet is taken from TaggedPDF.cs line 87 in the AccessiblePDF example project.
 
-`List<`[`Element`](../index.md)`> items = new List<`[`Element`](../index.md)`>();`  
-`FindAll(item, items);`  
-`return items;`
+```csharp
+List<Element> items = new List<Element>();
+FindAll(item, items);
+return items;
+```
+
+Types: [Element](../index.md)
 
 This code snippet is taken from Annotations.cs line 464 in the Annotations example project.
 
-`if (inKids.Count == 0)`  
-`  throw new Exception("Cannot have a group field with no kids");`  
-`int fieldID = Doc.AddObject("<< /Kids [] >>");`  
-`FormField formField = new FormField(this, inName, fieldID, inKids);`  
-`formField.FieldElement.EntryV = new `[`Element`](../index.md)`(new `[`StringAtom`](../2-properties/10-stringatom.md)`(inValue), formField.Host);`  
-`return formField;`
+```csharp
+if (inKids.Count == 0)
+  throw new Exception("Cannot have a group field with no kids");
+int fieldID = Doc.AddObject("<< /Kids [] >>");
+FormField formField = new FormField(this, inName, fieldID, inKids);
+formField.FieldElement.EntryV = new Element(new StringAtom(inValue), formField.Host);
+return formField;
+```
+
+Types: [Element](../index.md), [StringAtom](../2-properties/10-stringatom.md)
 
 This code snippet is taken from Annotations.cs line 480 in the Annotations example project.
 
-`TextFieldAnnotation textField = new TextFieldAnnotation(this, inRect);`  
-`FormField formField = new FormField(this, inName, textField);`  
-`formField.FieldElement.EntryFT = "Tx";`  
-`formField.FieldElement.EntryFf = (int)Field.FieldFlags.Multiline;`  
-`formField.FieldElement.EntryQ = 1;`  
-`if (inText != null)`  
-`  formField.FieldElement.EntryV = new `[`Element`](../index.md)`(new `[`StringAtom`](../2-properties/10-stringatom.md)`(inText), formField.FieldElement.Host);`  
-`return formField;`
+```csharp
+TextFieldAnnotation textField = new TextFieldAnnotation(this, inRect);
+FormField formField = new FormField(this, inName, textField);
+formField.FieldElement.EntryFT = "Tx";
+formField.FieldElement.EntryFf = (int)Field.FieldFlags.Multiline;
+formField.FieldElement.EntryQ = 1;
+if (inText != null)
+  formField.FieldElement.EntryV = new Element(new StringAtom(inText), formField.FieldElement.Host);
+return formField;
+```
+
+Types: [Element](../index.md), [StringAtom](../2-properties/10-stringatom.md)
 
 This code snippet is taken from Annotations.cs line 514 in the Annotations example project.
 
-`CheckBoxAnnotation checkBox = new CheckBoxAnnotation(this, inRect, inValue);`  
-`FormField formField = new FormField(this, inName, checkBox);`  
-`formField.FieldElement.EntryFT = "Btn";`  
-`formField.FieldElement.EntryV = new `[`Element`](../index.md)`(new `[`NameAtom`](../2-properties/08-nameatom.md)`(inValue ? "Yes" : "Off"), formField.Host);`  
-`return formField;`
+```csharp
+CheckBoxAnnotation checkBox = new CheckBoxAnnotation(this, inRect, inValue);
+FormField formField = new FormField(this, inName, checkBox);
+formField.FieldElement.EntryFT = "Btn";
+formField.FieldElement.EntryV = new Element(new NameAtom(inValue ? "Yes" : "Off"), formField.Host);
+return formField;
+```
+
+Types: [Element](../index.md), [NameAtom](../2-properties/08-nameatom.md)
 
 This code snippet is taken from Annotations.cs line 529 in the Annotations example project.
 
-`List<WidgetAnnotation> kids = new List<WidgetAnnotation>();`  
-`for (int i = 0; i < inRects.Length; i++) {`  
-`  RadioButtonAnnotation radioButton = new RadioButtonAnnotation(this, inRects[i], i.ToString(), i == inSelectedButton);`  
-`  kids.Add(radioButton);`  
-`}`  
-`int fieldID = Doc.AddObject("<</FT /Btn /Ff 49152 /Kids [] /DA (/ZaDb 0 Tf 0 g)>>");`  
-`FormField formField = new FormField(this, inName, fieldID, kids);`  
-`formField.FieldElement.EntryV = new `[`Element`](../index.md)`(new `[`NameAtom`](../2-properties/08-nameatom.md)`(inSelectedButton.ToString()), formField.Host);`  
-`return formField;`
+```csharp
+List<WidgetAnnotation> kids = new List<WidgetAnnotation>();
+for (int i = 0; i < inRects.Length; i++) {
+  RadioButtonAnnotation radioButton = new RadioButtonAnnotation(this, inRects[i], i.ToString(), i == inSelectedButton);
+  kids.Add(radioButton);
+}
+int fieldID = Doc.AddObject("<</FT /Btn /Ff 49152 /Kids [] /DA (/ZaDb 0 Tf 0 g)>>");
+FormField formField = new FormField(this, inName, fieldID, kids);
+formField.FieldElement.EntryV = new Element(new NameAtom(inSelectedButton.ToString()), formField.Host);
+return formField;
+```
+
+Types: [Element](../index.md), [NameAtom](../2-properties/08-nameatom.md)
 
 This code snippet is taken from Annotations.cs line 1944 in the Annotations example project.
 
-[`RichMediaParamsElement`](../../../12-interactive/2090-richmediaparamselement/index.md)` pars = RichMediaElement.EntryRichMediaSettings.EntryActivation.EntryConfiguration.EntryInstances[0].EntryParams;`  
-`if (string.IsNullOrEmpty(value))`  
-`  pars.EntryFlashVars = null;`  
-`else if (value.Length <= 128)`  
-`  pars.EntryFlashVars = new `[`Element`](../index.md)`(new `[`StringAtom`](../2-properties/10-stringatom.md)`(value), AnnotationElement.Object);`  
-`else {`  
-`  StreamObject so = new StreamObject(Form.Doc.ObjectSoup);`  
-`  so.SetText(value);`  
-`  so.CompressFlate();`  
-`  pars.EntryFlashVars = new `[`Element`](../index.md)`(new RefAtom(so), AnnotationElement.Object);`  
-`}`
+```csharp
+RichMediaParamsElement pars = RichMediaElement.EntryRichMediaSettings.EntryActivation.EntryConfiguration.EntryInstances[0].EntryParams;
+if (string.IsNullOrEmpty(value))
+  pars.EntryFlashVars = null;
+else if (value.Length <= 128)
+  pars.EntryFlashVars = new Element(new StringAtom(value), AnnotationElement.Object);
+else {
+  StreamObject so = new StreamObject(Form.Doc.ObjectSoup);
+  so.SetText(value);
+  so.CompressFlate();
+  pars.EntryFlashVars = new Element(new RefAtom(so), AnnotationElement.Object);
+}
+```
+
+Types: [RichMediaParamsElement](../../../12-interactive/2090-richmediaparamselement/index.md), [Element](../index.md), [StringAtom](../2-properties/10-stringatom.md)

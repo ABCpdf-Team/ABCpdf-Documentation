@@ -8,14 +8,12 @@ Load an image from data.
 void SetData(byte[] data)
 ```
 
-*C#*
-
-⚠ `may throw Exception()`
+Throws: Exception.
 
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | data | The data containing the graphic. |
 
 ## Notes
@@ -45,5 +43,5 @@ doc.AddImageObject(img, false);
 doc.Save("imagesetdata.pdf");
 ```
 
-![imagesetdata.pdf](../../../images/pdf/imagesetdata.pdf.png)  
+![imagesetdata.pdf](../../../images/pdf/imagesetdata.pdf.png)\
 imagesetdata.pdf

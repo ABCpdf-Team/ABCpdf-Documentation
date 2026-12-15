@@ -14,17 +14,18 @@ The optional Matrix entry maps the shading's coordinate system to the coordinate
 
 The Function entry holds the function object that produces color values. It must accept two inputs and produce a number of outputs equal to the number of components in the shading's color space.
 
-`System.Object`  
-`    `[`WebSupergoo.ABCpdf14.Elements.Element`](../../01-base/1086-element/index.md)  
-`       `[`WebSupergoo.ABCpdf14.Elements.ShadingElement`](../1191-shadingelement/index.md)  
-`          WebSupergoo.ABCpdf14.Elements.Type1ShadingElement`
+- System.Object
+  - [WebSupergoo.ABCpdf14.Elements.Element](../../01-base/1086-element/index.md)
+    - [WebSupergoo.ABCpdf14.Elements.ShadingElement](../1191-shadingelement/index.md)
+      - **WebSupergoo.ABCpdf14.Elements.Type1ShadingElement**
 
 ## Methods
 
 | Method | Description |
 | --- | --- |
 | [Type1ShadingElement](1-methods/01-type1shadingelement.md) | Create a new Type1ShadingElement. |
-|  | [inherited methods...](../1191-shadingelement/index.md) |
+
+Inherited methods: [ShadingElement](../1191-shadingelement/index.md).
 
 ## Properties
 
@@ -33,4 +34,5 @@ The Function entry holds the function object that produces color values. It must
 | [EntryDomain](2-properties/01-entrydomain.md) | Represents the "Domain" entry of the type 1 shading dictionary object. |
 | [EntryMatrix](2-properties/02-entrymatrix.md) | Represents the "Matrix" entry of the type 1 shading dictionary object. |
 | [EntryFunction](2-properties/03-entryfunction.md) | Represents the "Function" entry of the type 1 shading dictionary object. |
-|  | [inherited properties...](../1191-shadingelement/index.md) |
+
+Inherited properties: [ShadingElement](../1191-shadingelement/index.md).

@@ -6,11 +6,11 @@ The crucial properties of this class are Uri and EmbeddedFile. All other methods
 
 If you have an old PDF which contains obsolete entries, the Rationalize method will attempt to make the entries compliant. So again you should only need the Rationalize method and the Uri and EmbeddedFile properties.
 
-`System.Object`  
-`    `[`WebSupergoo.ABCpdf14.Objects.IndirectObject`](../1-indirectobject/index.md)  
-`       WebSupergoo.ABCpdf14.Objects.FileSpecification`
+- System.Object
+  - [WebSupergoo.ABCpdf14.Objects.IndirectObject](../1-indirectobject/index.md)
+    - **WebSupergoo.ABCpdf14.Objects.FileSpecification**
 
-`Implements: IEquatable<FileSpecification>`
+Implements: IEquatable\<FileSpecification>
 
 ## Methods
 

@@ -12,17 +12,18 @@ The Level1 entry holds an alternative PostScript fragment for Level 1 PostScript
 
 PostScript XObjects are a legacy mechanism. PDF 2.0 discourages their use because they are device-specific and cannot be interpreted by PDF-native renderers.
 
-`System.Object`  
-`    `[`WebSupergoo.ABCpdf14.Elements.Element`](../../01-base/1086-element/index.md)  
-`       `[`WebSupergoo.ABCpdf14.Elements.XObjectElement`](../1209-xobjectelement/index.md)  
-`          WebSupergoo.ABCpdf14.Elements.PostScriptXObjectElement`
+- System.Object
+  - [WebSupergoo.ABCpdf14.Elements.Element](../../01-base/1086-element/index.md)
+    - [WebSupergoo.ABCpdf14.Elements.XObjectElement](../1209-xobjectelement/index.md)
+      - **WebSupergoo.ABCpdf14.Elements.PostScriptXObjectElement**
 
 ## Methods
 
 | Method | Description |
 | --- | --- |
 | [PostScriptXObjectElement](1-methods/01-postscriptxobjectelement.md) | Create a new PostScriptXObjectElement. |
-|  | [inherited methods...](../1209-xobjectelement/index.md) |
+
+Inherited methods: [XObjectElement](../1209-xobjectelement/index.md).
 
 ## Properties
 
@@ -30,4 +31,5 @@ PostScript XObjects are a legacy mechanism. PDF 2.0 discourages their use becaus
 | --- | --- |
 | [EntrySubtype](2-properties/01-entrysubtype.md) | Represents the "Subtype" entry of the postscript xobject dictionary object. |
 | [EntryLevel1](2-properties/02-entrylevel1.md) | Represents the "Level1" entry of the postscript xobject dictionary object. |
-|  | [inherited properties...](../1209-xobjectelement/index.md) |
+
+Inherited properties: [XObjectElement](../1209-xobjectelement/index.md).

@@ -4,14 +4,16 @@ Add text annotation to the current page of the doc.
 
 ## Syntax
 
-*C#*
+```csharp
+TextAnnotation(Doc doc, XRect rect1, XRect rect2, string contents)
+```
 
-[`TextAnnotation`](../index.md)`(Doc doc, XRect rect1, XRect rect2, string contents)`
+Types: [TextAnnotation](../index.md)
 
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | doc | Doc |
 | rect1 | Annotation rectangle |
 | rect2 | Rectangle of the "sticky note" popup |

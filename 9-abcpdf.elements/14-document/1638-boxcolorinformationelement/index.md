@@ -10,16 +10,17 @@ The box color information dictionary specifies the visual appearance of page bou
 
 Each entry is a box style dictionary specifying the color, line width, and dash style of the guide drawn for that box. These settings are purely presentational and have no effect on printing or rendering.
 
-`System.Object`  
-`    `[`WebSupergoo.ABCpdf14.Elements.Element`](../../01-base/1086-element/index.md)  
-`       WebSupergoo.ABCpdf14.Elements.BoxColorInformationElement`
+- System.Object
+  - [WebSupergoo.ABCpdf14.Elements.Element](../../01-base/1086-element/index.md)
+    - **WebSupergoo.ABCpdf14.Elements.BoxColorInformationElement**
 
 ## Methods
 
 | Method | Description |
 | --- | --- |
 | [BoxColorInformationElement](1-methods/01-boxcolorinformationelement.md) | Create a new BoxColorInformationElement. |
-|  | [inherited methods...](../../01-base/1086-element/index.md) |
+
+Inherited methods: [Element](../../01-base/1086-element/index.md).
 
 ## Properties
 
@@ -29,4 +30,5 @@ Each entry is a box style dictionary specifying the color, line width, and dash 
 | [EntryBleedBox](2-properties/02-entrybleedbox.md) | Represents the "BleedBox" entry of the box colour information dictionary object. |
 | [EntryTrimBox](2-properties/03-entrytrimbox.md) | Represents the "TrimBox" entry of the box colour information dictionary object. |
 | [EntryArtBox](2-properties/04-entryartbox.md) | Represents the "ArtBox" entry of the box colour information dictionary object. |
-|  | [inherited properties...](../../01-base/1086-element/index.md) |
+
+Inherited properties: [Element](../../01-base/1086-element/index.md).

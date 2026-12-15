@@ -4,17 +4,19 @@ Construct a NumAtom.
 
 ## Syntax
 
-*C#*
+```csharp
+NumAtom()
+NumAtom(int value)
+NumAtom(long value)
+NumAtom(double value)
+```
 
-[`NumAtom`](../index.md)`()`  
-[`NumAtom`](../index.md)`(int value)`  
-[`NumAtom`](../index.md)`(long value)`  
-[`NumAtom`](../index.md)`(double value)`
+Types: [NumAtom](../index.md)
 
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | value | The initial integer or floating point value that the Atom should adopt. |
 
 ## Notes

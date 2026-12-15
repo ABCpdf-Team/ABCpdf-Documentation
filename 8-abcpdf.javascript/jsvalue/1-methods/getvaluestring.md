@@ -8,14 +8,12 @@ Gets the String value of this value converted to string using the standard JavaS
 string GetValueString()
 ```
 
-*C#*
-
-⚠ `may throw Exception()`
+Throws: Exception.
 
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | return | The String value of the converted value. |
 
 ## Notes

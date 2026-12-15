@@ -8,14 +8,12 @@ Gets this object's property.
 JSValue GetProperty(string name)
 ```
 
-*C#*
-
-⚠ `may throw Exception()`
+Throws: Exception.
 
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | name | The name of the property. |
 | return | The value of the property. |
 

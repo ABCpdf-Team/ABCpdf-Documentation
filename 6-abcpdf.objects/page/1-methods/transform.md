@@ -11,7 +11,7 @@ void Transform(XTransform transform)
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | transform | The transform to apply. |
 
 ## Notes

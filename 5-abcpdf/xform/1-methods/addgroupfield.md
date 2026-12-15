@@ -11,7 +11,7 @@ Field AddGroupField(List<IndirectObject> kids, string name, string value)
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | kids | The kids to go in the form field |
 | name | Name of the form field |
 | value | Initial value for kids |

@@ -36,7 +36,7 @@ using var doc = op.Tag(scope, "../Rez/spacex_nasa_dragon.pdf");
 doc.Save("accessibility_ai_cpu.pdf");
 ```
 
-![accessibility_ai_cpu.pdf](../../../images/pdf/accessibility_ai_cpu.pdf.png)  
+![accessibility_ai_cpu.pdf](../../../images/pdf/accessibility_ai_cpu.pdf.png)\
 accessibility_ai_cpu.pdf
 
 Also see example code in: [PythonScope SetAfterEval Function](../../../9-abcpdf.python/06-pythonscope/1-methods/10-setaftereval.md).

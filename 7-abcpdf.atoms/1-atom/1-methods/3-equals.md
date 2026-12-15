@@ -13,7 +13,7 @@ bool Equals(Atom other, ComparisonType type)
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | other | The Atom to test against. |
 | obj | The object to test against. |
 | type | The type of comparison to perform. |

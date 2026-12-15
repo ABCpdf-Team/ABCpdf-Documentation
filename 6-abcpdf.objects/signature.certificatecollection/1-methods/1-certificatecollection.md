@@ -4,19 +4,21 @@ CertificateCollection Constructor.
 
 ## Syntax
 
-*C#*
+```csharp
+CertificateCollection()
+CertificateCollection(Signature.CertificateCollection certs)
+CertificateCollection(X509Certificate2 cert)
+CertificateCollection(X509Certificate2[] certs)
+```
 
-[`CertificateCollection`](../index.md)`()`  
-[`CertificateCollection`](../index.md)`(`[`Signature.CertificateCollection`](../index.md)` certs)`  
-[`CertificateCollection`](../index.md)`(X509Certificate2 cert)`  
-[`CertificateCollection`](../index.md)`(X509Certificate2[] certs)`
+Types: [CertificateCollection](../index.md), [Signature.CertificateCollection](../index.md)
 
-⚠ `may throw Exception()`
+Throws: Exception.
 
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | certs | A Signature.CertificateCollection object or an array of System.Security.Cryptography X509Certificates.X509Certificate2 objects. |
 | cert | A System.Security.Cryptography X509Certificates.X509Certificate2 object. |
 

@@ -4,17 +4,19 @@ Create a new [RequirementHandlerElement](../index.md).
 
 ## Syntax
 
-*C#*
+```csharp
+RequirementHandlerElement()
+RequirementHandlerElement(Atom atom, IndirectObject host)
+RequirementHandlerElement(IndirectObject obj)
+RequirementHandlerElement(Element relation, CreationOptions options = CreationOptions.Default)
+```
 
-[`RequirementHandlerElement`](../index.md)`()`  
-[`RequirementHandlerElement`](../index.md)`(Atom atom, IndirectObject host)`  
-[`RequirementHandlerElement`](../index.md)`(IndirectObject obj)`  
-[`RequirementHandlerElement`](../index.md)`(`[`Element`](../../../01-base/1086-element/index.md)` relation, CreationOptions options = CreationOptions.Default)`
+Types: [RequirementHandlerElement](../index.md), [Element](../../../01-base/1086-element/index.md)
 
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | atom | The Atom to be assigned to this [Element](../../../01-base/1086-element/index.md). |
 | host | An IndirectObject. This can be any IndirectObject from the Soup but ideally should be one closely associated with the Atom. |
 | obj | The IndirectObject to be assigned to this [Element](../../../01-base/1086-element/index.md). |

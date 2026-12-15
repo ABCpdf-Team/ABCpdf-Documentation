@@ -4,15 +4,17 @@ Creates a new [XFont.Store](../index.md).
 
 ## Syntax
 
-*C#*
+```csharp
+Store()
+Store(Store store)
+```
 
-[`Store`](../index.md)`()`  
-[`Store`](../index.md)`(`[`Store`](../index.md)` store)`
+Types: [Store](../index.md)
 
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | store | An original font store to copy. |
 
 ## Notes

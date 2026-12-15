@@ -4,14 +4,16 @@ Create an XRect from a standard PDF Rectangle ArrayAtom.
 
 ## Syntax
 
-*C#*
+```csharp
+static XRect FromAtom(IndirectObject io, ArrayAtom array)
+```
 
-`static `[`XRect`](../index.md)` FromAtom(`[`IndirectObject`](../../../6-abcpdf.objects/1-indirectobject/index.md)` io, `[`ArrayAtom`](../../../7-abcpdf.atoms/arrayatom/index.md)` array)`
+Types: [XRect](../index.md), [IndirectObject](../../../6-abcpdf.objects/1-indirectobject/index.md), [ArrayAtom](../../../7-abcpdf.atoms/arrayatom/index.md)
 
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | io | Any IndirectObject from the document. |
 | array | An ArrayAtom containing four NumAtoms. |
 | return | The newly created XRect object. |

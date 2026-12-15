@@ -22,21 +22,23 @@ An alternate color space may be provided for contexts where ICC processing is no
 
 ICCBased spaces can represent gray, RGB, CMYK, and Lab input spaces, depending on the embedded profile. This makes the color space family flexible enough to cover most real-world color encoding scenarios.
 
-`System.Object`  
-`    `[`WebSupergoo.ABCpdf14.Elements.Element`](../../01-base/1086-element/index.md)  
-`       `[`WebSupergoo.ABCpdf14.Elements.ColorSpaceElement`](../0020-colorspaceelement/index.md)  
-`          WebSupergoo.ABCpdf14.Elements.ICCBasedColorSpaceElement`
+- System.Object
+  - [WebSupergoo.ABCpdf14.Elements.Element](../../01-base/1086-element/index.md)
+    - [WebSupergoo.ABCpdf14.Elements.ColorSpaceElement](../0020-colorspaceelement/index.md)
+      - **WebSupergoo.ABCpdf14.Elements.ICCBasedColorSpaceElement**
 
 ## Methods
 
 | Method | Description |
 | --- | --- |
 | [ICCBasedColorSpaceElement](1-methods/01-iccbasedcolorspaceelement.md) | Create a new ICCBasedColorSpaceElement. |
-|  | [inherited methods...](../0020-colorspaceelement/index.md) |
+
+Inherited methods: [ColorSpaceElement](../0020-colorspaceelement/index.md).
 
 ## Properties
 
 | Property | Description |
 | --- | --- |
 | [EntryAttributes](2-properties/01-entryattributes.md) | This property represents the parameters that characterize this device independent color space. |
-|  | [inherited properties...](../0020-colorspaceelement/index.md) |
+
+Inherited properties: [ColorSpaceElement](../0020-colorspaceelement/index.md).

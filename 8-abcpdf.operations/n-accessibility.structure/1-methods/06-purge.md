@@ -11,7 +11,7 @@ void Purge(string[] removeEmptyTagsOfType)
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | removeEmptyTagsOfType | The types of empty tags that should be removed. For example "P". |
 
 ## Notes

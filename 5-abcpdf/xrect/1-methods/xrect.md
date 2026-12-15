@@ -12,7 +12,7 @@ XRect(string value)
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | value | A string defining the initial rectangle in the format "left bottom right top" |
 
 ## Notes

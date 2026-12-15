@@ -2,7 +2,7 @@
 
 | Type | Default Value | Read Only | Description |
 | --- | --- | --- | --- |
-| [`NameTreeNodeElement`](../../1097-nametreenodeelement_t_/index.md)`<`[`Element`](../../../01-base/1086-element/index.md)`>` | null | No | Represents the "Dests" entry of the name dictionary object. |
+| [`NameTreeNodeElement`](../../1097-nametreenodeelement_t_/index.md)<[`Element`](../../../01-base/1086-element/index.md)> | null | No | Represents the "Dests" entry of the name dictionary object. |
 
 ## Notes
 

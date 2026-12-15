@@ -4,14 +4,16 @@ PixMap static constructor
 
 ## Syntax
 
-*C#*
+```csharp
+static PixMap FromXImage(ObjectSoup soup, XImage image)
+```
 
-`static PixMap FromXImage(`[`ObjectSoup`](../../2-objectsoup/index.md)` soup, `[`XImage`](../../../5-abcpdf/ximage/index.md)` image)`
+Types: [ObjectSoup](../../2-objectsoup/index.md), [XImage](../../../5-abcpdf/ximage/index.md)
 
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | soup | The ObjectSoup to contain the newly created PixMap. |
 | image | The XImage from which the PixMap should be created. |
 

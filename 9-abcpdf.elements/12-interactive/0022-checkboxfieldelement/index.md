@@ -8,10 +8,10 @@ This class represents the checkbox field dictionary. This is definitively detail
 
 This class is always an indirect object because it inherits from FieldElement which is always an indirect object.
 
-`System.Object`  
-`    `[`WebSupergoo.ABCpdf14.Elements.Element`](../../01-base/1086-element/index.md)  
-`       `[`WebSupergoo.ABCpdf14.Elements.FieldElement`](../1440-fieldelement/index.md)  
-`          WebSupergoo.ABCpdf14.Elements.CheckboxFieldElement`
+- System.Object
+  - [WebSupergoo.ABCpdf14.Elements.Element](../../01-base/1086-element/index.md)
+    - [WebSupergoo.ABCpdf14.Elements.FieldElement](../1440-fieldelement/index.md)
+      - **WebSupergoo.ABCpdf14.Elements.CheckboxFieldElement**
 
 A checkbox field holds a boolean state presented as a ticked or unticked box. The field value is a PDF name matching one of the on-state names defined in its appearance dictionary, or the name Off when unticked.
 
@@ -24,10 +24,9 @@ The field flags integer inherited from FieldElement controls button-field behavi
 | Method | Description |
 | --- | --- |
 | [CheckboxFieldElement](1-methods/01-checkboxfieldelement.md) | Create a new CheckboxFieldElement. |
-|  | [inherited methods...](../1440-fieldelement/index.md) |
+
+Inherited methods: [FieldElement](../1440-fieldelement/index.md).
 
 ## Properties
 
-| Property | Description |
-| :---: | --- |
-|  | [inherited properties...](../1440-fieldelement/index.md) |
+Inherited properties: [FieldElement](../1440-fieldelement/index.md).

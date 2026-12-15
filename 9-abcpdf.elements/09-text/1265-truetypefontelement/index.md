@@ -6,10 +6,10 @@ This class represents the truetype font dictionary. This is definitively detaile
 
 This class is always an indirect object because it inherits from FontElement which is always an indirect object.
 
-`System.Object`  
-`    `[`WebSupergoo.ABCpdf14.Elements.Element`](../../01-base/1086-element/index.md)  
-`       `[`WebSupergoo.ABCpdf14.Elements.FontElement`](../1262-fontelement/index.md)  
-`          WebSupergoo.ABCpdf14.Elements.TrueTypeFontElement`
+- System.Object
+  - [WebSupergoo.ABCpdf14.Elements.Element](../../01-base/1086-element/index.md)
+    - [WebSupergoo.ABCpdf14.Elements.FontElement](../1262-fontelement/index.md)
+      - **WebSupergoo.ABCpdf14.Elements.TrueTypeFontElement**
 
 A TrueType font dictionary describes a font whose glyphs are defined using TrueType outlines. The structure closely follows the type 1 model: BaseFont names the font, Widths gives per-character advance widths, and FontDescriptor carries detailed metrics and the embedded font program.
 
@@ -24,7 +24,8 @@ TrueType fonts can be embedded as FontFile2 streams in the FontDescriptor. Subse
 | Method | Description |
 | --- | --- |
 | [TrueTypeFontElement](1-methods/01-truetypefontelement.md) | Create a new TrueTypeFontElement. |
-|  | [inherited methods...](../1262-fontelement/index.md) |
+
+Inherited methods: [FontElement](../1262-fontelement/index.md).
 
 ## Properties
 
@@ -39,4 +40,5 @@ TrueType fonts can be embedded as FontFile2 streams in the FontDescriptor. Subse
 | [EntryFontDescriptor](2-properties/07-entryfontdescriptor.md) | Represents the "FontDescriptor" entry of the truetype font dictionary object. |
 | [EntryEncoding](2-properties/08-entryencoding.md) | Represents the "Encoding" entry of the truetype font dictionary object. |
 | [EntryToUnicode](2-properties/09-entrytounicode.md) | Represents the "ToUnicode" entry of the truetype font dictionary object. |
-|  | [inherited properties...](../1262-fontelement/index.md) |
+
+Inherited properties: [FontElement](../1262-fontelement/index.md).

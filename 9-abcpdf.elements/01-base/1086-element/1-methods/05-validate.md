@@ -4,14 +4,16 @@ Validate this object and report any inconsistencies.
 
 ## Syntax
 
-*C#*
+```csharp
+virtual void Validate(Validation validation)
+```
 
-`virtual void Validate(`[`Validation`](../../0007-validation/index.md)` validation)`
+Types: [Validation](../../0007-validation/index.md)
 
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | validation | The [Validation](../../0007-validation/index.md) object which will receive validation results and progress. |
 
 ## Notes

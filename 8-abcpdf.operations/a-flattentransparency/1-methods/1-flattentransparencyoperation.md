@@ -4,14 +4,16 @@ FlattenTransparencyOperation Constructor.
 
 ## Syntax
 
-*C#*
+```csharp
+FlattenTransparencyOperation()
+```
 
-[`FlattenTransparencyOperation`](../index.md)`()`
+Types: [FlattenTransparencyOperation](../index.md)
 
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | none |  |
 
 ## Notes

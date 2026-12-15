@@ -2,7 +2,7 @@
 
 | Type | Default Value | Read Only | Description |
 | --- | --- | --- | --- |
-| [`ArrayElement`](../../../01-base/0001-arrayelement_t_/index.md)`<`[`ThreadElement`](../../../12-interactive/1384-threadelement/index.md)`>` | null | No | Represents the "Threads" entry of the catalog dictionary object. |
+| [`ArrayElement`](../../../01-base/0001-arrayelement_t_/index.md)<[`ThreadElement`](../../../12-interactive/1384-threadelement/index.md)> | null | No | Represents the "Threads" entry of the catalog dictionary object. |
 
 ## Notes
 

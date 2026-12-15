@@ -9,14 +9,12 @@ IEnumerable<byte[]> GetCertificates()
 IEnumerable<byte[]> GetCertificates(out int outCount)
 ```
 
-*C#*
-
-⚠ `may throw Exception()`
+Throws: Exception.
 
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | outCount | The number of certificates. |
 | return | The encoded X.509 data for the certificate(s). |
 

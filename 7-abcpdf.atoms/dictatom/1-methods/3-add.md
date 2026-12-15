@@ -4,20 +4,24 @@ Add an item to the dictionary.
 
 ## Syntax
 
-*C#*
+```csharp
+void Add(string key, Atom value)
+void Add(string key, int value)
+void Add(string key, double value)
+void Add(string key, string value)
+```
 
-`void Add(string key, `[`Atom`](../../1-atom/index.md)` value)`  
-`void Add(string key, int value)`  
-`void Add(string key, double value)`  
-`void Add(string key, string value)`
+Types: [Atom](../../1-atom/index.md)
 
-⚠ `may throw ArgumentException()`  
-⚠ `may throw ArgumentNullException()`
+Throws:
+
+- ArgumentException.
+- ArgumentNullException.
 
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | key | The string to use as the key of the element to add. |
 | value | The value to be added - an Atom, an integer, a floating point value or a string. |
 

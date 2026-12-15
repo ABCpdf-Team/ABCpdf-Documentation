@@ -18,23 +18,24 @@ The optional BBox entry clips the shading to a rectangle in shading space. The s
 
 The AntiAlias flag advises the renderer whether to apply anti-aliasing when painting the shading. The default is false. Enabling it may improve edge quality at the cost of additional computation.
 
-`System.Object`  
-`    `[`WebSupergoo.ABCpdf14.Elements.Element`](../../01-base/1086-element/index.md)  
-`       WebSupergoo.ABCpdf14.Elements.ShadingElement`  
-`          `[`WebSupergoo.ABCpdf14.Elements.Type1ShadingElement`](../1193-type1shadingelement/index.md)  
-`          `[`WebSupergoo.ABCpdf14.Elements.Type2ShadingElement`](../1194-type2shadingelement/index.md)  
-`          `[`WebSupergoo.ABCpdf14.Elements.Type3ShadingElement`](../1195-type3shadingelement/index.md)  
-`          `[`WebSupergoo.ABCpdf14.Elements.Type4ShadingElement`](../1197-type4shadingelement/index.md)  
-`          `[`WebSupergoo.ABCpdf14.Elements.Type5ShadingElement`](../1201-type5shadingelement/index.md)  
-`          `[`WebSupergoo.ABCpdf14.Elements.Type6ShadingElement`](../1204-type6shadingelement/index.md)  
-`          `[`WebSupergoo.ABCpdf14.Elements.Type7ShadingElement`](../1206-type7shadingelement/index.md)
+- System.Object
+  - [WebSupergoo.ABCpdf14.Elements.Element](../../01-base/1086-element/index.md)
+    - **WebSupergoo.ABCpdf14.Elements.ShadingElement**
+      - [WebSupergoo.ABCpdf14.Elements.Type1ShadingElement](../1193-type1shadingelement/index.md)
+      - [WebSupergoo.ABCpdf14.Elements.Type2ShadingElement](../1194-type2shadingelement/index.md)
+      - [WebSupergoo.ABCpdf14.Elements.Type3ShadingElement](../1195-type3shadingelement/index.md)
+      - [WebSupergoo.ABCpdf14.Elements.Type4ShadingElement](../1197-type4shadingelement/index.md)
+      - [WebSupergoo.ABCpdf14.Elements.Type5ShadingElement](../1201-type5shadingelement/index.md)
+      - [WebSupergoo.ABCpdf14.Elements.Type6ShadingElement](../1204-type6shadingelement/index.md)
+      - [WebSupergoo.ABCpdf14.Elements.Type7ShadingElement](../1206-type7shadingelement/index.md)
 
 ## Methods
 
 | Method | Description |
 | --- | --- |
 | [ShadingElement](1-methods/01-shadingelement.md) | Create a new ShadingElement. |
-|  | [inherited methods...](../../01-base/1086-element/index.md) |
+
+Inherited methods: [Element](../../01-base/1086-element/index.md).
 
 ## Properties
 
@@ -45,4 +46,5 @@ The AntiAlias flag advises the renderer whether to apply anti-aliasing when pain
 | [EntryBackground](2-properties/03-entrybackground.md) | Represents the "Background" entry of the shading dictionary object. |
 | [EntryBBox](2-properties/04-entrybbox.md) | Represents the "BBox" entry of the shading dictionary object. |
 | [EntryAntiAlias](2-properties/05-entryantialias.md) | Represents the "AntiAlias" entry of the shading dictionary object. |
-|  | [inherited properties...](../../01-base/1086-element/index.md) |
+
+Inherited properties: [Element](../../01-base/1086-element/index.md).

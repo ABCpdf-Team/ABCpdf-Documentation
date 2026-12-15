@@ -4,15 +4,17 @@ Finds specified types of OpAtom entries in an array
 
 ## Syntax
 
-*C#*
+```csharp
+static IList<Tuple<string, int>> Find(ArrayAtom array)
+static IList<Tuple<string, int>> Find(ArrayAtom array, string[] names)
+```
 
-`static IList<Tuple<string, int>> Find(`[`ArrayAtom`](../../arrayatom/index.md)` array)`  
-`static IList<Tuple<string, int>> Find(`[`ArrayAtom`](../../arrayatom/index.md)` array, string[] names)`
+Types: [ArrayAtom](../../arrayatom/index.md)
 
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | array | The ArrayAtom to be searched. |
 | names | The types of OpAtoms that should be returned. |
 | return | The positions and text of the items which were found. |
@@ -76,8 +78,8 @@ page.AddLayer(so);
 doc.Save("ReplaceColors.pdf");
 ```
 
-![ReplaceColors.pdf \[Page 1\]](../../../images/pdf/ReplaceColors.pdf.png)  
+![ReplaceColors.pdf \[Page 1\]](../../../images/pdf/ReplaceColors.pdf.png)\
 ReplaceColors.pdf \[Page 1\]
 
-![ReplaceColors.pdf \[Page 2\]](../../../images/pdf/ReplaceColors.pdf2.png)  
+![ReplaceColors.pdf \[Page 2\]](../../../images/pdf/ReplaceColors.pdf2.png)\
 ReplaceColors.pdf \[Page 2\]

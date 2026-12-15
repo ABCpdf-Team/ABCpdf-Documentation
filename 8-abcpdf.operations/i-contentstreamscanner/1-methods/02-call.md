@@ -11,7 +11,7 @@ void Call(StreamObject owner, ArrayAtom contents)
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | owner | The stream from which the content stream array is derived. |
 | contents | The content stream array. |
 

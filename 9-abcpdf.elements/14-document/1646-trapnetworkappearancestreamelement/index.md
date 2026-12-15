@@ -16,18 +16,19 @@ The SeparationColorNames entry lists all spot color separations present on the p
 
 The TrapRegions entry holds an array of references to XObjects containing the trap paths. The TrapStyles entry holds an array of trap style dictionaries describing the trapping parameters used.
 
-`System.Object`  
-`    `[`WebSupergoo.ABCpdf14.Elements.Element`](../../01-base/1086-element/index.md)  
-`       `[`WebSupergoo.ABCpdf14.Elements.XObjectElement`](../../08-graphics/1209-xobjectelement/index.md)  
-`          `[`WebSupergoo.ABCpdf14.Elements.FormXObjectElement`](../../08-graphics/1226-formxobjectelement/index.md)  
-`             WebSupergoo.ABCpdf14.Elements.TrapNetworkAppearanceStreamElement`
+- System.Object
+  - [WebSupergoo.ABCpdf14.Elements.Element](../../01-base/1086-element/index.md)
+    - [WebSupergoo.ABCpdf14.Elements.XObjectElement](../../08-graphics/1209-xobjectelement/index.md)
+      - [WebSupergoo.ABCpdf14.Elements.FormXObjectElement](../../08-graphics/1226-formxobjectelement/index.md)
+        - **WebSupergoo.ABCpdf14.Elements.TrapNetworkAppearanceStreamElement**
 
 ## Methods
 
 | Method | Description |
 | --- | --- |
 | [TrapNetworkAppearanceStreamElement](1-methods/01-trapnetworkappearancestreamelement.md) | Create a new TrapNetworkAppearanceStreamElement. |
-|  | [inherited methods...](../../08-graphics/1226-formxobjectelement/index.md) |
+
+Inherited methods: [FormXObjectElement](../../08-graphics/1226-formxobjectelement/index.md).
 
 ## Properties
 
@@ -37,4 +38,5 @@ The TrapRegions entry holds an array of references to XObjects containing the tr
 | [EntrySeparationColorNames](2-properties/02-entryseparationcolornames.md) | Represents the "SeparationColorNames" entry of the trap network appearance stream object. |
 | [EntryTrapRegions](2-properties/03-entrytrapregions.md) | Represents the "TrapRegions" entry of the trap network appearance stream object. |
 | [EntryTrapStyles](2-properties/04-entrytrapstyles.md) | Represents the "TrapStyles" entry of the trap network appearance stream object. |
-|  | [inherited properties...](../../08-graphics/1226-formxobjectelement/index.md) |
+
+Inherited properties: [FormXObjectElement](../../08-graphics/1226-formxobjectelement/index.md).

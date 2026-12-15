@@ -8,14 +8,12 @@ Adds a new page from a paged HTML or PostScript render.
 int AddImageToChain(int id)
 ```
 
-*C#*
-
-⚠ `may throw Exception()`
+Throws: Exception.
 
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | id | The ID of the previous object in the chain. |
 | return | The ID of the newly added object. |
 
@@ -76,6 +74,8 @@ doc.Save("paged_html.pdf");
 
 We get the following output.
 
-|  |  |
-| --- | --- |
-| ![paged_html.pdf \[Page 1\]](../../../images/pdf/paged_html.pdf.png)<br>paged_html.pdf \[Page 1\] | ![paged_html.pdf \[Page 2\]](../../../images/pdf/paged_html.pdf2.png)<br>paged_html.pdf \[Page 2\] |
+![paged_html.pdf \[Page 1\]](../../../images/pdf/paged_html.pdf.png)\
+paged_html.pdf \[Page 1\]
+
+![paged_html.pdf \[Page 2\]](../../../images/pdf/paged_html.pdf2.png)\
+paged_html.pdf \[Page 2\]

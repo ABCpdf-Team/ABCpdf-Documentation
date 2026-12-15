@@ -32,20 +32,22 @@ The identity matrix \[1 0 0 1 0 0\] leaves coordinates unchanged. Translation is
 
 Concatenating transformations multiplies their matrices. The order of multiplication matters because matrix multiplication is not commutative. PDF specifies the concatenation order for each context where matrices are composed.
 
-`System.Object`  
-`    `[`WebSupergoo.ABCpdf14.Elements.Element`](../../01-base/1086-element/index.md)  
-`       WebSupergoo.ABCpdf14.Elements.MatrixElement`
+- System.Object
+  - [WebSupergoo.ABCpdf14.Elements.Element](../../01-base/1086-element/index.md)
+    - **WebSupergoo.ABCpdf14.Elements.MatrixElement**
 
 ## Methods
 
 | Method | Description |
 | --- | --- |
 | [MatrixElement](1-methods/01-matrixelement.md) | Create a new MatrixElement. |
-|  | [inherited methods...](../../01-base/1086-element/index.md) |
+
+Inherited methods: [Element](../../01-base/1086-element/index.md).
 
 ## Properties
 
 | Property | Description |
 | --- | --- |
 | [Elements](2-properties/01-elements.md) | The six elements in this list represent the following elements of the three by three transformation matrix:. |
-|  | [inherited properties...](../../01-base/1086-element/index.md) |
+
+Inherited properties: [Element](../../01-base/1086-element/index.md).

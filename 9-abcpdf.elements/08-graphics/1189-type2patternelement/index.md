@@ -14,17 +14,18 @@ The matrix entry maps pattern space to the default user space of the context in 
 
 An extended graphics state may be attached via the ExtGState entry to control transparency or other rendering parameters when the shading pattern is painted.
 
-`System.Object`  
-`    `[`WebSupergoo.ABCpdf14.Elements.Element`](../../01-base/1086-element/index.md)  
-`       `[`WebSupergoo.ABCpdf14.Elements.PatternElement`](../1181-patternelement/index.md)  
-`          WebSupergoo.ABCpdf14.Elements.Type2PatternElement`
+- System.Object
+  - [WebSupergoo.ABCpdf14.Elements.Element](../../01-base/1086-element/index.md)
+    - [WebSupergoo.ABCpdf14.Elements.PatternElement](../1181-patternelement/index.md)
+      - **WebSupergoo.ABCpdf14.Elements.Type2PatternElement**
 
 ## Methods
 
 | Method | Description |
 | --- | --- |
 | [Type2PatternElement](1-methods/01-type2patternelement.md) | Create a new Type2PatternElement. |
-|  | [inherited methods...](../1181-patternelement/index.md) |
+
+Inherited methods: [PatternElement](../1181-patternelement/index.md).
 
 ## Properties
 
@@ -34,4 +35,5 @@ An extended graphics state may be attached via the ExtGState entry to control tr
 | [EntryShading](2-properties/02-entryshading.md) | Represents the "Shading" entry of the type 2 pattern dictionary object. |
 | [EntryMatrix](2-properties/03-entrymatrix.md) | Represents the "Matrix" entry of the type 2 pattern dictionary object. |
 | [EntryExtGState](2-properties/04-entryextgstate.md) | Represents the "ExtGState" entry of the type 2 pattern dictionary object. |
-|  | [inherited properties...](../1181-patternelement/index.md) |
+
+Inherited properties: [PatternElement](../1181-patternelement/index.md).

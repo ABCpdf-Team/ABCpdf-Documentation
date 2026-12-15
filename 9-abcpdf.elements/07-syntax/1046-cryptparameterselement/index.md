@@ -12,17 +12,18 @@ The Name entry identifies the crypt filter to apply. The name is looked up in th
 
 Crypt filters give a document the ability to exempt certain streams from encryption, for example metadata streams that must remain accessible without decrypting the document.
 
-`System.Object`  
-`    `[`WebSupergoo.ABCpdf14.Elements.Element`](../../01-base/1086-element/index.md)  
-`       `[`WebSupergoo.ABCpdf14.Elements.ParameterElement`](../0012-parameterelement/index.md)  
-`          WebSupergoo.ABCpdf14.Elements.CryptParametersElement`
+- System.Object
+  - [WebSupergoo.ABCpdf14.Elements.Element](../../01-base/1086-element/index.md)
+    - [WebSupergoo.ABCpdf14.Elements.ParameterElement](../0012-parameterelement/index.md)
+      - **WebSupergoo.ABCpdf14.Elements.CryptParametersElement**
 
 ## Methods
 
 | Method | Description |
 | --- | --- |
 | [CryptParametersElement](1-methods/01-cryptparameterselement.md) | Create a new CryptParametersElement. |
-|  | [inherited methods...](../0012-parameterelement/index.md) |
+
+Inherited methods: [ParameterElement](../0012-parameterelement/index.md).
 
 ## Properties
 
@@ -30,4 +31,5 @@ Crypt filters give a document the ability to exempt certain streams from encrypt
 | --- | --- |
 | [EntryType](2-properties/01-entrytype.md) | Represents the "Type" entry of the crypt parameters object. |
 | [EntryName](2-properties/02-entryname.md) | Represents the "Name" entry of the crypt parameters object. |
-|  | [inherited properties...](../0012-parameterelement/index.md) |
+
+Inherited properties: [ParameterElement](../0012-parameterelement/index.md).

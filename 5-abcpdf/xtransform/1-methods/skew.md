@@ -11,7 +11,7 @@ void Skew(double skewX, double skewY, double anchorX, double anchorY)
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | skewX | The amount of horizontal skewing to apply. |
 | skewY | The amount of vertical skewing to apply. |
 | anchorX | The horizontal coordinate about which the stretch should be applied. |
@@ -40,5 +40,5 @@ doc.FrameRect();
 doc.Save("transformskew.pdf");
 ```
 
-![transformskew.pdf](../../../images/pdf/transformskew.pdf.png)  
+![transformskew.pdf](../../../images/pdf/transformskew.pdf.png)\
 transformskew.pdf

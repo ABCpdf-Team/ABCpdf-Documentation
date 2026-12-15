@@ -12,7 +12,7 @@ void MakeFieldsUnique(string token)
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | token | A token appended to the existing field name, together with the page number. This makes the field name unique. Default value is "\_page". |
 
 ## Notes

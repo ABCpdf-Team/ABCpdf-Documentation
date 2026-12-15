@@ -4,14 +4,16 @@ Contents constructor
 
 ## Syntax
 
-*C#*
+```csharp
+ContentStreamOperation(Doc doc)
+```
 
-[`ContentStreamOperation`](../index.md)`(Doc doc)`
+Types: [ContentStreamOperation](../index.md)
 
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | doc | The document. |
 
 ## Notes

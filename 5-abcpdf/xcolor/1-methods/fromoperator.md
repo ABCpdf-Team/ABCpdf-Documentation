@@ -4,16 +4,18 @@ Create an XColor given a PDF color operator and a set of Atoms containing the ar
 
 ## Syntax
 
-*C#*
+```csharp
+static XColor FromOperator(Atom[] arguments, string op)
+```
 
-`static `[`XColor`](../index.md)` FromOperator(`[`Atom`](../../../7-abcpdf.atoms/1-atom/index.md)`[] arguments, string op)`
+Types: [XColor](../index.md), [Atom](../../../7-abcpdf.atoms/1-atom/index.md)
 
-⚠ `may throw Exception()`
+Throws: Exception.
 
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | arguments | The Atoms containing the parameters for the color operator. |
 | op | The PDF color operator. |
 | return | The resulting XColor. |

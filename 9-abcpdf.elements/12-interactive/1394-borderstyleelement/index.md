@@ -6,9 +6,9 @@ This class represents the border style dictionary. This is definitively detailed
 
 [The ISO PDF Specification, ISO 32000-2:2017 PDF 2.0; Table: 168, page 469.](https://www.iso.org/standard/63534.html)
 
-`System.Object`  
-`    `[`WebSupergoo.ABCpdf14.Elements.Element`](../../01-base/1086-element/index.md)  
-`       WebSupergoo.ABCpdf14.Elements.BorderStyleElement`
+- System.Object
+  - [WebSupergoo.ABCpdf14.Elements.Element](../../01-base/1086-element/index.md)
+    - **WebSupergoo.ABCpdf14.Elements.BorderStyleElement**
 
 A border style dictionary describes the line style used to draw the border of a link, free-text, or widget annotation. Its entries control border width, line style, and dash pattern.
 
@@ -21,7 +21,8 @@ The D entry is used only when the style is Dashed. It supplies the dash array in
 | Method | Description |
 | --- | --- |
 | [BorderStyleElement](1-methods/01-borderstyleelement.md) | Create a new BorderStyleElement. |
-|  | [inherited methods...](../../01-base/1086-element/index.md) |
+
+Inherited methods: [Element](../../01-base/1086-element/index.md).
 
 ## Properties
 
@@ -31,4 +32,5 @@ The D entry is used only when the style is Dashed. It supplies the dash array in
 | [EntryW](2-properties/02-entryw.md) | Represents the "W" entry of the border style dictionary object. |
 | [EntryS](2-properties/03-entrys.md) | Represents the "S" entry of the border style dictionary object. |
 | [EntryD](2-properties/04-entryd.md) | Represents the "D" entry of the border style dictionary object. |
-|  | [inherited properties...](../../01-base/1086-element/index.md) |
+
+Inherited properties: [Element](../../01-base/1086-element/index.md).

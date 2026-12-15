@@ -11,7 +11,7 @@ string[] GetKeys()
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | return | An array of all the names in the dictionary. |
 
 ## Notes

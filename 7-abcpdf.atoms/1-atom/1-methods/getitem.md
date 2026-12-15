@@ -12,7 +12,7 @@ static Atom GetItem(Atom atom, int index)
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | atom | The Atom to get the item from. |
 | key | The name of the item to be retrieved. |
 | index | The index of the item to be retrieved. |

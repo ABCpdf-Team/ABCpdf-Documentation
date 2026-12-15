@@ -4,17 +4,19 @@ Inserts a Bookmark into the list at the specified position.
 
 ## Syntax
 
-*C#*
+```csharp
+void Insert(int index, Bookmark value)
+void Insert(int index, string value)
+```
 
-`void Insert(int index, `[`Bookmark`](../index.md)` value)`  
-`void Insert(int index, string value)`
+Types: [Bookmark](../index.md)
 
-⚠ `may throw ArgumentOutOfRangeException()`
+Throws: ArgumentOutOfRangeException.
 
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | index | The zero-based index at which value should be inserted. |
 | value | The bookmark to be added, or the title for a new bookmark to be added. |
 

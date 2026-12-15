@@ -4,12 +4,10 @@ Operation to produce conforming PDF files - for example to convert an existing P
 
 Note that this feature is only available under the ABCpdf Professional License.
 
-```
-System.Object
-    WebSupergoo.ABCpdf14.Operations.PdfConformityOperation
+- System.Object
+  - **WebSupergoo.ABCpdf14.Operations.PdfConformityOperation**
 
 Implements: IDisposable
-```
 
 ## Methods
 

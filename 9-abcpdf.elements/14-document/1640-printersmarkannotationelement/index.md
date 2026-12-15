@@ -14,21 +14,23 @@ The MN entry holds a name identifying the specific mark type, allowing prepress 
 
 These annotations appear outside the TrimBox, in the bleed area of the page.
 
-`System.Object`  
-`    `[`WebSupergoo.ABCpdf14.Elements.Element`](../../01-base/1086-element/index.md)  
-`       `[`WebSupergoo.ABCpdf14.Elements.AnnotationElement`](../../12-interactive/1391-annotationelement/index.md)  
-`          WebSupergoo.ABCpdf14.Elements.PrintersMarkAnnotationElement`
+- System.Object
+  - [WebSupergoo.ABCpdf14.Elements.Element](../../01-base/1086-element/index.md)
+    - [WebSupergoo.ABCpdf14.Elements.AnnotationElement](../../12-interactive/1391-annotationelement/index.md)
+      - **WebSupergoo.ABCpdf14.Elements.PrintersMarkAnnotationElement**
 
 ## Methods
 
 | Method | Description |
 | --- | --- |
 | [PrintersMarkAnnotationElement](1-methods/01-printersmarkannotationelement.md) | Create a new PrintersMarkAnnotationElement. |
-|  | [inherited methods...](../../12-interactive/1391-annotationelement/index.md) |
+
+Inherited methods: [AnnotationElement](../../12-interactive/1391-annotationelement/index.md).
 
 ## Properties
 
 | Property | Description |
 | --- | --- |
 | [EntryMN](2-properties/01-entrymn.md) | Represents the "MN" entry of the printer's mark annotation object. |
-|  | [inherited properties...](../../12-interactive/1391-annotationelement/index.md) |
+
+Inherited properties: [AnnotationElement](../../12-interactive/1391-annotationelement/index.md).

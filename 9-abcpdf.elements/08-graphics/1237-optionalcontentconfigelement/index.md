@@ -24,16 +24,17 @@ RBGroups defines radio-button group arrays. Within each array, turning one group
 
 The Locked entry lists groups that the user cannot toggle interactively. These groups may still be changed programmatically or by usage applications.
 
-`System.Object`  
-`    `[`WebSupergoo.ABCpdf14.Elements.Element`](../../01-base/1086-element/index.md)  
-`       WebSupergoo.ABCpdf14.Elements.OptionalContentConfigElement`
+- System.Object
+  - [WebSupergoo.ABCpdf14.Elements.Element](../../01-base/1086-element/index.md)
+    - **WebSupergoo.ABCpdf14.Elements.OptionalContentConfigElement**
 
 ## Methods
 
 | Method | Description |
 | --- | --- |
 | [OptionalContentConfigElement](1-methods/01-optionalcontentconfigelement.md) | Create a new OptionalContentConfigElement. |
-|  | [inherited methods...](../../01-base/1086-element/index.md) |
+
+Inherited methods: [Element](../../01-base/1086-element/index.md).
 
 ## Properties
 
@@ -50,4 +51,5 @@ The Locked entry lists groups that the user cannot toggle interactively. These g
 | [EntryListMode](2-properties/09-entrylistmode.md) | Represents the "ListMode" entry of the optional content configuration dictionary object. |
 | [EntryRBGroups](2-properties/10-entryrbgroups.md) | Represents the "RBGroups" entry of the optional content configuration dictionary object. |
 | [EntryLocked](2-properties/11-entrylocked.md) | Represents the "Locked" entry of the optional content configuration dictionary object. |
-|  | [inherited properties...](../../01-base/1086-element/index.md) |
+
+Inherited properties: [Element](../../01-base/1086-element/index.md).

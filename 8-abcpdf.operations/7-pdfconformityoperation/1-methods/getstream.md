@@ -8,14 +8,12 @@ Get the conforming document as raw data stream.
 Stream GetStream(Doc doc)
 ```
 
-*C#*
-
-⚠ `may throw Exception()`
+Throws: Exception.
 
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | doc | The document. |
 | return | The PDF document as a stream. |
 

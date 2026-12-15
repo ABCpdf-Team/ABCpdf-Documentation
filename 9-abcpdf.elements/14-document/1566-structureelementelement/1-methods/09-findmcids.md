@@ -11,7 +11,7 @@ void FindMcids(Dictionary<Page, HashSet<int>> mcids)
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | mcids | The structure to which MCIDs should be added. |
 
 ## Notes

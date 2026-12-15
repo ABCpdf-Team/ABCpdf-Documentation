@@ -11,7 +11,7 @@ void Detag(HashSet<string> detagTypes = null)
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | detagTypes | Types that should always be deleted. |
 
 ## Notes

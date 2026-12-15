@@ -4,17 +4,19 @@ Create a new [MediaCriteriaElement](../index.md).
 
 ## Syntax
 
-*C#*
+```csharp
+MediaCriteriaElement()
+MediaCriteriaElement(Atom atom, IndirectObject host)
+MediaCriteriaElement(IndirectObject obj)
+MediaCriteriaElement(Element relation, CreationOptions options = CreationOptions.Default)
+```
 
-[`MediaCriteriaElement`](../index.md)`()`  
-[`MediaCriteriaElement`](../index.md)`(Atom atom, IndirectObject host)`  
-[`MediaCriteriaElement`](../index.md)`(IndirectObject obj)`  
-[`MediaCriteriaElement`](../index.md)`(`[`Element`](../../../01-base/1086-element/index.md)` relation, CreationOptions options = CreationOptions.Default)`
+Types: [MediaCriteriaElement](../index.md), [Element](../../../01-base/1086-element/index.md)
 
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | atom | The Atom to be assigned to this [Element](../../../01-base/1086-element/index.md). |
 | host | An IndirectObject. This can be any IndirectObject from the Soup but ideally should be one closely associated with the Atom. |
 | obj | The IndirectObject to be assigned to this [Element](../../../01-base/1086-element/index.md). |

@@ -12,7 +12,7 @@ void Position(double x, double y, Corner pin)
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | x | The new left position. |
 | y | The new bottom position. |
 | pin | The corner to position. |
@@ -38,7 +38,7 @@ Response.Write($"Pos. = {rc}");
 
 Produces the following output.
 
-```
+```text
 Rect = 20 20 220 120
 Pos. = 50 50 250 150
 ```

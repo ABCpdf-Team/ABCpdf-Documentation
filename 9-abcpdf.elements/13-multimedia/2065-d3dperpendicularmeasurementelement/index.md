@@ -10,17 +10,18 @@ A 3D perpendicular measurement dictionary defines a measurement of the perpendic
 
 The AP, A1, N1, A2, N2, TP, TY, TS, C, V, U, P, UT, and S entries have the same meanings as in a linear measurement. The D1 entry holds the direction vector of the reference line or plane from which the perpendicular distance is measured.
 
-`System.Object`  
-`    `[`WebSupergoo.ABCpdf14.Elements.Element`](../../01-base/1086-element/index.md)  
-`       `[`WebSupergoo.ABCpdf14.Elements.D3DMeasurementElement`](../2062-d3dmeasurementelement/index.md)  
-`          WebSupergoo.ABCpdf14.Elements.D3DPerpendicularMeasurementElement`
+- System.Object
+  - [WebSupergoo.ABCpdf14.Elements.Element](../../01-base/1086-element/index.md)
+    - [WebSupergoo.ABCpdf14.Elements.D3DMeasurementElement](../2062-d3dmeasurementelement/index.md)
+      - **WebSupergoo.ABCpdf14.Elements.D3DPerpendicularMeasurementElement**
 
 ## Methods
 
 | Method | Description |
 | --- | --- |
 | [D3DPerpendicularMeasurementElement](1-methods/01-d3dperpendicularmeasurementelement.md) | Create a new D3DPerpendicularMeasurementElement. |
-|  | [inherited methods...](../2062-d3dmeasurementelement/index.md) |
+
+Inherited methods: [D3DMeasurementElement](../2062-d3dmeasurementelement/index.md).
 
 ## Properties
 
@@ -41,4 +42,5 @@ The AP, A1, N1, A2, N2, TP, TY, TS, C, V, U, P, UT, and S entries have the same 
 | [EntryP](2-properties/13-entryp.md) | Represents the "P" entry of the 3d perpendicular dimension measurement object. |
 | [EntryUT](2-properties/14-entryut.md) | Represents the "UT" entry of the 3d perpendicular dimension measurement object. |
 | [EntryS](2-properties/15-entrys.md) | Represents the "S" entry of the 3d perpendicular dimension measurement object. |
-|  | [inherited properties...](../2062-d3dmeasurementelement/index.md) |
+
+Inherited properties: [D3DMeasurementElement](../2062-d3dmeasurementelement/index.md).

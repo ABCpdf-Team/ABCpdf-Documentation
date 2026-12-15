@@ -11,7 +11,7 @@ void ClearCachedDecompressed()
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | none |  |
 
 ## Notes

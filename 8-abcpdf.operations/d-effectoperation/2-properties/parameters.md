@@ -2,7 +2,7 @@
 
 | Type | Default Value | Read Only | Description |
 | --- | --- | --- | --- |
-| `IDictionary<string, `[`EffectParameter`](../../e-effectparameter/index.md)`>` | n/a | Yes | The parameters associated with the effect |
+| IDictionary\<string, [`EffectParameter`](../../e-effectparameter/index.md)> | n/a | Yes | The parameters associated with the effect |
 
 ## Notes
 

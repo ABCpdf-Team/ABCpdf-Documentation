@@ -8,11 +8,11 @@ This class represents the ink annotation. This is definitively detailed in:.
 
 This class is always an indirect object because it inherits from MarkupAnnotationElement which is always an indirect object.
 
-`System.Object`  
-`    `[`WebSupergoo.ABCpdf14.Elements.Element`](../../01-base/1086-element/index.md)  
-`       `[`WebSupergoo.ABCpdf14.Elements.AnnotationElement`](../1391-annotationelement/index.md)  
-`          `[`WebSupergoo.ABCpdf14.Elements.MarkupAnnotationElement`](../1399-markupannotationelement/index.md)  
-`             WebSupergoo.ABCpdf14.Elements.InkAnnotationElement`
+- System.Object
+  - [WebSupergoo.ABCpdf14.Elements.Element](../../01-base/1086-element/index.md)
+    - [WebSupergoo.ABCpdf14.Elements.AnnotationElement](../1391-annotationelement/index.md)
+      - [WebSupergoo.ABCpdf14.Elements.MarkupAnnotationElement](../1399-markupannotationelement/index.md)
+        - **WebSupergoo.ABCpdf14.Elements.InkAnnotationElement**
 
 An ink annotation records one or more freehand strokes, each a list of points rendered as a connected smooth curve. The InkList entry holds the array of strokes.
 
@@ -23,7 +23,8 @@ The Path entry (PDF 2.0) provides a compact alternate path representation suppor
 | Method | Description |
 | --- | --- |
 | [InkAnnotationElement](1-methods/01-inkannotationelement.md) | Create a new InkAnnotationElement. |
-|  | [inherited methods...](../1399-markupannotationelement/index.md) |
+
+Inherited methods: [MarkupAnnotationElement](../1399-markupannotationelement/index.md).
 
 ## Properties
 
@@ -33,4 +34,5 @@ The Path entry (PDF 2.0) provides a compact alternate path representation suppor
 | [EntryBS](2-properties/02-entrybs.md) | Represents the "BS" entry of the ink annotation object. |
 | [EntryIT](2-properties/03-entryit.md) | Represents the "IT" entry of the ink annotation object. |
 | [EntryPath](2-properties/04-entrypath.md) | Represents the "Path" entry of the ink annotation object. |
-|  | [inherited properties...](../1399-markupannotationelement/index.md) |
+
+Inherited properties: [MarkupAnnotationElement](../1399-markupannotationelement/index.md).

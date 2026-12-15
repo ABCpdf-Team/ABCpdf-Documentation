@@ -6,10 +6,10 @@ This class represents the embedded go-to action. This is definitively detailed i
 
 [The ISO PDF Specification, ISO 32000-2:2017 PDF 2.0; Table: 204, page 510.](https://www.iso.org/standard/63534.html)
 
-`System.Object`  
-`    `[`WebSupergoo.ABCpdf14.Elements.Element`](../../01-base/1086-element/index.md)  
-`       `[`WebSupergoo.ABCpdf14.Elements.ActionElement`](../1422-actionelement/index.md)  
-`          WebSupergoo.ABCpdf14.Elements.EmbeddedGoToActionElement`
+- System.Object
+  - [WebSupergoo.ABCpdf14.Elements.Element](../../01-base/1086-element/index.md)
+    - [WebSupergoo.ABCpdf14.Elements.ActionElement](../1422-actionelement/index.md)
+      - **WebSupergoo.ABCpdf14.Elements.EmbeddedGoToActionElement**
 
 An embedded go-to action navigates to a destination within an embedded PDF file, traversing a chain of file attachments. The T entry is a target dictionary describing the path to the destination file.
 
@@ -20,7 +20,8 @@ The action can navigate from a parent PDF to an embedded child, from a child bac
 | Method | Description |
 | --- | --- |
 | [EmbeddedGoToActionElement](1-methods/01-embeddedgotoactionelement.md) | Create a new EmbeddedGoToActionElement. |
-|  | [inherited methods...](../1422-actionelement/index.md) |
+
+Inherited methods: [ActionElement](../1422-actionelement/index.md).
 
 ## Properties
 
@@ -30,4 +31,5 @@ The action can navigate from a parent PDF to an embedded child, from a child bac
 | [EntryD](2-properties/02-entryd.md) | Represents the "D" entry of the embedded go-to action object. |
 | [EntryNewWindow](2-properties/03-entrynewwindow.md) | Represents the "NewWindow" entry of the embedded go-to action object. |
 | [EntryT](2-properties/04-entryt.md) | Represents the "T" entry of the embedded go-to action object. |
-|  | [inherited properties...](../1422-actionelement/index.md) |
+
+Inherited properties: [ActionElement](../1422-actionelement/index.md).

@@ -2,10 +2,8 @@
 
 Operation to analyse and manipulate the text in a set of pages. Use it to search for text - to find and locate a phrase and get its position (coordinates) on the page.
 
-```
-System.Object
-    WebSupergoo.ABCpdf14.Operations.TextOperation
-```
+- System.Object
+  - **WebSupergoo.ABCpdf14.Operations.TextOperation**
 
 ## Methods
 

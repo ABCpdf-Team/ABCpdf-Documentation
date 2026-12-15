@@ -12,16 +12,17 @@ The AC entry names the auxiliary colour applied to edges, vertices, or backfaces
 
 The O entry specifies the opacity of the model surfaces. The CV entry holds the colour value used for certain render modes such as solid or transparent solid that require a uniform colour.
 
-`System.Object`  
-`    `[`WebSupergoo.ABCpdf14.Elements.Element`](../../01-base/1086-element/index.md)  
-`       WebSupergoo.ABCpdf14.Elements.RenderModeElement`
+- System.Object
+  - [WebSupergoo.ABCpdf14.Elements.Element](../../01-base/1086-element/index.md)
+    - **WebSupergoo.ABCpdf14.Elements.RenderModeElement**
 
 ## Methods
 
 | Method | Description |
 | --- | --- |
 | [RenderModeElement](1-methods/01-rendermodeelement.md) | Create a new RenderModeElement. |
-|  | [inherited methods...](../../01-base/1086-element/index.md) |
+
+Inherited methods: [Element](../../01-base/1086-element/index.md).
 
 ## Properties
 
@@ -33,4 +34,5 @@ The O entry specifies the opacity of the model surfaces. The CV entry holds the 
 | [EntryFC](2-properties/04-entryfc.md) | Represents the "FC" entry of the render mode dictionary object. |
 | [EntryO](2-properties/05-entryo.md) | Represents the "O" entry of the render mode dictionary object. |
 | [EntryCV](2-properties/06-entrycv.md) | Represents the "CV" entry of the render mode dictionary object. |
-|  | [inherited properties...](../../01-base/1086-element/index.md) |
+
+Inherited properties: [Element](../../01-base/1086-element/index.md).

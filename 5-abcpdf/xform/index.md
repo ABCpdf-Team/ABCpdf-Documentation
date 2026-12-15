@@ -14,10 +14,8 @@ Fields are generally referenced by fully qualified name. A full name describes a
 
 Once a field has been obtained you can query or change its values. If you wish to convert the fields into a permanent part of the document you can use the [Stamp](1-methods/stamp.md) method to permanently emboss them.
 
-```
-System.Object
-    WebSupergoo.ABCpdf14.XForm
-```
+- System.Object
+  - **WebSupergoo.ABCpdf14.XForm**
 
 ## Methods
 

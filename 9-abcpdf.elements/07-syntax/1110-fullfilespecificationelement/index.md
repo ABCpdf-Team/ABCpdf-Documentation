@@ -22,17 +22,18 @@ The RF entry holds a related files array for each platform path, listing additio
 
 The Desc entry provides a human-readable description of the file for display in the viewer's attachments panel. The AFRelationship entry names the relationship between the document and the attached file, such as Source, Data, Alternative, Supplement, or Unspecified.
 
-`System.Object`  
-`    `[`WebSupergoo.ABCpdf14.Elements.Element`](../../01-base/1086-element/index.md)  
-`       `[`WebSupergoo.ABCpdf14.Elements.FileSpecificationElement`](../0011-filespecificationelement/index.md)  
-`          WebSupergoo.ABCpdf14.Elements.FullFileSpecificationElement`
+- System.Object
+  - [WebSupergoo.ABCpdf14.Elements.Element](../../01-base/1086-element/index.md)
+    - [WebSupergoo.ABCpdf14.Elements.FileSpecificationElement](../0011-filespecificationelement/index.md)
+      - **WebSupergoo.ABCpdf14.Elements.FullFileSpecificationElement**
 
 ## Methods
 
 | Method | Description |
 | --- | --- |
 | [FullFileSpecificationElement](1-methods/01-fullfilespecificationelement.md) | Create a new FullFileSpecificationElement. |
-|  | [inherited methods...](../0011-filespecificationelement/index.md) |
+
+Inherited methods: [FileSpecificationElement](../0011-filespecificationelement/index.md).
 
 ## Properties
 
@@ -54,4 +55,5 @@ The Desc entry provides a human-readable description of the file for display in 
 | [EntryThumb](2-properties/14-entrythumb.md) | Represents the "Thumb" entry of the full file specification dictionary object. |
 | [EntryEP](2-properties/15-entryep.md) | Represents the "EP" entry of the full file specification dictionary object. |
 | [EntryAFRelationship](2-properties/16-entryafrelationship.md) | Represents the "AFRelationship" entry of the full file specification dictionary object. |
-|  | [inherited properties...](../0011-filespecificationelement/index.md) |
+
+Inherited properties: [FileSpecificationElement](../0011-filespecificationelement/index.md).

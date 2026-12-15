@@ -2,15 +2,13 @@
 
 JSContext encapsulates the JavaScript environment.
 
-```
-System.Object
-    WebSupergoo.ABCpdf14.JavaScript.JSContext
-```
+- System.Object
+  - **WebSupergoo.ABCpdf14.JavaScript.JSContext**
 
 ## Methods
 
 | Method | Description |
-| :---: | --- |
+| --- | --- |
 | ⚠ [ConvertToJS](1-methods/converttojs.md) | Gets a JavaScript value for the parameter value. |
 | ⚠ [CreateObject](1-methods/createobject.md) | Creates a JavaScript object. |
 | ⚠ [DisposeOfCallback](1-methods/disposeofcallback.md) | Disposes of a delegate used to create a JavaScript function. |
@@ -19,7 +17,7 @@ System.Object
 ## Properties
 
 | Property | Description |
-| :---: | --- |
+| --- | --- |
 | [Doc](2-properties/1-doc.md) | Gets the PDF document on which JavaScript code runs. |
 | [Options](2-properties/1-options.md) | Gets the options for running JavaScript code. |
 | [JSUndefined](2-properties/3-jsundefined.md) | Gets the JavaScript undefined value. |

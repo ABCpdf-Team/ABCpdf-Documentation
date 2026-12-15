@@ -10,14 +10,12 @@ void Recolor(Pages pages)
 void Recolor(Page page)
 ```
 
-*C#*
-
-⚠ `may throw Exception()`
+Throws: Exception.
 
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | doc | The document to be recolored. |
 | pages | The pages to be recolored as referenced by a Pages IndirectObject. |
 | page | The page to be recolored as referenced by a Page IndirectObject. |

@@ -10,16 +10,17 @@ The profile stream conforms to the ICC specification. Its color space signature 
 
 Descriptive entries accompany the stream to identify the profile: its name, ICC version, input color space, a checksum for integrity verification, a colorant table, and URLs for external retrieval.
 
-`System.Object`  
-`    `[`WebSupergoo.ABCpdf14.Elements.Element`](../../01-base/1086-element/index.md)  
-`       WebSupergoo.ABCpdf14.Elements.OutputProfilesElement`
+- System.Object
+  - [WebSupergoo.ABCpdf14.Elements.Element](../../01-base/1086-element/index.md)
+    - **WebSupergoo.ABCpdf14.Elements.OutputProfilesElement**
 
 ## Methods
 
 | Method | Description |
 | --- | --- |
 | [OutputProfilesElement](1-methods/01-outputprofileselement.md) | Create a new OutputProfilesElement. |
-|  | [inherited methods...](../../01-base/1086-element/index.md) |
+
+Inherited methods: [Element](../../01-base/1086-element/index.md).
 
 ## Properties
 
@@ -31,4 +32,5 @@ Descriptive entries accompany the stream to identify the profile: its name, ICC 
 | [EntryProfileCS](2-properties/04-entryprofilecs.md) | Represents the "ProfileCS" entry of the destoutputprofileref dictionary object. |
 | [EntryProfileName](2-properties/05-entryprofilename.md) | Represents the "ProfileName" entry of the destoutputprofileref dictionary object. |
 | [EntryURLs](2-properties/06-entryurls.md) | Represents the "URLs" entry of the destoutputprofileref dictionary object. |
-|  | [inherited properties...](../../01-base/1086-element/index.md) |
+
+Inherited properties: [Element](../../01-base/1086-element/index.md).

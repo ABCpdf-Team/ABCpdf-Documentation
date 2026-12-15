@@ -16,17 +16,18 @@ The Function entry maps the parameter to color component values. It must accept 
 
 The Extend array controls whether the shading extends beyond the defined endpoints. Each boolean value applies to one end: true means the terminal color continues indefinitely; false means no paint is applied beyond that end.
 
-`System.Object`  
-`    `[`WebSupergoo.ABCpdf14.Elements.Element`](../../01-base/1086-element/index.md)  
-`       `[`WebSupergoo.ABCpdf14.Elements.ShadingElement`](../1191-shadingelement/index.md)  
-`          WebSupergoo.ABCpdf14.Elements.Type2ShadingElement`
+- System.Object
+  - [WebSupergoo.ABCpdf14.Elements.Element](../../01-base/1086-element/index.md)
+    - [WebSupergoo.ABCpdf14.Elements.ShadingElement](../1191-shadingelement/index.md)
+      - **WebSupergoo.ABCpdf14.Elements.Type2ShadingElement**
 
 ## Methods
 
 | Method | Description |
 | --- | --- |
 | [Type2ShadingElement](1-methods/01-type2shadingelement.md) | Create a new Type2ShadingElement. |
-|  | [inherited methods...](../1191-shadingelement/index.md) |
+
+Inherited methods: [ShadingElement](../1191-shadingelement/index.md).
 
 ## Properties
 
@@ -36,4 +37,5 @@ The Extend array controls whether the shading extends beyond the defined endpoin
 | [EntryDomain](2-properties/02-entrydomain.md) | Represents the "Domain" entry of the type 2 shading dictionary object. |
 | [EntryFunction](2-properties/03-entryfunction.md) | Represents the "Function" entry of the type 2 shading dictionary object. |
 | [EntryExtend](2-properties/04-entryextend.md) | Represents the "Extend" entry of the type 2 shading dictionary object. |
-|  | [inherited properties...](../1191-shadingelement/index.md) |
+
+Inherited properties: [ShadingElement](../1191-shadingelement/index.md).

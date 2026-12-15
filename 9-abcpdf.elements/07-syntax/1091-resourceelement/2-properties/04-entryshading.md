@@ -2,7 +2,7 @@
 
 | Type | Default Value | Read Only | Description |
 | --- | --- | --- | --- |
-| [`DictElement`](../../../01-base/0003-dictelement_t_/index.md)`<`[`ShadingElement`](../../../08-graphics/1191-shadingelement/index.md)`>` | null | No | Represents the "Shading" entry of the resource dictionary object. |
+| [`DictElement`](../../../01-base/0003-dictelement_t_/index.md)<[`ShadingElement`](../../../08-graphics/1191-shadingelement/index.md)> | null | No | Represents the "Shading" entry of the resource dictionary object. |
 
 ## Notes
 

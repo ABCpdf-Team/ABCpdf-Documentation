@@ -2,10 +2,8 @@
 
 Provides information about the fonts available to ABCpdf.
 
-```
-System.Object
-    WebSupergoo.ABCpdf14.XFont
-```
+- System.Object
+  - **WebSupergoo.ABCpdf14.XFont**
 
 ## Methods
 

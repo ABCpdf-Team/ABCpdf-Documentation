@@ -4,14 +4,16 @@ Creates an information accessor for the Python engine.
 
 ## Syntax
 
-*C#*
+```csharp
+PythonEngine(PythonEnvironment env)
+```
 
-[`PythonEngine`](../index.md)`(`[`PythonEnvironment`](../../01-pythonenvironment/index.md)` env)`
+Types: [PythonEngine](../index.md), [PythonEnvironment](../../01-pythonenvironment/index.md)
 
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | env | The Python environment. |
 
 ## Notes

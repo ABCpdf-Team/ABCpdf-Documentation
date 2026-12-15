@@ -35,14 +35,14 @@ for (int i = 1; i <= 4; i++) {
 
 ## Results
 
-![shuttle_p1.png](../images/pdf/shuttle_p1.png)  
+![shuttle_p1.png](../images/pdf/shuttle_p1.png)\
 shuttle_p1.png
 
-![shuttle_p2.png](../images/pdf/shuttle_p2.png)  
+![shuttle_p2.png](../images/pdf/shuttle_p2.png)\
 shuttle_p2.png
 
-![shuttle_p3.png](../images/pdf/shuttle_p3.png)  
+![shuttle_p3.png](../images/pdf/shuttle_p3.png)\
 shuttle_p3.png
 
-![shuttle_p4.png](../images/pdf/shuttle_p4.png)  
+![shuttle_p4.png](../images/pdf/shuttle_p4.png)\
 shuttle_p4.png

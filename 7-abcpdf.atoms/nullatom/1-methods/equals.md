@@ -4,14 +4,16 @@ Test whether the two NullAtoms are the same
 
 ## Syntax
 
-*C#*
+```csharp
+bool Equals(NullAtom other)
+```
 
-`bool Equals(`[`NullAtom`](../index.md)` other)`
+Types: [NullAtom](../index.md)
 
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | other | The NullAtom to test against. |
 
 ## Notes

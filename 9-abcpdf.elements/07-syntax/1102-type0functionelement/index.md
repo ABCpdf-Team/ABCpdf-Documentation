@@ -18,17 +18,18 @@ The Order entry controls the interpolation algorithm. A value of 1 selects linea
 
 The Encode array maps each input value from the domain to a sample index. The Decode array maps each raw sample integer to an output value in the output range.
 
-`System.Object`  
-`    `[`WebSupergoo.ABCpdf14.Elements.Element`](../../01-base/1086-element/index.md)  
-`       `[`WebSupergoo.ABCpdf14.Elements.FunctionElement`](../1101-functionelement/index.md)  
-`          WebSupergoo.ABCpdf14.Elements.Type0FunctionElement`
+- System.Object
+  - [WebSupergoo.ABCpdf14.Elements.Element](../../01-base/1086-element/index.md)
+    - [WebSupergoo.ABCpdf14.Elements.FunctionElement](../1101-functionelement/index.md)
+      - **WebSupergoo.ABCpdf14.Elements.Type0FunctionElement**
 
 ## Methods
 
 | Method | Description |
 | --- | --- |
 | [Type0FunctionElement](1-methods/01-type0functionelement.md) | Create a new Type0FunctionElement. |
-|  | [inherited methods...](../1101-functionelement/index.md) |
+
+Inherited methods: [FunctionElement](../1101-functionelement/index.md).
 
 ## Properties
 
@@ -40,4 +41,5 @@ The Encode array maps each input value from the domain to a sample index. The De
 | [EntryOrder](2-properties/04-entryorder.md) | Represents the "Order" entry of the type 0 function dictionary object. |
 | [EntryEncode](2-properties/05-entryencode.md) | Represents the "Encode" entry of the type 0 function dictionary object. |
 | [EntryDecode](2-properties/06-entrydecode.md) | Represents the "Decode" entry of the type 0 function dictionary object. |
-|  | [inherited properties...](../1101-functionelement/index.md) |
+
+Inherited properties: [FunctionElement](../1101-functionelement/index.md).

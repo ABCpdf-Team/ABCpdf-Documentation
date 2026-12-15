@@ -40,8 +40,8 @@ doc.AddImageUrl(uri);
 doc.Save("HtmlOptionsImageQuality101.pdf");
 ```
 
-![HtmlOptionsImageQuality5.pdf \[file size 42 KB\]](../../../images/pdf/HtmlOptionsImageQuality5.pdf.png)  
+![HtmlOptionsImageQuality5.pdf \[file size 42 KB\]](../../../images/pdf/HtmlOptionsImageQuality5.pdf.png)\
 HtmlOptionsImageQuality5.pdf \[file size 42 KB\]
 
-![HtmlOptionsImageQuality101.pdf \[file size 444 KB\]](../../../images/pdf/HtmlOptionsImageQuality101.pdf.png)  
+![HtmlOptionsImageQuality101.pdf \[file size 444 KB\]](../../../images/pdf/HtmlOptionsImageQuality101.pdf.png)\
 HtmlOptionsImageQuality101.pdf \[file size 444 KB\]

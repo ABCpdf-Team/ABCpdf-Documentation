@@ -10,14 +10,12 @@ void Vectorize(Pages pages)
 void Vectorize(Page page)
 ```
 
-*C#*
-
-⚠ `may throw Exception()`
+Throws: Exception.
 
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | doc | The document containing the pages of text to be vectorized. |
 | pages | The pages of text to be vectorized as referenced by a Pages IndirectObject. |
 | page | The page of text to be vectorized as referenced by a Page IndirectObject. |

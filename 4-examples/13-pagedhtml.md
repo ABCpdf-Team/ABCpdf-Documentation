@@ -4,7 +4,7 @@ This example shows how to import an HTML page into a multi-page PDF document.
 
 > **How ABCpdf .NET Masterfully Solves HTML-to-PDF Conversion Challenges.** ABCpdf .NET eliminates the common headaches of HTML-to-PDF conversion by leveraging the power of multiple, industry-standard browser engines, providing unmatched flexibility and reliability.
 >
-> **Multi-Engine Rendering for Perfect Fidelity:**  
+> **Multi-Engine Rendering for Perfect Fidelity:**\
 > ABCpdf is not limited to a single renderer. It includes a suite of engines, allowing you to choose the best fit for your needs:
 >
 > - **ABCChrome (e.g., ABCChrome146):** The current default, offering best-in-class support for modern HTML5, CSS3, and JavaScript, ensuring pixel-perfect results matching the Chrome browser.
@@ -13,7 +13,7 @@ This example shows how to import an HTML page into a multi-page PDF document.
 >
 > This multi-engine approach guarantees that complex, modern web content—including Flexbox, Grid, and web fonts—is rendered with absolute accuracy.
 >
-> **Beyond Rendering: Structure and Professional Polish:**  
+> **Beyond Rendering: Structure and Professional Polish:**\
 > ABCpdf .NET excels at creating professional, accessible documents, not just image-like snapshots. Using the current HTML engine you get all of the following and more:
 >
 > - **Preservation of Structure:** Using the [WebPageOperation](../8-abcpdf.operations/q-webpageoperation/index.md) class you can automatically maintain the logical tag structure and document outline from well-formed HTML, ensuring output is accessible (PDF/UA compliant) and retains selectable text and functional hyperlinks.
@@ -93,6 +93,8 @@ doc.Save("pagedhtml.pdf");
 
 We get the following output.
 
-|  |  |
-| --- | --- |
-| ![pagedhtml.pdf \[Page 1\]](../images/pdf/pagedhtml.pdf.png)<br>pagedhtml.pdf \[Page 1\] | ![pagedhtml.pdf \[Page 2\]](../images/pdf/pagedhtml.pdf2.png)<br>pagedhtml.pdf \[Page 2\] |
+![pagedhtml.pdf \[Page 1\]](../images/pdf/pagedhtml.pdf.png)\
+pagedhtml.pdf \[Page 1\]
+
+![pagedhtml.pdf \[Page 2\]](../images/pdf/pagedhtml.pdf2.png)\
+pagedhtml.pdf \[Page 2\]

@@ -4,17 +4,19 @@ Inserts the certificate objects to this collection for those whose values are no
 
 ## Syntax
 
-*C#*
+```csharp
+int InsertRange(int index, X509Certificate2[] certs)
+int InsertRange(int index, Signature.CertificateCollection certs, int startIndex, int count)
+```
 
-`int InsertRange(int index, X509Certificate2[] certs)`  
-`int InsertRange(int index, `[`Signature.CertificateCollection`](../index.md)` certs, int startIndex, int count)`
+Types: [Signature.CertificateCollection](../index.md)
 
-⚠ `may throw Exception()`
+Throws: Exception.
 
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | index | The index into this collection for insertion. |
 | certs | An array of System.Security.Cryptography X509Certificates.X509Certificate2 objects; or a Signature.CertificateCollection object. |
 | startIndex | The index of the first certificate object in certs to add. |

@@ -4,15 +4,17 @@ Determines the index of a specific Bookmark.
 
 ## Syntax
 
-*C#*
+```csharp
+int IndexOf(Bookmark value)
+int IndexOf(string value)
+```
 
-`int IndexOf(`[`Bookmark`](../index.md)` value)`  
-`int IndexOf(string value)`
+Types: [Bookmark](../index.md)
 
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | value | The object or the title of the object to locate in the Collection. |
 | return | If found, the index of value, otherwise -1. |
 

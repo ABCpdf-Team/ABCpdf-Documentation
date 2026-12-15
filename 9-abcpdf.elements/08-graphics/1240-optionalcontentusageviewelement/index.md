@@ -10,20 +10,22 @@ The view usage dictionary specifies whether an optional content group should be 
 
 The ViewState entry holds ON or OFF, indicating the desired visibility state when a view event is processed. A viewer that applies usage-based automatic state setting will set the group accordingly.
 
-`System.Object`  
-`    `[`WebSupergoo.ABCpdf14.Elements.Element`](../../01-base/1086-element/index.md)  
-`       WebSupergoo.ABCpdf14.Elements.OptionalContentUsageViewElement`
+- System.Object
+  - [WebSupergoo.ABCpdf14.Elements.Element](../../01-base/1086-element/index.md)
+    - **WebSupergoo.ABCpdf14.Elements.OptionalContentUsageViewElement**
 
 ## Methods
 
 | Method | Description |
 | --- | --- |
 | [OptionalContentUsageViewElement](1-methods/01-optionalcontentusageviewelement.md) | Create a new OptionalContentUsageViewElement. |
-|  | [inherited methods...](../../01-base/1086-element/index.md) |
+
+Inherited methods: [Element](../../01-base/1086-element/index.md).
 
 ## Properties
 
 | Property | Description |
 | --- | --- |
 | [EntryViewState](2-properties/01-entryviewstate.md) | Represents the "ViewState" entry of the optional content usage view dictionary object. |
-|  | [inherited properties...](../../01-base/1086-element/index.md) |
+
+Inherited properties: [Element](../../01-base/1086-element/index.md).

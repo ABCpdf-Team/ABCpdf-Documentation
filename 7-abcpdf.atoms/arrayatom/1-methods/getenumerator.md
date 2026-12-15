@@ -4,14 +4,16 @@ Gets an enumerator for the Collection.
 
 ## Syntax
 
-*C#*
+```csharp
+IEnumerator<Atom> GetEnumerator()
+```
 
-`IEnumerator<`[`Atom`](../../1-atom/index.md)`> GetEnumerator()`
+Types: [Atom](../../1-atom/index.md)
 
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | return | The enumerator for the collection. |
 
 ## Notes

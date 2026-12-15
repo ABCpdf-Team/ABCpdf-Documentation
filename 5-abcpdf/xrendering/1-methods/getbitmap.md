@@ -8,14 +8,12 @@ Renders the current area of the current page to a Bitmap.
 System.Drawing.Bitmap GetBitmap()
 ```
 
-*C#*
-
-⚠ `may throw Exception()`
+Throws: Exception.
 
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | return | The Bitmap containing the image. |
 
 ## Notes

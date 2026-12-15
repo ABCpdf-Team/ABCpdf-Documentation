@@ -8,14 +8,12 @@ Imports the certificates from the file for those whose values are not already pr
 int Import(string path)
 ```
 
-*C#*
-
-⚠ `may throw Exception()`
+Throws: Exception.
 
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | path | The path to the file. |
 | return | The number of certificate objects added. |
 

@@ -8,14 +8,12 @@ Changes the number of bits per color component.
 void Resample(int value)
 ```
 
-*C#*
-
-⚠ `may throw Exception()`
+Throws: Exception.
 
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | value | The number of bits per color component. |
 
 ## Notes

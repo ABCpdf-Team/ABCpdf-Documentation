@@ -4,14 +4,16 @@ Get the four corners of the rectangle.
 
 ## Syntax
 
-*C#*
+```csharp
+XPoint[] GetCorners()
+```
 
-[`XPoint`](../../xpoint/index.md)`[] GetCorners()`
+Types: [XPoint](../../xpoint/index.md)
 
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | return | The four corners of the rectangle. |
 
 ## Notes

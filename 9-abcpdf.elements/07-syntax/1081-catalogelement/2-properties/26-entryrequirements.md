@@ -2,7 +2,7 @@
 
 | Type | Default Value | Read Only | Description |
 | --- | --- | --- | --- |
-| [`ArrayElement`](../../../01-base/0001-arrayelement_t_/index.md)`<`[`RequirementElement`](../../../12-interactive/1492-requirementelement/index.md)`>` | null | No | Represents the "Requirements" entry of the catalog dictionary object. |
+| [`ArrayElement`](../../../01-base/0001-arrayelement_t_/index.md)<[`RequirementElement`](../../../12-interactive/1492-requirementelement/index.md)> | null | No | Represents the "Requirements" entry of the catalog dictionary object. |
 
 ## Notes
 

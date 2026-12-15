@@ -2,14 +2,10 @@
 
 Options for initializing the Python runtime.
 
-```
-System.Object
-   WebSupergoo.ABCpdf14.Python.PythonRuntimeOptions
-```
+- System.Object
+  - **WebSupergoo.ABCpdf14.Python.PythonRuntimeOptions**
 
-```
 Implements: ICloneable
-```
 
 ## Methods
 

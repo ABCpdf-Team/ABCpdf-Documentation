@@ -2,10 +2,8 @@
 
 A CustomFont Glyph.
 
-```
-System.Object
-   WebSupergoo.ABCpdf14.Operations.CustomFont.Glyph
-```
+- System.Object
+  - **WebSupergoo.ABCpdf14.Operations.CustomFont.Glyph**
 
 ## Methods
 

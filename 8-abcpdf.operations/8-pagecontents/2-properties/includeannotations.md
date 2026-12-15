@@ -4,7 +4,7 @@
 | --- | --- | --- | --- |
 | `bool` | true | No | Whether to include annotation and field text in the output. |
 
-⚠ `may throw Exception()`
+Throws: Exception.
 
 ## Notes
 

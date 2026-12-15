@@ -2,7 +2,7 @@
 
 | Type | Default Value | Read Only | Description |
 | --- | --- | --- | --- |
-| [`DictElement`](../../../01-base/0003-dictelement_t_/index.md)`<`[`ArrayElement`](../../../01-base/0001-arrayelement_t_/index.md)`<`[`AttributesElement`](../../1575-attributeselement/index.md)`>>` | null | No | Represents the "ClassMap" entry of the structure tree root object. |
+| [`DictElement`](../../../01-base/0003-dictelement_t_/index.md)<[`ArrayElement`](../../../01-base/0001-arrayelement_t_/index.md)<[`AttributesElement`](../../1575-attributeselement/index.md)>> | null | No | Represents the "ClassMap" entry of the structure tree root object. |
 
 ## Notes
 

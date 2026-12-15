@@ -9,14 +9,12 @@ string EncodeText(string text, EncodingSupport support)
 string EncodeText(string text, EncodingSupport support, out int outCount)
 ```
 
-*C#*
-
-⚠ `may throw Exception()`
+Throws: Exception.
 
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | text | The text to be encoded. |
 | support | The way in which characters not included in the font are to be encoded. |
 | outCount | The number of characters in (parameter) text that are encoded in the return value. |

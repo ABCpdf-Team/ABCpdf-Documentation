@@ -12,7 +12,7 @@ int GetHashCode(ComparisonType type)
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | type | The elements to use in the hash code. |
 | return | The returned hash code. |
 

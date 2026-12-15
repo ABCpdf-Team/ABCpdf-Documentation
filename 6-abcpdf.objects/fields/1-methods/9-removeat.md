@@ -8,14 +8,12 @@ Removes an item at a specified position from the collection.
 void RemoveAt(int index)
 ```
 
-*C#*
-
-⚠ `may throw NotSupportedException()`
+Throws: NotSupportedException.
 
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | index | The zero-based index of the item to remove. |
 
 ## Notes

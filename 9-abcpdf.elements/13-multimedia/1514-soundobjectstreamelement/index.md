@@ -16,16 +16,17 @@ The E entry names the encoding format: Raw for uncompressed samples, Signed for 
 
 The CO and CP entries carry codec-specific configuration. CO names the codec and CP holds parameters for that codec when a non-standard encoding is used.
 
-`System.Object`  
-`    `[`WebSupergoo.ABCpdf14.Elements.Element`](../../01-base/1086-element/index.md)  
-`       WebSupergoo.ABCpdf14.Elements.SoundObjectStreamElement`
+- System.Object
+  - [WebSupergoo.ABCpdf14.Elements.Element](../../01-base/1086-element/index.md)
+    - **WebSupergoo.ABCpdf14.Elements.SoundObjectStreamElement**
 
 ## Methods
 
 | Method | Description |
 | --- | --- |
 | [SoundObjectStreamElement](1-methods/01-soundobjectstreamelement.md) | Create a new SoundObjectStreamElement. |
-|  | [inherited methods...](../../01-base/1086-element/index.md) |
+
+Inherited methods: [Element](../../01-base/1086-element/index.md).
 
 ## Properties
 
@@ -39,4 +40,5 @@ The CO and CP entries carry codec-specific configuration. CO names the codec and
 | [EntryE](2-properties/06-entrye.md) | Represents the "E" entry of the sound object stream object. |
 | [EntryCO](2-properties/07-entryco.md) | Represents the "CO" entry of the sound object stream object. |
 | [EntryCP](2-properties/08-entrycp.md) | Represents the "CP" entry of the sound object stream object. |
-|  | [inherited properties...](../../01-base/1086-element/index.md) |
+
+Inherited properties: [Element](../../01-base/1086-element/index.md).

@@ -11,7 +11,7 @@ void Append(Doc doc)
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | doc | The document to add to the end of this one. |
 
 ## Notes
@@ -82,10 +82,10 @@ doc1.Append(doc2);
 doc1.Save("docjoin.pdf");
 ```
 
-![docjoin.pdf \[Page 1\]](../../../images/pdf/docjoin.pdf.png)  
+![docjoin.pdf \[Page 1\]](../../../images/pdf/docjoin.pdf.png)\
 docjoin.pdf \[Page 1\]
 
-![docjoin.pdf \[Page 2\]](../../../images/pdf/docjoin.pdf2.png)  
+![docjoin.pdf \[Page 2\]](../../../images/pdf/docjoin.pdf2.png)\
 docjoin.pdf \[Page 2\]
 
 Also see example code in: [CustomFont CustomFont Function](../../../8-abcpdf.operations/r-customfont/1-methods/01-customfont.md).

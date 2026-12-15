@@ -8,10 +8,10 @@ This class represents the watermark annotation. This is definitively detailed in
 
 This class is always an indirect object because it inherits from AnnotationElement which is always an indirect object.
 
-`System.Object`  
-`    `[`WebSupergoo.ABCpdf14.Elements.Element`](../../01-base/1086-element/index.md)  
-`       `[`WebSupergoo.ABCpdf14.Elements.AnnotationElement`](../1391-annotationelement/index.md)  
-`          WebSupergoo.ABCpdf14.Elements.WatermarkAnnotationElement`
+- System.Object
+  - [WebSupergoo.ABCpdf14.Elements.Element](../../01-base/1086-element/index.md)
+    - [WebSupergoo.ABCpdf14.Elements.AnnotationElement](../1391-annotationelement/index.md)
+      - **WebSupergoo.ABCpdf14.Elements.WatermarkAnnotationElement**
 
 A watermark annotation displays a graphic at a fixed physical size and position when printed, regardless of scaling applied to other page content.
 
@@ -22,11 +22,13 @@ The FixedPrint entry references the fixed print dictionary that holds the transf
 | Method | Description |
 | --- | --- |
 | [WatermarkAnnotationElement](1-methods/01-watermarkannotationelement.md) | Create a new WatermarkAnnotationElement. |
-|  | [inherited methods...](../1391-annotationelement/index.md) |
+
+Inherited methods: [AnnotationElement](../1391-annotationelement/index.md).
 
 ## Properties
 
 | Property | Description |
 | --- | --- |
 | [EntryFixedPrint](2-properties/01-entryfixedprint.md) | Represents the "FixedPrint" entry of the watermark annotation object. |
-|  | [inherited properties...](../1391-annotationelement/index.md) |
+
+Inherited properties: [AnnotationElement](../1391-annotationelement/index.md).

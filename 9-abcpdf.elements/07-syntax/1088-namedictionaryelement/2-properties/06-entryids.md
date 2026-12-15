@@ -2,7 +2,7 @@
 
 | Type | Default Value | Read Only | Description |
 | --- | --- | --- | --- |
-| [`NameTreeNodeElement`](../../1097-nametreenodeelement_t_/index.md)`<`[`WebCaptureContentSetElement`](../../../14-document/1629-webcapturecontentsetelement/index.md)`>` | null | No | Represents the "IDS" entry of the name dictionary object. |
+| [`NameTreeNodeElement`](../../1097-nametreenodeelement_t_/index.md)<[`WebCaptureContentSetElement`](../../../14-document/1629-webcapturecontentsetelement/index.md)> | null | No | Represents the "IDS" entry of the name dictionary object. |
 
 ## Notes
 

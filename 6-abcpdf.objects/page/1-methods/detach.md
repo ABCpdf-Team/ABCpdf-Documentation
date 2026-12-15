@@ -4,14 +4,16 @@ Detaches a content stream from the page.
 
 ## Syntax
 
-*C#*
+```csharp
+void Detach(StreamObject layer)
+```
 
-`void Detach(`[`StreamObject`](../../streamobject/index.md)` layer)`
+Types: [StreamObject](../../streamobject/index.md)
 
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | layer | The stream to detach from the page. |
 
 ## Notes

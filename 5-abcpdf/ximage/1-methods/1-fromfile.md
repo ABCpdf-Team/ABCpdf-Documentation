@@ -4,16 +4,18 @@ Creates an XImage from a file path.
 
 ## Syntax
 
-*C#*
+```csharp
+static XImage FromFile(string path, XReadOptions options)
+```
 
-`static `[`XImage`](../index.md)` FromFile(string path, `[`XReadOptions`](../../xreadoptions/index.md)` options)`
+Types: [XImage](../index.md), [XReadOptions](../../xreadoptions/index.md)
 
-⚠ `may throw Exception()`
+Throws: Exception.
 
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | path | The path to the graphic file. |
 | options | The settings for the read. The XImage takes ownership of this parameter. This may be null. |
 | return | The resulting IndirectObject. |

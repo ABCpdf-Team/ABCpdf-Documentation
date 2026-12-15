@@ -14,16 +14,17 @@ The Schema entry references an associated file carrying a schema definition for 
 
 The RoleMapNS entry provides a mapping from element type names in this namespace to standard PDF structure type names, allowing readers that do not support the namespace to apply standard semantics.
 
-`System.Object`  
-`    `[`WebSupergoo.ABCpdf14.Elements.Element`](../../01-base/1086-element/index.md)  
-`       WebSupergoo.ABCpdf14.Elements.NamespaceElement`
+- System.Object
+  - [WebSupergoo.ABCpdf14.Elements.Element](../../01-base/1086-element/index.md)
+    - **WebSupergoo.ABCpdf14.Elements.NamespaceElement**
 
 ## Methods
 
 | Method | Description |
 | --- | --- |
 | [NamespaceElement](1-methods/01-namespaceelement.md) | Create a new NamespaceElement. |
-|  | [inherited methods...](../../01-base/1086-element/index.md) |
+
+Inherited methods: [Element](../../01-base/1086-element/index.md).
 
 ## Properties
 
@@ -33,4 +34,5 @@ The RoleMapNS entry provides a mapping from element type names in this namespace
 | [EntryNS](2-properties/02-entryns.md) | Represents the "NS" entry of the namespace dictionary object. |
 | [EntrySchema](2-properties/03-entryschema.md) | Represents the "Schema" entry of the namespace dictionary object. |
 | [EntryRoleMapNS](2-properties/04-entryrolemapns.md) | Represents the "RoleMapNS" entry of the namespace dictionary object. |
-|  | [inherited properties...](../../01-base/1086-element/index.md) |
+
+Inherited properties: [Element](../../01-base/1086-element/index.md).

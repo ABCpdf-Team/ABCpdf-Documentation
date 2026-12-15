@@ -11,7 +11,7 @@ bool Focus()
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | return | True if the focus operation was successful. |
 
 ## Notes

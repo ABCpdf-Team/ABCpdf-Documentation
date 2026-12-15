@@ -2,7 +2,7 @@
 
 | Type | Default Value | Read Only | Description |
 | --- | --- | --- | --- |
-| [`NameTreeNodeElement`](../../1097-nametreenodeelement_t_/index.md)`<`[`PageObjectElement`](../../1085-pageobjectelement/index.md)`>` | null | No | Represents the "Pages" entry of the name dictionary object. |
+| [`NameTreeNodeElement`](../../1097-nametreenodeelement_t_/index.md)<[`PageObjectElement`](../../1085-pageobjectelement/index.md)> | null | No | Represents the "Pages" entry of the name dictionary object. |
 
 ## Notes
 

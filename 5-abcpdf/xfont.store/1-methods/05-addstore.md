@@ -4,14 +4,16 @@ Adds all fonts from another font store into this font store.
 
 ## Syntax
 
-*C#*
+```csharp
+int AddStore(Store store)
+```
 
-`int AddStore(`[`Store`](../index.md)` store)`
+Types: [Store](../index.md)
 
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | store | The source font store containing the fonts to add. |
 | return | The number of fonts successfully added. |
 

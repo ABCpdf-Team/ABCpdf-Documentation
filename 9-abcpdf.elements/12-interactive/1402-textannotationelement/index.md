@@ -8,11 +8,11 @@ This class represents the text annotation. This is definitively detailed in:.
 
 This class is always an indirect object because it inherits from MarkupAnnotationElement which is always an indirect object.
 
-`System.Object`  
-`    `[`WebSupergoo.ABCpdf14.Elements.Element`](../../01-base/1086-element/index.md)  
-`       `[`WebSupergoo.ABCpdf14.Elements.AnnotationElement`](../1391-annotationelement/index.md)  
-`          `[`WebSupergoo.ABCpdf14.Elements.MarkupAnnotationElement`](../1399-markupannotationelement/index.md)  
-`             WebSupergoo.ABCpdf14.Elements.TextAnnotationElement`
+- System.Object
+  - [WebSupergoo.ABCpdf14.Elements.Element](../../01-base/1086-element/index.md)
+    - [WebSupergoo.ABCpdf14.Elements.AnnotationElement](../1391-annotationelement/index.md)
+      - [WebSupergoo.ABCpdf14.Elements.MarkupAnnotationElement](../1399-markupannotationelement/index.md)
+        - **WebSupergoo.ABCpdf14.Elements.TextAnnotationElement**
 
 A text annotation (sticky note) displays a comment at a point on the page, represented by an icon. The comment text appears when the user opens the annotation.
 
@@ -23,7 +23,8 @@ The Name entry selects the icon shape. The State and StateModel entries implemen
 | Method | Description |
 | --- | --- |
 | [TextAnnotationElement](1-methods/01-textannotationelement.md) | Create a new TextAnnotationElement. |
-|  | [inherited methods...](../1399-markupannotationelement/index.md) |
+
+Inherited methods: [MarkupAnnotationElement](../1399-markupannotationelement/index.md).
 
 ## Properties
 
@@ -34,4 +35,5 @@ The Name entry selects the icon shape. The State and StateModel entries implemen
 | [EntryState](2-properties/03-entrystate.md) | Represents the "State" entry of the text annotation object. |
 | [EntryStateModel](2-properties/04-entrystatemodel.md) | Represents the "StateModel" entry of the text annotation object. |
 | [EntryIT](2-properties/05-entryit.md) | Represents the "IT" entry of the text annotation object. |
-|  | [inherited properties...](../1399-markupannotationelement/index.md) |
+
+Inherited properties: [MarkupAnnotationElement](../1399-markupannotationelement/index.md).

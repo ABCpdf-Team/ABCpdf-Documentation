@@ -4,17 +4,19 @@ Create a new [DeviceNColorSpaceAttributesElement](../index.md).
 
 ## Syntax
 
-*C#*
+```csharp
+DeviceNColorSpaceAttributesElement()
+DeviceNColorSpaceAttributesElement(Atom atom, IndirectObject host)
+DeviceNColorSpaceAttributesElement(IndirectObject obj)
+DeviceNColorSpaceAttributesElement(Element relation, CreationOptions options = CreationOptions.Default)
+```
 
-[`DeviceNColorSpaceAttributesElement`](../index.md)`()`  
-[`DeviceNColorSpaceAttributesElement`](../index.md)`(Atom atom, IndirectObject host)`  
-[`DeviceNColorSpaceAttributesElement`](../index.md)`(IndirectObject obj)`  
-[`DeviceNColorSpaceAttributesElement`](../index.md)`(`[`Element`](../../../01-base/1086-element/index.md)` relation, CreationOptions options = CreationOptions.Default)`
+Types: [DeviceNColorSpaceAttributesElement](../index.md), [Element](../../../01-base/1086-element/index.md)
 
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | atom | The Atom to be assigned to this [Element](../../../01-base/1086-element/index.md). |
 | host | An IndirectObject. This can be any IndirectObject from the Soup but ideally should be one closely associated with the Atom. |
 | obj | The IndirectObject to be assigned to this [Element](../../../01-base/1086-element/index.md). |

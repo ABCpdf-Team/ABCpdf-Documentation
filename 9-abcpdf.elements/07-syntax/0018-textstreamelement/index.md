@@ -14,20 +14,19 @@ A text stream element wraps a stream that carries text data. Text streams are us
 
 The stream may use any of the standard PDF filters for compression or encoding. The stream dictionary follows the standard stream dictionary conventions with the text data as the stream body.
 
-`System.Object`  
-`    `[`WebSupergoo.ABCpdf14.Elements.Element`](../../01-base/1086-element/index.md)  
-`       `[`WebSupergoo.ABCpdf14.Elements.StreamElement`](../1028-streamelement/index.md)  
-`          WebSupergoo.ABCpdf14.Elements.TextStreamElement`
+- System.Object
+  - [WebSupergoo.ABCpdf14.Elements.Element](../../01-base/1086-element/index.md)
+    - [WebSupergoo.ABCpdf14.Elements.StreamElement](../1028-streamelement/index.md)
+      - **WebSupergoo.ABCpdf14.Elements.TextStreamElement**
 
 ## Methods
 
 | Method | Description |
 | --- | --- |
 | [TextStreamElement](1-methods/01-textstreamelement.md) | Create a new TextStreamElement. |
-|  | [inherited methods...](../1028-streamelement/index.md) |
+
+Inherited methods: [StreamElement](../1028-streamelement/index.md).
 
 ## Properties
 
-| Property | Description |
-| :---: | --- |
-|  | [inherited properties...](../1028-streamelement/index.md) |
+Inherited properties: [StreamElement](../1028-streamelement/index.md).

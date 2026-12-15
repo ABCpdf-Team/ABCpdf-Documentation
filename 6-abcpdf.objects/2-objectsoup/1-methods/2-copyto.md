@@ -4,14 +4,16 @@ Copies the objects in the Soup to an Array.
 
 ## Syntax
 
-*C#*
+```csharp
+void CopyTo(IndirectObject[] array, int index)
+```
 
-`void CopyTo(`[`IndirectObject`](../../1-indirectobject/index.md)`[] array, int index)`
+Types: [IndirectObject](../../1-indirectobject/index.md)
 
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | array | The array that is the destination for the elements. |
 | index | The zero-based index in array at which copying begins. |
 

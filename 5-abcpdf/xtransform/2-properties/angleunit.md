@@ -30,8 +30,8 @@ doc.AddText("Hello World rotated back by PI/2 radians");
 doc.Save("transformrotate.pdf");
 ```
 
-![transforrotate.pdf, page 1](../../../images/pdf/transformrotate.pdf.png)  
+![transforrotate.pdf, page 1](../../../images/pdf/transformrotate.pdf.png)\
 transforrotate.pdf, page 1
 
-![transforrotate.pdf, page 2](../../../images/pdf/transformrotate.pdf2.png)  
+![transforrotate.pdf, page 2](../../../images/pdf/transformrotate.pdf2.png)\
 transforrotate.pdf, page 2

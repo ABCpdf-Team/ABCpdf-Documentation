@@ -4,7 +4,7 @@
 | --- | --- | --- | --- |
 | `bool` | true | No | Whether to attempt to regenerate missing Unicode tables from embedded fonts. |
 
-⚠ `may throw Exception()`
+Throws: Exception.
 
 ## Notes
 

@@ -11,7 +11,7 @@ bool CompressBrotli(int compressionLevel = 11)
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | compressionLevel | The compression level from 0 (no compression) through to 11. |
 | return | Whether the compression was applied. |
 

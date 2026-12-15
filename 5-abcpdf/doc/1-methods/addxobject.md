@@ -4,15 +4,17 @@ Add a Form or Image XObject to the current page.
 
 ## Syntax
 
-*C#*
+```csharp
+int AddXObject(Objects.PixMap pixmap)
+int AddXObject(Objects.FormXObject form)
+```
 
-`int AddXObject(`[`Objects.PixMap`](../../../6-abcpdf.objects/pixmap/index.md)` pixmap)`  
-`int AddXObject(`[`Objects.FormXObject`](../../../6-abcpdf.objects/formxobject/index.md)` form)`
+Types: [Objects.PixMap](../../../6-abcpdf.objects/pixmap/index.md), [Objects.FormXObject](../../../6-abcpdf.objects/formxobject/index.md)
 
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | pixmap | The image to be added to the page. |
 | form | The Form XObject to be added to the page. |
 | return | The Object ID of the newly added Image Object. |
@@ -42,5 +44,5 @@ doc.AddXObject(pm);
 doc.Save("examplePixMapBitmap.pdf");
 ```
 
-![examplePixMapBitmap.pdf](../../../images/pdf/examplePixMapBitmap.pdf.png)  
+![examplePixMapBitmap.pdf](../../../images/pdf/examplePixMapBitmap.pdf.png)\
 examplePixMapBitmap.pdf

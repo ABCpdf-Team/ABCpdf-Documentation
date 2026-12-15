@@ -11,7 +11,7 @@ int CopyDecompressedData(byte[] destination = null, int startIndex = 0, int maxL
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | destination | The destination byte array. |
 | startIndex | The index in the byte array at which the first byte should be written. |
 | maxLength | The maximum number of bytes that should be written. |

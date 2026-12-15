@@ -27,14 +27,10 @@ Private font stores come into contact in the following cases:
 
 There are [XFont.FindFamily](../xfont/1-methods/findfamily.md), [XFont.FindFamilyNames](../xfont/1-methods/findfamilynames.md), [XFont.FindByName](../xfont/1-methods/findbyname.md) and [XFont.FindByStyle](../xfont/1-methods/findbystyle.md) function overloads which allow you to search a font store for certain types of fonts.
 
-```
-System.Object
-   WebSupergoo.ABCpdf14.XFont.Store
-```
+- System.Object
+  - **WebSupergoo.ABCpdf14.XFont.Store**
 
-```
 Implements: IDisposable
-```
 
 ## Methods
 

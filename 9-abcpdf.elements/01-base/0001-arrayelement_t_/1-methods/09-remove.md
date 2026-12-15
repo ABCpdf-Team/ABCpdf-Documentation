@@ -11,7 +11,7 @@ bool Remove(T value)
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | value | The [Element](../../1086-element/index.md) to remove. |
 | return | True if the [Element](../../1086-element/index.md) is removed, otherwise false. |
 

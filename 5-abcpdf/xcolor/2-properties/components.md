@@ -29,5 +29,5 @@ doc.AddOval(true);
 doc.Save("examplelabcolorspace.pdf");
 ```
 
-![examplelabcolorspace.pdf](../../../images/pdf/examplelabcolorspace.pdf.png)  
+![examplelabcolorspace.pdf](../../../images/pdf/examplelabcolorspace.pdf.png)\
 examplelabcolorspace.pdf

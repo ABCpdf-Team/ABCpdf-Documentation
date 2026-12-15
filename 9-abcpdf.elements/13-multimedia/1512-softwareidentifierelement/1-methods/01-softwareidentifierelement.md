@@ -4,17 +4,19 @@ Create a new [SoftwareIdentifierElement](../index.md).
 
 ## Syntax
 
-*C#*
+```csharp
+SoftwareIdentifierElement()
+SoftwareIdentifierElement(Atom atom, IndirectObject host)
+SoftwareIdentifierElement(IndirectObject obj)
+SoftwareIdentifierElement(Element relation, CreationOptions options = CreationOptions.Default)
+```
 
-[`SoftwareIdentifierElement`](../index.md)`()`  
-[`SoftwareIdentifierElement`](../index.md)`(Atom atom, IndirectObject host)`  
-[`SoftwareIdentifierElement`](../index.md)`(IndirectObject obj)`  
-[`SoftwareIdentifierElement`](../index.md)`(`[`Element`](../../../01-base/1086-element/index.md)` relation, CreationOptions options = CreationOptions.Default)`
+Types: [SoftwareIdentifierElement](../index.md), [Element](../../../01-base/1086-element/index.md)
 
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | atom | The Atom to be assigned to this [Element](../../../01-base/1086-element/index.md). |
 | host | An IndirectObject. This can be any IndirectObject from the Soup but ideally should be one closely associated with the Atom. |
 | obj | The IndirectObject to be assigned to this [Element](../../../01-base/1086-element/index.md). |

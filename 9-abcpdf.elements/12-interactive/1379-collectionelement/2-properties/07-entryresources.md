@@ -2,7 +2,7 @@
 
 | Type | Default Value | Read Only | Description |
 | --- | --- | --- | --- |
-| [`NameTreeNodeElement`](../../../07-syntax/1097-nametreenodeelement_t_/index.md)`<`[`StreamElement`](../../../07-syntax/1028-streamelement/index.md)`>` | null | No | Represents the "Resources" entry of the collection dictionary object. |
+| [`NameTreeNodeElement`](../../../07-syntax/1097-nametreenodeelement_t_/index.md)<[`StreamElement`](../../../07-syntax/1028-streamelement/index.md)> | null | No | Represents the "Resources" entry of the collection dictionary object. |
 
 ## Notes
 

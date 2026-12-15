@@ -12,7 +12,7 @@ byte[] GetData(bool decompressed)
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | decompressed | Whether the data should be decompressed. Default false. |
 | return | The raw binary content of the stream. |
 

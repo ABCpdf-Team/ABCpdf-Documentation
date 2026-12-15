@@ -6,9 +6,9 @@ This class represents the appearance characteristics dictionary. This is definit
 
 [The ISO PDF Specification, ISO 32000-2:2017 PDF 2.0; Table: 192, page 496.](https://www.iso.org/standard/63534.html)
 
-`System.Object`  
-`    `[`WebSupergoo.ABCpdf14.Elements.Element`](../../01-base/1086-element/index.md)  
-`       WebSupergoo.ABCpdf14.Elements.AppearanceCharacteristicsElement`
+- System.Object
+  - [WebSupergoo.ABCpdf14.Elements.Element](../../01-base/1086-element/index.md)
+    - **WebSupergoo.ABCpdf14.Elements.AppearanceCharacteristicsElement**
 
 An appearance characteristics dictionary supplies the visual parameters used when a viewer generates appearance streams for a widget annotation automatically. It provides colours, captions, and icon references for the normal, rollover, and down states.
 
@@ -21,7 +21,8 @@ The IF entry holds an icon fit dictionary controlling how the icon is scaled and
 | Method | Description |
 | --- | --- |
 | [AppearanceCharacteristicsElement](1-methods/01-appearancecharacteristicselement.md) | Create a new AppearanceCharacteristicsElement. |
-|  | [inherited methods...](../../01-base/1086-element/index.md) |
+
+Inherited methods: [Element](../../01-base/1086-element/index.md).
 
 ## Properties
 
@@ -38,4 +39,5 @@ The IF entry holds an icon fit dictionary controlling how the icon is scaled and
 | [EntryIX](2-properties/09-entryix.md) | Represents the "IX" entry of the appearance characteristics dictionary object. |
 | [EntryIF](2-properties/10-entryif.md) | Represents the "IF" entry of the appearance characteristics dictionary object. |
 | [EntryTP](2-properties/11-entrytp.md) | Represents the "TP" entry of the appearance characteristics dictionary object. |
-|  | [inherited properties...](../../01-base/1086-element/index.md) |
+
+Inherited properties: [Element](../../01-base/1086-element/index.md).

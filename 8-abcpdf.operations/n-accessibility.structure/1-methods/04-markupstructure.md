@@ -11,7 +11,7 @@ void MarkupStructure()
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | none |  |
 
 ## Notes

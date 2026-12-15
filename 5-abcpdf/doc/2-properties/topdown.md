@@ -38,5 +38,5 @@ for (int i = 0; i <= 12; i += 2) {
 doc.Save("doctopdown.pdf");
 ```
 
-![doctopdown.pdf](../../../images/pdf/doctopdown.pdf.png)  
+![doctopdown.pdf](../../../images/pdf/doctopdown.pdf.png)\
 doctopdown.pdf

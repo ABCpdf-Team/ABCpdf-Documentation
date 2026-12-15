@@ -4,16 +4,18 @@ TextOperation Constructor.
 
 ## Syntax
 
-*C#*
+```csharp
+TextOperation(Doc doc)
+```
 
-[`TextOperation`](../index.md)`(Doc doc)`
+Types: [TextOperation](../index.md)
 
-⚠ `may throw Exception()`
+Throws: Exception.
 
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | doc | The PDF Document |
 
 ## Notes

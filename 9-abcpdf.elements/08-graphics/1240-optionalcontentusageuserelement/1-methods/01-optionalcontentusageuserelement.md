@@ -4,17 +4,19 @@ Create a new [OptionalContentUsageUserElement](../index.md).
 
 ## Syntax
 
-*C#*
+```csharp
+OptionalContentUsageUserElement()
+OptionalContentUsageUserElement(Atom atom, IndirectObject host)
+OptionalContentUsageUserElement(IndirectObject obj)
+OptionalContentUsageUserElement(Element relation, CreationOptions options = CreationOptions.Default)
+```
 
-[`OptionalContentUsageUserElement`](../index.md)`()`  
-[`OptionalContentUsageUserElement`](../index.md)`(Atom atom, IndirectObject host)`  
-[`OptionalContentUsageUserElement`](../index.md)`(IndirectObject obj)`  
-[`OptionalContentUsageUserElement`](../index.md)`(`[`Element`](../../../01-base/1086-element/index.md)` relation, CreationOptions options = CreationOptions.Default)`
+Types: [OptionalContentUsageUserElement](../index.md), [Element](../../../01-base/1086-element/index.md)
 
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | atom | The Atom to be assigned to this [Element](../../../01-base/1086-element/index.md). |
 | host | An IndirectObject. This can be any IndirectObject from the Soup but ideally should be one closely associated with the Atom. |
 | obj | The IndirectObject to be assigned to this [Element](../../../01-base/1086-element/index.md). |

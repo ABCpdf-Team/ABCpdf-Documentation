@@ -4,15 +4,17 @@ Add file attachment annotation to the current page of the doc.
 
 ## Syntax
 
-*C#*
+```csharp
+FileAttachmentAnnotation(Doc doc, XRect rect, string filePath)
+FileAttachmentAnnotation(Doc doc, XRect rect, byte[] data, string fileName, DateTime modDate, DateTime creationDate)
+```
 
-[`FileAttachmentAnnotation`](../index.md)`(Doc doc, XRect rect, string filePath)`  
-[`FileAttachmentAnnotation`](../index.md)`(Doc doc, XRect rect, byte[] data, string fileName, DateTime modDate, DateTime creationDate)`
+Types: [FileAttachmentAnnotation](../index.md)
 
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | doc | Doc |
 | rect | Annotation rectangle |
 | filePath | File path |

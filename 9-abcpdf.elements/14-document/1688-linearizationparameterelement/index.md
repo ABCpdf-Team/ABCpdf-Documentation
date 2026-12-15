@@ -18,16 +18,17 @@ The O entry gives the object number of the first page object, allowing immediate
 
 The N entry gives the total number of pages. The T entry gives the byte offset of the main cross-reference table or stream. The P entry gives the page index of the first page as defined by the linearization.
 
-`System.Object`  
-`    `[`WebSupergoo.ABCpdf14.Elements.Element`](../../01-base/1086-element/index.md)  
-`       WebSupergoo.ABCpdf14.Elements.LinearizationParameterElement`
+- System.Object
+  - [WebSupergoo.ABCpdf14.Elements.Element](../../01-base/1086-element/index.md)
+    - **WebSupergoo.ABCpdf14.Elements.LinearizationParameterElement**
 
 ## Methods
 
 | Method | Description |
 | --- | --- |
 | [LinearizationParameterElement](1-methods/01-linearizationparameterelement.md) | Create a new LinearizationParameterElement. |
-|  | [inherited methods...](../../01-base/1086-element/index.md) |
+
+Inherited methods: [Element](../../01-base/1086-element/index.md).
 
 ## Properties
 
@@ -41,4 +42,5 @@ The N entry gives the total number of pages. The T entry gives the byte offset o
 | [EntryN](2-properties/06-entryn.md) | Represents the "N" entry of the linearization parameter dictionary object. |
 | [EntryT](2-properties/07-entryt.md) | Represents the "T" entry of the linearization parameter dictionary object. |
 | [EntryP](2-properties/08-entryp.md) | Represents the "P" entry of the linearization parameter dictionary object. |
-|  | [inherited properties...](../../01-base/1086-element/index.md) |
+
+Inherited properties: [Element](../../01-base/1086-element/index.md).

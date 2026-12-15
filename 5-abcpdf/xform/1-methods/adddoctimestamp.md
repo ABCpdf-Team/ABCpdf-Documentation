@@ -12,7 +12,7 @@ Signature AddDocTimestamp(string name)
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | name | The name of the document timestamp field. If no name is specified a unique name will be added. |
 
 ## Notes

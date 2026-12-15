@@ -4,14 +4,16 @@ Loads the file trailer data.
 
 ## Syntax
 
-*C#*
+```csharp
+void Load(ObjectSoup soup)
+```
 
-`void Load(`[`ObjectSoup`](../../2-objectsoup/index.md)` soup)`
+Types: [ObjectSoup](../../2-objectsoup/index.md)
 
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | soup | The [ObjectSoup](../../2-objectsoup/index.md) of a Doc object. The Doc must have been loaded using Doc.Read. |
 
 ## Notes

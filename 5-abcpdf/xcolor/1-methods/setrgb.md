@@ -14,7 +14,7 @@ void SetRgb(double red, double green, double blue, double alpha)
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | red | The amount of red (0 to 255). |
 | green | The amount of green (0 to 255). |
 | blue | The amount of blue (0 to 255). |

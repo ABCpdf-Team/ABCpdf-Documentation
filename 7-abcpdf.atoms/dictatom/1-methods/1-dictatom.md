@@ -4,14 +4,16 @@ Construct a DictAtom.
 
 ## Syntax
 
-*C#*
+```csharp
+DictAtom()
+```
 
-[`DictAtom`](../index.md)`()`
+Types: [DictAtom](../index.md)
 
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | none |  |
 
 ## Notes

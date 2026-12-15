@@ -5,14 +5,14 @@ Adds a page to the current document.
 ## Syntax
 
 ```csharp
-int AddPage(); 
+int AddPage();
 int AddPage(int page);
 ```
 
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | page | The page insertion location.<br>By default, pages are added at the end of the document. |
 | return | The Object ID of the newly added Page Object. |
 
@@ -55,5 +55,5 @@ doc.Save("docaddpage.pdf");
 
 ![](../../../images/pdf/docaddpage.pdf2.png)
 
-![docaddpage.pdf](../../../images/pdf/docaddpage.pdf3.png)  
+![docaddpage.pdf](../../../images/pdf/docaddpage.pdf3.png)\
 docaddpage.pdf

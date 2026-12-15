@@ -4,16 +4,18 @@ Called at the point each [Element](../../1086-element/index.md) starts validatio
 
 ## Syntax
 
-*C#*
+```csharp
+virtual bool Start(Element element)
+virtual void Start(string entry)
+virtual void Start(int index)
+```
 
-`virtual bool Start(`[`Element`](../../1086-element/index.md)` element)`  
-`virtual void Start(string entry)`  
-`virtual void Start(int index)`
+Types: [Element](../../1086-element/index.md)
 
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | element | The element. |
 | entry | The new key or entry. |
 | index | The new index. |

@@ -36,7 +36,7 @@ doc.SetInfo(id, "/Decode", "[1 0]");
 doc.Save("doccolorspace.pdf");
 ```
 
-![doccolorspace.pdf](../../../images/pdf/doccolorspace.pdf.png)  
+![doccolorspace.pdf](../../../images/pdf/doccolorspace.pdf.png)\
 doccolorspace.pdf
 
 Also see example code in: [Doc AddColorSpaceFile Function](../1-methods/addcolorspacefile.md), [Doc AddColorSpaceSpot Function](../1-methods/addcolorspacespot.md), [XColor Components Property](../../xcolor/2-properties/components.md), [ColorSpace Gamma Property](../../../6-abcpdf.objects/colorspace/2-properties/gamma.md), [ColorSpace WhitePoint Property](../../../6-abcpdf.objects/colorspace/2-properties/whitepoint.md).

@@ -2,7 +2,7 @@
 
 | Type | Default Value | Read Only | Description |
 | --- | --- | --- | --- |
-| [`NameTreeNodeElement`](../../1097-nametreenodeelement_t_/index.md)`<`[`SlideshowElement`](../../../13-multimedia/1518-slideshowelement/index.md)`>` | null | No | Represents the "AlternatePresentations" entry of the name dictionary object. |
+| [`NameTreeNodeElement`](../../1097-nametreenodeelement_t_/index.md)<[`SlideshowElement`](../../../13-multimedia/1518-slideshowelement/index.md)> | null | No | Represents the "AlternatePresentations" entry of the name dictionary object. |
 
 ## Notes
 

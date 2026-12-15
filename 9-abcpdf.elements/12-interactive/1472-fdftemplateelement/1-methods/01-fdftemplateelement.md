@@ -4,17 +4,19 @@ Create a new [FDFTemplateElement](../index.md).
 
 ## Syntax
 
-*C#*
+```csharp
+FDFTemplateElement()
+FDFTemplateElement(Atom atom, IndirectObject host)
+FDFTemplateElement(IndirectObject obj)
+FDFTemplateElement(Element relation, CreationOptions options = CreationOptions.Default)
+```
 
-[`FDFTemplateElement`](../index.md)`()`  
-[`FDFTemplateElement`](../index.md)`(Atom atom, IndirectObject host)`  
-[`FDFTemplateElement`](../index.md)`(IndirectObject obj)`  
-[`FDFTemplateElement`](../index.md)`(`[`Element`](../../../01-base/1086-element/index.md)` relation, CreationOptions options = CreationOptions.Default)`
+Types: [FDFTemplateElement](../index.md), [Element](../../../01-base/1086-element/index.md)
 
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | atom | The Atom to be assigned to this [Element](../../../01-base/1086-element/index.md). |
 | host | An IndirectObject. This can be any IndirectObject from the Soup but ideally should be one closely associated with the Atom. |
 | obj | The IndirectObject to be assigned to this [Element](../../../01-base/1086-element/index.md). |

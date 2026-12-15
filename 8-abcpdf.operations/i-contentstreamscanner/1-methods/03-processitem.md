@@ -11,7 +11,7 @@ virtual void ProcessItem(IndirectObject owner, ArrayAtom contents, string op, in
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | owner | The owner of the stream - either a Page or Form XObject. |
 | contents | The contents of the stream as obtained from a call to ArrayAtom.FromContentStream or similar. |
 | op | The name of the operator. For example this might be "cm" or "q". |

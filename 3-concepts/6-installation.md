@@ -13,7 +13,7 @@ Occasionally, you may wish to install ABCpdf manually. To do this, you will need
 > However it does not hurt to have all the DLLs installed. Only the ones which are needed will be used.
 
 | Windows File | Linux File | Notes |
-| :---: | :---: | --- |
+| --- | --- | --- |
 | ABCpdf.NET11.dll | ABCpdf.NET11.dll | The Assembly used by .NET 11.0.<br>The MSI installer places this Assembly at the following location:<br>%ProgramFiles%\\WebSupergoo\\ABCpdf14 .NET\\Common\\<br>However, typically you will be using the DLL as provided by the ABCpdf NuGet package. |
 | ABCpdf.NET10.dll | ABCpdf.NET10.dll | The Assembly used by .NET 10.0.<br>The MSI installer places this Assembly at the following location:<br>%ProgramFiles%\\WebSupergoo\\ABCpdf14 .NET\\Common\\<br>However, typically you will be using the DLL as provided by the ABCpdf NuGet package. |
 | ABCpdf.NET9.dll | ABCpdf.NET9.dll | The Assembly used by .NET 9.0.<br>The MSI installer places this Assembly at the following location:<br>%ProgramFiles%\\WebSupergoo\\ABCpdf14 .NET\\Common\\<br>However, typically you will be using the DLL as provided by the ABCpdf NuGet package. |

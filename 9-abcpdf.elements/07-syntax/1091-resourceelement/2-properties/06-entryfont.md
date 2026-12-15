@@ -2,7 +2,7 @@
 
 | Type | Default Value | Read Only | Description |
 | --- | --- | --- | --- |
-| [`DictElement`](../../../01-base/0003-dictelement_t_/index.md)`<`[`FontElement`](../../../09-text/1262-fontelement/index.md)`>` | null | No | Represents the "Font" entry of the resource dictionary object. |
+| [`DictElement`](../../../01-base/0003-dictelement_t_/index.md)<[`FontElement`](../../../09-text/1262-fontelement/index.md)> | null | No | Represents the "Font" entry of the resource dictionary object. |
 
 ## Notes
 

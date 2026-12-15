@@ -4,17 +4,19 @@ Create a new [LinkAnnotationElement](../index.md).
 
 ## Syntax
 
-*C#*
+```csharp
+LinkAnnotationElement()
+LinkAnnotationElement(Atom atom, IndirectObject host)
+LinkAnnotationElement(IndirectObject obj)
+LinkAnnotationElement(Element relation, CreationOptions options = CreationOptions.Default)
+```
 
-[`LinkAnnotationElement`](../index.md)`()`  
-[`LinkAnnotationElement`](../index.md)`(Atom atom, IndirectObject host)`  
-[`LinkAnnotationElement`](../index.md)`(IndirectObject obj)`  
-[`LinkAnnotationElement`](../index.md)`(`[`Element`](../../../01-base/1086-element/index.md)` relation, CreationOptions options = CreationOptions.Default)`
+Types: [LinkAnnotationElement](../index.md), [Element](../../../01-base/1086-element/index.md)
 
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | atom | The Atom to be assigned to this [Element](../../../01-base/1086-element/index.md). |
 | host | An IndirectObject. This can be any IndirectObject from the Soup but ideally should be one closely associated with the Atom. |
 | obj | The IndirectObject to be assigned to this [Element](../../../01-base/1086-element/index.md). |

@@ -12,7 +12,7 @@ int AddArc(double angle1, double angle2, double cx, double cy, double rx, double
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | angle1 | The start angle of the arc in degrees. |
 | angle2 | The end angle of the arc in degrees. |
 | cx | The horizontal center of the arc. |
@@ -42,7 +42,7 @@ doc.AddArc(0, 270, 300, 400, 200, 300);
 doc.Save("docaddarc.pdf");
 ```
 
-![docaddarc.pdf](../../../images/pdf/docaddarc.pdf.png)  
+![docaddarc.pdf](../../../images/pdf/docaddarc.pdf.png)\
 docaddarc.pdf
 
 Also see example code in: [Doc Options Property](../2-properties/options.md).

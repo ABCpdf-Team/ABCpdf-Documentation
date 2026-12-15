@@ -11,7 +11,7 @@ void SetPage(Page page)
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | page | The new page. |
 
 ## Notes

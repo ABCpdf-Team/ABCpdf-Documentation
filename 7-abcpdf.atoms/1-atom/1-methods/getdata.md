@@ -11,7 +11,7 @@ byte[] GetData()
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | none |  |
 
 ## Notes

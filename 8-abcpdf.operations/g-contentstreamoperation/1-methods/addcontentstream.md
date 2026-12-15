@@ -11,7 +11,7 @@ void AddContentStream(StreamObject stream)
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | stream | The stream to add. |
 
 ## Notes

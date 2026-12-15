@@ -6,9 +6,9 @@ This class represents the encoding dictionary. This is definitively detailed in:
 
 [The ISO PDF Specification, ISO 32000-2:2017 PDF 2.0; Table: 112, page 319.](https://www.iso.org/standard/63534.html)
 
-`System.Object`  
-`    `[`WebSupergoo.ABCpdf14.Elements.Element`](../../01-base/1086-element/index.md)  
-`       WebSupergoo.ABCpdf14.Elements.EncodingElement`
+- System.Object
+  - [WebSupergoo.ABCpdf14.Elements.Element](../../01-base/1086-element/index.md)
+    - **WebSupergoo.ABCpdf14.Elements.EncodingElement**
 
 An encoding dictionary customises the mapping from single-byte character codes to glyph names for a simple font. It modifies or replaces the font's built-in encoding rather than supplying a complete new mapping from scratch.
 
@@ -23,7 +23,8 @@ An encoding dictionary is not required to cover all 256 possible codes. Only the
 | Method | Description |
 | --- | --- |
 | [EncodingElement](1-methods/01-encodingelement.md) | Create a new EncodingElement. |
-|  | [inherited methods...](../../01-base/1086-element/index.md) |
+
+Inherited methods: [Element](../../01-base/1086-element/index.md).
 
 ## Properties
 
@@ -32,4 +33,5 @@ An encoding dictionary is not required to cover all 256 possible codes. Only the
 | [EntryType](2-properties/01-entrytype.md) | Represents the "Type" entry of the encoding dictionary object. |
 | [EntryBaseEncoding](2-properties/02-entrybaseencoding.md) | Represents the "BaseEncoding" entry of the encoding dictionary object. |
 | [EntryDifferences](2-properties/03-entrydifferences.md) | Represents the "Differences" entry of the encoding dictionary object. |
-|  | [inherited properties...](../../01-base/1086-element/index.md) |
+
+Inherited properties: [Element](../../01-base/1086-element/index.md).

@@ -2,10 +2,8 @@
 
 Cross-reference section.
 
-```
-System.Object
-   WebSupergoo.ABCpdf14.Objects.ObjectSoup.XRef
-```
+- System.Object
+  - **WebSupergoo.ABCpdf14.Objects.ObjectSoup.XRef**
 
 ## Methods
 

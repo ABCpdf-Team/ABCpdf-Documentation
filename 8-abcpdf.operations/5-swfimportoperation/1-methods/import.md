@@ -9,14 +9,12 @@ void Import(string path)
 void Import(Stream stream, string url)
 ```
 
-*C#*
-
-⚠ `may throw Exception()`
+Throws: Exception.
 
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | path | The file path to the Flash movie. |
 | stream | The stream containing the Flash movie. |
 | url | The value of the MovieClip.\_url ActionScript property. |
@@ -101,7 +99,7 @@ An exception will be thrown if the operation is not possible. This may happen if
 Unless stated otherwise, a [ProcessedObject](../../1-operation/3-events/2-processedobject.md) event corresponding to each [ProcessingObject](../../1-operation/3-events/1-processingobject.md) event is generated.
 
 | [ProcessingObjectEventArgs.Info.SourceType](../../2-processinginfo/2-properties/1-sourcetype.md) | [ProcessedObjectEventArgs.Object](../../2-processedobjecteventargs/2-properties/object.md) when [successful](../../2-processedobjecteventargs/2-properties/successful.md) |
-| :---: | --- |
+| --- | --- |
 | ProcessingSourceType.MultiFrameImage | [GraphicLayer](../../../6-abcpdf.objects/graphiclayer/index.md) |
 | ProcessingSourceType.ImageFrame | null |
 | ProcessingSourceType.Image | [PixMap](../../../6-abcpdf.objects/pixmap/index.md) |
@@ -186,10 +184,10 @@ doc1.Save("swf1.pdf");
 doc2.Save("swf2.pdf");
 ```
 
-swf1.pdf  
+swf1.pdf\
 ![](../../../images/pdf/swf1.pdf.png) ![](../../../images/pdf/swf1.pdf2.png)
 
-swf2.pdf  
+swf2.pdf\
 ![](../../../images/pdf/swf2.pdf.png) ![](../../../images/pdf/swf2.pdf2.png)
 
 Also see example code in: [ProcessingInfo FrameNumber Property](../../2-processinginfo/2-properties/framenumber.md).

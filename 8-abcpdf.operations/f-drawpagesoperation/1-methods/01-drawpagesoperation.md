@@ -4,14 +4,16 @@ CopyPagesOperation constructor
 
 ## Syntax
 
-*C#*
+```csharp
+DrawPagesOperation(Doc sourceDoc, Doc destinationDoc)
+```
 
-[`DrawPagesOperation`](../index.md)`(Doc sourceDoc, Doc destinationDoc)`
+Types: [DrawPagesOperation](../index.md)
 
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | sourceDoc | The document from which pages will be taken. |
 | destinationDoc | The document onto which pages will be drawn. |
 

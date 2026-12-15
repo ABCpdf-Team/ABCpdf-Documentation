@@ -4,14 +4,16 @@ Autodetect Factory.
 
 ## Syntax
 
-*C#*
+```csharp
+static Element AutodetectFactory(Atom atom, IndirectObject host, object reference)
+```
 
-`static `[`Element`](../../1086-element/index.md)` AutodetectFactory(Atom atom, IndirectObject host, object reference)`
+Types: [Element](../../1086-element/index.md)
 
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | atom | The atom from which the [Element](../../1086-element/index.md) should be created. |
 | host | The host object. This can be any IndirectObject in the document but it is useful to specify one with which the atom is closely associated. |
 | reference | A reference which may be used to pass context. |

@@ -11,7 +11,7 @@ Doc Tag(Python.PythonScope scope, string path, XReadOptions options = null)
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | scope | The Python scope for running code. |
 | path | The file path to the PDF document. |
 | options | The settings for the read. |
@@ -44,5 +44,5 @@ using var doc = op.Tag(scope, "../Rez/spacex_nasa_dragon.pdf");
 doc.Save("accessibility_ai.pdf");
 ```
 
-![accessibility_ai.pdf](../../../images/pdf/accessibility_ai.pdf.png)  
+![accessibility_ai.pdf](../../../images/pdf/accessibility_ai.pdf.png)\
 accessibility_ai.pdf

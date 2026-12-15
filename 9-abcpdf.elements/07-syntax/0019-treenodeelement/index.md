@@ -16,18 +16,19 @@ The root node of a name tree or number tree may be either an intermediate node o
 
 Name trees use string keys in lexicographic order. Number trees use integer keys in ascending numeric order. In both cases, the Limits arrays at each level allow a reader to navigate directly to the subtree containing a given key.
 
-`System.Object`  
-`    `[`WebSupergoo.ABCpdf14.Elements.Element`](../../01-base/1086-element/index.md)  
-`       WebSupergoo.ABCpdf14.Elements.TreeNodeElement`  
-`          `[`WebSupergoo.ABCpdf14.Elements.NameTreeNodeElement<T>`](../1097-nametreenodeelement_t_/index.md)  
-`          `[`WebSupergoo.ABCpdf14.Elements.NumberTreeNodeElement<T>`](../1099-numbertreenodeelement_t_/index.md)
+- System.Object
+  - [WebSupergoo.ABCpdf14.Elements.Element](../../01-base/1086-element/index.md)
+    - **WebSupergoo.ABCpdf14.Elements.TreeNodeElement**
+      - [WebSupergoo.ABCpdf14.Elements.NameTreeNodeElement\<T>](../1097-nametreenodeelement_t_/index.md)
+      - [WebSupergoo.ABCpdf14.Elements.NumberTreeNodeElement\<T>](../1099-numbertreenodeelement_t_/index.md)
 
 ## Methods
 
 | Method | Description |
 | --- | --- |
 | [TreeNodeElement](1-methods/01-treenodeelement.md) | Create a new TreeNodeElement. |
-|  | [inherited methods...](../../01-base/1086-element/index.md) |
+
+Inherited methods: [Element](../../01-base/1086-element/index.md).
 
 ## Properties
 
@@ -36,4 +37,5 @@ Name trees use string keys in lexicographic order. Number trees use integer keys
 | [IsRoot](2-properties/01-isroot.md) | Nodes in a tree may be root, intermediate or leaf. |
 | [IsIntermediate](2-properties/02-isintermediate.md) | Nodes in a tree may be root, intermediate or leaf. |
 | [IsLeaf](2-properties/03-isleaf.md) | Nodes in a tree may be root, intermediate or leaf. |
-|  | [inherited properties...](../../01-base/1086-element/index.md) |
+
+Inherited properties: [Element](../../01-base/1086-element/index.md).

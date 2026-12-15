@@ -4,17 +4,19 @@ Extract content from the current page in a specified format.
 
 ## Syntax
 
-*C#*
+```csharp
+string GetText(TextType type, bool includeAnnotations)
+string GetText(TextType type, bool includeAnnotations, bool includePaths, bool includeText, bool includeImages, bool includeColors)
+string GetText(TextType type, bool includeAnnotations, bool includePaths, bool includeText, bool includeImages, bool includeColors, bool useMinimumLineWidth, bool autoRotate)
+string GetText(TextType type, bool includeAnnotations, bool includePaths, bool includeText, bool includeImages, bool includeColors, Layer[] layers)
+```
 
-`string GetText(TextType type, bool includeAnnotations)`  
-`string GetText(TextType type, bool includeAnnotations, bool includePaths, bool includeText, bool includeImages, bool includeColors)`  
-`string GetText(TextType type, bool includeAnnotations, bool includePaths, bool includeText, bool includeImages, bool includeColors, bool useMinimumLineWidth, bool autoRotate)`  
-`string GetText(TextType type, bool includeAnnotations, bool includePaths, bool includeText, bool includeImages, bool includeColors, `[`Layer`](../../layer/index.md)`[] layers)`
+Types: [Layer](../../layer/index.md)
 
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | type | The format in which to return the content. |
 | includeAnnotations | Whether to include field and annotation text. |
 | includePaths | Whether to include graphics paths and path operators in the output (ignored for Text and RawText). Default true. |
@@ -44,7 +46,7 @@ SVG is an XML based format for representing vector graphics. Because SVG is stan
 
 For example, a simple "Hello World" PDF might produce the following content:
 
-```
+```text
 <?xml version="1.0" standalone="no"?>
 <!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
 <svg width="612" height="792" x="0" y="0">
@@ -60,7 +62,7 @@ There is no official standard for SVG+, but if you are familiar with the PDF spe
 
 For example, a simple "Hello World" PDF might produce the following content:
 
-```
+```text
 <?xml version="1.0" standalone="no"?>
 <!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
 <svg width="612" height="792" x="0" y="0">

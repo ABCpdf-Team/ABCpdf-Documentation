@@ -4,14 +4,16 @@ Determines the index of a specific Atom.
 
 ## Syntax
 
-*C#*
+```csharp
+int IndexOf(Atom value)
+```
 
-`int IndexOf(`[`Atom`](../../1-atom/index.md)` value)`
+Types: [Atom](../../1-atom/index.md)
 
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | value | The object to locate in the Collection. |
 | return | If found, the index of value, otherwise -1. |
 

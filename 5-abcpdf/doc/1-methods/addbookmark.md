@@ -11,7 +11,7 @@ int AddBookmark(string path, bool expanded);
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | path | The path to the bookmark. |
 | expanded | Whether the bookmark should be displayed open (expanded) or closed (collapsed). |
 | return | The Object ID of the newly added Bookmark Object. |
@@ -22,7 +22,7 @@ Adds a bookmark which points to the current page.
 
 Bookmarks are specified as paths in much the same way as file paths. Headings and subheadings are separated by a backslash character. For example:
 
-```
+```text
 "1. Introduction\1.1 Aim and Methods\1.1.3 Diagrams"
 ```
 
@@ -72,7 +72,7 @@ for (int i = 1; i < 4; i++) {
 doc.Save("docaddbookmark.pdf");
 ```
 
-![docaddbookmark.pdf](../../../images/pdf/docaddbookmark.gif)  
+![docaddbookmark.pdf](../../../images/pdf/docaddbookmark.gif)\
 docaddbookmark.pdf
 
 Also see example code in: [CustomFont CustomFont Function](../../../8-abcpdf.operations/r-customfont/1-methods/01-customfont.md).

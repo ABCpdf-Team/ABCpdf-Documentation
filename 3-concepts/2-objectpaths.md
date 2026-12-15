@@ -57,7 +57,7 @@ theDoc.GetInfo(theDoc.Root, "/Pages*/Kids*[0]*/Contents");
 You can use [SetInfo](../5-abcpdf/doc/1-methods/setinfo.md) to insert values specified by paths. You can specify the type of object to be inserted by appending an identifier to the path.
 
 | Object Type | Description |
-| :---: | --- |
+| --- | --- |
 | :Bool | A Boolean value. |
 | :Name | A name value. |
 | :Num | A numeric value |
@@ -101,7 +101,7 @@ theDoc.SetInfo(theID, "/Font/Names[0]:Name", "Helvetica");
 You can use [GetInfo](../5-abcpdf/doc/1-methods/getinfo.md) to query values specified by paths. The format of the return value is exactly the same as would be output to your PDF file. You can specify an alternative format by appending an identifier to the string.
 
 | Format Name | Description |
-| :---: | --- |
+| --- | --- |
 | :ID | The Object ID associated with an object reference.<br>Normally, object references are returned in an extended format (e.g.<br>`23 0 R`<br>). However, if you are only interested in the Object ID, then you use this format specifier to get only the Object ID (e.g.<br>`23`<br>). |
 | :Obj | The object value.<br>This is used to ensure that all indirect references are resolved before the value of the object is returned. This ensures you always get an object value rather than an object reference. |
 | :Text | The text of a name or string.<br>Names and strings may be encoded in a number of ways before output to PDF. The text format specifier ensures that the unencoded value is returned. |

@@ -2,11 +2,11 @@
 
 A visible page within the document.
 
-`System.Object`  
-`    `[`WebSupergoo.ABCpdf14.Objects.IndirectObject`](../1-indirectobject/index.md)  
-`       WebSupergoo.ABCpdf14.Objects.Page`
+- System.Object
+  - [WebSupergoo.ABCpdf14.Objects.IndirectObject](../1-indirectobject/index.md)
+    - **WebSupergoo.ABCpdf14.Objects.Page**
 
-`Implements: IEquatable<Page>`
+Implements: IEquatable\<Page>
 
 ## Methods
 

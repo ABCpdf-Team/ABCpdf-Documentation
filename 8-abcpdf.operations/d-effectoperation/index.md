@@ -2,9 +2,9 @@
 
 Operation to apply a visual effect.
 
-`System.Object`  
-`    `[`WebSupergoo.ABCpdf14.Operations.Operation`](../1-operation/index.md)  
-`       WebSupergoo.ABCpdf14.Operations.EffectOperation`
+- System.Object
+  - [WebSupergoo.ABCpdf14.Operations.Operation](../1-operation/index.md)
+    - **WebSupergoo.ABCpdf14.Operations.EffectOperation**
 
 ## Methods
 
@@ -12,7 +12,8 @@ Operation to apply a visual effect.
 | --- | --- |
 | [EffectOperation](1-methods/effectoperation.md) | EffectOperation Constructor. |
 | ⚠ [Apply](1-methods/apply.md) | Apply the effect to an image. |
-|  | [inherited methods...](../1-operation/index.md) |
+
+Inherited methods: [Operation](../1-operation/index.md).
 
 ## Properties
 

@@ -11,7 +11,7 @@ void SetBitmap(System.Drawing.Bitmap bitmap, bool transparent)
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | bitmap | The Bitmap containing the image. |
 | transparent | Whether any transparency information should be preserved. |
 

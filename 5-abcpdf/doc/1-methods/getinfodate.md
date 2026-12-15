@@ -12,7 +12,7 @@ DateTime GetInfoDate(int id, string type, bool allowLocal)
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | id | The Object ID of the object to be queried. |
 | type | The type of information to be retrieved. |
 | allowLocal | For dates containing time zone information, if the parameter is true, the returned values will be local times (local to the time zone of the dates, and not to the local machine); if the parameter is false, the returned values will be UTC times. The default is false. |

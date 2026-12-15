@@ -4,17 +4,19 @@ Create a new [ComboFieldElement](../index.md).
 
 ## Syntax
 
-*C#*
+```csharp
+ComboFieldElement()
+ComboFieldElement(Atom atom, IndirectObject host)
+ComboFieldElement(IndirectObject obj)
+ComboFieldElement(Element relation, CreationOptions options = CreationOptions.Default)
+```
 
-[`ComboFieldElement`](../index.md)`()`  
-[`ComboFieldElement`](../index.md)`(Atom atom, IndirectObject host)`  
-[`ComboFieldElement`](../index.md)`(IndirectObject obj)`  
-[`ComboFieldElement`](../index.md)`(`[`Element`](../../../01-base/1086-element/index.md)` relation, CreationOptions options = CreationOptions.Default)`
+Types: [ComboFieldElement](../index.md), [Element](../../../01-base/1086-element/index.md)
 
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | atom | The Atom to be assigned to this [Element](../../../01-base/1086-element/index.md). |
 | host | An IndirectObject. This can be any IndirectObject from the Soup but ideally should be one closely associated with the Atom. |
 | obj | The IndirectObject to be assigned to this [Element](../../../01-base/1086-element/index.md). |
@@ -45,8 +47,12 @@ The CreationOptions enumeration may take the following values:
 
 This code snippet is taken from Annotations.cs line 269 in the Annotations example project.
 
-[`ComboFieldElement`](../index.md)` choice = new `[`ComboFieldElement`](../index.md)`(FieldElement.Object);`  
-`if (options != null)`  
-`  choice.EntryOpt = new `[`ArrayElement`](../../../01-base/0001-arrayelement_t_/index.md)`<`[`Element`](../../../01-base/1086-element/index.md)`>(ArrayAtom.FromStrings(options), Host);`  
-`if (selected != null)`  
-`  choice.EntryI = selected;`
+```csharp
+ComboFieldElement choice = new ComboFieldElement(FieldElement.Object);
+if (options != null)
+  choice.EntryOpt = new ArrayElement<Element>(ArrayAtom.FromStrings(options), Host);
+if (selected != null)
+  choice.EntryI = selected;
+```
+
+Types: [ComboFieldElement](../index.md), [ArrayElement](../../../01-base/0001-arrayelement_t_/index.md), [Element](../../../01-base/1086-element/index.md)

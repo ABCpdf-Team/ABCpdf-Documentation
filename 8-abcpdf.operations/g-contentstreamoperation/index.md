@@ -2,10 +2,8 @@
 
 Object to extract content stream arrays from one or more pages and related objects.
 
-```
-System.Object
-    WebSupergoo.ABCpdf14.Operations.ContentStreamOperation
-```
+- System.Object
+  - **WebSupergoo.ABCpdf14.Operations.ContentStreamOperation**
 
 ## Methods
 

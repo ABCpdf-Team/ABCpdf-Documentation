@@ -4,17 +4,19 @@ Create a new [TextAnnotationElement](../index.md).
 
 ## Syntax
 
-*C#*
+```csharp
+TextAnnotationElement()
+TextAnnotationElement(Atom atom, IndirectObject host)
+TextAnnotationElement(IndirectObject obj)
+TextAnnotationElement(Element relation, CreationOptions options = CreationOptions.Default)
+```
 
-[`TextAnnotationElement`](../index.md)`()`  
-[`TextAnnotationElement`](../index.md)`(Atom atom, IndirectObject host)`  
-[`TextAnnotationElement`](../index.md)`(IndirectObject obj)`  
-[`TextAnnotationElement`](../index.md)`(`[`Element`](../../../01-base/1086-element/index.md)` relation, CreationOptions options = CreationOptions.Default)`
+Types: [TextAnnotationElement](../index.md), [Element](../../../01-base/1086-element/index.md)
 
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | atom | The Atom to be assigned to this [Element](../../../01-base/1086-element/index.md). |
 | host | An IndirectObject. This can be any IndirectObject from the Soup but ideally should be one closely associated with the Atom. |
 | obj | The IndirectObject to be assigned to this [Element](../../../01-base/1086-element/index.md). |
@@ -45,13 +47,17 @@ The CreationOptions enumeration may take the following values:
 
 This code snippet is taken from Annotations.cs line 1715 in the Annotations example project.
 
-[`TextAnnotationElement`](../index.md)` annot = new `[`TextAnnotationElement`](../index.md)`(AnnotationElement.Object);`  
-`annot.EntrySubtype = "Text";`  
-`annot.EntryRect = new `[`RectangleElement`](../../../07-syntax/0017-rectangleelement/index.md)`(ArrayAtom.FromXRect(new XRect(rect1)), annot.Host);`  
-`annot.EntryName = "Comment";`  
-`annot.EntryContents = contents;`  
-`if (!string.IsNullOrEmpty(rect2)) {`  
-`  PopupAnnotation popup = new PopupAnnotation(form, rect2, AnnotationElement.Object.ID);`  
-`  annot.EntryPopup = (`[`PopUpAnnotationElement`](../../1414-popupannotationelement/index.md)`)popup.AnnotationElement;`  
-`}`  
-[`AnnotationElement`](../../1391-annotationelement/index.md)` = annot;`
+```csharp
+TextAnnotationElement annot = new TextAnnotationElement(AnnotationElement.Object);
+annot.EntrySubtype = "Text";
+annot.EntryRect = new RectangleElement(ArrayAtom.FromXRect(new XRect(rect1)), annot.Host);
+annot.EntryName = "Comment";
+annot.EntryContents = contents;
+if (!string.IsNullOrEmpty(rect2)) {
+  PopupAnnotation popup = new PopupAnnotation(form, rect2, AnnotationElement.Object.ID);
+  annot.EntryPopup = (PopUpAnnotationElement)popup.AnnotationElement;
+}
+AnnotationElement = annot;
+```
+
+Types: [TextAnnotationElement](../index.md), [RectangleElement](../../../07-syntax/0017-rectangleelement/index.md), [PopUpAnnotationElement](../../1414-popupannotationelement/index.md), [AnnotationElement](../../1391-annotationelement/index.md)

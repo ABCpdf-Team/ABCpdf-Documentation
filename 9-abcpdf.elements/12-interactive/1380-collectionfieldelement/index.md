@@ -8,9 +8,9 @@ This class represents the collection field dictionary. This is definitively deta
 
 [Adobe Supplement to the ISO 32000, BaseVersion: 1.7, ExtensionLevel: 3; Table: 8.8, page 30.](http://www.adobe.com/content/dam/Adobe/en/devnet/acrobat/pdfs/adobe_supplement_iso32000.pdf#page=30)
 
-`System.Object`  
-`    `[`WebSupergoo.ABCpdf14.Elements.Element`](../../01-base/1086-element/index.md)  
-`       WebSupergoo.ABCpdf14.Elements.CollectionFieldElement`
+- System.Object
+  - [WebSupergoo.ABCpdf14.Elements.Element](../../01-base/1086-element/index.md)
+    - **WebSupergoo.ABCpdf14.Elements.CollectionFieldElement**
 
 A collection field dictionary defines a single metadata column in a portfolio schema. It specifies the data type of the column, the visible label, the sort order, and whether the column is visible in the collection view.
 
@@ -23,7 +23,8 @@ The V and E entries are flags controlling whether the column is visible and edit
 | Method | Description |
 | --- | --- |
 | [CollectionFieldElement](1-methods/01-collectionfieldelement.md) | Create a new CollectionFieldElement. |
-|  | [inherited methods...](../../01-base/1086-element/index.md) |
+
+Inherited methods: [Element](../../01-base/1086-element/index.md).
 
 ## Properties
 
@@ -35,4 +36,5 @@ The V and E entries are flags controlling whether the column is visible and edit
 | [EntryO](2-properties/04-entryo.md) | Represents the "O" entry of the collection field dictionary object. |
 | [EntryV](2-properties/05-entryv.md) | Represents the "V" entry of the collection field dictionary object. |
 | [EntryE](2-properties/06-entrye.md) | Represents the "E" entry of the collection field dictionary object. |
-|  | [inherited properties...](../../01-base/1086-element/index.md) |
+
+Inherited properties: [Element](../../01-base/1086-element/index.md).

@@ -4,16 +4,18 @@ Test whether the two rectangles are effectively the same
 
 ## Syntax
 
-*C#*
+```csharp
+bool Equals(XRect other, double epsilon)
+bool Equals(XRect other)
+override bool Equals(object obj)
+```
 
-`bool Equals(`[`XRect`](../index.md)` other, double epsilon)`  
-`bool Equals(`[`XRect`](../index.md)` other)`  
-`override bool Equals(object obj)`
+Types: [XRect](../index.md)
 
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | other | The rect to test against. |
 | epsilon | The largest difference in values which will still be defined as equal |
 | obj | The object to test against. |

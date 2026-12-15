@@ -16,7 +16,7 @@ Methods such as AddTextStyled will drop appropriate metatags into the content st
 
 The tags that are added are of the form,,
 
-```
+```html
 /ABCTag << /T /P /ID 10 >> BDC
 ```
 
@@ -24,13 +24,13 @@ The T entry specifies the PDF tag type - in this case a paragraph. The ID entry 
 
 However most normally you will allow AddTextStyled or methods such as Doc.Tag.Open to insert tags as appropriate. The standard autotagging process takes HTML styled text entries like \<p> and \<ul> and translates them into PDF analogues. If you wish you can add to these using the HTML styled text \<tag> entry. For example,
 
-```
+```html
 "<ul><Tag Type="Caption">Caption</Tag><li>Item</li></ul>"
 ```
 
 If you set Doc.Style.AutoTag to false then you can specify your own tags instead of our standard replacements.
 
-```
+```html
 "<h1><Tag Type="H">Generic Header</Tag></h1>"
 ```
 
@@ -60,7 +60,7 @@ doc.Tag.Close(figure.Type);
 doc.Save("simpletags.pdf");
 ```
 
-![styleautotag.pdf](../../../images/pdf/styleautotag.pdf.png)  
+![styleautotag.pdf](../../../images/pdf/styleautotag.pdf.png)\
 styleautotag.pdf
 
 Also see example code in: [ABCpdf Tagged Text Example](../../../4-examples/02-texttagged.md), [XTagging Open Function](../../xtagging/1-methods/04-open.md).

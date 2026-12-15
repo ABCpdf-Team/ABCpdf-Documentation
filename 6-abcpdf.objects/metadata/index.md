@@ -2,12 +2,12 @@
 
 An XMP Metadata stream.
 
-`System.Object`  
-`    `[`WebSupergoo.ABCpdf14.Objects.IndirectObject`](../1-indirectobject/index.md)  
-`       `[`WebSupergoo.ABCpdf14.Objects.StreamObject`](../streamobject/index.md)  
-`          WebSupergoo.ABCpdf14.Objects.Metadata`
+- System.Object
+  - [WebSupergoo.ABCpdf14.Objects.IndirectObject](../1-indirectobject/index.md)
+    - [WebSupergoo.ABCpdf14.Objects.StreamObject](../streamobject/index.md)
+      - **WebSupergoo.ABCpdf14.Objects.Metadata**
 
-`Implements: IEquatable<Metadata>`
+Implements: IEquatable\<Metadata>
 
 ## Methods
 
@@ -15,7 +15,8 @@ An XMP Metadata stream.
 | --- | --- |
 | [Metadata](1-methods/01-metadata.md) | Metadata constructor. |
 | [Equals](1-methods/02-equals.md) | Test whether the two Metadata objects are the same. |
-|  | [inherited methods...](../streamobject/index.md) |
+
+Inherited methods: [StreamObject](../streamobject/index.md).
 
 ## Properties
 
@@ -29,4 +30,5 @@ An XMP Metadata stream.
 | [InfoProducer](2-properties/06-infoproducer.md) | The Producer entry within the Metadata. |
 | [InfoCreationDate](2-properties/07-infocreationdate.md) | The CreationDate entry within the Metadata. |
 | [InfoModDate](2-properties/08-infomoddate.md) | The ModDate entry within the Metadata. |
-|  | [inherited properties...](../streamobject/index.md) |
+
+Inherited properties: [StreamObject](../streamobject/index.md).

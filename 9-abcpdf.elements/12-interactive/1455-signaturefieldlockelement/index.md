@@ -10,9 +10,9 @@ This class represents the signature field lock dictionary. This is definitively 
 
 This class is always an indirect object because SignatureFieldElement.EntryLock requires it to be so.
 
-`System.Object`  
-`    `[`WebSupergoo.ABCpdf14.Elements.Element`](../../01-base/1086-element/index.md)  
-`       WebSupergoo.ABCpdf14.Elements.SignatureFieldLockElement`
+- System.Object
+  - [WebSupergoo.ABCpdf14.Elements.Element](../../01-base/1086-element/index.md)
+    - **WebSupergoo.ABCpdf14.Elements.SignatureFieldLockElement**
 
 A signature field lock dictionary specifies which fields should be locked when the associated signature field is signed, evaluated at signing time.
 
@@ -23,7 +23,8 @@ The Action entry selects the policy: All (lock all fields), Include (lock only t
 | Method | Description |
 | --- | --- |
 | [SignatureFieldLockElement](1-methods/01-signaturefieldlockelement.md) | Create a new SignatureFieldLockElement. |
-|  | [inherited methods...](../../01-base/1086-element/index.md) |
+
+Inherited methods: [Element](../../01-base/1086-element/index.md).
 
 ## Properties
 
@@ -33,4 +34,5 @@ The Action entry selects the policy: All (lock all fields), Include (lock only t
 | [EntryAction](2-properties/02-entryaction.md) | Represents the "Action" entry of the signature field lock dictionary object. |
 | [EntryFields](2-properties/03-entryfields.md) | Represents the "Fields" entry of the signature field lock dictionary object. |
 | [EntryP](2-properties/04-entryp.md) | Represents the "P" entry of the signature field lock dictionary object. |
-|  | [inherited properties...](../../01-base/1086-element/index.md) |
+
+Inherited properties: [Element](../../01-base/1086-element/index.md).

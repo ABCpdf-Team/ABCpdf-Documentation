@@ -2,7 +2,7 @@
 
 | Type | Default Value | Read Only | Description |
 | --- | --- | --- | --- |
-| [`ArrayElement`](../../../01-base/0001-arrayelement_t_/index.md)`<`[`BeadElement`](../../../12-interactive/1384-beadelement/index.md)`>` | null | No | Represents the "B" entry of the page object object. |
+| [`ArrayElement`](../../../01-base/0001-arrayelement_t_/index.md)<[`BeadElement`](../../../12-interactive/1384-beadelement/index.md)> | null | No | Represents the "B" entry of the page object object. |
 
 ## Notes
 

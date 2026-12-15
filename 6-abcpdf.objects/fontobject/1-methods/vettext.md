@@ -9,14 +9,12 @@ static string VetText(LanguageType type, bool vertical, string text)
 static string VetText(LanguageType type, bool vertical, string text, Func<char, char> substitute)
 ```
 
-*C#*
-
-⚠ `may throw Exception()`
+Throws: Exception.
 
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | type | The language type for the desired encoding. |
 | vertical | Whether the writing direction should be horizontal or vertical. |
 | text | The text to vet. |

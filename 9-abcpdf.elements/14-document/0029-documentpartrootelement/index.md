@@ -12,16 +12,17 @@ The RecordLevel entry identifies which level of the hierarchy corresponds to ind
 
 The NodeNameList entry lists the names assigned to each level of the hierarchy, allowing processors to understand the semantics of each level without inspecting every node.
 
-`System.Object`  
-`    `[`WebSupergoo.ABCpdf14.Elements.Element`](../../01-base/1086-element/index.md)  
-`       WebSupergoo.ABCpdf14.Elements.DocumentPartRootElement`
+- System.Object
+  - [WebSupergoo.ABCpdf14.Elements.Element](../../01-base/1086-element/index.md)
+    - **WebSupergoo.ABCpdf14.Elements.DocumentPartRootElement**
 
 ## Methods
 
 | Method | Description |
 | --- | --- |
 | [DocumentPartRootElement](1-methods/01-documentpartrootelement.md) | Create a new DocumentPartRootElement. |
-|  | [inherited methods...](../../01-base/1086-element/index.md) |
+
+Inherited methods: [Element](../../01-base/1086-element/index.md).
 
 ## Properties
 
@@ -31,4 +32,5 @@ The NodeNameList entry lists the names assigned to each level of the hierarchy, 
 | [EntryDPartRootNode](2-properties/02-entrydpartrootnode.md) | Represents the "DPartRootNode" entry of the dpartroot dictionary object. |
 | [EntryRecordLevel](2-properties/03-entryrecordlevel.md) | Represents the "RecordLevel" entry of the dpartroot dictionary object. |
 | [EntryNodeNameList](2-properties/04-entrynodenamelist.md) | Represents the "NodeNameList" entry of the dpartroot dictionary object. |
-|  | [inherited properties...](../../01-base/1086-element/index.md) |
+
+Inherited properties: [Element](../../01-base/1086-element/index.md).

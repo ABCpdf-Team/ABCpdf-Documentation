@@ -11,7 +11,7 @@ static StringBuilder EncodeDoubleByte(string text, IDictionary<char, char> encod
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | text | The text to be encoded. |
 | encoding | The encoding to use - typically obtained from the [FontObject.GetEncoding](../../../6-abcpdf.objects/fontobject/1-methods/getencoding.md) method. |
 | builder | The StringBuilder to which the encoded representation should be appended. |

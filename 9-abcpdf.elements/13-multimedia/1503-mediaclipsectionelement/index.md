@@ -12,17 +12,18 @@ The D entry references the source media clip. The Alt entry provides alternate t
 
 The MH and BE entries carry must-honour and best-effort parameters. The section start and end times are given through the MhBe parameters rather than directly in the clip section dictionary.
 
-`System.Object`  
-`    `[`WebSupergoo.ABCpdf14.Elements.Element`](../../01-base/1086-element/index.md)  
-`       `[`WebSupergoo.ABCpdf14.Elements.MediaClipElement`](../1500-mediaclipelement/index.md)  
-`          WebSupergoo.ABCpdf14.Elements.MediaClipSectionElement`
+- System.Object
+  - [WebSupergoo.ABCpdf14.Elements.Element](../../01-base/1086-element/index.md)
+    - [WebSupergoo.ABCpdf14.Elements.MediaClipElement](../1500-mediaclipelement/index.md)
+      - **WebSupergoo.ABCpdf14.Elements.MediaClipSectionElement**
 
 ## Methods
 
 | Method | Description |
 | --- | --- |
 | [MediaClipSectionElement](1-methods/01-mediaclipsectionelement.md) | Create a new MediaClipSectionElement. |
-|  | [inherited methods...](../1500-mediaclipelement/index.md) |
+
+Inherited methods: [MediaClipElement](../1500-mediaclipelement/index.md).
 
 ## Properties
 
@@ -32,4 +33,5 @@ The MH and BE entries carry must-honour and best-effort parameters. The section 
 | [EntryAlt](2-properties/02-entryalt.md) | Represents the "Alt" entry of the media clip section dictionary object. |
 | [EntryMH](2-properties/03-entrymh.md) | Represents the "MH" entry of the media clip section dictionary object. |
 | [EntryBE](2-properties/04-entrybe.md) | Represents the "BE" entry of the media clip section dictionary object. |
-|  | [inherited properties...](../1500-mediaclipelement/index.md) |
+
+Inherited properties: [MediaClipElement](../1500-mediaclipelement/index.md).

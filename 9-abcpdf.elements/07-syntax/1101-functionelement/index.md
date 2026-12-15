@@ -14,20 +14,21 @@ The Domain entry defines the valid range of input values as an array of min/max 
 
 The Range entry defines the valid range of output values. When present, output values are clipped to the range after evaluation. Range is required for Type 0 and Type 4 functions and optional for Types 2 and 3.
 
-`System.Object`  
-`    `[`WebSupergoo.ABCpdf14.Elements.Element`](../../01-base/1086-element/index.md)  
-`       WebSupergoo.ABCpdf14.Elements.FunctionElement`  
-`          `[`WebSupergoo.ABCpdf14.Elements.Type0FunctionElement`](../1102-type0functionelement/index.md)  
-`          `[`WebSupergoo.ABCpdf14.Elements.Type2FunctionElement`](../1104-type2functionelement/index.md)  
-`          `[`WebSupergoo.ABCpdf14.Elements.Type3FunctionElement`](../1105-type3functionelement/index.md)  
-`          `[`WebSupergoo.ABCpdf14.Elements.Type4FunctionElement`](../0013-type4functionelement/index.md)
+- System.Object
+  - [WebSupergoo.ABCpdf14.Elements.Element](../../01-base/1086-element/index.md)
+    - **WebSupergoo.ABCpdf14.Elements.FunctionElement**
+      - [WebSupergoo.ABCpdf14.Elements.Type0FunctionElement](../1102-type0functionelement/index.md)
+      - [WebSupergoo.ABCpdf14.Elements.Type2FunctionElement](../1104-type2functionelement/index.md)
+      - [WebSupergoo.ABCpdf14.Elements.Type3FunctionElement](../1105-type3functionelement/index.md)
+      - [WebSupergoo.ABCpdf14.Elements.Type4FunctionElement](../0013-type4functionelement/index.md)
 
 ## Methods
 
 | Method | Description |
 | --- | --- |
 | [FunctionElement](1-methods/01-functionelement.md) | Create a new FunctionElement. |
-|  | [inherited methods...](../../01-base/1086-element/index.md) |
+
+Inherited methods: [Element](../../01-base/1086-element/index.md).
 
 ## Properties
 
@@ -36,4 +37,5 @@ The Range entry defines the valid range of output values. When present, output v
 | [EntryFunctionType](2-properties/01-entryfunctiontype.md) | Represents the "FunctionType" entry of the function dictionary object. |
 | [EntryDomain](2-properties/02-entrydomain.md) | Represents the "Domain" entry of the function dictionary object. |
 | [EntryRange](2-properties/03-entryrange.md) | Represents the "Range" entry of the function dictionary object. |
-|  | [inherited properties...](../../01-base/1086-element/index.md) |
+
+Inherited properties: [Element](../../01-base/1086-element/index.md).

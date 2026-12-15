@@ -6,9 +6,9 @@ This class represents the annotation additional-actions dictionary. This is defi
 
 [The ISO PDF Specification, ISO 32000-2:2017 PDF 2.0; Table: 197, page 504.](https://www.iso.org/standard/63534.html)
 
-`System.Object`  
-`    `[`WebSupergoo.ABCpdf14.Elements.Element`](../../01-base/1086-element/index.md)  
-`       WebSupergoo.ABCpdf14.Elements.AnnotationAdditionalActionsElement`
+- System.Object
+  - [WebSupergoo.ABCpdf14.Elements.Element](../../01-base/1086-element/index.md)
+    - **WebSupergoo.ABCpdf14.Elements.AnnotationAdditionalActionsElement**
 
 An annotation additional-actions dictionary associates actions with specific interaction events on an annotation. Entry keys name the triggering event and corresponding values are action dictionaries to execute.
 
@@ -19,7 +19,8 @@ Cursor-enter (E) and cursor-exit (X) fire when the mouse moves in or out of the 
 | Method | Description |
 | --- | --- |
 | [AnnotationAdditionalActionsElement](1-methods/01-annotationadditionalactionselement.md) | Create a new AnnotationAdditionalActionsElement. |
-|  | [inherited methods...](../../01-base/1086-element/index.md) |
+
+Inherited methods: [Element](../../01-base/1086-element/index.md).
 
 ## Properties
 
@@ -35,4 +36,5 @@ Cursor-enter (E) and cursor-exit (X) fire when the mouse moves in or out of the 
 | [EntryPC](2-properties/08-entrypc.md) | Represents the "PC" entry of the annotation additional-actions dictionary object. |
 | [EntryPV](2-properties/09-entrypv.md) | Represents the "PV" entry of the annotation additional-actions dictionary object. |
 | [EntryPI](2-properties/10-entrypi.md) | Represents the "PI" entry of the annotation additional-actions dictionary object. |
-|  | [inherited properties...](../../01-base/1086-element/index.md) |
+
+Inherited properties: [Element](../../01-base/1086-element/index.md).

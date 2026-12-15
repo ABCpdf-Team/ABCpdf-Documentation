@@ -11,7 +11,7 @@ StringBuilder ExtractStructure(bool noIDs = false)
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | noIDs | Whether to leave out the ObjID attributes. |
 | return | The structure HTML. |
 

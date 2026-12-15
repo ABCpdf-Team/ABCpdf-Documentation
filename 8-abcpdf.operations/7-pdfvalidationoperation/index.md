@@ -4,12 +4,10 @@ Operation to validate PDF files.
 
 Note that this feature is only available under the ABCpdf Professional License.
 
-```
-System.Object
-    WebSupergoo.ABCpdf14.Operations.PdfValidationOperation
+- System.Object
+  - **WebSupergoo.ABCpdf14.Operations.PdfValidationOperation**
 
 Implements: IDisposable
-```
 
 ## Methods
 

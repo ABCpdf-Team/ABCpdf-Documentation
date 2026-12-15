@@ -14,16 +14,17 @@ The white point array defines the reference illuminant as CIE XYZ values. It mus
 
 The optional black point sets the CIE XYZ values corresponding to a component value of zero. If omitted, the black point defaults to the origin, meaning no output for a zero component.
 
-`System.Object`  
-`    `[`WebSupergoo.ABCpdf14.Elements.Element`](../../01-base/1086-element/index.md)  
-`       WebSupergoo.ABCpdf14.Elements.CalGrayColorSpaceAttributesElement`
+- System.Object
+  - [WebSupergoo.ABCpdf14.Elements.Element](../../01-base/1086-element/index.md)
+    - **WebSupergoo.ABCpdf14.Elements.CalGrayColorSpaceAttributesElement**
 
 ## Methods
 
 | Method | Description |
 | --- | --- |
 | [CalGrayColorSpaceAttributesElement](1-methods/01-calgraycolorspaceattributeselement.md) | Create a new CalGrayColorSpaceAttributesElement. |
-|  | [inherited methods...](../../01-base/1086-element/index.md) |
+
+Inherited methods: [Element](../../01-base/1086-element/index.md).
 
 ## Properties
 
@@ -32,4 +33,5 @@ The optional black point sets the CIE XYZ values corresponding to a component va
 | [EntryWhitePoint](2-properties/01-entrywhitepoint.md) | Represents the "WhitePoint" entry of the calgray colour space dictionary object. |
 | [EntryBlackPoint](2-properties/02-entryblackpoint.md) | Represents the "BlackPoint" entry of the calgray colour space dictionary object. |
 | [EntryGamma](2-properties/03-entrygamma.md) | Represents the "Gamma" entry of the calgray colour space dictionary object. |
-|  | [inherited properties...](../../01-base/1086-element/index.md) |
+
+Inherited properties: [Element](../../01-base/1086-element/index.md).

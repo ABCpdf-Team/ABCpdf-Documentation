@@ -55,7 +55,7 @@ doc.Save("table1.pdf");
 
 Using the following input data:
 
-```
+```text
 Planet Distance From Sun (miles) Diameter (miles) Year Length (days) Day Length (days)
 Mercury 36,000,000 3,030 88 58.00
 Venus 67,000,000 7,520 225 225.00
@@ -70,5 +70,5 @@ Pluto 3,600,000,000 1,410 90,520 0.25
 
 We get the following output.
 
-![table1.pdf](../images/pdf/table1.pdf.png)  
+![table1.pdf](../images/pdf/table1.pdf.png)\
 table1.pdf

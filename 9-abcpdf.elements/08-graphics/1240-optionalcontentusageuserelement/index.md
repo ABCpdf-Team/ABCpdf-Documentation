@@ -12,16 +12,17 @@ The Type entry classifies the user as an individual or a group. This distinction
 
 The Name entry holds the identifier of the user or user group. It may be a single string or an array of strings for multiple targets.
 
-`System.Object`  
-`    `[`WebSupergoo.ABCpdf14.Elements.Element`](../../01-base/1086-element/index.md)  
-`       WebSupergoo.ABCpdf14.Elements.OptionalContentUsageUserElement`
+- System.Object
+  - [WebSupergoo.ABCpdf14.Elements.Element](../../01-base/1086-element/index.md)
+    - **WebSupergoo.ABCpdf14.Elements.OptionalContentUsageUserElement**
 
 ## Methods
 
 | Method | Description |
 | --- | --- |
 | [OptionalContentUsageUserElement](1-methods/01-optionalcontentusageuserelement.md) | Create a new OptionalContentUsageUserElement. |
-|  | [inherited methods...](../../01-base/1086-element/index.md) |
+
+Inherited methods: [Element](../../01-base/1086-element/index.md).
 
 ## Properties
 
@@ -29,4 +30,5 @@ The Name entry holds the identifier of the user or user group. It may be a singl
 | --- | --- |
 | [EntryType](2-properties/01-entrytype.md) | Represents the "Type" entry of the optional content usage user dictionary object. |
 | [EntryName](2-properties/02-entryname.md) | Represents the "Name" entry of the optional content usage user dictionary object. |
-|  | [inherited properties...](../../01-base/1086-element/index.md) |
+
+Inherited properties: [Element](../../01-base/1086-element/index.md).

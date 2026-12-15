@@ -8,14 +8,12 @@ Gets the Field prototype object.
 JSValue GetFieldPrototype()
 ```
 
-*C#*
-
-⚠ `may throw Exception()`
+Throws: Exception.
 
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | return | The Field prototype object. |
 
 ## Notes

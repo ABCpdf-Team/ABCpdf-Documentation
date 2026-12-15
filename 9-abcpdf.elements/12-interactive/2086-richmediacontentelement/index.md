@@ -6,9 +6,9 @@ This class represents the richmediacontent dictionary. This is definitively deta
 
 [Adobe Supplement to the ISO 32000, BaseVersion: 1.7, ExtensionLevel: 3; Table: 9.51, page 86.](http://www.adobe.com/content/dam/Adobe/en/devnet/acrobat/pdfs/adobe_supplement_iso32000.pdf#page=86)
 
-`System.Object`  
-`    `[`WebSupergoo.ABCpdf14.Elements.Element`](../../01-base/1086-element/index.md)  
-`       WebSupergoo.ABCpdf14.Elements.RichMediaContentElement`
+- System.Object
+  - [WebSupergoo.ABCpdf14.Elements.Element](../../01-base/1086-element/index.md)
+    - **WebSupergoo.ABCpdf14.Elements.RichMediaContentElement**
 
 A rich media content dictionary holds all assets and configurations making up the embedded media for a rich media annotation.
 
@@ -19,7 +19,8 @@ The Assets entry is a name tree mapping asset names to file specifications. The 
 | Method | Description |
 | --- | --- |
 | [RichMediaContentElement](1-methods/01-richmediacontentelement.md) | Create a new RichMediaContentElement. |
-|  | [inherited methods...](../../01-base/1086-element/index.md) |
+
+Inherited methods: [Element](../../01-base/1086-element/index.md).
 
 ## Properties
 
@@ -29,4 +30,5 @@ The Assets entry is a name tree mapping asset names to file specifications. The 
 | [EntryAssets](2-properties/02-entryassets.md) | Represents the "Assets" entry of the richmediacontent dictionary object. |
 | [EntryConfigurations](2-properties/03-entryconfigurations.md) | Represents the "Configurations" entry of the richmediacontent dictionary object. |
 | [EntryViews](2-properties/04-entryviews.md) | Represents the "Views" entry of the richmediacontent dictionary object. |
-|  | [inherited properties...](../../01-base/1086-element/index.md) |
+
+Inherited properties: [Element](../../01-base/1086-element/index.md).

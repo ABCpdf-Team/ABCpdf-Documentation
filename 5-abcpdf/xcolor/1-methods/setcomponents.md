@@ -14,7 +14,7 @@ void SetComponents(double value1, double value2, double value3, double value4)
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | value1 | The intensity of the first component (typically 0 to 1) |
 | value2 | The intensity of the second component (typically 0 to 1) |
 | value3 | The intensity of the third component (typically 0 to 1) |

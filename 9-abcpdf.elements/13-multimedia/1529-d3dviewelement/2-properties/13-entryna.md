@@ -2,7 +2,7 @@
 
 | Type | Default Value | Read Only | Description |
 | --- | --- | --- | --- |
-| [`ArrayElement`](../../../01-base/0001-arrayelement_t_/index.md)`<`[`D3DNodeElement`](../../1546-d3dnodeelement/index.md)`>` | null | No | Represents the "NA" entry of the 3d view dictionary object. |
+| [`ArrayElement`](../../../01-base/0001-arrayelement_t_/index.md)<[`D3DNodeElement`](../../1546-d3dnodeelement/index.md)> | null | No | Represents the "NA" entry of the 3d view dictionary object. |
 
 ## Notes
 

@@ -14,17 +14,18 @@ The P entry references a media permissions dictionary that controls whether the 
 
 The PL entry references a media players dictionary listing the media players required or preferred for this clip. The MH and BE entries carry must-honour and best-effort clip data parameters.
 
-`System.Object`  
-`    `[`WebSupergoo.ABCpdf14.Elements.Element`](../../01-base/1086-element/index.md)  
-`       `[`WebSupergoo.ABCpdf14.Elements.MediaClipElement`](../1500-mediaclipelement/index.md)  
-`          WebSupergoo.ABCpdf14.Elements.MediaClipDataElement`
+- System.Object
+  - [WebSupergoo.ABCpdf14.Elements.Element](../../01-base/1086-element/index.md)
+    - [WebSupergoo.ABCpdf14.Elements.MediaClipElement](../1500-mediaclipelement/index.md)
+      - **WebSupergoo.ABCpdf14.Elements.MediaClipDataElement**
 
 ## Methods
 
 | Method | Description |
 | --- | --- |
 | [MediaClipDataElement](1-methods/01-mediaclipdataelement.md) | Create a new MediaClipDataElement. |
-|  | [inherited methods...](../1500-mediaclipelement/index.md) |
+
+Inherited methods: [MediaClipElement](../1500-mediaclipelement/index.md).
 
 ## Properties
 
@@ -37,4 +38,5 @@ The PL entry references a media players dictionary listing the media players req
 | [EntryPL](2-properties/05-entrypl.md) | Represents the "PL" entry of the media clip data dictionary object. |
 | [EntryMH](2-properties/06-entrymh.md) | Represents the "MH" entry of the media clip data dictionary object. |
 | [EntryBE](2-properties/07-entrybe.md) | Represents the "BE" entry of the media clip data dictionary object. |
-|  | [inherited properties...](../1500-mediaclipelement/index.md) |
+
+Inherited properties: [MediaClipElement](../1500-mediaclipelement/index.md).

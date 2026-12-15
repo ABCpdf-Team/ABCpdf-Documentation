@@ -10,14 +10,12 @@ void Flatten(Pages pages)
 void Flatten(Page page)
 ```
 
-*C#*
-
-⚠ `may throw Exception()`
+Throws: Exception.
 
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | doc | The document containing transparency to be flattened. |
 | pages | The pages whose transparency is to be flattened as referenced by a Pages IndirectObject. |
 | page | The page whose transparency is to be flattened as referenced by a Page IndirectObject. |

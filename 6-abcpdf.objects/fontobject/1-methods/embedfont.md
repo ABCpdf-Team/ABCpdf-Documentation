@@ -11,7 +11,7 @@ bool EmbedFont()
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | return | Whether the font was embedded successfully. |
 
 ## Notes

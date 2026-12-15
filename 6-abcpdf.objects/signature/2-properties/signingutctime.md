@@ -4,7 +4,7 @@
 | --- | --- | --- | --- |
 | `DateTime` | See description. | No | The time of signing in UTC format. |
 
-⚠ `may throw Exception()`
+Throws: Exception.
 
 ## Notes
 

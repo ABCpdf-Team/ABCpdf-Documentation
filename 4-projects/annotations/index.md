@@ -20,5 +20,8 @@ The project also shows how to embed files as attachments and how to add document
 
 For more details see the project or the [Fields, Markup and Movies Example](../../4-examples/18-annotations.md) section in this documentation.
 
-| ![Annotations.pdf - page 1](../../images/pdf/annotations1.pdf.png)<br>Annotations.pdf - page 1 | ![Annotations.pdf - page 2](../../images/pdf/annotations2.pdf.png)<br>Annotations.pdf - page 2 |
-| --- | --- |
+![Annotations.pdf - page 1](../../images/pdf/annotations1.pdf.png)\
+Annotations.pdf - page 1
+
+![Annotations.pdf - page 2](../../images/pdf/annotations2.pdf.png)\
+Annotations.pdf - page 2

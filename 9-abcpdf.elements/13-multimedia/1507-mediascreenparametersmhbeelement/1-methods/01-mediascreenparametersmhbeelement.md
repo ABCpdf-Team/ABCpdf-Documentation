@@ -4,17 +4,19 @@ Create a new [MediaScreenParametersMhBeElement](../index.md).
 
 ## Syntax
 
-*C#*
+```csharp
+MediaScreenParametersMhBeElement()
+MediaScreenParametersMhBeElement(Atom atom, IndirectObject host)
+MediaScreenParametersMhBeElement(IndirectObject obj)
+MediaScreenParametersMhBeElement(Element relation, CreationOptions options = CreationOptions.Default)
+```
 
-[`MediaScreenParametersMhBeElement`](../index.md)`()`  
-[`MediaScreenParametersMhBeElement`](../index.md)`(Atom atom, IndirectObject host)`  
-[`MediaScreenParametersMhBeElement`](../index.md)`(IndirectObject obj)`  
-[`MediaScreenParametersMhBeElement`](../index.md)`(`[`Element`](../../../01-base/1086-element/index.md)` relation, CreationOptions options = CreationOptions.Default)`
+Types: [MediaScreenParametersMhBeElement](../index.md), [Element](../../../01-base/1086-element/index.md)
 
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | atom | The Atom to be assigned to this [Element](../../../01-base/1086-element/index.md). |
 | host | An IndirectObject. This can be any IndirectObject from the Soup but ideally should be one closely associated with the Atom. |
 | obj | The IndirectObject to be assigned to this [Element](../../../01-base/1086-element/index.md). |

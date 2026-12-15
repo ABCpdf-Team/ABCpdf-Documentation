@@ -12,7 +12,7 @@ void SetTheme(bool useTheme, bool noTheme)
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | useTheme | Whether to use the current theme. |
 | noTheme | Whether not to use the current theme. The default value is the negation of useTheme. |
 

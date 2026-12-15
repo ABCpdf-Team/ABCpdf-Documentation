@@ -85,5 +85,5 @@ class CurvedText {
 }
 ```
 
-![ExampleCurvedText.pdf](../../../images/pdf/ExampleCurvedText.pdf.png)  
+![ExampleCurvedText.pdf](../../../images/pdf/ExampleCurvedText.pdf.png)\
 ExampleCurvedText.pdf

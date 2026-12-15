@@ -4,17 +4,19 @@ Create a new [LineAnnotationElement](../index.md).
 
 ## Syntax
 
-*C#*
+```csharp
+LineAnnotationElement()
+LineAnnotationElement(Atom atom, IndirectObject host)
+LineAnnotationElement(IndirectObject obj)
+LineAnnotationElement(Element relation, CreationOptions options = CreationOptions.Default)
+```
 
-[`LineAnnotationElement`](../index.md)`()`  
-[`LineAnnotationElement`](../index.md)`(Atom atom, IndirectObject host)`  
-[`LineAnnotationElement`](../index.md)`(IndirectObject obj)`  
-[`LineAnnotationElement`](../index.md)`(`[`Element`](../../../01-base/1086-element/index.md)` relation, CreationOptions options = CreationOptions.Default)`
+Types: [LineAnnotationElement](../index.md), [Element](../../../01-base/1086-element/index.md)
 
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | atom | The Atom to be assigned to this [Element](../../../01-base/1086-element/index.md). |
 | host | An IndirectObject. This can be any IndirectObject from the Soup but ideally should be one closely associated with the Atom. |
 | obj | The IndirectObject to be assigned to this [Element](../../../01-base/1086-element/index.md). |
@@ -45,26 +47,42 @@ The CreationOptions enumeration may take the following values:
 
 This code snippet is taken from Annotations.cs line 1444 in the Annotations example project.
 
-[`LineAnnotationElement`](../index.md)` annot = new `[`LineAnnotationElement`](../index.md)`(AnnotationElement.Object);`  
-`annot.EntrySubtype = "Line";`  
-`annot.EntryRect = new `[`RectangleElement`](../../../07-syntax/0017-rectangleelement/index.md)`(ArrayAtom.FromXRect(new XRect(line)), annot.Host);`  
-`annot.EntryL = Array.ConvertAll(line.Split(new char[] { ' ' }), s => double.Parse(s, NumberFormatInfo.InvariantInfo));`  
-`annot.EntryC = Array.ConvertAll(color.Split(new char[] { ' ' }), s => double.Parse(s, NumberFormatInfo.InvariantInfo) / 255);`  
-[`AnnotationElement`](../../1391-annotationelement/index.md)` = annot;`
+```csharp
+LineAnnotationElement annot = new LineAnnotationElement(AnnotationElement.Object);
+annot.EntrySubtype = "Line";
+annot.EntryRect = new RectangleElement(ArrayAtom.FromXRect(new XRect(line)), annot.Host);
+annot.EntryL = Array.ConvertAll(line.Split(new char[] { ' ' }), s => double.Parse(s, NumberFormatInfo.InvariantInfo));
+annot.EntryC = Array.ConvertAll(color.Split(new char[] { ' ' }), s => double.Parse(s, NumberFormatInfo.InvariantInfo) / 255);
+AnnotationElement = annot;
+```
+
+Types: [LineAnnotationElement](../index.md), [RectangleElement](../../../07-syntax/0017-rectangleelement/index.md), [AnnotationElement](../../1391-annotationelement/index.md)
 
 This code snippet is taken from Annotations.cs line 1478 in the Annotations example project.
 
-[`LineAnnotationElement`](../index.md)` annot = new `[`LineAnnotationElement`](../index.md)`(AnnotationElement.Object);`  
-`annot.EntryCap = value != null;`  
-`annot.EntryContents = value;`
+```csharp
+LineAnnotationElement annot = new LineAnnotationElement(AnnotationElement.Object);
+annot.EntryCap = value != null;
+annot.EntryContents = value;
+```
+
+Types: [LineAnnotationElement](../index.md)
 
 This code snippet is taken from Annotations.cs line 1489 in the Annotations example project.
 
-[`LineAnnotationElement`](../index.md)` annot = new `[`LineAnnotationElement`](../index.md)`(AnnotationElement.Object);`  
-`annot.EntryCap = value != null;`  
-`annot.EntryRC = new `[`Element`](../../../01-base/1086-element/index.md)`(new StringAtom(value), annot.Host);`
+```csharp
+LineAnnotationElement annot = new LineAnnotationElement(AnnotationElement.Object);
+annot.EntryCap = value != null;
+annot.EntryRC = new Element(new StringAtom(value), annot.Host);
+```
+
+Types: [LineAnnotationElement](../index.md), [Element](../../../01-base/1086-element/index.md)
 
 This code snippet is taken from Annotations.cs line 1500 in the Annotations example project.
 
-[`LineAnnotationElement`](../index.md)` annot = new `[`LineAnnotationElement`](../index.md)`(AnnotationElement.Object);`  
-`annot.EntryIC = Array.ConvertAll(value.Split(new char[] { ' ' }), s => double.Parse(s, NumberFormatInfo.InvariantInfo) / 255);`
+```csharp
+LineAnnotationElement annot = new LineAnnotationElement(AnnotationElement.Object);
+annot.EntryIC = Array.ConvertAll(value.Split(new char[] { ' ' }), s => double.Parse(s, NumberFormatInfo.InvariantInfo) / 255);
+```
+
+Types: [LineAnnotationElement](../index.md)

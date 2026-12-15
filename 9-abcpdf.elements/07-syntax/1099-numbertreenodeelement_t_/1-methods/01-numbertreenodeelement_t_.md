@@ -4,17 +4,19 @@ Create a new [NumberTreeNodeElement](../index.md).
 
 ## Syntax
 
-*C#*
+```csharp
+NumberTreeNodeElement<T>()
+NumberTreeNodeElement<T>(Atom atom, IndirectObject host)
+NumberTreeNodeElement<T>(IndirectObject obj)
+NumberTreeNodeElement<T>(Element relation, CreationOptions options = CreationOptions.Default)
+```
 
-[`NumberTreeNodeElement`](../index.md)`<T>()`  
-[`NumberTreeNodeElement`](../index.md)`<T>(Atom atom, IndirectObject host)`  
-[`NumberTreeNodeElement`](../index.md)`<T>(IndirectObject obj)`  
-[`NumberTreeNodeElement`](../index.md)`<T>(`[`Element`](../../../01-base/1086-element/index.md)` relation, CreationOptions options = CreationOptions.Default)`
+Types: [NumberTreeNodeElement](../index.md), [Element](../../../01-base/1086-element/index.md)
 
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | atom | The Atom to be assigned to this [Element](../../../01-base/1086-element/index.md). |
 | host | An IndirectObject. This can be any IndirectObject from the Soup but ideally should be one closely associated with the Atom. |
 | obj | The IndirectObject to be assigned to this [Element](../../../01-base/1086-element/index.md). |

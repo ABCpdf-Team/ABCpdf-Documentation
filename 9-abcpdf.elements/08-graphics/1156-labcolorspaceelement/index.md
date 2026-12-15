@@ -16,21 +16,23 @@ The attached attributes dictionary provides the white point, optional black poin
 
 Because L\*a\*b\* is perceptually uniform, equal numeric distances in the space correspond approximately to equal perceived colour differences. This property makes Lab useful for colour difference calculations and gamut mapping.
 
-`System.Object`  
-`    `[`WebSupergoo.ABCpdf14.Elements.Element`](../../01-base/1086-element/index.md)  
-`       `[`WebSupergoo.ABCpdf14.Elements.ColorSpaceElement`](../0020-colorspaceelement/index.md)  
-`          WebSupergoo.ABCpdf14.Elements.LabColorSpaceElement`
+- System.Object
+  - [WebSupergoo.ABCpdf14.Elements.Element](../../01-base/1086-element/index.md)
+    - [WebSupergoo.ABCpdf14.Elements.ColorSpaceElement](../0020-colorspaceelement/index.md)
+      - **WebSupergoo.ABCpdf14.Elements.LabColorSpaceElement**
 
 ## Methods
 
 | Method | Description |
 | --- | --- |
 | [LabColorSpaceElement](1-methods/01-labcolorspaceelement.md) | Create a new LabColorSpaceElement. |
-|  | [inherited methods...](../0020-colorspaceelement/index.md) |
+
+Inherited methods: [ColorSpaceElement](../0020-colorspaceelement/index.md).
 
 ## Properties
 
 | Property | Description |
 | --- | --- |
 | [EntryAttributes](2-properties/01-entryattributes.md) | This property represents the parameters that characterize this device independent color space. |
-|  | [inherited properties...](../0020-colorspaceelement/index.md) |
+
+Inherited properties: [ColorSpaceElement](../0020-colorspaceelement/index.md).

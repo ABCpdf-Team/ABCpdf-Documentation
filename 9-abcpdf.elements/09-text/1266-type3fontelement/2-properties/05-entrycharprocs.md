@@ -2,7 +2,7 @@
 
 | Type | Default Value | Read Only | Description |
 | --- | --- | --- | --- |
-| [`DictElement`](../../../01-base/0003-dictelement_t_/index.md)`<`[`StreamElement`](../../../07-syntax/1028-streamelement/index.md)`>` | null | No | Represents the "CharProcs" entry of the type 3 font dictionary object. |
+| [`DictElement`](../../../01-base/0003-dictelement_t_/index.md)<[`StreamElement`](../../../07-syntax/1028-streamelement/index.md)> | null | No | Represents the "CharProcs" entry of the type 3 font dictionary object. |
 
 ## Notes
 

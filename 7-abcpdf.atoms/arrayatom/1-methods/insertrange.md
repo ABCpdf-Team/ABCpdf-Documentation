@@ -4,17 +4,19 @@ Inserts the elements in the supplied array into this array at the specified inde
 
 ## Syntax
 
-*C#*
+```csharp
+void InsertRange(int index, ArrayAtom array)
+void InsertRange(int index, ICollection<Atom> collection)
+```
 
-`void InsertRange(int index, `[`ArrayAtom`](../index.md)` array)`  
-`void InsertRange(int index, ICollection<Atom> collection)`
+Types: [ArrayAtom](../index.md)
 
-⚠ `may throw Exception()`
+Throws: Exception.
 
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | index | The zero-based index at which the new elements should be inserted. |
 | array | The array whose elements should be inserted. |
 | collection | The collection whose elements shall be inserted. |

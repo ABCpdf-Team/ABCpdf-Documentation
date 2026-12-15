@@ -8,14 +8,12 @@ Obtain a standard encoding dictionary for use with PDF text operators.
 static IDictionary<char, char> GetEncoding(LanguageType type, bool vertical)
 ```
 
-*C#*
-
-⚠ `may throw Exception()`
+Throws: Exception.
 
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | type | The language type for the desired encoding. |
 | vertical | Whether the writing direction should be horizontal or vertical. |
 | return | A dictionary mapping Unicode values to native character IDs. |

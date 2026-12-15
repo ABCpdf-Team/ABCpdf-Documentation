@@ -4,14 +4,16 @@ Add a particular set of Layer objects from a particular Page
 
 ## Syntax
 
-*C#*
+```csharp
+void AddLayers(Page page, Layer[] layers)
+```
 
-`void AddLayers(`[`Page`](../../../6-abcpdf.objects/page/index.md)` page, `[`Layer`](../../../6-abcpdf.objects/layer/index.md)`[] layers)`
+Types: [Page](../../../6-abcpdf.objects/page/index.md), [Layer](../../../6-abcpdf.objects/layer/index.md)
 
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | page | The page on which the provided layers are located. |
 | layers | The layers to be added. |
 

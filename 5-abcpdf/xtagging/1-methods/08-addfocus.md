@@ -4,14 +4,16 @@ Assign a tag to a particular area of the current page.
 
 ## Syntax
 
-*C#*
+```csharp
+Focus AddFocus(StructureElementElement element, XRect area)
+```
 
-[`Focus`](../../xtagging.focus/index.md)` AddFocus(`[`StructureElementElement`](../../../9-abcpdf.elements/14-document/1566-structureelementelement/index.md)` element, `[`XRect`](../../xrect/index.md)` area)`
+Types: [Focus](../../xtagging.focus/index.md), [StructureElementElement](../../../9-abcpdf.elements/14-document/1566-structureelementelement/index.md), [XRect](../../xrect/index.md)
 
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | element | The structure element to which the area should be assigned. |
 | area | The area to take the tag. |
 | returns | The focus. |
@@ -66,12 +68,12 @@ var txt = st.ExtractStructure();
 File.WriteAllText("taggedarea.txt", txt.ToString());
 ```
 
-![taggedarea.pdf](../../../images/pdf/taggedarea.pdf.png)  
+![taggedarea.pdf](../../../images/pdf/taggedarea.pdf.png)\
 taggedarea.pdf
 
 The output tag structure from the ExtractStructure call will be something like this,
 
-```
+```html
 <Root ObjID="1">
        <Document ObjID="3">
                 <Div ObjID="4">

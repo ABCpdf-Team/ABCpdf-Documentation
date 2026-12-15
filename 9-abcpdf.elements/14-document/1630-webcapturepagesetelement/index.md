@@ -10,17 +10,18 @@ A web capture page set dictionary is a specialisation of the web capture content
 
 The T entry holds the captured page title as a text string. The TID entry holds a byte string transaction identifier linking this page set to a specific capture transaction.
 
-`System.Object`  
-`    `[`WebSupergoo.ABCpdf14.Elements.Element`](../../01-base/1086-element/index.md)  
-`       `[`WebSupergoo.ABCpdf14.Elements.WebCaptureContentSetElement`](../1629-webcapturecontentsetelement/index.md)  
-`          WebSupergoo.ABCpdf14.Elements.WebCapturePageSetElement`
+- System.Object
+  - [WebSupergoo.ABCpdf14.Elements.Element](../../01-base/1086-element/index.md)
+    - [WebSupergoo.ABCpdf14.Elements.WebCaptureContentSetElement](../1629-webcapturecontentsetelement/index.md)
+      - **WebSupergoo.ABCpdf14.Elements.WebCapturePageSetElement**
 
 ## Methods
 
 | Method | Description |
 | --- | --- |
 | [WebCapturePageSetElement](1-methods/01-webcapturepagesetelement.md) | Create a new WebCapturePageSetElement. |
-|  | [inherited methods...](../1629-webcapturecontentsetelement/index.md) |
+
+Inherited methods: [WebCaptureContentSetElement](../1629-webcapturecontentsetelement/index.md).
 
 ## Properties
 
@@ -28,4 +29,5 @@ The T entry holds the captured page title as a text string. The TID entry holds 
 | --- | --- |
 | [EntryT](2-properties/01-entryt.md) | Represents the "T" entry of the web capture page set object. |
 | [EntryTID](2-properties/02-entrytid.md) | Represents the "TID" entry of the web capture page set object. |
-|  | [inherited properties...](../1629-webcapturecontentsetelement/index.md) |
+
+Inherited properties: [WebCaptureContentSetElement](../1629-webcapturecontentsetelement/index.md).

@@ -4,14 +4,16 @@ Test whether the two ArrayAtoms are the same
 
 ## Syntax
 
-*C#*
+```csharp
+bool Equals(ArrayAtom other)
+```
 
-`bool Equals(`[`ArrayAtom`](../index.md)` other)`
+Types: [ArrayAtom](../index.md)
 
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | other | The ArrayAtom to test against. |
 
 ## Notes

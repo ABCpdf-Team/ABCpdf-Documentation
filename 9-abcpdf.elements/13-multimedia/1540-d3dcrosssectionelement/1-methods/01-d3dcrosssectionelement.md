@@ -4,17 +4,19 @@ Create a new [D3DCrossSectionElement](../index.md).
 
 ## Syntax
 
-*C#*
+```csharp
+D3DCrossSectionElement()
+D3DCrossSectionElement(Atom atom, IndirectObject host)
+D3DCrossSectionElement(IndirectObject obj)
+D3DCrossSectionElement(Element relation, CreationOptions options = CreationOptions.Default)
+```
 
-[`D3DCrossSectionElement`](../index.md)`()`  
-[`D3DCrossSectionElement`](../index.md)`(Atom atom, IndirectObject host)`  
-[`D3DCrossSectionElement`](../index.md)`(IndirectObject obj)`  
-[`D3DCrossSectionElement`](../index.md)`(`[`Element`](../../../01-base/1086-element/index.md)` relation, CreationOptions options = CreationOptions.Default)`
+Types: [D3DCrossSectionElement](../index.md), [Element](../../../01-base/1086-element/index.md)
 
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | atom | The Atom to be assigned to this [Element](../../../01-base/1086-element/index.md). |
 | host | An IndirectObject. This can be any IndirectObject from the Soup but ideally should be one closely associated with the Atom. |
 | obj | The IndirectObject to be assigned to this [Element](../../../01-base/1086-element/index.md). |

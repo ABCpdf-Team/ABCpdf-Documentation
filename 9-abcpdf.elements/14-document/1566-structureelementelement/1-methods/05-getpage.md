@@ -4,15 +4,17 @@ Get the Page object for this particular structure element.
 
 ## Syntax
 
-*C#*
+```csharp
+Page GetPage()
+Page GetPage(Accessibility.Structure structure)
+```
 
-[`Page`](../../../../6-abcpdf.objects/page/index.md)` GetPage()`  
-[`Page`](../../../../6-abcpdf.objects/page/index.md)` GetPage(Accessibility.Structure structure)`
+Types: [Page](../../../../6-abcpdf.objects/page/index.md)
 
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | structure | The structure which this element is part of. |
 | return | The page. |
 

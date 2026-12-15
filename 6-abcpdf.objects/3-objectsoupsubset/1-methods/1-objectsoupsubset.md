@@ -4,14 +4,16 @@ Construct an ObjectSoupSubset.
 
 ## Syntax
 
-*C#*
+```csharp
+ObjectSoupSubset(ObjectSoup soup)
+```
 
-`ObjectSoupSubset(`[`ObjectSoup`](../../2-objectsoup/index.md)` soup)`
+Types: [ObjectSoup](../../2-objectsoup/index.md)
 
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | soup | The soup from which objects will be selected. |
 
 ## Notes

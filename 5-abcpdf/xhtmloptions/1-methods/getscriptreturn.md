@@ -11,7 +11,7 @@ string GetScriptReturn(int id)
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | id | The Object ID of the web page to be accessed. |
 | return | The return value. |
 

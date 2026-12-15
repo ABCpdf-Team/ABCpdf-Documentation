@@ -12,16 +12,17 @@ The Pg entry references the page on which the object appears. It is required whe
 
 The Obj entry is an indirect reference to the PDF object constituting this part of the structure element content, typically an annotation dictionary or image XObject.
 
-`System.Object`  
-`    `[`WebSupergoo.ABCpdf14.Elements.Element`](../../01-base/1086-element/index.md)  
-`       WebSupergoo.ABCpdf14.Elements.ObjectReferenceElement`
+- System.Object
+  - [WebSupergoo.ABCpdf14.Elements.Element](../../01-base/1086-element/index.md)
+    - **WebSupergoo.ABCpdf14.Elements.ObjectReferenceElement**
 
 ## Methods
 
 | Method | Description |
 | --- | --- |
 | [ObjectReferenceElement](1-methods/01-objectreferenceelement.md) | Create a new ObjectReferenceElement. |
-|  | [inherited methods...](../../01-base/1086-element/index.md) |
+
+Inherited methods: [Element](../../01-base/1086-element/index.md).
 
 ## Properties
 
@@ -30,4 +31,5 @@ The Obj entry is an indirect reference to the PDF object constituting this part 
 | [EntryType](2-properties/01-entrytype.md) | Represents the "Type" entry of the object reference dictionary object. |
 | [EntryPg](2-properties/02-entrypg.md) | Represents the "Pg" entry of the object reference dictionary object. |
 | [EntryObj](2-properties/03-entryobj.md) | Represents the "Obj" entry of the object reference dictionary object. |
-|  | [inherited properties...](../../01-base/1086-element/index.md) |
+
+Inherited properties: [Element](../../01-base/1086-element/index.md).

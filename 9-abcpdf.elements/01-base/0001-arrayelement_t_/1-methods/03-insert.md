@@ -8,14 +8,12 @@ Inserts an [Element](../../1086-element/index.md) into the array at the specifie
 void Insert(int index, T value)
 ```
 
-*C#*
-
-⚠ `ArgumentOutOfRangeException: Thrown if the index provided is not valid.`⚠ `NullReferenceException: Thrown if an attempt is made to insert a null value in a non-`[`Nullable`](../2-properties/03-nullable.md)` array.`
+Throws: ArgumentOutOfRangeException: Thrown if the index provided is not valid. NullReferenceException: Thrown if an attempt is made to insert a null value in a non-Nullable array.
 
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | index | The zero-based index at which value should be inserted. |
 | value | The [Element](../../1086-element/index.md) to insert into the array. |
 

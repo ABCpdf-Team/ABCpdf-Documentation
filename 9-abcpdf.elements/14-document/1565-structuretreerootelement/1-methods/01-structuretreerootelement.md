@@ -4,17 +4,19 @@ Create a new [StructureTreeRootElement](../index.md).
 
 ## Syntax
 
-*C#*
+```csharp
+StructureTreeRootElement()
+StructureTreeRootElement(Atom atom, IndirectObject host)
+StructureTreeRootElement(IndirectObject obj)
+StructureTreeRootElement(Element relation, CreationOptions options = CreationOptions.Default)
+```
 
-[`StructureTreeRootElement`](../index.md)`()`  
-[`StructureTreeRootElement`](../index.md)`(Atom atom, IndirectObject host)`  
-[`StructureTreeRootElement`](../index.md)`(IndirectObject obj)`  
-[`StructureTreeRootElement`](../index.md)`(`[`Element`](../../../01-base/1086-element/index.md)` relation, CreationOptions options = CreationOptions.Default)`
+Types: [StructureTreeRootElement](../index.md), [Element](../../../01-base/1086-element/index.md)
 
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | atom | The Atom to be assigned to this [Element](../../../01-base/1086-element/index.md). |
 | host | An IndirectObject. This can be any IndirectObject from the Soup but ideally should be one closely associated with the Atom. |
 | obj | The IndirectObject to be assigned to this [Element](../../../01-base/1086-element/index.md). |

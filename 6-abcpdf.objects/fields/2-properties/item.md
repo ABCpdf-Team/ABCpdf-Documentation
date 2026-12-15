@@ -2,10 +2,12 @@
 
 | Type | Default | Read Only | Description |
 | --- | --- | --- | --- |
-| [`Field`](../../field/index.md)` this[int index]`<br>[`Field`](../../field/index.md)` this[string name]` | n/a | No | Get or set the item at the specified index. |
+| [`Field`](../../field/index.md) this\[int index\]<br>[`Field`](../../field/index.md) this\[string name\] | n/a | No | Get or set the item at the specified index. |
 
-⚠ `may throw ArgumentOutOfRangeException()`  
-⚠ `may throw NotSupportedException()`
+Throws:
+
+- ArgumentOutOfRangeException.
+- NotSupportedException.
 
 ## Notes
 

@@ -4,16 +4,18 @@ Select a range of text in the document.
 
 ## Syntax
 
-*C#*
+```csharp
+IList<TextFragment> Select(int startIndex, int length)
+```
 
-`IList<`[`TextFragment`](../../8-textfragment/index.md)`> Select(int startIndex, int length)`
+Types: [TextFragment](../../8-textfragment/index.md)
 
-⚠ `may throw Exception()`
+Throws: Exception.
 
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | startIndex | The start index for the selection as related to the string returned by the GetText method. |
 | length | The length for the selection as related to the string returned by the GetText method. |
 | Return | Returns a list of find matches encompassing the selected text. |

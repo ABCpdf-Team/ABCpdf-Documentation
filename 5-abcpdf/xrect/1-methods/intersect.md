@@ -4,14 +4,16 @@ Intersects this rectangle with another rectangle.
 
 ## Syntax
 
-*C#*
+```csharp
+void Intersect(XRect rect)
+```
 
-`void Intersect(`[`XRect`](../index.md)` rect)`
+Types: [XRect](../index.md)
 
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | rect | Another rectangle. The supplied rectangle is left unchanged by this function. |
 
 ## Notes

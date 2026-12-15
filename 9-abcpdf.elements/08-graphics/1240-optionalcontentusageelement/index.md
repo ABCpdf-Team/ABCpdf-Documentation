@@ -24,16 +24,17 @@ The User entry restricts visibility based on user type or identity. This is an a
 
 The PageElement entry marks the group as representing a specific page element type, such as a header or footer. Layout applications use this to manage repeating structural elements.
 
-`System.Object`  
-`    `[`WebSupergoo.ABCpdf14.Elements.Element`](../../01-base/1086-element/index.md)  
-`       WebSupergoo.ABCpdf14.Elements.OptionalContentUsageElement`
+- System.Object
+  - [WebSupergoo.ABCpdf14.Elements.Element](../../01-base/1086-element/index.md)
+    - **WebSupergoo.ABCpdf14.Elements.OptionalContentUsageElement**
 
 ## Methods
 
 | Method | Description |
 | --- | --- |
 | [OptionalContentUsageElement](1-methods/01-optionalcontentusageelement.md) | Create a new OptionalContentUsageElement. |
-|  | [inherited methods...](../../01-base/1086-element/index.md) |
+
+Inherited methods: [Element](../../01-base/1086-element/index.md).
 
 ## Properties
 
@@ -47,4 +48,5 @@ The PageElement entry marks the group as representing a specific page element ty
 | [EntryView](2-properties/06-entryview.md) | Represents the "View" entry of the optional content usage dictionary object. |
 | [EntryUser](2-properties/07-entryuser.md) | Represents the "User" entry of the optional content usage dictionary object. |
 | [EntryPageElement](2-properties/08-entrypageelement.md) | Represents the "PageElement" entry of the optional content usage dictionary object. |
-|  | [inherited properties...](../../01-base/1086-element/index.md) |
+
+Inherited properties: [Element](../../01-base/1086-element/index.md).

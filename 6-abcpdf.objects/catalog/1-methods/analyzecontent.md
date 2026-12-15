@@ -11,7 +11,7 @@ void AnalyzeContent()
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | none |  |
 
 ## Notes

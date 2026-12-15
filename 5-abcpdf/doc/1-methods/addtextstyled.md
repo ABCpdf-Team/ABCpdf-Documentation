@@ -12,7 +12,7 @@ int AddTextStyled(string dummy, int id)
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | text | The HTML to be added to the page. |
 | dummy | A dummy parameter. The contents are not used. |
 | id | The Object ID of a previously added text block. |
@@ -49,7 +49,7 @@ doc.AddTextStyled("<b>Gallia</b> est omnis divisa in partes tres, quarum unam in
 doc.Save("docaddhtml.pdf");
 ```
 
-![docaddhtml.pdf](../../../images/pdf/docaddhtml.pdf.png)  
+![docaddhtml.pdf](../../../images/pdf/docaddhtml.pdf.png)\
 docaddhtml.pdf
 
 Also see example code in: [ABCpdf Tagged Text Example](../../../4-examples/02-texttagged.md), [ABCpdf Multistyle Example](../../../4-examples/03-multistyled.md), [XTextStyle AutoTag Property](../../xtextstyle/2-properties/autotag.md), [XTextStyle Kerning Property](../../xtextstyle/2-properties/kerning.md), [CustomFont Embed Function](../../../8-abcpdf.operations/r-customfont/1-methods/02-embed.md).

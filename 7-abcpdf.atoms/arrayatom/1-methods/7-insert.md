@@ -4,16 +4,18 @@ Inserts an Atom into the array at the specified position.
 
 ## Syntax
 
-*C#*
+```csharp
+void Insert(int index, Atom value)
+```
 
-`void Insert(int index, `[`Atom`](../../1-atom/index.md)` value)`
+Types: [Atom](../../1-atom/index.md)
 
-⚠ `may throw ArgumentOutOfRangeException()`
+Throws: ArgumentOutOfRangeException.
 
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | index | The zero-based index at which value should be inserted. |
 | value | The Atom to insert into the array. |
 

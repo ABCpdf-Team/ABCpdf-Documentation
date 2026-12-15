@@ -6,10 +6,8 @@ Note: rendering is only available under the ABCpdf Professional License.
 
 Rendering is initiated by using the [Save](1-methods/save.md) method. Properties of this object allow finer control over the way that rendering is performed.
 
-```
-System.Object
-    WebSupergoo.ABCpdf14.XRendering
-```
+- System.Object
+  - **WebSupergoo.ABCpdf14.XRendering**
 
 ## Methods
 

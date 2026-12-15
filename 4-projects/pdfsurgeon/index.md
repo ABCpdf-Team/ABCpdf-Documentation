@@ -14,5 +14,5 @@ The object list shows the ID, type and key details of each object. From the cont
 
 There are views for items such as bookmarks, fields, signatures, fonts, color spaces and annotations, and for any scripts and actions in a document. So it is also useful for working out why a PDF will not display properly or for finding embedded JavaScript.
 
-![Screenshot of PDFSurgeon](../../images/contentextract.gif)  
+![Screenshot of PDFSurgeon](../../images/contentextract.gif)\
 Screenshot of PDFSurgeon

@@ -4,14 +4,16 @@ Create an ArrayAtom of StringAtoms from a list of strings.
 
 ## Syntax
 
-*C#*
+```csharp
+static ArrayAtom FromStrings(IList<string> items)
+```
 
-`static `[`ArrayAtom`](../index.md)` FromStrings(IList<string> items)`
+Types: [ArrayAtom](../index.md)
 
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | items | The list of strings. |
 | return | The resulting ArrayAtom. |
 

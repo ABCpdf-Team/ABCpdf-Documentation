@@ -4,16 +4,18 @@ Create an XColor from an ArrayAtom of NumAtoms containing PDF color values.
 
 ## Syntax
 
-*C#*
+```csharp
+static XColor FromArrayAtom(ArrayAtom array)
+```
 
-`static `[`XColor`](../index.md)` FromArrayAtom(`[`ArrayAtom`](../../../7-abcpdf.atoms/arrayatom/index.md)` array)`
+Types: [XColor](../index.md), [ArrayAtom](../../../7-abcpdf.atoms/arrayatom/index.md)
 
-⚠ `may throw Exception()`
+Throws: Exception.
 
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | array | The ArrayAtom containing the components of the color. |
 | return | The resulting XColor. |
 

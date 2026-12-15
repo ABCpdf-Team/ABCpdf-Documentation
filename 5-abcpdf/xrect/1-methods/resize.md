@@ -12,7 +12,7 @@ void Resize(double w, double h, Corner pin)
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | w | The new width. |
 | h | The new height. |
 | pin | The corner to pin. |
@@ -38,7 +38,7 @@ Response.Write($"Pos. = {rc}");
 
 Produces the following output.
 
-```
+```text
 Rect = 20 20 220 120
 Pos. = 20 20 70 170
 ```

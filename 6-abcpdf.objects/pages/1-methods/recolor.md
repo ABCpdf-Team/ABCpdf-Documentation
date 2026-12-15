@@ -4,17 +4,19 @@ Converts the pages from one color space to another.
 
 ## Syntax
 
-*C#*
+```csharp
+void Recolor(ColorSpace newSpace, bool convertAnnotations)
+void Recolor(ColorSpace newSpace, bool convertAnnotations, out PixMap[] recoloredPixMaps)
+```
 
-`void Recolor(`[`ColorSpace`](../../colorspace/index.md)` newSpace, bool convertAnnotations)`  
-`void Recolor(`[`ColorSpace`](../../colorspace/index.md)` newSpace, bool convertAnnotations, out `[`PixMap`](../../pixmap/index.md)`[] recoloredPixMaps)`
+Types: [ColorSpace](../../colorspace/index.md), [PixMap](../../pixmap/index.md)
 
-⚠ `may throw Exception()`
+Throws: Exception.
 
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | newSpace | The destination color space. |
 | convertAnnotations | Whether to convert the color space of annotation appearance streams. |
 | recoloredPixMaps | All the PixMaps which were recolored as a result of the call. |

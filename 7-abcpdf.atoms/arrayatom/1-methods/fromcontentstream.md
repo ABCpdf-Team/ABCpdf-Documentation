@@ -4,16 +4,18 @@ Create an array of Atoms from a byte array containing a sequence of PDF objects
 
 ## Syntax
 
-*C#*
+```csharp
+static ArrayAtom FromContentStream(string value)
+static ArrayAtom FromContentStream(byte[] value)
+static ArrayAtom FromContentStream(byte[] value, out IList<int> offsets)
+```
 
-`static `[`ArrayAtom`](../index.md)` FromContentStream(string value)`  
-`static `[`ArrayAtom`](../index.md)` FromContentStream(byte[] value)`  
-`static ArrayAtom FromContentStream(byte[] value, out IList<int> offsets)`
+Types: [ArrayAtom](../index.md)
 
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | value | A string or a chunk of data holding the sequence of atoms. |
 | offsets | The byte offsets in the data for the start each of atom in the returned array. |
 | return | An ArrayAtom holding the atoms in the content stream. |
@@ -89,5 +91,5 @@ using (var doc = new Doc()) {
 }
 ```
 
-![PageContents.pdf](../../../images/pdf/PageContents.pdf.png)  
+![PageContents.pdf](../../../images/pdf/PageContents.pdf.png)\
 PageContents.pdf

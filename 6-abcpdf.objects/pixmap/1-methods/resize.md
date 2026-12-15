@@ -10,14 +10,12 @@ void Resize(int width, int height, Interpolation interpolation)
 void Resize(int width, int height, Interpolation interpolation, bool allowDepthChange)
 ```
 
-*C#*
-
-⚠ `may throw Exception()`
+Throws: Exception.
 
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | width | The destination width for the image. |
 | height | The destination height for the image. |
 | interpolation | The type of interpolation to be used when resizing the image. The default value is Auto. |
@@ -67,8 +65,8 @@ foreach (IndirectObject io in doc.ObjectSoup) {
 doc.Save("pixmapresize.pdf");
 ```
 
-![spaceshuttle.pdf \[page 1\]](../../../images/pdf/shuttle_p1.png)  
+![spaceshuttle.pdf \[page 1\]](../../../images/pdf/shuttle_p1.png)\
 spaceshuttle.pdf \[page 1\]
 
-![pixmapresize.pdf \[page 1\]](../../../images/pdf/pixmapresize.pdf.png)  
+![pixmapresize.pdf \[page 1\]](../../../images/pdf/pixmapresize.pdf.png)\
 pixmapresize.pdf \[page 1\]

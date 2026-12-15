@@ -4,14 +4,16 @@ Encode text into a PDF name.
 
 ## Syntax
 
-*C#*
+```csharp
+static string Encode(string value)
+```
 
-`static string Encode(`[`string`](../index.md)` value)`
+Types: [string](../index.md)
 
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | value | The text to convert. |
 | returns | The string representation. |
 

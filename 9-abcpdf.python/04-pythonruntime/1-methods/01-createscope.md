@@ -4,14 +4,16 @@ Creates a scope for running Python code.
 
 ## Syntax
 
-*C#*
+```csharp
+PythonScope CreateScope(string name = null)
+```
 
-[`PythonScope`](../../06-pythonscope/index.md)` CreateScope(string name = null)`
+Types: [PythonScope](../../06-pythonscope/index.md)
 
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | name | The name of the scope. |
 | return | A Python scope. |
 

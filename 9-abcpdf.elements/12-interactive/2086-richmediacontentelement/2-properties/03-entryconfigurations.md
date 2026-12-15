@@ -2,7 +2,7 @@
 
 | Type | Default Value | Read Only | Description |
 | --- | --- | --- | --- |
-| [`ArrayElement`](../../../01-base/0001-arrayelement_t_/index.md)`<`[`RichMediaConfigElement`](../../2088-richmediaconfigelement/index.md)`>` | null | No | Represents the "Configurations" entry of the richmediacontent dictionary object. |
+| [`ArrayElement`](../../../01-base/0001-arrayelement_t_/index.md)<[`RichMediaConfigElement`](../../2088-richmediaconfigelement/index.md)> | null | No | Represents the "Configurations" entry of the richmediacontent dictionary object. |
 
 ## Notes
 

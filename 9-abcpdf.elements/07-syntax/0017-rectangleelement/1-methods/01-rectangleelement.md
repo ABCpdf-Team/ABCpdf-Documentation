@@ -4,17 +4,19 @@ Create a new [RectangleElement](../index.md).
 
 ## Syntax
 
-*C#*
+```csharp
+RectangleElement()
+RectangleElement(Atom atom, IndirectObject host)
+RectangleElement(IndirectObject obj)
+RectangleElement(Element relation, CreationOptions options = CreationOptions.Default)
+```
 
-[`RectangleElement`](../index.md)`()`  
-[`RectangleElement`](../index.md)`(Atom atom, IndirectObject host)`  
-[`RectangleElement`](../index.md)`(IndirectObject obj)`  
-[`RectangleElement`](../index.md)`(`[`Element`](../../../01-base/1086-element/index.md)` relation, CreationOptions options = CreationOptions.Default)`
+Types: [RectangleElement](../index.md), [Element](../../../01-base/1086-element/index.md)
 
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | atom | The Atom to be assigned to this [Element](../../../01-base/1086-element/index.md). |
 | host | An IndirectObject. This can be any IndirectObject from the Soup but ideally should be one closely associated with the Atom. |
 | obj | The IndirectObject to be assigned to this [Element](../../../01-base/1086-element/index.md). |
@@ -45,18 +47,30 @@ The CreationOptions enumeration may take the following values:
 
 This code snippet is taken from Annotations.cs line 106 in the Annotations example project.
 
-[`AnnotationElement.EntryRect`](../../../12-interactive/1391-annotationelement/2-properties/03-entryrect.md)` = new `[`RectangleElement`](../index.md)`(ArrayAtom.FromXRect(value), AnnotationElement.Host);`
+```csharp
+AnnotationElement.EntryRect = new RectangleElement(ArrayAtom.FromXRect(value), AnnotationElement.Host);
+```
+
+Types: [AnnotationElement.EntryRect](../../../12-interactive/1391-annotationelement/2-properties/03-entryrect.md), [RectangleElement](../index.md)
 
 This code snippet is taken from Annotations.cs line 1209 in the Annotations example project.
 
-[`WidgetAnnotationElement`](../../../12-interactive/1416-widgetannotationelement/index.md)` annot = WidgetElement;`  
-`annot.EntryRect = new `[`RectangleElement`](../index.md)`(ArrayAtom.FromXRect(new XRect(rect)), annot.Host);`
+```csharp
+WidgetAnnotationElement annot = WidgetElement;
+annot.EntryRect = new RectangleElement(ArrayAtom.FromXRect(new XRect(rect)), annot.Host);
+```
+
+Types: [WidgetAnnotationElement](../../../12-interactive/1416-widgetannotationelement/index.md), [RectangleElement](../index.md)
 
 This code snippet is taken from Annotations.cs line 1546 in the Annotations example project.
 
-[`CircleAnnotationElement`](../../../12-interactive/1409-circleannotationelement/index.md)` annot = new `[`CircleAnnotationElement`](../../../12-interactive/1409-circleannotationelement/index.md)`(AnnotationElement.Object);`  
-`annot.EntrySubtype = "Circle";`  
-`annot.EntryRect = new `[`RectangleElement`](../index.md)`(ArrayAtom.FromXRect(new XRect(rect)), annot.Host);`  
-`annot.EntryC = Array.ConvertAll(borderColor.Split(new char[] { ' ' }), s => double.Parse(s, NumberFormatInfo.InvariantInfo) / 255.0);`  
-`annot.EntryIC = Array.ConvertAll(fillColor.Split(new char[] { ' ' }), s => double.Parse(s, NumberFormatInfo.InvariantInfo) / 255.0);`  
-[`AnnotationElement`](../../../12-interactive/1391-annotationelement/index.md)` = annot;`
+```csharp
+CircleAnnotationElement annot = new CircleAnnotationElement(AnnotationElement.Object);
+annot.EntrySubtype = "Circle";
+annot.EntryRect = new RectangleElement(ArrayAtom.FromXRect(new XRect(rect)), annot.Host);
+annot.EntryC = Array.ConvertAll(borderColor.Split(new char[] { ' ' }), s => double.Parse(s, NumberFormatInfo.InvariantInfo) / 255.0);
+annot.EntryIC = Array.ConvertAll(fillColor.Split(new char[] { ' ' }), s => double.Parse(s, NumberFormatInfo.InvariantInfo) / 255.0);
+AnnotationElement = annot;
+```
+
+Types: [CircleAnnotationElement](../../../12-interactive/1409-circleannotationelement/index.md), [RectangleElement](../index.md), [AnnotationElement](../../../12-interactive/1391-annotationelement/index.md)

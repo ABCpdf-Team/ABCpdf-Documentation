@@ -20,16 +20,17 @@ The ID entry holds a two-element array of byte strings. The first element is set
 
 The XRefStm entry, present only in hybrid-reference files, gives the byte offset of a cross-reference stream that covers the same revision. This allows PDF 1.5 readers to use the stream while older readers use the table.
 
-`System.Object`  
-`    `[`WebSupergoo.ABCpdf14.Elements.Element`](../../01-base/1086-element/index.md)  
-`       WebSupergoo.ABCpdf14.Elements.FileTrailerElement`
+- System.Object
+  - [WebSupergoo.ABCpdf14.Elements.Element](../../01-base/1086-element/index.md)
+    - **WebSupergoo.ABCpdf14.Elements.FileTrailerElement**
 
 ## Methods
 
 | Method | Description |
 | --- | --- |
 | [FileTrailerElement](1-methods/01-filetrailerelement.md) | Create a new FileTrailerElement. |
-|  | [inherited methods...](../../01-base/1086-element/index.md) |
+
+Inherited methods: [Element](../../01-base/1086-element/index.md).
 
 ## Properties
 
@@ -42,4 +43,5 @@ The XRefStm entry, present only in hybrid-reference files, gives the byte offset
 | [EntryInfo](2-properties/05-entryinfo.md) | Represents the "Info" entry of the file trailer dictionary object. |
 | [EntryID](2-properties/06-entryid.md) | Represents the "ID" entry of the file trailer dictionary object. |
 | [EntryXRefStm](2-properties/07-entryxrefstm.md) | Represents the "XRefStm" entry of the file trailer dictionary object. |
-|  | [inherited properties...](../../01-base/1086-element/index.md) |
+
+Inherited properties: [Element](../../01-base/1086-element/index.md).

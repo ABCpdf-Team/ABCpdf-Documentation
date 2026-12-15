@@ -4,14 +4,16 @@ XReadOptions Constructor.
 
 ## Syntax
 
-*C#*
+```csharp
+XReadOptions()
+```
 
-[`XReadOptions`](../index.md)`()`
+Types: [XReadOptions](../index.md)
 
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | none |  |
 
 ## Notes

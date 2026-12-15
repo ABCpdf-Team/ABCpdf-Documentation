@@ -4,14 +4,16 @@ Gets the export values for this field.
 
 ## Syntax
 
-*C#*
+```csharp
+string[] GetExportValues()
+```
 
-[`string`](../index.md)`[] GetExportValues()`
+Types: [string](../index.md)
 
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | return | An array of strings - one for each option. The size of the array is always equal to the number of [Options](../2-properties/options.md). |
 
 ## Notes

@@ -11,7 +11,7 @@ bool EnableApplicationReuse(ImportApplicationType app, bool reuse)
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | app | The import [application](../2-properties/application.md). |
 | reuse | Whether the application process is to be reused. |
 | return | Whether the reuse status of the application has been changed. |

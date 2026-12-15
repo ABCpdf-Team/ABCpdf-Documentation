@@ -4,14 +4,16 @@ Creates a deep copy of the current XReadOptions.
 
 ## Syntax
 
-*C#*
+```csharp
+XReadOptions Clone()
+```
 
-[`XReadOptions`](../index.md)` Clone()`
+Types: [XReadOptions](../index.md)
 
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | return | The newly created copy. |
 
 ## Notes

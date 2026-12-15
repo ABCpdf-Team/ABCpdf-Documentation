@@ -4,12 +4,10 @@ Provides data for the [ProcessingObject](../1-operation/3-events/1-processingobj
 
 This class inherits from the CancelEventArgs class to allow processing of the operation to be cancelled.
 
-```
-System.Object
-   System.EventArgs
-      System.ComponentModel.CancelEventArgs
-          WebSupergoo.ABCpdf14.Operations.ProcessingObjectEventArgs
-```
+- System.Object
+  - System.EventArgs
+    - System.ComponentModel.CancelEventArgs
+      - **WebSupergoo.ABCpdf14.Operations.ProcessingObjectEventArgs**
 
 ## Methods
 

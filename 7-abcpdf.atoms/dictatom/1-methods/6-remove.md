@@ -11,7 +11,7 @@ void Remove(string key)
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | key | The name of the element to be removed. |
 
 ## Notes

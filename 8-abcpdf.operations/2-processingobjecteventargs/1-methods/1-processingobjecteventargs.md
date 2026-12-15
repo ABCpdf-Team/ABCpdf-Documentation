@@ -12,7 +12,7 @@ ProcessingObjectEventArgs(IndirectObject obj, ProcessingInfo info)
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | obj | The IndirectObject which is about to be processed. |
 | info | The ProcessingInfo containing related information. |
 

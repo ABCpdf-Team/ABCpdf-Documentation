@@ -4,14 +4,16 @@ Transcodes and reloads the IndirectObject
 
 ## Syntax
 
-*C#*
+```csharp
+IndirectObject Transcode()
+```
 
-[`IndirectObject`](../index.md)` Transcode()`
+Types: [IndirectObject](../index.md)
 
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | return | An appropriate subclass of IndirectObject. |
 
 ## Notes

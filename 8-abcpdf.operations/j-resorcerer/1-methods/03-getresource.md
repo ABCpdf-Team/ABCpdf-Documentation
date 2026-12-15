@@ -4,15 +4,17 @@ Gets a resource from the resources dictionary.
 
 ## Syntax
 
-*C#*
+```csharp
+AtomAndObject GetResource(IndirectObject owner, ResourceType type, string name)
+AtomAndObject GetResource(IEnumerable<IndirectObject> callChain, ResourceType type, string name)
+```
 
-[`AtomAndObject`](../../j-atomandobject/index.md)` GetResource(`[`IndirectObject`](../../../6-abcpdf.objects/1-indirectobject/index.md)` owner, ResourceType type, string name)`  
-[`AtomAndObject`](../../j-atomandobject/index.md)` GetResource(IEnumerable<`[`IndirectObject`](../../../6-abcpdf.objects/1-indirectobject/index.md)`> callChain, ResourceType type, string name)`
+Types: [AtomAndObject](../../j-atomandobject/index.md), [IndirectObject](../../../6-abcpdf.objects/1-indirectobject/index.md)
 
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | owner | The owner of the stream - either a Page or Form XObject. |
 | callChain | From the Page or Form XObject using the resource, out to the Page it is drawn on. |
 | type | The type of resource. For example this might be "Font". |

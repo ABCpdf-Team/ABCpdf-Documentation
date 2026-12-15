@@ -4,17 +4,19 @@ Create a new [WidgetAnnotationElement](../index.md).
 
 ## Syntax
 
-*C#*
+```csharp
+WidgetAnnotationElement()
+WidgetAnnotationElement(Atom atom, IndirectObject host)
+WidgetAnnotationElement(IndirectObject obj)
+WidgetAnnotationElement(Element relation, CreationOptions options = CreationOptions.Default)
+```
 
-[`WidgetAnnotationElement`](../index.md)`()`  
-[`WidgetAnnotationElement`](../index.md)`(Atom atom, IndirectObject host)`  
-[`WidgetAnnotationElement`](../index.md)`(IndirectObject obj)`  
-[`WidgetAnnotationElement`](../index.md)`(`[`Element`](../../../01-base/1086-element/index.md)` relation, CreationOptions options = CreationOptions.Default)`
+Types: [WidgetAnnotationElement](../index.md), [Element](../../../01-base/1086-element/index.md)
 
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | atom | The Atom to be assigned to this [Element](../../../01-base/1086-element/index.md). |
 | host | An IndirectObject. This can be any IndirectObject from the Soup but ideally should be one closely associated with the Atom. |
 | obj | The IndirectObject to be assigned to this [Element](../../../01-base/1086-element/index.md). |
@@ -45,12 +47,20 @@ The CreationOptions enumeration may take the following values:
 
 This code snippet is taken from Annotations.cs line 1164 in the Annotations example project.
 
-[`WidgetAnnotationElement`](../index.md)` annot = new `[`WidgetAnnotationElement`](../index.md)`(AnnotationElement.Object);`  
-`annot.EntrySubtype = "Widget";`  
-[`AnnotationElement`](../../1391-annotationelement/index.md)` = annot;`
+```csharp
+WidgetAnnotationElement annot = new WidgetAnnotationElement(AnnotationElement.Object);
+annot.EntrySubtype = "Widget";
+AnnotationElement = annot;
+```
+
+Types: [WidgetAnnotationElement](../index.md), [AnnotationElement](../../1391-annotationelement/index.md)
 
 This code snippet is taken from Annotations.cs line 1171 in the Annotations example project.
 
-[`WidgetAnnotationElement`](../index.md)` annot = new `[`WidgetAnnotationElement`](../index.md)`(AnnotationElement.Object);`  
-`annot.EntrySubtype = "Widget";`  
-[`AnnotationElement`](../../1391-annotationelement/index.md)` = annot;`
+```csharp
+WidgetAnnotationElement annot = new WidgetAnnotationElement(AnnotationElement.Object);
+annot.EntrySubtype = "Widget";
+AnnotationElement = annot;
+```
+
+Types: [WidgetAnnotationElement](../index.md), [AnnotationElement](../../1391-annotationelement/index.md)

@@ -27,5 +27,5 @@ int id = doc.AddImageUrl("https://www.nasa.gov/forms/submit-a-question-for-nasa/
 doc.Save("HtmlOptionsAddForms.pdf");
 ```
 
-![HtmlOptionsAddForms.pdf](../../../images/pdf/HtmlOptionsAddForms.pdf.png)  
+![HtmlOptionsAddForms.pdf](../../../images/pdf/HtmlOptionsAddForms.pdf.png)\
 HtmlOptionsAddForms.pdf

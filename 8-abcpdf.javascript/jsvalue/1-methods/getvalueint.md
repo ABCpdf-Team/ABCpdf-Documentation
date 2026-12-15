@@ -8,14 +8,12 @@ Gets the Int32 value of this value converted to number using the standard JavaSc
 int GetValueInt()
 ```
 
-*C#*
-
-⚠ `may throw Exception()`
+Throws: Exception.
 
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | return | The Int32 value of the converted value. |
 
 ## Notes

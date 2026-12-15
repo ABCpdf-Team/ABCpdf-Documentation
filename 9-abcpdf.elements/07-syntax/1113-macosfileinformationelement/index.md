@@ -10,16 +10,17 @@ The Creator entry holds the four-character application creator code. The ResFork
 
 These entries are preserved for compatibility with documents created on classic MacOS systems. They have no functional meaning on modern operating systems but allow round-tripping through PDF without losing MacOS-specific metadata.
 
-`System.Object`  
-`    `[`WebSupergoo.ABCpdf14.Elements.Element`](../../01-base/1086-element/index.md)  
-`       WebSupergoo.ABCpdf14.Elements.MacOSFileInformationElement`
+- System.Object
+  - [WebSupergoo.ABCpdf14.Elements.Element](../../01-base/1086-element/index.md)
+    - **WebSupergoo.ABCpdf14.Elements.MacOSFileInformationElement**
 
 ## Methods
 
 | Method | Description |
 | --- | --- |
 | [MacOSFileInformationElement](1-methods/01-macosfileinformationelement.md) | Create a new MacOSFileInformationElement. |
-|  | [inherited methods...](../../01-base/1086-element/index.md) |
+
+Inherited methods: [Element](../../01-base/1086-element/index.md).
 
 ## Properties
 
@@ -28,4 +29,5 @@ These entries are preserved for compatibility with documents created on classic 
 | [EntrySubtype](2-properties/01-entrysubtype.md) | Represents the "Subtype" entry of the mac os file information dictionary object. |
 | [EntryCreator](2-properties/02-entrycreator.md) | Represents the "Creator" entry of the mac os file information dictionary object. |
 | [EntryResFork](2-properties/03-entryresfork.md) | Represents the "ResFork" entry of the mac os file information dictionary object. |
-|  | [inherited properties...](../../01-base/1086-element/index.md) |
+
+Inherited properties: [Element](../../01-base/1086-element/index.md).

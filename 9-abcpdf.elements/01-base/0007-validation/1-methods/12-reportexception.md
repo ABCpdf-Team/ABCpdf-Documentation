@@ -4,14 +4,16 @@ Called to report an Exception that was thrown during validation.
 
 ## Syntax
 
-*C#*
+```csharp
+virtual void ReportException(Element element, Exception ex)
+```
 
-`virtual void ReportException(`[`Element`](../../1086-element/index.md)` element, Exception ex)`
+Types: [Element](../../1086-element/index.md)
 
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | element | The [Element](../../1086-element/index.md) which was being processed. |
 | ex | The Exception which was thrown. |
 

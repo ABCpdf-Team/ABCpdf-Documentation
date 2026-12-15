@@ -8,10 +8,10 @@ This class represents the type 3 font dictionary. This is definitively detailed 
 
 This class is always an indirect object because it inherits from FontElement which is always an indirect object.
 
-`System.Object`  
-`    `[`WebSupergoo.ABCpdf14.Elements.Element`](../../01-base/1086-element/index.md)  
-`       `[`WebSupergoo.ABCpdf14.Elements.FontElement`](../1262-fontelement/index.md)  
-`          WebSupergoo.ABCpdf14.Elements.Type3FontElement`
+- System.Object
+  - [WebSupergoo.ABCpdf14.Elements.Element](../../01-base/1086-element/index.md)
+    - [WebSupergoo.ABCpdf14.Elements.FontElement](../1262-fontelement/index.md)
+      - **WebSupergoo.ABCpdf14.Elements.Type3FontElement**
 
 A type 3 font differs from all other font types in that the glyph shapes are defined by PDF content streams stored directly in the file, rather than by an embedded font program. Each glyph is a named content stream in the CharProcs dictionary.
 
@@ -30,7 +30,8 @@ Type3 fonts are device-dependent because the glyph streams are rendered in user 
 | Method | Description |
 | --- | --- |
 | [Type3FontElement](1-methods/01-type3fontelement.md) | Create a new Type3FontElement. |
-|  | [inherited methods...](../1262-fontelement/index.md) |
+
+Inherited methods: [FontElement](../1262-fontelement/index.md).
 
 ## Properties
 
@@ -48,4 +49,5 @@ Type3 fonts are device-dependent because the glyph streams are rendered in user 
 | [EntryFontDescriptor](2-properties/10-entryfontdescriptor.md) | Represents the "FontDescriptor" entry of the type 3 font dictionary object. |
 | [EntryResources](2-properties/11-entryresources.md) | Represents the "Resources" entry of the type 3 font dictionary object. |
 | [EntryToUnicode](2-properties/12-entrytounicode.md) | Represents the "ToUnicode" entry of the type 3 font dictionary object. |
-|  | [inherited properties...](../1262-fontelement/index.md) |
+
+Inherited properties: [FontElement](../1262-fontelement/index.md).

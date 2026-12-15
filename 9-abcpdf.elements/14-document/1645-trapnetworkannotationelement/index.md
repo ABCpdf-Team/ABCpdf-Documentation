@@ -16,17 +16,18 @@ The LastModified entry records when the trap network was last generated. Compari
 
 The Version entry identifies the trap network version. The AnnotStates entry records the state of all annotations at trap time, as annotation appearances may affect the trapping. The FontFauxing entry lists fonts that had synthetic bold or italic applied.
 
-`System.Object`  
-`    `[`WebSupergoo.ABCpdf14.Elements.Element`](../../01-base/1086-element/index.md)  
-`       `[`WebSupergoo.ABCpdf14.Elements.AnnotationElement`](../../12-interactive/1391-annotationelement/index.md)  
-`          WebSupergoo.ABCpdf14.Elements.TrapNetworkAnnotationElement`
+- System.Object
+  - [WebSupergoo.ABCpdf14.Elements.Element](../../01-base/1086-element/index.md)
+    - [WebSupergoo.ABCpdf14.Elements.AnnotationElement](../../12-interactive/1391-annotationelement/index.md)
+      - **WebSupergoo.ABCpdf14.Elements.TrapNetworkAnnotationElement**
 
 ## Methods
 
 | Method | Description |
 | --- | --- |
 | [TrapNetworkAnnotationElement](1-methods/01-trapnetworkannotationelement.md) | Create a new TrapNetworkAnnotationElement. |
-|  | [inherited methods...](../../12-interactive/1391-annotationelement/index.md) |
+
+Inherited methods: [AnnotationElement](../../12-interactive/1391-annotationelement/index.md).
 
 ## Properties
 
@@ -36,4 +37,5 @@ The Version entry identifies the trap network version. The AnnotStates entry rec
 | [EntryVersion](2-properties/02-entryversion.md) | Represents the "Version" entry of the trap network annotation object. |
 | [EntryAnnotStates](2-properties/03-entryannotstates.md) | Represents the "AnnotStates" entry of the trap network annotation object. |
 | [EntryFontFauxing](2-properties/04-entryfontfauxing.md) | Represents the "FontFauxing" entry of the trap network annotation object. |
-|  | [inherited properties...](../../12-interactive/1391-annotationelement/index.md) |
+
+Inherited properties: [AnnotationElement](../../12-interactive/1391-annotationelement/index.md).

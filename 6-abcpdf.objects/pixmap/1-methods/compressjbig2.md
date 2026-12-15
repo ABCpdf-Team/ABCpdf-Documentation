@@ -8,14 +8,12 @@ Compresses the image using JBIG2 compression.
 void CompressJbig2()
 ```
 
-*C#*
-
-⚠ `may throw Exception()`
+Throws: Exception.
 
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | none |  |
 
 ## Notes

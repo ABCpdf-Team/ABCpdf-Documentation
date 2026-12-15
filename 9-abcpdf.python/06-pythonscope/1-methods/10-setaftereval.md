@@ -4,18 +4,22 @@ Evaluates a Python expression and assigns its value to a variable.
 
 ## Syntax
 
-*C#*
+```csharp
+void SetAfterEval(string name, string expr, PythonScope evalScope = null, in PythonRunOptions options = new())
+```
 
-`void SetAfterEval(string name, string expr, `[`PythonScope`](../index.md)` evalScope = null, in `[`PythonRunOptions`](../../05-pythonrunoptions/index.md)` options = new())`
+Types: [PythonScope](../index.md), [PythonRunOptions](../../05-pythonrunoptions/index.md)
 
-⚠ `ObjectDisposedException: Thrown when this PythonScope has been disposed of.`  
-⚠ `ArgumentNullException: Thrown when name is null.`  
-⚠ `ArgumentException: Thrown when name is not a valid Python identifier.`
+Throws:
+
+- ObjectDisposedException: Thrown when this PythonScope has been disposed of.
+- ArgumentNullException: Thrown when name is null.
+- ArgumentException: Thrown when name is not a valid Python identifier.
 
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | name | The name of the variable. |
 | expr | A Python expression. |
 | evalScope | A scope where expr is evaluated. The current [PythonScope](../index.md) is used if it is null. |

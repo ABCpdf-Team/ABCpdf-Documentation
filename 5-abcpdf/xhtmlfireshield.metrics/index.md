@@ -2,15 +2,13 @@
 
 Metrics associated with the process at the end of the last conversion.
 
-```
-System.Object
-    WebSupergoo.ABCpdf14.XHtmlFireShield.Metrics
-```
+- System.Object
+  - **WebSupergoo.ABCpdf14.XHtmlFireShield.Metrics**
 
 ## Methods
 
 | Method | Description |
-| :---: | --- |
+| --- | --- |
 
 ## Properties
 

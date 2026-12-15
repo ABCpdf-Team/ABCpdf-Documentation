@@ -2,14 +2,10 @@
 
 A Unicode scalar value.
 
-```
-System.Object
-   WebSupergoo.ABCpdf14.XRune
-```
+- System.Object
+  - **WebSupergoo.ABCpdf14.XRune**
 
-```
-Implements: IComparable, IComparable<XRune>, IEquatable<XRune>
-```
+Implements: IComparable, IComparable\<XRune>, IEquatable\<XRune>
 
 ## Methods
 

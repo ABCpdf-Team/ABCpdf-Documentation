@@ -2,14 +2,10 @@
 
 Abstract Name or Number Tree Base Class.
 
-```
-System.Object
-    WebSupergoo.ABCpdf14.Elements.NameOrNumberTree<TKey, TVal>
-```
+- System.Object
+  - **WebSupergoo.ABCpdf14.Elements.NameOrNumberTree\<TKey, TVal>**
 
-```
-Implements: IDictionary<TKey, TVal>, System.Collections.IDictionary
-```
+Implements: IDictionary\<TKey, TVal>, System.Collections.IDictionary
 
 ## Methods
 

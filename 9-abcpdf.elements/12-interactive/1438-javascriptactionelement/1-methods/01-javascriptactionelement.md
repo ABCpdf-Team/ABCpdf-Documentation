@@ -4,17 +4,19 @@ Create a new [JavaScriptActionElement](../index.md).
 
 ## Syntax
 
-*C#*
+```csharp
+JavaScriptActionElement()
+JavaScriptActionElement(Atom atom, IndirectObject host)
+JavaScriptActionElement(IndirectObject obj)
+JavaScriptActionElement(Element relation, CreationOptions options = CreationOptions.Default)
+```
 
-[`JavaScriptActionElement`](../index.md)`()`  
-[`JavaScriptActionElement`](../index.md)`(Atom atom, IndirectObject host)`  
-[`JavaScriptActionElement`](../index.md)`(IndirectObject obj)`  
-[`JavaScriptActionElement`](../index.md)`(`[`Element`](../../../01-base/1086-element/index.md)` relation, CreationOptions options = CreationOptions.Default)`
+Types: [JavaScriptActionElement](../index.md), [Element](../../../01-base/1086-element/index.md)
 
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | atom | The Atom to be assigned to this [Element](../../../01-base/1086-element/index.md). |
 | host | An IndirectObject. This can be any IndirectObject from the Soup but ideally should be one closely associated with the Atom. |
 | obj | The IndirectObject to be assigned to this [Element](../../../01-base/1086-element/index.md). |
@@ -45,27 +47,35 @@ The CreationOptions enumeration may take the following values:
 
 This code snippet is taken from NameTree.cs line 115 in the Annotations example project.
 
-[`CatalogElement`](../../../07-syntax/1081-catalogelement/index.md)` cat = new `[`CatalogElement`](../../../07-syntax/1081-catalogelement/index.md)`(doc.ObjectSoup.Catalog);`  
-`if (cat.EntryNames == null)`  
-`  cat.EntryNames = new `[`NameDictionaryElement`](../../../07-syntax/1088-namedictionaryelement/index.md)`(cat);`  
-`if (cat.EntryNames.EntryJavaScript == null) {`  
-`  cat.EntryNames.EntryJavaScript = new `[`NameTreeNodeElement`](../../../07-syntax/1097-nametreenodeelement_t_/index.md)`<`[`JavaScriptActionElement`](../index.md)`>(cat);`  
-`  cat.EntryNames.EntryJavaScript.EntryNames = new `[`ArrayElement`](../../../01-base/0001-arrayelement_t_/index.md)`<`[`Element`](../../../01-base/1086-element/index.md)`>(cat);`  
-`}`  
-`Root = cat.EntryNames.EntryJavaScript;`
+```csharp
+CatalogElement cat = new CatalogElement(doc.ObjectSoup.Catalog);
+if (cat.EntryNames == null)
+  cat.EntryNames = new NameDictionaryElement(cat);
+if (cat.EntryNames.EntryJavaScript == null) {
+  cat.EntryNames.EntryJavaScript = new NameTreeNodeElement<JavaScriptActionElement>(cat);
+  cat.EntryNames.EntryJavaScript.EntryNames = new ArrayElement<Element>(cat);
+}
+Root = cat.EntryNames.EntryJavaScript;
+```
+
+Types: [CatalogElement](../../../07-syntax/1081-catalogelement/index.md), [NameDictionaryElement](../../../07-syntax/1088-namedictionaryelement/index.md), [NameTreeNodeElement](../../../07-syntax/1097-nametreenodeelement_t_/index.md), [JavaScriptActionElement](../index.md), [ArrayElement](../../../01-base/0001-arrayelement_t_/index.md), [Element](../../../01-base/1086-element/index.md)
 
 This code snippet is taken from NameTree.cs line 137 in the Annotations example project.
 
-[`JavaScriptActionElement`](../index.md)` action = new `[`JavaScriptActionElement`](../index.md)`(Root);`  
-`action.EntryType = "Action";`  
-`action.EntryS = "JavaScript";`  
-`if (!useStream)`  
-`  action.EntryJS = new `[`Element`](../../../01-base/1086-element/index.md)`(new StringAtom(script), action.Host);`  
-`else {`  
-`  StreamObject stream = new StreamObject(action.Host.Soup);`  
-`  stream.SetText(script);`  
-`  if (stream.Length > 64)`  
-`    stream.CompressFlate();`  
-`  action.EntryJS = new `[`Element`](../../../01-base/1086-element/index.md)`(stream);`  
-`}`  
-`Add(key, action);`
+```csharp
+JavaScriptActionElement action = new JavaScriptActionElement(Root);
+action.EntryType = "Action";
+action.EntryS = "JavaScript";
+if (!useStream)
+  action.EntryJS = new Element(new StringAtom(script), action.Host);
+else {
+  StreamObject stream = new StreamObject(action.Host.Soup);
+  stream.SetText(script);
+  if (stream.Length > 64)
+    stream.CompressFlate();
+  action.EntryJS = new Element(stream);
+}
+Add(key, action);
+```
+
+Types: [JavaScriptActionElement](../index.md), [Element](../../../01-base/1086-element/index.md)

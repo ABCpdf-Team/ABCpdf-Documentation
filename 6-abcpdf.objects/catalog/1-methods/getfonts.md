@@ -4,14 +4,16 @@ Gets all the fonts in this document.
 
 ## Syntax
 
-*C#*
+```csharp
+FontObject[] GetFonts()
+```
 
-[`FontObject`](../../fontobject/index.md)`[] GetFonts()`
+Types: [FontObject](../../fontobject/index.md)
 
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | return | All the fonts in the document. |
 
 ## Notes

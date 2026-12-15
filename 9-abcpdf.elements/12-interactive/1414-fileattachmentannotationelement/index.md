@@ -8,11 +8,11 @@ This class represents the file attachment annotation. This is definitively detai
 
 This class is always an indirect object because it inherits from MarkupAnnotationElement which is always an indirect object.
 
-`System.Object`  
-`    `[`WebSupergoo.ABCpdf14.Elements.Element`](../../01-base/1086-element/index.md)  
-`       `[`WebSupergoo.ABCpdf14.Elements.AnnotationElement`](../1391-annotationelement/index.md)  
-`          `[`WebSupergoo.ABCpdf14.Elements.MarkupAnnotationElement`](../1399-markupannotationelement/index.md)  
-`             WebSupergoo.ABCpdf14.Elements.FileAttachmentAnnotationElement`
+- System.Object
+  - [WebSupergoo.ABCpdf14.Elements.Element](../../01-base/1086-element/index.md)
+    - [WebSupergoo.ABCpdf14.Elements.AnnotationElement](../1391-annotationelement/index.md)
+      - [WebSupergoo.ABCpdf14.Elements.MarkupAnnotationElement](../1399-markupannotationelement/index.md)
+        - **WebSupergoo.ABCpdf14.Elements.FileAttachmentAnnotationElement**
 
 A file attachment annotation embeds a file at a specific page location represented by an icon. The FS entry references the embedded file specification. The Name entry selects the icon style.
 
@@ -21,7 +21,8 @@ A file attachment annotation embeds a file at a specific page location represent
 | Method | Description |
 | --- | --- |
 | [FileAttachmentAnnotationElement](1-methods/01-fileattachmentannotationelement.md) | Create a new FileAttachmentAnnotationElement. |
-|  | [inherited methods...](../1399-markupannotationelement/index.md) |
+
+Inherited methods: [MarkupAnnotationElement](../1399-markupannotationelement/index.md).
 
 ## Properties
 
@@ -30,4 +31,5 @@ A file attachment annotation embeds a file at a specific page location represent
 | [EntryFS](2-properties/01-entryfs.md) | Represents the "FS" entry of the file attachment annotation object. |
 | [EntryName](2-properties/02-entryname.md) | Represents the "Name" entry of the file attachment annotation object. |
 | [EntryIT](2-properties/03-entryit.md) | Represents the "IT" entry of the file attachment annotation object. |
-|  | [inherited properties...](../1399-markupannotationelement/index.md) |
+
+Inherited properties: [MarkupAnnotationElement](../1399-markupannotationelement/index.md).

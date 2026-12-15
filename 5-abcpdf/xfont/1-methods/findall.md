@@ -4,14 +4,16 @@ Find all the fonts currently installed on the system.
 
 ## Syntax
 
-*C#*
+```csharp
+static XFont[] FindAll()
+```
 
-`static `[`XFont`](../index.md)`[] FindAll()`
+Types: [XFont](../index.md)
 
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | return | The set of matching fonts. |
 
 ## Notes

@@ -2,7 +2,7 @@
 
 | Type | Default Value | Read Only | Description |
 | --- | --- | --- | --- |
-| [`ArrayElement`](../../../01-base/0001-arrayelement_t_/index.md)`<`[`PageObjectElement`](../../../07-syntax/1085-pageobjectelement/index.md)`>` | null | No | Represents the "Pages" entry of the separation dictionary object. |
+| [`ArrayElement`](../../../01-base/0001-arrayelement_t_/index.md)<[`PageObjectElement`](../../../07-syntax/1085-pageobjectelement/index.md)> | null | No | Represents the "Pages" entry of the separation dictionary object. |
 
 ## Notes
 

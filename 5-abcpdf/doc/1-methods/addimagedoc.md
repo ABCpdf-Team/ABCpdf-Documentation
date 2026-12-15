@@ -14,7 +14,7 @@ int AddImageDoc(Doc doc, int page, XRect rect, bool copyAnnotations, bool copyTa
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | doc | The document to be used as the source. |
 | page | The page you want drawn. Use one to indicate the first page. |
 | rect | The portion of the page you want drawn. Pass null to specify the entire page. |
@@ -107,8 +107,10 @@ dst.Save("fourup.pdf");
 
 We get the following output.
 
-|  |  |
-| --- | --- |
-| ![fourup.pdf - \[Page 1\]](../../../images/pdf/fourup.pdf.png)<br>fourup.pdf - \[Page 1\] | ![fourup.pdf - \[Page 2\]](../../../images/pdf/fourup.pdf2.png)<br>fourup.pdf - \[Page 2\] |
+![fourup.pdf - \[Page 1\]](../../../images/pdf/fourup.pdf.png)\
+fourup.pdf - \[Page 1\]
+
+![fourup.pdf - \[Page 2\]](../../../images/pdf/fourup.pdf2.png)\
+fourup.pdf - \[Page 2\]
 
 Also see example code in: [Page Rotation Property](../../../6-abcpdf.objects/page/2-properties/rotation.md).

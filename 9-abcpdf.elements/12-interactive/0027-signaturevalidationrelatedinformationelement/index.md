@@ -4,9 +4,9 @@ This class represents the signature validation-related information dictionary. T
 
 [The ISO PDF Specification, ISO 32000-2:2017 PDF 2.0; Table: 262, page 584.](https://www.iso.org/standard/63534.html)
 
-`System.Object`  
-`    `[`WebSupergoo.ABCpdf14.Elements.Element`](../../01-base/1086-element/index.md)  
-`       WebSupergoo.ABCpdf14.Elements.SignatureValidationRelatedInformationElement`
+- System.Object
+  - [WebSupergoo.ABCpdf14.Elements.Element](../../01-base/1086-element/index.md)
+    - **WebSupergoo.ABCpdf14.Elements.SignatureValidationRelatedInformationElement**
 
 A signature validation-related information dictionary groups the certificate, OCSP, and CRL data directly relevant to verifying one specific signature. It is referenced from the document security store by a key that is the uppercase hexadecimal encoding of the SHA-1 hash of the signature's DER-encoded bytes.
 
@@ -19,7 +19,8 @@ The certificate array holds the full chain needed to establish trust from the si
 | Method | Description |
 | --- | --- |
 | [SignatureValidationRelatedInformationElement](1-methods/01-signaturevalidationrelatedinformationelement.md) | Create a new SignatureValidationRelatedInformationElement. |
-|  | [inherited methods...](../../01-base/1086-element/index.md) |
+
+Inherited methods: [Element](../../01-base/1086-element/index.md).
 
 ## Properties
 
@@ -31,4 +32,5 @@ The certificate array holds the full chain needed to establish trust from the si
 | [EntryOCSP](2-properties/04-entryocsp.md) | Represents the "OCSP" entry of the signature validation-related information dictionary object. |
 | [EntryTU](2-properties/05-entrytu.md) | Represents the "TU" entry of the signature validation-related information dictionary object. |
 | [EntryTS](2-properties/06-entryts.md) | Represents the "TS" entry of the signature validation-related information dictionary object. |
-|  | [inherited properties...](../../01-base/1086-element/index.md) |
+
+Inherited properties: [Element](../../01-base/1086-element/index.md).

@@ -10,21 +10,23 @@ A user properties attributes dictionary carries an array of user property dictio
 
 The P entry holds the array of individual user property dictionaries. Each defines one property with a name, value, formatted display string, and a visibility flag.
 
-`System.Object`  
-`    `[`WebSupergoo.ABCpdf14.Elements.Element`](../../01-base/1086-element/index.md)  
-`       `[`WebSupergoo.ABCpdf14.Elements.AttributesElement`](../1575-attributeselement/index.md)  
-`          WebSupergoo.ABCpdf14.Elements.UserPropertiesAttributesElement`
+- System.Object
+  - [WebSupergoo.ABCpdf14.Elements.Element](../../01-base/1086-element/index.md)
+    - [WebSupergoo.ABCpdf14.Elements.AttributesElement](../1575-attributeselement/index.md)
+      - **WebSupergoo.ABCpdf14.Elements.UserPropertiesAttributesElement**
 
 ## Methods
 
 | Method | Description |
 | --- | --- |
 | [UserPropertiesAttributesElement](1-methods/01-userpropertiesattributeselement.md) | Create a new UserPropertiesAttributesElement. |
-|  | [inherited methods...](../1575-attributeselement/index.md) |
+
+Inherited methods: [AttributesElement](../1575-attributeselement/index.md).
 
 ## Properties
 
 | Property | Description |
 | --- | --- |
 | [EntryP](2-properties/01-entryp.md) | Represents the "P" entry of the user properties attributes object. |
-|  | [inherited properties...](../1575-attributeselement/index.md) |
+
+Inherited properties: [AttributesElement](../1575-attributeselement/index.md).

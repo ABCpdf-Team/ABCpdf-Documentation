@@ -8,14 +8,12 @@ Creates a JavaScript object.
 JSValue CreateObject()
 ```
 
-*C#*
-
-⚠ `may throw Exception()`
+Throws: Exception.
 
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | return | A new JavaScript object. |
 
 ## Notes

@@ -11,7 +11,7 @@ virtual void ShowText(List<int> codes, List<int> widths, List<double> advances, 
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | codes | The character codes for the text. In general these will map to ASCII but this is not required and any encoding may be legal. |
 | widths | The widths of each character in 1000ths. This list is always the same size as the codes list. |
 | advances | The advance for each character in text units. This advance includes all text properties like character spacing and font size. This list is always the same size as the codes list. |

@@ -18,17 +18,18 @@ The C entry holds the measurement colour. The V entry holds the numeric measurem
 
 The UT entry, when true, causes the measurement units to be displayed alongside the numeric value. The S entry specifies the scale factor applied to the measurement value.
 
-`System.Object`  
-`    `[`WebSupergoo.ABCpdf14.Elements.Element`](../../01-base/1086-element/index.md)  
-`       `[`WebSupergoo.ABCpdf14.Elements.D3DMeasurementElement`](../2062-d3dmeasurementelement/index.md)  
-`          WebSupergoo.ABCpdf14.Elements.D3DLinearMeasurementElement`
+- System.Object
+  - [WebSupergoo.ABCpdf14.Elements.Element](../../01-base/1086-element/index.md)
+    - [WebSupergoo.ABCpdf14.Elements.D3DMeasurementElement](../2062-d3dmeasurementelement/index.md)
+      - **WebSupergoo.ABCpdf14.Elements.D3DLinearMeasurementElement**
 
 ## Methods
 
 | Method | Description |
 | --- | --- |
 | [D3DLinearMeasurementElement](1-methods/01-d3dlinearmeasurementelement.md) | Create a new D3DLinearMeasurementElement. |
-|  | [inherited methods...](../2062-d3dmeasurementelement/index.md) |
+
+Inherited methods: [D3DMeasurementElement](../2062-d3dmeasurementelement/index.md).
 
 ## Properties
 
@@ -48,4 +49,5 @@ The UT entry, when true, causes the measurement units to be displayed alongside 
 | [EntryP](2-properties/12-entryp.md) | Represents the "P" entry of the 3d linear dimension measurement object. |
 | [EntryUT](2-properties/13-entryut.md) | Represents the "UT" entry of the 3d linear dimension measurement object. |
 | [EntryS](2-properties/14-entrys.md) | Represents the "S" entry of the 3d linear dimension measurement object. |
-|  | [inherited properties...](../2062-d3dmeasurementelement/index.md) |
+
+Inherited properties: [D3DMeasurementElement](../2062-d3dmeasurementelement/index.md).

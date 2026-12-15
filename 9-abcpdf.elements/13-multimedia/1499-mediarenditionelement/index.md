@@ -14,17 +14,18 @@ The P entry references the media play parameters dictionary, which controls volu
 
 The SP entry references the media screen parameters dictionary, which controls the display window size, position, style, and background.
 
-`System.Object`  
-`    `[`WebSupergoo.ABCpdf14.Elements.Element`](../../01-base/1086-element/index.md)  
-`       `[`WebSupergoo.ABCpdf14.Elements.RenditionElement`](../1497-renditionelement/index.md)  
-`          WebSupergoo.ABCpdf14.Elements.MediaRenditionElement`
+- System.Object
+  - [WebSupergoo.ABCpdf14.Elements.Element](../../01-base/1086-element/index.md)
+    - [WebSupergoo.ABCpdf14.Elements.RenditionElement](../1497-renditionelement/index.md)
+      - **WebSupergoo.ABCpdf14.Elements.MediaRenditionElement**
 
 ## Methods
 
 | Method | Description |
 | --- | --- |
 | [MediaRenditionElement](1-methods/01-mediarenditionelement.md) | Create a new MediaRenditionElement. |
-|  | [inherited methods...](../1497-renditionelement/index.md) |
+
+Inherited methods: [RenditionElement](../1497-renditionelement/index.md).
 
 ## Properties
 
@@ -33,4 +34,5 @@ The SP entry references the media screen parameters dictionary, which controls t
 | [EntryC](2-properties/01-entryc.md) | Represents the "C" entry of the media rendition dictionary object. |
 | [EntryP](2-properties/02-entryp.md) | Represents the "P" entry of the media rendition dictionary object. |
 | [EntrySP](2-properties/03-entrysp.md) | Represents the "SP" entry of the media rendition dictionary object. |
-|  | [inherited properties...](../1497-renditionelement/index.md) |
+
+Inherited properties: [RenditionElement](../1497-renditionelement/index.md).

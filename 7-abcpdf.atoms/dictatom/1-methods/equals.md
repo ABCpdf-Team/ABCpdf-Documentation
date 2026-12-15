@@ -4,14 +4,16 @@ Test whether the two DictAtoms are the same
 
 ## Syntax
 
-*C#*
+```csharp
+bool Equals(DictAtom other)
+```
 
-`bool Equals(`[`DictAtom`](../index.md)` other)`
+Types: [DictAtom](../index.md)
 
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | other | The DictAtom to test against. |
 
 ## Notes

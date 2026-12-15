@@ -11,7 +11,7 @@ static bool InstallSystemLicense(string license, bool throwOnFailure = true)
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | license | The license to install. |
 | throwOnFailure | Whether to throw an exception on failure. |
 | return | True if a license is installed, otherwise false. |

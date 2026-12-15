@@ -8,10 +8,10 @@ This class represents the type 1 font dictionary. This is definitively detailed 
 
 This class is always an indirect object because it inherits from FontElement which is always an indirect object.
 
-`System.Object`  
-`    `[`WebSupergoo.ABCpdf14.Elements.Element`](../../01-base/1086-element/index.md)  
-`       `[`WebSupergoo.ABCpdf14.Elements.FontElement`](../1262-fontelement/index.md)  
-`          WebSupergoo.ABCpdf14.Elements.Type1FontElement`
+- System.Object
+  - [WebSupergoo.ABCpdf14.Elements.Element](../../01-base/1086-element/index.md)
+    - [WebSupergoo.ABCpdf14.Elements.FontElement](../1262-fontelement/index.md)
+      - **WebSupergoo.ABCpdf14.Elements.Type1FontElement**
 
 A type 1 font dictionary describes a PostScript Type 1 or Multiple Master font. It identifies the font by name through BaseFont, maps character codes to glyph widths through the Widths array, and can reference a FontDescriptor for detailed metric and embedding information.
 
@@ -28,7 +28,8 @@ MMType1 is the Multiple Master variant, which supports interpolation between des
 | Method | Description |
 | --- | --- |
 | [Type1FontElement](1-methods/01-type1fontelement.md) | Create a new Type1FontElement. |
-|  | [inherited methods...](../1262-fontelement/index.md) |
+
+Inherited methods: [FontElement](../1262-fontelement/index.md).
 
 ## Properties
 
@@ -43,4 +44,5 @@ MMType1 is the Multiple Master variant, which supports interpolation between des
 | [EntryFontDescriptor](2-properties/07-entryfontdescriptor.md) | Represents the "FontDescriptor" entry of the type 1 font dictionary object. |
 | [EntryEncoding](2-properties/08-entryencoding.md) | Represents the "Encoding" entry of the type 1 font dictionary object. |
 | [EntryToUnicode](2-properties/09-entrytounicode.md) | Represents the "ToUnicode" entry of the type 1 font dictionary object. |
-|  | [inherited properties...](../1262-fontelement/index.md) |
+
+Inherited properties: [FontElement](../1262-fontelement/index.md).

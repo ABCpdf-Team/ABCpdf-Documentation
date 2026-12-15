@@ -8,14 +8,12 @@ Imports at the specified position the certificates from the file for those whose
 int ImportAt(int index, string path)
 ```
 
-*C#*
-
-⚠ `may throw Exception()`
+Throws: Exception.
 
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | index | The index into this collection for insertion. |
 | path | The path to the file. |
 | return | The number of certificate objects added. |

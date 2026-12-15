@@ -6,12 +6,10 @@ ABCpdf uses the standard Adobe PDF coordinate space. The origin of this space is
 
 You can change the coordinate system used by the [Doc.Rect](../doc/2-properties/rect.md) and the [Doc.MediaBox](../doc/2-properties/mediabox.md) using the [Doc.Units](../doc/2-properties/units.md) and [Doc.TopDown](../doc/2-properties/topdown.md) properties.
 
-```
-System.Object
-    WebSupergoo.ABCpdf14.XRect
+- System.Object
+  - **WebSupergoo.ABCpdf14.XRect**
 
-Implements: IDisposable, IEquatable<XRect>, IComparable<XRect>
-```
+Implements: IDisposable, IEquatable\<XRect>, IComparable\<XRect>
 
 ## Methods
 

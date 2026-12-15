@@ -30,5 +30,5 @@ doc.AddText(text);
 doc.Save("stylemargin.pdf");
 ```
 
-![stylelmargin.pdf](../../../images/pdf/stylemargin.pdf.png)  
+![stylelmargin.pdf](../../../images/pdf/stylemargin.pdf.png)\
 stylelmargin.pdf

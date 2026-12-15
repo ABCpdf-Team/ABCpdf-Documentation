@@ -12,16 +12,17 @@ The N entry holds the property name as a text string. The V entry holds the valu
 
 The H entry, when true, marks the property as hidden from user interfaces while preserving it in the document for use by the application that created it.
 
-`System.Object`  
-`    `[`WebSupergoo.ABCpdf14.Elements.Element`](../../01-base/1086-element/index.md)  
-`       WebSupergoo.ABCpdf14.Elements.UserPropertyElement`
+- System.Object
+  - [WebSupergoo.ABCpdf14.Elements.Element](../../01-base/1086-element/index.md)
+    - **WebSupergoo.ABCpdf14.Elements.UserPropertyElement**
 
 ## Methods
 
 | Method | Description |
 | --- | --- |
 | [UserPropertyElement](1-methods/01-userpropertyelement.md) | Create a new UserPropertyElement. |
-|  | [inherited methods...](../../01-base/1086-element/index.md) |
+
+Inherited methods: [Element](../../01-base/1086-element/index.md).
 
 ## Properties
 
@@ -31,4 +32,5 @@ The H entry, when true, marks the property as hidden from user interfaces while 
 | [EntryV](2-properties/02-entryv.md) | Represents the "V" entry of the user property dictionary object. |
 | [EntryF](2-properties/03-entryf.md) | Represents the "F" entry of the user property dictionary object. |
 | [EntryH](2-properties/04-entryh.md) | Represents the "H" entry of the user property dictionary object. |
-|  | [inherited properties...](../../01-base/1086-element/index.md) |
+
+Inherited properties: [Element](../../01-base/1086-element/index.md).

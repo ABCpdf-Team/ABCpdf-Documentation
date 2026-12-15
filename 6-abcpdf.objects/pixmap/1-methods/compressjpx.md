@@ -8,14 +8,12 @@ Compresses the image using JPEG 2000 compression.
 void CompressJpx(int quality)
 ```
 
-*C#*
-
-⚠ `may throw Exception()`
+Throws: Exception.
 
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | quality | The quality of compression to use (0 to 100). |
 
 ## Notes

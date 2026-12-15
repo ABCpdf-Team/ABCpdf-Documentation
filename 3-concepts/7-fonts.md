@@ -38,7 +38,7 @@ Use the [Doc.EmbedFont](../5-abcpdf/doc/1-methods/embedfont.md) method to embed 
 The table below shows the valid combinations of language and horizontal and vertical writing directions.
 
 | Language | Horizontal | Vertical | Notes |
-| :---: | :---: | :---: | --- |
+| --- | --- | --- | --- |
 | "Latin" | ✓ |  | The default and most efficient encoding for Western languages. |
 | "Unicode" | ✓ | ✓ | The setting you will most often want to use when embedding foreign character sets. |
 | "Korean" | ✓ | ✓ |  |
@@ -55,7 +55,7 @@ Use the [Doc.AddFont](../5-abcpdf/doc/1-methods/addfont.md) method to reference 
 The table below shows the valid combinations of language and horizontal and vertical writing directions.
 
 | Language | Horizontal | Vertical | Notes |
-| :---: | :---: | :---: | --- |
+| --- | --- | --- | --- |
 | "Latin" | ✓ |  | The default and most efficient encoding for Western languages. |
 | "Unicode" |  |  | This selector requires that the font be embedded - it cannot be used for referencing fonts. |
 | "Korean" | ✓ | ✓ | Requires the relevant Adobe Acrobat Language Pack |

@@ -2,15 +2,13 @@
 
 The validation properties of a PDF signature.
 
-```
-System.Object
-    WebSupergoo.ABCpdf14.Objects.Signature.ValidationInfo
-```
+- System.Object
+  - **WebSupergoo.ABCpdf14.Objects.Signature.ValidationInfo**
 
 ## Methods
 
 | Method | Description |
-| :---: | --- |
+| --- | --- |
 
 ## Properties
 

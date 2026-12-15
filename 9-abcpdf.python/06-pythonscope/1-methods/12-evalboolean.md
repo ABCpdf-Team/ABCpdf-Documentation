@@ -4,18 +4,22 @@ Evaluates a Python expression and gets its Boolean value.
 
 ## Syntax
 
-*C#*
+```csharp
+bool EvalBoolean(string expr, in PythonRunOptions options = new())
+```
 
-`bool EvalBoolean(string expr, in `[`PythonRunOptions`](../../05-pythonrunoptions/index.md)` options = new())`
+Types: [PythonRunOptions](../../05-pythonrunoptions/index.md)
 
-⚠ `ObjectDisposedException: Thrown when this PythonScope has been disposed of.`  
-⚠ `ArgumentNullException: Thrown when expr is null.`  
-⚠ `InvalidCastException: Thrown when the result is not a Boolean.`
+Throws:
+
+- ObjectDisposedException: Thrown when this PythonScope has been disposed of.
+- ArgumentNullException: Thrown when expr is null.
+- InvalidCastException: Thrown when the result is not a Boolean.
 
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | expr | A Python expression. |
 | options | Options for running Python code. |
 | return | The Boolean value of the result. |

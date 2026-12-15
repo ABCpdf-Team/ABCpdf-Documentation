@@ -11,7 +11,7 @@ XRect GetRect()
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | return | A new XRect with values corresponding to the contents of this [RectangleElement](../index.md). |
 
 ## Notes

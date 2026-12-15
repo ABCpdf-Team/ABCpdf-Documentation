@@ -2,7 +2,7 @@
 
 | Type | Default Value | Read Only | Description |
 | --- | --- | --- | --- |
-| [`ArrayElement`](../../../01-base/0001-arrayelement_t_/index.md)`<`[`RequirementHandlerElement`](../../1493-requirementhandlerelement/index.md)`>` | null | No | Represents the "RH" entry of the requirement dictionary object. |
+| [`ArrayElement`](../../../01-base/0001-arrayelement_t_/index.md)<[`RequirementHandlerElement`](../../1493-requirementhandlerelement/index.md)> | null | No | Represents the "RH" entry of the requirement dictionary object. |
 
 ## Notes
 

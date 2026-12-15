@@ -4,12 +4,12 @@ Represents a digital signature field in a document.
 
 As well as providing authorization, digital signatures can also be used to detect whether a file has been altered since signing took place.
 
-`System.Object`  
-`    `[`WebSupergoo.ABCpdf14.Objects.IndirectObject`](../1-indirectobject/index.md)  
-`       `[`WebSupergoo.ABCpdf14.Objects.Field`](../field/index.md)  
-`          WebSupergoo.ABCpdf14.Objects.Signature`
+- System.Object
+  - [WebSupergoo.ABCpdf14.Objects.IndirectObject](../1-indirectobject/index.md)
+    - [WebSupergoo.ABCpdf14.Objects.Field](../field/index.md)
+      - **WebSupergoo.ABCpdf14.Objects.Signature**
 
-`Implements: IEquatable<Signature>`
+Implements: IEquatable\<Signature>
 
 ## Methods
 

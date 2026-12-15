@@ -11,7 +11,7 @@ static int GetID(Atom atom)
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | atom | The Atom to get the Object ID from. |
 | return | The returned Object ID. |
 

@@ -4,17 +4,19 @@ Create a new [SoundActionElement](../index.md).
 
 ## Syntax
 
-*C#*
+```csharp
+SoundActionElement()
+SoundActionElement(Atom atom, IndirectObject host)
+SoundActionElement(IndirectObject obj)
+SoundActionElement(Element relation, CreationOptions options = CreationOptions.Default)
+```
 
-[`SoundActionElement`](../index.md)`()`  
-[`SoundActionElement`](../index.md)`(Atom atom, IndirectObject host)`  
-[`SoundActionElement`](../index.md)`(IndirectObject obj)`  
-[`SoundActionElement`](../index.md)`(`[`Element`](../../../01-base/1086-element/index.md)` relation, CreationOptions options = CreationOptions.Default)`
+Types: [SoundActionElement](../index.md), [Element](../../../01-base/1086-element/index.md)
 
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | atom | The Atom to be assigned to this [Element](../../../01-base/1086-element/index.md). |
 | host | An IndirectObject. This can be any IndirectObject from the Soup but ideally should be one closely associated with the Atom. |
 | obj | The IndirectObject to be assigned to this [Element](../../../01-base/1086-element/index.md). |

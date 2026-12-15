@@ -11,7 +11,7 @@ string GetText()
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | return | The content of the stream as a string. |
 
 ## Notes

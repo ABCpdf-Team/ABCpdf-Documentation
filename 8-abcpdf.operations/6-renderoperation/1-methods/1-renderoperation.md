@@ -11,7 +11,7 @@ RenderOperation(Doc doc)
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | doc | The PDF Document |
 
 ## Notes

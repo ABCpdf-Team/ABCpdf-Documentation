@@ -4,12 +4,10 @@ Represents the current encryption settings.
 
 By default encryption is not applied unless you explicitly specify it using the Type property.
 
-```
-System.Object
-    WebSupergoo.ABCpdf14.XEncryption
+- System.Object
+  - **WebSupergoo.ABCpdf14.XEncryption**
 
 Implements: IDisposable
-```
 
 ## Methods
 

@@ -62,14 +62,14 @@ void function() {
 }
 ```
 
-![Original Image before Median Filter](images/bouy.jpg)  
+![Original Image before Median Filter](images/bouy.jpg)\
 Original Image before Median Filter
 
-![Width = 3, Height = 3, X = 2, Y = 2](images/median/3x3.jpg)  
+![Width = 3, Height = 3, X = 2, Y = 2](images/median/3x3.jpg)\
 Width = 3, Height = 3, X = 2, Y = 2
 
-![Width = 5, Height = 5, X = 3, Y = 3](images/median/5x5.jpg)  
+![Width = 5, Height = 5, X = 3, Y = 3](images/median/5x5.jpg)\
 Width = 5, Height = 5, X = 3, Y = 3
 
-![Width = 9, Height = 9, X = 4, Y = 4](images/median/9x9.jpg)  
+![Width = 9, Height = 9, X = 4, Y = 4](images/median/9x9.jpg)\
 Width = 9, Height = 9, X = 4, Y = 4

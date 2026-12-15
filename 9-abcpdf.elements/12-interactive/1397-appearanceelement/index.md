@@ -6,9 +6,9 @@ This class represents the appearance dictionary. This is definitively detailed i
 
 [The ISO PDF Specification, ISO 32000-2:2017 PDF 2.0; Table: 170, page 472.](https://www.iso.org/standard/63534.html)
 
-`System.Object`  
-`    `[`WebSupergoo.ABCpdf14.Elements.Element`](../../01-base/1086-element/index.md)  
-`       WebSupergoo.ABCpdf14.Elements.AppearanceElement`
+- System.Object
+  - [WebSupergoo.ABCpdf14.Elements.Element](../../01-base/1086-element/index.md)
+    - **WebSupergoo.ABCpdf14.Elements.AppearanceElement**
 
 An appearance dictionary holds the form XObject streams defining how an annotation looks. The three entries N, R, and D correspond to the normal, rollover, and down visual states.
 
@@ -21,7 +21,8 @@ The current appearance state is selected by the AS entry in the parent annotatio
 | Method | Description |
 | --- | --- |
 | [AppearanceElement](1-methods/01-appearanceelement.md) | Create a new AppearanceElement. |
-|  | [inherited methods...](../../01-base/1086-element/index.md) |
+
+Inherited methods: [Element](../../01-base/1086-element/index.md).
 
 ## Properties
 
@@ -30,4 +31,5 @@ The current appearance state is selected by the AS entry in the parent annotatio
 | [EntryN](2-properties/01-entryn.md) | Represents the "N" entry of the appearance dictionary object. |
 | [EntryR](2-properties/02-entryr.md) | Represents the "R" entry of the appearance dictionary object. |
 | [EntryD](2-properties/03-entryd.md) | Represents the "D" entry of the appearance dictionary object. |
-|  | [inherited properties...](../../01-base/1086-element/index.md) |
+
+Inherited properties: [Element](../../01-base/1086-element/index.md).

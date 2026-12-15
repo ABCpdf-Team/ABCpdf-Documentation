@@ -4,16 +4,18 @@ Gets the parameter associated with the OpAtom at the specified index and validat
 
 ## Syntax
 
-*C#*
+```csharp
+static Atom GetParameter(ArrayAtom array, int index)
+```
 
-`static `[`Atom`](../../1-atom/index.md)` GetParameter(`[`ArrayAtom`](../../arrayatom/index.md)` array, int index)`
+Types: [Atom](../../1-atom/index.md), [ArrayAtom](../../arrayatom/index.md)
 
-⚠ `may throw Exception()`
+Throws: Exception.
 
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | array | The array in which the OpAtom is found. |
 | index | The index to the OpAtom. |
 | return | The parameter. |

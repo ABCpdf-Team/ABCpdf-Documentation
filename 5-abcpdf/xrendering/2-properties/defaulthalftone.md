@@ -67,8 +67,8 @@ doc.Rendering.DefaultHalftone = "Spot,0,100,Diamond";
 doc.Rendering.Save("RenderingHalftoneDiamond.png");
 ```
 
-![RenderingHalftoneLine.png](../../../images/pdf/RenderingHalftoneLine.png)  
+![RenderingHalftoneLine.png](../../../images/pdf/RenderingHalftoneLine.png)\
 RenderingHalftoneLine.png
 
-![RenderingHalftoneDiamond.png](../../../images/pdf/RenderingHalftoneDiamond.png)  
+![RenderingHalftoneDiamond.png](../../../images/pdf/RenderingHalftoneDiamond.png)\
 RenderingHalftoneDiamond.png

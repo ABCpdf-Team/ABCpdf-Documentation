@@ -11,7 +11,7 @@ static void Register()
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | return | None. |
 
 ## Notes

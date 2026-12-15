@@ -29,5 +29,5 @@ doc.Save("image.pdf");
 
 ## Results
 
-![image.pdf](../images/pdf/image.pdf.png)  
+![image.pdf](../images/pdf/image.pdf.png)\
 image.pdf

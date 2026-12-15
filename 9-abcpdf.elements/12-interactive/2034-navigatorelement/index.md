@@ -8,9 +8,9 @@ This class represents the navigator dictionary. This is definitively detailed in
 
 This class is always an indirect object because CollectionElement.EntryNavigator requires it to be so.
 
-`System.Object`  
-`    `[`WebSupergoo.ABCpdf14.Elements.Element`](../../01-base/1086-element/index.md)  
-`       WebSupergoo.ABCpdf14.Elements.NavigatorElement`
+- System.Object
+  - [WebSupergoo.ABCpdf14.Elements.Element](../../01-base/1086-element/index.md)
+    - **WebSupergoo.ABCpdf14.Elements.NavigatorElement**
 
 A navigator dictionary describes a SWF-based custom navigator component that replaces the default portfolio UI. The SWF entry references the embedded SWF stream.
 
@@ -23,7 +23,8 @@ The Resources and Layout entries supply additional resources and layout paramete
 | Method | Description |
 | --- | --- |
 | [NavigatorElement](1-methods/01-navigatorelement.md) | Create a new NavigatorElement. |
-|  | [inherited methods...](../../01-base/1086-element/index.md) |
+
+Inherited methods: [Element](../../01-base/1086-element/index.md).
 
 ## Properties
 
@@ -44,4 +45,5 @@ The Resources and Layout entries supply additional resources and layout paramete
 | [EntryInitialFields](2-properties/13-entryinitialfields.md) | Represents the "InitialFields" entry of the navigator dictionary object. |
 | [EntryResources](2-properties/14-entryresources.md) | Represents the "Resources" entry of the navigator dictionary object. |
 | [EntryLayout](2-properties/15-entrylayout.md) | Represents the "Layout" entry of the navigator dictionary object. |
-|  | [inherited properties...](../../01-base/1086-element/index.md) |
+
+Inherited properties: [Element](../../01-base/1086-element/index.md).

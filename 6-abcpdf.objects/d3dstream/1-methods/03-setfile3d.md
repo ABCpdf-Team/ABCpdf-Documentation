@@ -11,7 +11,7 @@ void SetFile3D(string path)
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | path | A path to a file containing 3D data in OBJ, U3D or PRC format. |
 
 ## Notes

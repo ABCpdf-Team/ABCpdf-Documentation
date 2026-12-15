@@ -34,17 +34,18 @@ The Interpolate flag advises the renderer to smooth pixel boundaries when scalin
 
 The Alternates entry lists substitute image XObjects that a renderer may use in place of the main image, for example a lower-resolution version for screen display or a higher-resolution version for printing.
 
-`System.Object`  
-`    `[`WebSupergoo.ABCpdf14.Elements.Element`](../../01-base/1086-element/index.md)  
-`       `[`WebSupergoo.ABCpdf14.Elements.XObjectElement`](../1209-xobjectelement/index.md)  
-`          WebSupergoo.ABCpdf14.Elements.ImageXObjectElement`
+- System.Object
+  - [WebSupergoo.ABCpdf14.Elements.Element](../../01-base/1086-element/index.md)
+    - [WebSupergoo.ABCpdf14.Elements.XObjectElement](../1209-xobjectelement/index.md)
+      - **WebSupergoo.ABCpdf14.Elements.ImageXObjectElement**
 
 ## Methods
 
 | Method | Description |
 | --- | --- |
 | [ImageXObjectElement](1-methods/01-imagexobjectelement.md) | Create a new ImageXObjectElement. |
-|  | [inherited methods...](../1209-xobjectelement/index.md) |
+
+Inherited methods: [XObjectElement](../1209-xobjectelement/index.md).
 
 ## Properties
 
@@ -71,4 +72,5 @@ The Alternates entry lists substitute image XObjects that a renderer may use in 
 | [EntryMeasure](2-properties/19-entrymeasure.md) | Represents the "Measure" entry of the image dictionary object. |
 | [EntryPtData](2-properties/20-entryptdata.md) | Represents the "PtData" entry of the image dictionary object. |
 | [EntryMatte](2-properties/21-entrymatte.md) | Represents the "Matte" entry of the image dictionary object. |
-|  | [inherited properties...](../1209-xobjectelement/index.md) |
+
+Inherited properties: [XObjectElement](../1209-xobjectelement/index.md).

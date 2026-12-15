@@ -30,7 +30,7 @@ doc.AddText("Bottom aligned text...");
 doc.Save("docvpos.pdf");
 ```
 
-![docvpos.pdf](../../../images/pdf/docvpos.pdf.png)  
+![docvpos.pdf](../../../images/pdf/docvpos.pdf.png)\
 docvpos.pdf
 
 Also see example code in: [ABCpdf Deletion Example](../../../4-examples/05-deletion.md), [ABCpdf Headers and Footers Example](../../../4-examples/06-headers.md), [Doc AddPage Function](../../doc/1-methods/addpage.md), [Doc Append Function](../../doc/1-methods/append.md), [Doc Read Function](../../doc/1-methods/read.md), [Doc RemapPages Method](../../doc/1-methods/remappages.md), [XRendering SaveAlpha Property](../../xrendering/2-properties/savealpha.md), [XTransform AngleUnit Property](../../xtransform/2-properties/angleunit.md).

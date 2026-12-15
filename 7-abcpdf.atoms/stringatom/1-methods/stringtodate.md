@@ -11,7 +11,7 @@ static DateTime StringToDate(string dateTime)
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | dateTime | The standard PDF date string. |
 | return | The DateTime to be converted. |
 

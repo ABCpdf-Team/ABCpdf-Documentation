@@ -6,9 +6,9 @@ This class represents the form field additional-actions dictionary. This is defi
 
 [The ISO PDF Specification, ISO 32000-2:2017 PDF 2.0; Table: 199, page 505.](https://www.iso.org/standard/63534.html)
 
-`System.Object`  
-`    `[`WebSupergoo.ABCpdf14.Elements.Element`](../../01-base/1086-element/index.md)  
-`       WebSupergoo.ABCpdf14.Elements.FormFieldAdditionalActionsElement`
+- System.Object
+  - [WebSupergoo.ABCpdf14.Elements.Element](../../01-base/1086-element/index.md)
+    - **WebSupergoo.ABCpdf14.Elements.FormFieldAdditionalActionsElement**
 
 A form field additional-actions dictionary associates actions with keystroke, format, validate, and calculate events during interaction with a form field.
 
@@ -19,7 +19,8 @@ The K (keystroke) action fires as the user types before the value is committed. 
 | Method | Description |
 | --- | --- |
 | [FormFieldAdditionalActionsElement](1-methods/01-formfieldadditionalactionselement.md) | Create a new FormFieldAdditionalActionsElement. |
-|  | [inherited methods...](../../01-base/1086-element/index.md) |
+
+Inherited methods: [Element](../../01-base/1086-element/index.md).
 
 ## Properties
 
@@ -29,4 +30,5 @@ The K (keystroke) action fires as the user types before the value is committed. 
 | [EntryF](2-properties/02-entryf.md) | Represents the "F" entry of the form field additional-actions dictionary object. |
 | [EntryV](2-properties/03-entryv.md) | Represents the "V" entry of the form field additional-actions dictionary object. |
 | [EntryC](2-properties/04-entryc.md) | Represents the "C" entry of the form field additional-actions dictionary object. |
-|  | [inherited properties...](../../01-base/1086-element/index.md) |
+
+Inherited properties: [Element](../../01-base/1086-element/index.md).

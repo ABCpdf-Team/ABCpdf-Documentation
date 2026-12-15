@@ -4,14 +4,16 @@ Gets all the embedded files in this document
 
 ## Syntax
 
-*C#*
+```csharp
+IDictionary<string, FileSpecification> GetEmbeddedFiles()
+```
 
-`IDictionary<string, `[`FileSpecification`](../../filespecification/index.md)`> GetEmbeddedFiles()`
+Types: [FileSpecification](../../filespecification/index.md)
 
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | return | A set of names and the file associated with each name. |
 
 ## Notes

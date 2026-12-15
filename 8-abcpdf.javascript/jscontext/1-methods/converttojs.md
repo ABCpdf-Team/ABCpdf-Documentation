@@ -14,14 +14,12 @@ JSValue ConvertToJS(Func<JSCallInfo, object> v)
 JSValue ConvertToJS(object v)
 ```
 
-*C#*
-
-⚠ `may throw Exception()`
+Throws: Exception.
 
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | v | The value for conversion. |
 | return | The converted JavaScript value. |
 

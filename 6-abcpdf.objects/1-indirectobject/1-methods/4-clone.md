@@ -4,14 +4,16 @@ Create a deep copy of the current IndirectObject.
 
 ## Syntax
 
-*C#*
+```csharp
+IndirectObject Clone()
+```
 
-[`IndirectObject`](../index.md)` Clone()`
+Types: [IndirectObject](../index.md)
 
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | return | The newly created copy. |
 
 ## Notes

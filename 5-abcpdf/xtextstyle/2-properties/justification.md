@@ -32,7 +32,7 @@ doc.AddText(text);
 doc.Save("stylejustification.pdf");
 ```
 
-![stylejustification.pdf](../../../images/pdf/stylejustification.pdf.png)  
+![stylejustification.pdf](../../../images/pdf/stylejustification.pdf.png)\
 stylejustification.pdf
 
 Also see example code in: [ABCpdf Text Flow Example](../../../4-examples/02-textflow.md), [ABCpdf Text Flow Round Image Example](../../../4-examples/02-textflow2.md), [Doc TextStyle Property](../../doc/2-properties/textstyle.md).

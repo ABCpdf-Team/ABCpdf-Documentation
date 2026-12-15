@@ -4,15 +4,17 @@ Gets the decompressed content data from the page.
 
 ## Syntax
 
-*C#*
+```csharp
+byte[] GetContentData()
+byte[] GetContentData(StreamObject[] contents)
+```
 
-`byte[] GetContentData()`  
-`byte[] GetContentData(`[`StreamObject`](../../streamobject/index.md)`[] contents)`
+Types: [StreamObject](../../streamobject/index.md)
 
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | contents | The content streams from which to get the data. If null is passed all the Page content streams will be used. |
 | return | The content data. |
 

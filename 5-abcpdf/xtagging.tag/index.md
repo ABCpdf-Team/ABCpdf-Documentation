@@ -2,15 +2,13 @@
 
 A class representing one structure element tag.
 
-```
-System.Object
-   WebSupergoo.ABCpdf14.XTagging.Tag
-```
+- System.Object
+  - **WebSupergoo.ABCpdf14.XTagging.Tag**
 
 ## Methods
 
 | Method | Description |
-| :---: | --- |
+| --- | --- |
 
 ## Properties
 

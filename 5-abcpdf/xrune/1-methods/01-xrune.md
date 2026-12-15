@@ -4,18 +4,20 @@
 
 ## Syntax
 
-*C#*
+```csharp
+XRune(char ch)
+XRune(int value)
+XRune(uint value)
+XRune(char highSurrogate, char lowSurrogate)
+XRune(Rune rune)
+```
 
-[`XRune`](../index.md)`(char ch)`  
-[`XRune`](../index.md)`(int value)`  
-[`XRune`](../index.md)`(uint value)`  
-[`XRune`](../index.md)`(char highSurrogate, char lowSurrogate)`  
-[`XRune`](../index.md)`(Rune rune)`
+Types: [XRune](../index.md)
 
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | ch | A non-surrogate character. |
 | value | A Unicode scalar value. |
 | highSurrogate | The high surrogate of the surrogate pair. |

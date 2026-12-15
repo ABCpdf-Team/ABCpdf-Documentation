@@ -6,15 +6,13 @@ This static class is used to access global information about the architectural l
 
 All the methods and properties on this class are static, so you will never need to instantiate a new object of this class
 
-```
-System.Object
-    WebSupergoo.ABCpdf14.Atoms.PDFLimits
-```
+- System.Object
+  - **WebSupergoo.ABCpdf14.Atoms.PDFLimits**
 
 ## Methods
 
 | Method | Description |
-| :---: | --- |
+| --- | --- |
 
 ## Properties
 

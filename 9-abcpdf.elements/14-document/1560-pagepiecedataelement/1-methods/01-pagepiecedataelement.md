@@ -4,17 +4,19 @@ Create a new [PagePieceDataElement](../index.md).
 
 ## Syntax
 
-*C#*
+```csharp
+PagePieceDataElement()
+PagePieceDataElement(Atom atom, IndirectObject host)
+PagePieceDataElement(IndirectObject obj)
+PagePieceDataElement(Element relation, CreationOptions options = CreationOptions.Default)
+```
 
-[`PagePieceDataElement`](../index.md)`()`  
-[`PagePieceDataElement`](../index.md)`(Atom atom, IndirectObject host)`  
-[`PagePieceDataElement`](../index.md)`(IndirectObject obj)`  
-[`PagePieceDataElement`](../index.md)`(`[`Element`](../../../01-base/1086-element/index.md)` relation, CreationOptions options = CreationOptions.Default)`
+Types: [PagePieceDataElement](../index.md), [Element](../../../01-base/1086-element/index.md)
 
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | atom | The Atom to be assigned to this [Element](../../../01-base/1086-element/index.md). |
 | host | An IndirectObject. This can be any IndirectObject from the Soup but ideally should be one closely associated with the Atom. |
 | obj | The IndirectObject to be assigned to this [Element](../../../01-base/1086-element/index.md). |

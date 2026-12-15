@@ -8,17 +8,17 @@ Gets the variable's Boolean value.
 bool GetBooleanValue(string name)
 ```
 
-*C#*
+Throws:
 
-⚠ `ObjectDisposedException: Thrown when this PythonScope has been disposed of.`  
-⚠ `ArgumentNullException: Thrown when name is null.`  
-⚠ `ArgumentException: Thrown when name is not a valid Python identifier.`  
-⚠ `InvalidCastException: Thrown when the value is not a Boolean.`
+- ObjectDisposedException: Thrown when this PythonScope has been disposed of.
+- ArgumentNullException: Thrown when name is null.
+- ArgumentException: Thrown when name is not a valid Python identifier.
+- InvalidCastException: Thrown when the value is not a Boolean.
 
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | name | The name of the variable. |
 | return | The Boolean value. |
 

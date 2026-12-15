@@ -11,7 +11,7 @@ int AddColorSpaceSpot(string name, string color)
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | name | The name of the color. |
 | color | The display representation of the color. This should be supplied in the same format as the [XColor.String](../../xcolor/2-properties/string.md) uses. |
 | return | The Object ID of the newly added ColorSpace Object. |
@@ -49,5 +49,5 @@ for (int i = 1; i <= 10; i++) {
 doc.Save("docaddcolorspacespot.pdf");
 ```
 
-![docaddcolorspacespot.pdf](../../../images/pdf/docaddcolorspacespot.pdf.png)  
+![docaddcolorspacespot.pdf](../../../images/pdf/docaddcolorspacespot.pdf.png)\
 docaddcolorspacespot.pdf

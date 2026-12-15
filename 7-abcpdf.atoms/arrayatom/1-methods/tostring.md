@@ -11,7 +11,7 @@ string ToString(string format)
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | format | The format which should be used for the conversion. |
 | return | The string representation of the object. |
 

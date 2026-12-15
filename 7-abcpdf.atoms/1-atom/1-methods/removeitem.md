@@ -11,7 +11,7 @@ static void RemoveItem(Atom atom, string key)
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | atom | The Atom from which the item should be removed. |
 | key | The name of the item to be removed. |
 

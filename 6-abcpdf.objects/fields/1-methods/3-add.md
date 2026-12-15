@@ -4,16 +4,18 @@ Add an item to the end of the collection.
 
 ## Syntax
 
-*C#*
+```csharp
+int Add(Field value)
+```
 
-`int Add(`[`Field`](../../field/index.md)` value)`
+Types: [Field](../../field/index.md)
 
-⚠ `may throw NotSupportedException()`
+Throws: NotSupportedException.
 
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | value | The item to be added. |
 
 ## Notes

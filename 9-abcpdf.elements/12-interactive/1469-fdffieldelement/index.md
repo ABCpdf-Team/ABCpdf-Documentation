@@ -6,9 +6,9 @@ This class represents the fdf field dictionary. This is definitively detailed in
 
 [The ISO PDF Specification, ISO 32000-2:2017 PDF 2.0; Table: 249, page 559.](https://www.iso.org/standard/63534.html)
 
-`System.Object`  
-`    `[`WebSupergoo.ABCpdf14.Elements.Element`](../../01-base/1086-element/index.md)  
-`       WebSupergoo.ABCpdf14.Elements.FDFFieldElement`
+- System.Object
+  - [WebSupergoo.ABCpdf14.Elements.Element](../../01-base/1086-element/index.md)
+    - **WebSupergoo.ABCpdf14.Elements.FDFFieldElement**
 
 An FDF field dictionary carries value and flags for one field in an FDF data transfer. The T entry gives the partial field name. The V entry holds the new field value to import.
 
@@ -19,7 +19,8 @@ SetFf and ClrFf apply targeted bit-mask changes to the target field's Ff flags. 
 | Method | Description |
 | --- | --- |
 | [FDFFieldElement](1-methods/01-fdffieldelement.md) | Create a new FDFFieldElement. |
-|  | [inherited methods...](../../01-base/1086-element/index.md) |
+
+Inherited methods: [Element](../../01-base/1086-element/index.md).
 
 ## Properties
 
@@ -41,4 +42,5 @@ SetFf and ClrFf apply targeted bit-mask changes to the target field's Ff flags. 
 | [EntryA](2-properties/14-entrya.md) | Represents the "A" entry of the fdf field dictionary object. |
 | [EntryAA](2-properties/15-entryaa.md) | Represents the "AA" entry of the fdf field dictionary object. |
 | [EntryRV](2-properties/16-entryrv.md) | Represents the "RV" entry of the fdf field dictionary object. |
-|  | [inherited properties...](../../01-base/1086-element/index.md) |
+
+Inherited properties: [Element](../../01-base/1086-element/index.md).

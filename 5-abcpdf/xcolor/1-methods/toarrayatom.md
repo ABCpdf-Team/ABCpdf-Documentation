@@ -4,14 +4,16 @@ An ArrayAtom representation of the components of the color
 
 ## Syntax
 
-*C#*
+```csharp
+ArrayAtom ToArrayAtom()
+```
 
-[`ArrayAtom`](../../../7-abcpdf.atoms/arrayatom/index.md)` ToArrayAtom()`
+Types: [ArrayAtom](../../../7-abcpdf.atoms/arrayatom/index.md)
 
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | return | An ArrayAtom representing the color. |
 
 ## Notes

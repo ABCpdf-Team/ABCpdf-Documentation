@@ -4,14 +4,16 @@ Determines whether the list contains a specific Bookmark.
 
 ## Syntax
 
-*C#*
+```csharp
+bool Contains(Bookmark value)
+```
 
-`bool Contains(`[`Bookmark`](../index.md)` value)`
+Types: [Bookmark](../index.md)
 
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | value | The object to locate. |
 | return | True if the object is found, otherwise false. |
 

@@ -2,7 +2,7 @@
 
 | Type | Default Value | Read Only | Description |
 | --- | --- | --- | --- |
-| [`ArrayElement`](../../../01-base/0001-arrayelement_t_/index.md)`<`[`D3DViewElement`](../../1529-d3dviewelement/index.md)`>` | null | No | Represents the "VA" entry of the 3d stream dictionary object. |
+| [`ArrayElement`](../../../01-base/0001-arrayelement_t_/index.md)<[`D3DViewElement`](../../1529-d3dviewelement/index.md)> | null | No | Represents the "VA" entry of the 3d stream dictionary object. |
 
 ## Notes
 

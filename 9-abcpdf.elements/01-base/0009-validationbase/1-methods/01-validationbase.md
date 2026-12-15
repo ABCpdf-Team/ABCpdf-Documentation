@@ -4,14 +4,16 @@ Initializes a new instance of the [ValidationBase](../index.md) class.
 
 ## Syntax
 
-*C#*
+```csharp
+ValidationBase()
+```
 
-[`ValidationBase`](../index.md)`()`
+Types: [ValidationBase](../index.md)
 
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | none |  |
 
 ## Notes

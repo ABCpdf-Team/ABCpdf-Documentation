@@ -4,14 +4,16 @@ Indicates whether two runes are equal.
 
 ## Syntax
 
-*C#*
+```csharp
+bool Equals(XRune other)
+```
 
-`bool Equals(`[`XRune`](../index.md)` other)`
+Types: [XRune](../index.md)
 
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | other | The rune to compare. |
 | return | Whether the two are equal. |
 

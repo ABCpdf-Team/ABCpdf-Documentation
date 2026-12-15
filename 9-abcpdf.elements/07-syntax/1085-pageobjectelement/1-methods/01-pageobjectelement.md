@@ -4,17 +4,19 @@ Create a new [PageObjectElement](../index.md).
 
 ## Syntax
 
-*C#*
+```csharp
+PageObjectElement()
+PageObjectElement(Atom atom, IndirectObject host)
+PageObjectElement(IndirectObject obj)
+PageObjectElement(Element relation, CreationOptions options = CreationOptions.Default)
+```
 
-[`PageObjectElement`](../index.md)`()`  
-[`PageObjectElement`](../index.md)`(Atom atom, IndirectObject host)`  
-[`PageObjectElement`](../index.md)`(IndirectObject obj)`  
-[`PageObjectElement`](../index.md)`(`[`Element`](../../../01-base/1086-element/index.md)` relation, CreationOptions options = CreationOptions.Default)`
+Types: [PageObjectElement](../index.md), [Element](../../../01-base/1086-element/index.md)
 
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | atom | The Atom to be assigned to this [Element](../../../01-base/1086-element/index.md). |
 | host | An IndirectObject. This can be any IndirectObject from the Soup but ideally should be one closely associated with the Atom. |
 | obj | The IndirectObject to be assigned to this [Element](../../../01-base/1086-element/index.md). |
@@ -45,10 +47,14 @@ The CreationOptions enumeration may take the following values:
 
 This code snippet is taken from Annotations.cs line 191 in the Annotations example project.
 
-`if (Form.Doc.Page == 0)`  
-`  throw new ArgumentException("No page available");`  
-`var page = new `[`PageObjectElement`](../index.md)`(Form.Doc.ObjectSoup[Form.Doc.Page]);`  
-[`AnnotationElement.EntryP`](../../../12-interactive/1391-annotationelement/2-properties/05-entryp.md)` = page;`  
-`if (page.EntryAnnots == null)`  
-`  page.EntryAnnots = new `[`ArrayElement`](../../../01-base/0001-arrayelement_t_/index.md)`<`[`AnnotationElement`](../../../12-interactive/1391-annotationelement/index.md)`>(`[`AnnotationElement`](../../../12-interactive/1391-annotationelement/index.md)`);`  
-`page.EntryAnnots.Add(`[`AnnotationElement`](../../../12-interactive/1391-annotationelement/index.md)`);`
+```csharp
+if (Form.Doc.Page == 0)
+  throw new ArgumentException("No page available");
+var page = new PageObjectElement(Form.Doc.ObjectSoup[Form.Doc.Page]);
+AnnotationElement.EntryP = page;
+if (page.EntryAnnots == null)
+  page.EntryAnnots = new ArrayElement<AnnotationElement>(AnnotationElement);
+page.EntryAnnots.Add(AnnotationElement);
+```
+
+Types: [PageObjectElement](../index.md), [AnnotationElement.EntryP](../../../12-interactive/1391-annotationelement/2-properties/05-entryp.md), [ArrayElement](../../../01-base/0001-arrayelement_t_/index.md), [AnnotationElement](../../../12-interactive/1391-annotationelement/index.md)

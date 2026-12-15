@@ -2,7 +2,7 @@
 
 | Type | Default Value | Read Only | Description |
 | --- | --- | --- | --- |
-| [`NameTreeNodeElement`](../../1097-nametreenodeelement_t_/index.md)`<`[`StreamElement`](../../1028-streamelement/index.md)`>` | null | No | Represents the "XFAResources" entry of the name dictionary object. |
+| [`NameTreeNodeElement`](../../1097-nametreenodeelement_t_/index.md)<[`StreamElement`](../../1028-streamelement/index.md)> | null | No | Represents the "XFAResources" entry of the name dictionary object. |
 
 ## Notes
 

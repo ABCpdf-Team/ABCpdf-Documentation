@@ -4,17 +4,19 @@ Create a new [AppearanceElement](../index.md).
 
 ## Syntax
 
-*C#*
+```csharp
+AppearanceElement()
+AppearanceElement(Atom atom, IndirectObject host)
+AppearanceElement(IndirectObject obj)
+AppearanceElement(Element relation, CreationOptions options = CreationOptions.Default)
+```
 
-[`AppearanceElement`](../index.md)`()`  
-[`AppearanceElement`](../index.md)`(Atom atom, IndirectObject host)`  
-[`AppearanceElement`](../index.md)`(IndirectObject obj)`  
-[`AppearanceElement`](../index.md)`(`[`Element`](../../../01-base/1086-element/index.md)` relation, CreationOptions options = CreationOptions.Default)`
+Types: [AppearanceElement](../index.md), [Element](../../../01-base/1086-element/index.md)
 
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | atom | The Atom to be assigned to this [Element](../../../01-base/1086-element/index.md). |
 | host | An IndirectObject. This can be any IndirectObject from the Soup but ideally should be one closely associated with the Atom. |
 | obj | The IndirectObject to be assigned to this [Element](../../../01-base/1086-element/index.md). |
@@ -45,69 +47,73 @@ The CreationOptions enumeration may take the following values:
 
 This code snippet is taken from Annotations.cs line 847 in the Annotations example project.
 
-[`CatalogElement`](../../../07-syntax/1081-catalogelement/index.md)` cat = new `[`CatalogElement`](../../../07-syntax/1081-catalogelement/index.md)`(Doc.ObjectSoup.Catalog);`  
-`cat.EntryAcroForm.EntrySigFlags = 3;`
+```csharp
+CatalogElement cat = new CatalogElement(Doc.ObjectSoup.Catalog);
+cat.EntryAcroForm.EntrySigFlags = 3;
 
-`// NB If you don't want your signature to print then set the /F flag to 0`  
-`int fieldID = Doc.AddObject("<</Type /Annot /Subtype /Widget /F 4 /FT /Sig /DA (/TimesRoman 0 Tf 0 g)>>");`  
-[`WidgetAnnotationElement`](../../1416-widgetannotationelement/index.md)` widget = new `[`WidgetAnnotationElement`](../../1416-widgetannotationelement/index.md)`(Doc.ObjectSoup[fieldID]);`  
-[`SignatureFieldElement`](../../1454-signaturefieldelement/index.md)` field = (`[`SignatureFieldElement`](../../1454-signaturefieldelement/index.md)`)widget.FieldElement;`
+// NB If you don't want your signature to print then set the /F flag to 0
+int fieldID = Doc.AddObject("<</Type /Annot /Subtype /Widget /F 4 /FT /Sig /DA (/TimesRoman 0 Tf 0 g)>>");
+WidgetAnnotationElement widget = new WidgetAnnotationElement(Doc.ObjectSoup[fieldID]);
+SignatureFieldElement field = (SignatureFieldElement)widget.FieldElement;
 
-`FormField formField = new FormField(this, inName, field.Object.ID);`  
-`formField.Widget.Rect = new XRect(inRect);`
+FormField formField = new FormField(this, inName, field.Object.ID);
+formField.Widget.Rect = new XRect(inRect);
 
-`if (mSig == null)`  
-`  Doc.Form.Refresh();`  
-`else {`  
-`  string sigName = mSig.Name;`  
-`  Doc.Form.Refresh();`  
-`  mSig = (Signature)Doc.Form[sigName];`  
-`}`
+if (mSig == null)
+  Doc.Form.Refresh();
+else {
+  string sigName = mSig.Name;
+  Doc.Form.Refresh();
+  mSig = (Signature)Doc.Form[sigName];
+}
 
-`if (inAppearanceText != null) {`  
-`  XRect rect = widget.EntryRect.GetRect();`  
-`  rect.Pin = XRect.Corner.TopLeft;`  
-`  rect.Width = 200; // Change this to fit the Text`  
-`  rect.Height = 60; // Change this to fit the Text`  
-`  widget.EntryRect.SetRect(rect);`  
-`  rect.Pin = XRect.Corner.BottomLeft;`  
-`  rect.Position(0, 0);`
+if (inAppearanceText != null) {
+  XRect rect = widget.EntryRect.GetRect();
+  rect.Pin = XRect.Corner.TopLeft;
+  rect.Width = 200; // Change this to fit the Text
+  rect.Height = 60; // Change this to fit the Text
+  widget.EntryRect.SetRect(rect);
+  rect.Pin = XRect.Corner.BottomLeft;
+  rect.Position(0, 0);
 
-`  int fontSize = 12;`  
-`  string theRect = Doc.Rect.String;`  
-`  int theFont = Doc.Font;`  
-`  int theFontSize = Doc.FontSize;`  
-`  double charSpacing = Doc.TextStyle.CharSpacing;`  
-`  double lineSpacing = Doc.TextStyle.LineSpacing;`  
-`  int pageID = Doc.Page;`
+  int fontSize = 12;
+  string theRect = Doc.Rect.String;
+  int theFont = Doc.Font;
+  int theFontSize = Doc.FontSize;
+  double charSpacing = Doc.TextStyle.CharSpacing;
+  double lineSpacing = Doc.TextStyle.LineSpacing;
+  int pageID = Doc.Page;
 
-`  // Use a detached page to avoid changes to the current page`  
-`  // or to the page tree for a new page`  
-`  Doc.Page = Doc.AddObject("<</Type /Page /MediaBox [" + rect.String + "] >>");`  
-`  Doc.Rect.String = rect.String;`
+  // Use a detached page to avoid changes to the current page
+  // or to the page tree for a new page
+  Doc.Page = Doc.AddObject("<</Type /Page /MediaBox [" + rect.String + "] >>");
+  Doc.Rect.String = rect.String;
 
-`  int fontID = Doc.AddFont("Times-Roman");`  
-`  Doc.Font = fontID;`  
-`  Doc.FontSize = fontSize;`  
-`  Doc.TextStyle.CharSpacing = 0;`  
-`  Doc.TextStyle.LineSpacing = 2;`  
-`  int textID = Doc.AddText(inAppearanceText);`  
-`  string textStream = Doc.GetInfo(textID, "Stream");`  
-`  Doc.Delete(textID);`  
-`  int l1 = textStream.IndexOf("/Fabc", 0, textStream.Length);`  
-`  int l2 = textStream.IndexOf(" ", l1, textStream.Length - l1);`  
-`  string fontResName = textStream.Substring(l1 + 1, l2 - l1 - 1);`
+  int fontID = Doc.AddFont("Times-Roman");
+  Doc.Font = fontID;
+  Doc.FontSize = fontSize;
+  Doc.TextStyle.CharSpacing = 0;
+  Doc.TextStyle.LineSpacing = 2;
+  int textID = Doc.AddText(inAppearanceText);
+  string textStream = Doc.GetInfo(textID, "Stream");
+  Doc.Delete(textID);
+  int l1 = textStream.IndexOf("/Fabc", 0, textStream.Length);
+  int l2 = textStream.IndexOf(" ", l1, textStream.Length - l1);
+  string fontResName = textStream.Substring(l1 + 1, l2 - l1 - 1);
 
-`  Doc.Delete(Doc.Page);`  
-`  Doc.Page = pageID;`  
-`  Doc.Rect.String = theRect;`  
-`  Doc.Font = theFont;`  
-`  Doc.FontSize = theFontSize;`  
-`  Doc.TextStyle.CharSpacing = charSpacing;`  
-`  Doc.TextStyle.LineSpacing = lineSpacing;`
+  Doc.Delete(Doc.Page);
+  Doc.Page = pageID;
+  Doc.Rect.String = theRect;
+  Doc.Font = theFont;
+  Doc.FontSize = theFontSize;
+  Doc.TextStyle.CharSpacing = charSpacing;
+  Doc.TextStyle.LineSpacing = lineSpacing;
 
-`  widget.EntryAP = new `[`AppearanceElement`](../index.md)`(widget);`  
-`  widget.EntryAP.EntryN = MakeAppearance(rect, null, 0, fontResName, fontID, textStream);`  
-`}`
+  widget.EntryAP = new AppearanceElement(widget);
+  widget.EntryAP.EntryN = MakeAppearance(rect, null, 0, fontResName, fontID, textStream);
+}
 
-`return formField;`
+return formField;
+```
+
+Types: [CatalogElement](../../../07-syntax/1081-catalogelement/index.md), [WidgetAnnotationElement](../../1416-widgetannotationelement/index.md), [SignatureFieldElement](../../1454-signaturefieldelement/index.md), [AppearanceElement](../index.md)

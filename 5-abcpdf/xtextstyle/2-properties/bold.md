@@ -24,7 +24,7 @@ doc.AddText(text);
 doc.Save("stylebold.pdf");
 ```
 
-![stylebold.pdf](../../../images/pdf/stylebold.pdf.png)  
+![stylebold.pdf](../../../images/pdf/stylebold.pdf.png)\
 stylebold.pdf
 
 Also see example code in: [XTagging Close Function](../../xtagging/1-methods/05-close.md).

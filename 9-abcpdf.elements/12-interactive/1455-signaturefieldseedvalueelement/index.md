@@ -10,9 +10,9 @@ This class represents the signature field seed value dictionary. This is definit
 
 This class is always an indirect object because SignatureFieldElement.EntrySV requires it to be so.
 
-`System.Object`  
-`    `[`WebSupergoo.ABCpdf14.Elements.Element`](../../01-base/1086-element/index.md)  
-`       WebSupergoo.ABCpdf14.Elements.SignatureFieldSeedValueElement`
+- System.Object
+  - [WebSupergoo.ABCpdf14.Elements.Element](../../01-base/1086-element/index.md)
+    - **WebSupergoo.ABCpdf14.Elements.SignatureFieldSeedValueElement**
 
 A signature field seed value dictionary pre-configures the signing operation. It can restrict or suggest the filter, sub-filter, digest method, certificate requirements, timestamp URL, and appearance.
 
@@ -25,7 +25,8 @@ LockDocument, AddRevInfo, and AppearanceFilter control document locking, long-te
 | Method | Description |
 | --- | --- |
 | [SignatureFieldSeedValueElement](1-methods/01-signaturefieldseedvalueelement.md) | Create a new SignatureFieldSeedValueElement. |
-|  | [inherited methods...](../../01-base/1086-element/index.md) |
+
+Inherited methods: [Element](../../01-base/1086-element/index.md).
 
 ## Properties
 
@@ -45,4 +46,5 @@ LockDocument, AddRevInfo, and AppearanceFilter control document locking, long-te
 | [EntryAppearanceFilter](2-properties/12-entryappearancefilter.md) | Represents the "AppearanceFilter" entry of the signature field seed value dictionary object. |
 | [EntryFf](2-properties/13-entryff.md) | Represents the "Ff" entry of the signature field seed value dictionary object. |
 | [EntryV](2-properties/14-entryv.md) | Represents the "V" entry of the signature field seed value dictionary object. |
-|  | [inherited properties...](../../01-base/1086-element/index.md) |
+
+Inherited properties: [Element](../../01-base/1086-element/index.md).

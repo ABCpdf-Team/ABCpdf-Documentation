@@ -14,17 +14,18 @@ The N entry is the interpolation exponent. For N equal to 1, the function is a l
 
 Type 2 functions are commonly used as tint transforms in Separation and DeviceN color spaces and as the color function in axial and radial shadings.
 
-`System.Object`  
-`    `[`WebSupergoo.ABCpdf14.Elements.Element`](../../01-base/1086-element/index.md)  
-`       `[`WebSupergoo.ABCpdf14.Elements.FunctionElement`](../1101-functionelement/index.md)  
-`          WebSupergoo.ABCpdf14.Elements.Type2FunctionElement`
+- System.Object
+  - [WebSupergoo.ABCpdf14.Elements.Element](../../01-base/1086-element/index.md)
+    - [WebSupergoo.ABCpdf14.Elements.FunctionElement](../1101-functionelement/index.md)
+      - **WebSupergoo.ABCpdf14.Elements.Type2FunctionElement**
 
 ## Methods
 
 | Method | Description |
 | --- | --- |
 | [Type2FunctionElement](1-methods/01-type2functionelement.md) | Create a new Type2FunctionElement. |
-|  | [inherited methods...](../1101-functionelement/index.md) |
+
+Inherited methods: [FunctionElement](../1101-functionelement/index.md).
 
 ## Properties
 
@@ -33,4 +34,5 @@ Type 2 functions are commonly used as tint transforms in Separation and DeviceN 
 | [EntryC0](2-properties/01-entryc0.md) | Represents the "C0" entry of the type 2 function dictionary object. |
 | [EntryC1](2-properties/02-entryc1.md) | Represents the "C1" entry of the type 2 function dictionary object. |
 | [EntryN](2-properties/03-entryn.md) | Represents the "N" entry of the type 2 function dictionary object. |
-|  | [inherited properties...](../1101-functionelement/index.md) |
+
+Inherited properties: [FunctionElement](../1101-functionelement/index.md).

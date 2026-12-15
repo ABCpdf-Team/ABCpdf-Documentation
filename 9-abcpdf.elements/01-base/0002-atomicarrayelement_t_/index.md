@@ -12,17 +12,13 @@ The set of acceptable types may be indicated using the AtomicTypes property.
 
 Since it is an array, the core Atom this class is created from should be an ArrayAtom.
 
-`System.Object`  
-`    `[`WebSupergoo.ABCpdf14.Elements.Element`](../1086-element/index.md)  
-`       WebSupergoo.ABCpdf14.Elements.AtomicArrayElement<T>`
+- System.Object
+  - [WebSupergoo.ABCpdf14.Elements.Element](../1086-element/index.md)
+    - **WebSupergoo.ABCpdf14.Elements.AtomicArrayElement\<T>**
 
-```
-Implements: IList<T>, IList
-```
+Implements: IList\<T>, IList
 
-```
 Type T : Can be string, int, double, double? or bool.
-```
 
 ## Methods
 
@@ -38,7 +34,8 @@ Type T : Can be string, int, double, double? or bool.
 | [CopyTo](1-methods/08-copyto.md) | Copies the items into an array. |
 | [Remove](1-methods/09-remove.md) | Removes the first matching value from the array. |
 | [GetEnumerator](1-methods/10-getenumerator.md) | Returns an enumerator that iterates through the collection. |
-|  | [inherited methods...](../1086-element/index.md) |
+
+Inherited methods: [Element](../1086-element/index.md).
 
 ## Properties
 
@@ -47,4 +44,5 @@ Type T : Can be string, int, double, double? or bool.
 | [AtomicTypes](2-properties/01-atomictypes.md) | The Type of elements within the Array. |
 | ⚠ [Item\[int index\]](<2-properties/02-item(intindex).md>) | Gets or sets the items at the specified index. |
 | [Count](2-properties/03-count.md) | Gets the number of items contained in the array. |
-|  | [inherited properties...](../1086-element/index.md) |
+
+Inherited properties: [Element](../1086-element/index.md).

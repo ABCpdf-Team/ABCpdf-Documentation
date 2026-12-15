@@ -8,14 +8,12 @@ Update metadata for the embedded file.
 void UpdateMetadata(string path)
 ```
 
-*C#*
-
-⚠ `may throw Exception()`
+Throws: Exception.
 
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | path | A path to a file containing data. If null is passed the data will be cleared. |
 
 ## Notes

@@ -2,12 +2,10 @@
 
 A class encapsulating a collection of Fields.
 
-```
-System.Object
-    WebSupergoo.ABCpdf14.Objects.Fields
+- System.Object
+  - **WebSupergoo.ABCpdf14.Objects.Fields**
 
-Implements: IList<Field>, ICollection<Field>, IEnumerable<Field>, IList, ICollection, IEnumerable
-```
+Implements: IList\<Field>, ICollection\<Field>, IEnumerable\<Field>, IList, ICollection, IEnumerable
 
 ## Methods
 

@@ -4,14 +4,16 @@ EffectOperation Constructor
 
 ## Syntax
 
-*C#*
+```csharp
+EffectOperation(string name)
+```
 
-[`EffectOperation`](../index.md)`(string name)`
+Types: [EffectOperation](../index.md)
 
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | name | The name of the effect that is required. |
 
 ## Notes

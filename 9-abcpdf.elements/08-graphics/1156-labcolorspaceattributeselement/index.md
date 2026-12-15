@@ -14,16 +14,17 @@ The optional black point gives the XYZ of the darkest colour. When absent, (0, 0
 
 The range array limits the valid extent of the a\* and b\* opponent-colour channels. Default values of -128 to 127 for each axis are used when the entry is absent. Clipping to these bounds is applied before conversion.
 
-`System.Object`  
-`    `[`WebSupergoo.ABCpdf14.Elements.Element`](../../01-base/1086-element/index.md)  
-`       WebSupergoo.ABCpdf14.Elements.LabColorSpaceAttributesElement`
+- System.Object
+  - [WebSupergoo.ABCpdf14.Elements.Element](../../01-base/1086-element/index.md)
+    - **WebSupergoo.ABCpdf14.Elements.LabColorSpaceAttributesElement**
 
 ## Methods
 
 | Method | Description |
 | --- | --- |
 | [LabColorSpaceAttributesElement](1-methods/01-labcolorspaceattributeselement.md) | Create a new LabColorSpaceAttributesElement. |
-|  | [inherited methods...](../../01-base/1086-element/index.md) |
+
+Inherited methods: [Element](../../01-base/1086-element/index.md).
 
 ## Properties
 
@@ -32,4 +33,5 @@ The range array limits the valid extent of the a\* and b\* opponent-colour chann
 | [EntryWhitePoint](2-properties/01-entrywhitepoint.md) | Represents the "WhitePoint" entry of the lab colour space dictionary object. |
 | [EntryBlackPoint](2-properties/02-entryblackpoint.md) | Represents the "BlackPoint" entry of the lab colour space dictionary object. |
 | [EntryRange](2-properties/03-entryrange.md) | Represents the "Range" entry of the lab colour space dictionary object. |
-|  | [inherited properties...](../../01-base/1086-element/index.md) |
+
+Inherited properties: [Element](../../01-base/1086-element/index.md).

@@ -55,6 +55,8 @@ doc.Save("unicode.pdf");
 
 We get the following output.
 
-|  |  |
-| --- | --- |
-| ![unicode.pdf - \[Page 1\]](../images/pdf/unicode.pdf.png)<br>unicode.pdf - \[Page 1\] | ![unicode.pdf - \[Page 2\]](../images/pdf/unicode.pdf2.png)<br>unicode.pdf - \[Page 2\] |
+![unicode.pdf - \[Page 1\]](../images/pdf/unicode.pdf.png)\
+unicode.pdf - \[Page 1\]
+
+![unicode.pdf - \[Page 2\]](../images/pdf/unicode.pdf2.png)\
+unicode.pdf - \[Page 2\]

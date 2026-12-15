@@ -11,7 +11,7 @@ static PdfConformanceIdentification FromDoc(Doc doc, PdfConformance conformance)
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | doc | The document. |
 | conformance | The conformance specification for which the identification is to be retrieved. |
 | return | The conformance identification. |

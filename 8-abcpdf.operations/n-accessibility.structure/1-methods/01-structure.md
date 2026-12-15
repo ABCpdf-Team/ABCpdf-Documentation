@@ -4,14 +4,16 @@ Create a new [Structure](../index.md) based on the content in a doc.
 
 ## Syntax
 
-*C#*
+```csharp
+Structure(Doc doc)
+```
 
-[`Structure`](../index.md)`(Doc doc)`
+Types: [Structure](../index.md)
 
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | doc | The doc to read. |
 
 ## Notes

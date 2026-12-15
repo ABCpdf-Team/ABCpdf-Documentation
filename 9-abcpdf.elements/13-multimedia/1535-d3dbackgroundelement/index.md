@@ -12,16 +12,17 @@ The CS entry names the colour space used to specify the background colour: SC fo
 
 The EA entry, when true, causes the background to be rendered as the environment for the 3D scene, affecting reflections and ambient lighting in the model.
 
-`System.Object`  
-`    `[`WebSupergoo.ABCpdf14.Elements.Element`](../../01-base/1086-element/index.md)  
-`       WebSupergoo.ABCpdf14.Elements.D3DBackgroundElement`
+- System.Object
+  - [WebSupergoo.ABCpdf14.Elements.Element](../../01-base/1086-element/index.md)
+    - **WebSupergoo.ABCpdf14.Elements.D3DBackgroundElement**
 
 ## Methods
 
 | Method | Description |
 | --- | --- |
 | [D3DBackgroundElement](1-methods/01-d3dbackgroundelement.md) | Create a new D3DBackgroundElement. |
-|  | [inherited methods...](../../01-base/1086-element/index.md) |
+
+Inherited methods: [Element](../../01-base/1086-element/index.md).
 
 ## Properties
 
@@ -32,4 +33,5 @@ The EA entry, when true, causes the background to be rendered as the environment
 | [EntryCS](2-properties/03-entrycs.md) | Represents the "CS" entry of the 3d background dictionary object. |
 | [EntryC](2-properties/04-entryc.md) | Represents the "C" entry of the 3d background dictionary object. |
 | [EntryEA](2-properties/05-entryea.md) | Represents the "EA" entry of the 3d background dictionary object. |
-|  | [inherited properties...](../../01-base/1086-element/index.md) |
+
+Inherited properties: [Element](../../01-base/1086-element/index.md).

@@ -4,15 +4,17 @@ Construct a NameAtom.
 
 ## Syntax
 
-*C#*
+```csharp
+NameAtom()
+NameAtom(string value)
+```
 
-[`NameAtom`](../index.md)`()`  
-[`NameAtom`](../index.md)`(string value)`
+Types: [NameAtom](../index.md)
 
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | value | The initial value that the Atom should adopt. |
 
 ## Notes

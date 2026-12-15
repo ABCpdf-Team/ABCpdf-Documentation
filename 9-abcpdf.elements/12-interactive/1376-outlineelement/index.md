@@ -8,9 +8,9 @@ This class represents the outline dictionary. This is definitively detailed in:.
 
 This class is always an indirect object because CatalogElement.EntryOutlines and OutlineItemElement.EntryParent require it to be so.
 
-`System.Object`  
-`    `[`WebSupergoo.ABCpdf14.Elements.Element`](../../01-base/1086-element/index.md)  
-`       WebSupergoo.ABCpdf14.Elements.OutlineElement`
+- System.Object
+  - [WebSupergoo.ABCpdf14.Elements.Element](../../01-base/1086-element/index.md)
+    - **WebSupergoo.ABCpdf14.Elements.OutlineElement**
 
 An outline dictionary is the root of the document outline tree. The tree presents a hierarchy of titled items that each navigate to a location within the document when activated.
 
@@ -23,7 +23,8 @@ The outline root must be an indirect object because the document catalog referen
 | Method | Description |
 | --- | --- |
 | [OutlineElement](1-methods/01-outlineelement.md) | Create a new OutlineElement. |
-|  | [inherited methods...](../../01-base/1086-element/index.md) |
+
+Inherited methods: [Element](../../01-base/1086-element/index.md).
 
 ## Properties
 
@@ -33,4 +34,5 @@ The outline root must be an indirect object because the document catalog referen
 | [EntryFirst](2-properties/02-entryfirst.md) | Represents the "First" entry of the outline dictionary object. |
 | [EntryLast](2-properties/03-entrylast.md) | Represents the "Last" entry of the outline dictionary object. |
 | [EntryCount](2-properties/04-entrycount.md) | Represents the "Count" entry of the outline dictionary object. |
-|  | [inherited properties...](../../01-base/1086-element/index.md) |
+
+Inherited properties: [Element](../../01-base/1086-element/index.md).

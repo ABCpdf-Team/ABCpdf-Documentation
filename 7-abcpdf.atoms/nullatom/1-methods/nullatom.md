@@ -4,14 +4,16 @@ Construct a NullAtom.
 
 ## Syntax
 
-*C#*
+```csharp
+NullAtom()
+```
 
-[`NullAtom`](../index.md)`()`
+Types: [NullAtom](../index.md)
 
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | none |  |
 
 ## Notes

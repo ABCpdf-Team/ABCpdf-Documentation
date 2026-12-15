@@ -4,14 +4,16 @@ Attempts to convert an ArrayAtom into an array of strings, resolving any referen
 
 ## Syntax
 
-*C#*
+```csharp
+string[] ToStringArray(Atom atom)
+```
 
-`string[] ToStringArray(`[`Atom`](../../../7-abcpdf.atoms/1-atom/index.md)` atom)`
+Types: [Atom](../../../7-abcpdf.atoms/1-atom/index.md)
 
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | atom | The [ArrayAtom](../../../7-abcpdf.atoms/arrayatom/index.md) from which to obtain the values. |
 | return | The array. |
 

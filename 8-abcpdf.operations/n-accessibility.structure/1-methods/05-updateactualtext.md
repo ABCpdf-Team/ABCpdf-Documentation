@@ -11,7 +11,7 @@ void UpdateActualText(bool erase, bool regenerate, string separator = "")
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | erase | Whether existing actual text should be removed. |
 | regenerate | Whether actual text should be regenerated where possible. |
 | separator | The separator to use between different items of text. |

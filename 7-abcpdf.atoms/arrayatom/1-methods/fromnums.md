@@ -4,15 +4,17 @@ Create an ArrayAtom of NumAtoms from a list of numbers.
 
 ## Syntax
 
-*C#*
+```csharp
+static ArrayAtom FromNums(IList<int> items)
+static ArrayAtom FromNums(IList<double> items)
+```
 
-`static `[`ArrayAtom`](../index.md)` FromNums(IList<int> items)`  
-`static `[`ArrayAtom`](../index.md)` FromNums(IList<double> items)`
+Types: [ArrayAtom](../index.md)
 
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | items | The list of numbers. |
 | return | The resulting ArrayAtom. |
 

@@ -43,7 +43,7 @@ doc.AddImageBitmap(alphaBitmap, true);
 doc.Rendering.Save("RenderingSaveAlpha.png");
 ```
 
-![RenderingSaveAlpha.png](../../../images/pdf/RenderingSaveAlpha.png)  
+![RenderingSaveAlpha.png](../../../images/pdf/RenderingSaveAlpha.png)\
 RenderingSaveAlpha.png
 
 Also see example code in: [Page GetBitmap Function](../../../6-abcpdf.objects/page/1-methods/getbitmap.md).

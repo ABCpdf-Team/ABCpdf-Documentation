@@ -4,16 +4,18 @@ Test whether the two points are effectvely the same
 
 ## Syntax
 
-*C#*
+```csharp
+bool Equals(XPoint other, double epsilon)
+bool Equals(XPoint other)
+override bool Equals(object obj)
+```
 
-`bool Equals(`[`XPoint`](../index.md)` other, double epsilon)`  
-`bool Equals(`[`XPoint`](../index.md)` other)`  
-`override bool Equals(object obj)`
+Types: [XPoint](../index.md)
 
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | other | The point to test against. |
 | epsilon | The largest difference in values which will still be defined as equal |
 | obj | The object to test against. |

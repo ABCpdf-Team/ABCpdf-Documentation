@@ -8,9 +8,9 @@ This class represents the collection dictionary. This is definitively detailed i
 
 [Adobe Supplement to the ISO 32000, BaseVersion: 1.7, ExtensionLevel: 3; Table: 8.6, page 29.](http://www.adobe.com/content/dam/Adobe/en/devnet/acrobat/pdfs/adobe_supplement_iso32000.pdf#page=29)
 
-`System.Object`  
-`    `[`WebSupergoo.ABCpdf14.Elements.Element`](../../01-base/1086-element/index.md)  
-`       WebSupergoo.ABCpdf14.Elements.CollectionElement`
+- System.Object
+  - [WebSupergoo.ABCpdf14.Elements.Element](../../01-base/1086-element/index.md)
+    - **WebSupergoo.ABCpdf14.Elements.CollectionElement**
 
 A collection dictionary turns a PDF into a portfolio by providing the metadata, layout, and sorting instructions that a viewer uses to present embedded files as a structured collection rather than a flat list of attachments.
 
@@ -27,7 +27,8 @@ The Colors and Split entries control the visual styling and panel layout of the 
 | Method | Description |
 | --- | --- |
 | [CollectionElement](1-methods/01-collectionelement.md) | Create a new CollectionElement. |
-|  | [inherited methods...](../../01-base/1086-element/index.md) |
+
+Inherited methods: [Element](../../01-base/1086-element/index.md).
 
 ## Properties
 
@@ -43,4 +44,5 @@ The Colors and Split entries control the visual styling and panel layout of the 
 | [EntryColors](2-properties/08-entrycolors.md) | Represents the "Colors" entry of the collection dictionary object. |
 | [EntryFolders](2-properties/09-entryfolders.md) | Represents the "Folders" entry of the collection dictionary object. |
 | [EntrySplit](2-properties/10-entrysplit.md) | Represents the "Split" entry of the collection dictionary object. |
-|  | [inherited properties...](../../01-base/1086-element/index.md) |
+
+Inherited properties: [Element](../../01-base/1086-element/index.md).

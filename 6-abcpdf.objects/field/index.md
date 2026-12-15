@@ -12,11 +12,11 @@ Alternatively - given a fully qualified name - you can use the [XForm](../../5-a
 
 Note that the Field object is an abstraction of the underlying objects defined in the document. As such the Object ID may refer to an Annotation Widget or it may refer to a Field or it may refer to a hybrid Widget Field as defined in the PDF specification.
 
-`System.Object`  
-`    `[`WebSupergoo.ABCpdf14.Objects.IndirectObject`](../1-indirectobject/index.md)  
-`       WebSupergoo.ABCpdf14.Objects.Field`
+- System.Object
+  - [WebSupergoo.ABCpdf14.Objects.IndirectObject](../1-indirectobject/index.md)
+    - **WebSupergoo.ABCpdf14.Objects.Field**
 
-`Implements: IEquatable<Field>`
+Implements: IEquatable\<Field>
 
 ## Methods
 
@@ -29,7 +29,8 @@ Note that the Field object is an abstraction of the underlying objects defined i
 | [SetFont](1-methods/setfont.md) | Sets the font and font size to be used for text. |
 | [Stamp](1-methods/stamp.md) | Stamp this field into the document. |
 | [UpdateAppearance](1-methods/updateappearance.md) | Update the appearance of all the Annotations associated with this field. |
-|  | [inherited methods...](../1-indirectobject/index.md) |
+
+Inherited methods: [IndirectObject](../1-indirectobject/index.md).
 
 ## Properties
 
@@ -53,4 +54,5 @@ Note that the Field object is an abstraction of the underlying objects defined i
 | [TextFont](2-properties/textfont.md) | The font used for the text. |
 | [TextSize](2-properties/textsize.md) | The font size used for the text. |
 | [Value](2-properties/value.md) | The field value. |
-|  | [inherited properties...](../1-indirectobject/index.md) |
+
+Inherited properties: [IndirectObject](../1-indirectobject/index.md).

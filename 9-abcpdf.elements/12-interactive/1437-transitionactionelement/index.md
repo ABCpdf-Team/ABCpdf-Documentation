@@ -6,10 +6,10 @@ This class represents the transition action. This is definitively detailed in:.
 
 [The ISO PDF Specification, ISO 32000-2:2017 PDF 2.0; Table: 219, page 521.](https://www.iso.org/standard/63534.html)
 
-`System.Object`  
-`    `[`WebSupergoo.ABCpdf14.Elements.Element`](../../01-base/1086-element/index.md)  
-`       `[`WebSupergoo.ABCpdf14.Elements.ActionElement`](../1422-actionelement/index.md)  
-`          WebSupergoo.ABCpdf14.Elements.TransitionActionElement`
+- System.Object
+  - [WebSupergoo.ABCpdf14.Elements.Element](../../01-base/1086-element/index.md)
+    - [WebSupergoo.ABCpdf14.Elements.ActionElement](../1422-actionelement/index.md)
+      - **WebSupergoo.ABCpdf14.Elements.TransitionActionElement**
 
 A transition action triggers a page transition effect directly, independent of a page change. The Trans entry holds a complete transition dictionary describing the style, direction, and duration.
 
@@ -18,11 +18,13 @@ A transition action triggers a page transition effect directly, independent of a
 | Method | Description |
 | --- | --- |
 | [TransitionActionElement](1-methods/01-transitionactionelement.md) | Create a new TransitionActionElement. |
-|  | [inherited methods...](../1422-actionelement/index.md) |
+
+Inherited methods: [ActionElement](../1422-actionelement/index.md).
 
 ## Properties
 
 | Property | Description |
 | --- | --- |
 | [EntryTrans](2-properties/01-entrytrans.md) | Represents the "Trans" entry of the transition action object. |
-|  | [inherited properties...](../1422-actionelement/index.md) |
+
+Inherited properties: [ActionElement](../1422-actionelement/index.md).

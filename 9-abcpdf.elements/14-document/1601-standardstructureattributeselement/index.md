@@ -24,18 +24,19 @@ Table attributes control row and column spanning, header cell associations, head
 
 The Role attribute gives a more specific semantic description of the element function. The Checked attribute records the state of a checkbox or radio button. The Desc attribute provides an accessibility description.
 
-`System.Object`  
-`    `[`WebSupergoo.ABCpdf14.Elements.Element`](../../01-base/1086-element/index.md)  
-`       `[`WebSupergoo.ABCpdf14.Elements.AttributesElement`](../1575-attributeselement/index.md)  
-`          WebSupergoo.ABCpdf14.Elements.StandardStructureAttributesElement`  
-`             `[`WebSupergoo.ABCpdf14.Elements.StandardLayoutAttributesElement`](../1605-standardlayoutattributeselement/index.md)
+- System.Object
+  - [WebSupergoo.ABCpdf14.Elements.Element](../../01-base/1086-element/index.md)
+    - [WebSupergoo.ABCpdf14.Elements.AttributesElement](../1575-attributeselement/index.md)
+      - **WebSupergoo.ABCpdf14.Elements.StandardStructureAttributesElement**
+        - [WebSupergoo.ABCpdf14.Elements.StandardLayoutAttributesElement](../1605-standardlayoutattributeselement/index.md)
 
 ## Methods
 
 | Method | Description |
 | --- | --- |
 | [StandardStructureAttributesElement](1-methods/01-standardstructureattributeselement.md) | Create a new StandardStructureAttributesElement. |
-|  | [inherited methods...](../1575-attributeselement/index.md) |
+
+Inherited methods: [AttributesElement](../1575-attributeselement/index.md).
 
 ## Properties
 
@@ -54,4 +55,5 @@ The Role attribute gives a more specific semantic description of the element fun
 | [EntryScope](2-properties/11-entryscope.md) | Represents the "Scope" entry of the standard structure attributes object. |
 | [EntrySummary](2-properties/12-entrysummary.md) | Represents the "Summary" entry of the standard structure attributes object. |
 | [EntryShort](2-properties/13-entryshort.md) | Represents the "Short" entry of the standard structure attributes object. |
-|  | [inherited properties...](../1575-attributeselement/index.md) |
+
+Inherited properties: [AttributesElement](../1575-attributeselement/index.md).

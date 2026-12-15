@@ -2,10 +2,8 @@
 
 Represents the Parent Tree in the PDF tagged structure.
 
-```
-System.Object
-    WebSupergoo.ABCpdf14.Operations.Accessibility.ParentTree
-```
+- System.Object
+  - **WebSupergoo.ABCpdf14.Operations.Accessibility.ParentTree**
 
 ## Methods
 
@@ -17,4 +15,4 @@ System.Object
 ## Properties
 
 | Property | Description |
-| :---: | --- |
+| --- | --- |

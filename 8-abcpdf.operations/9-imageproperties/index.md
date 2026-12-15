@@ -2,16 +2,8 @@
 
 A class that represents one raster image (bitmap) in a document.
 
-```
-System.Object
-    WebSupergoo.ABCpdf14.Operations.ImageProperties
-```
-
-## Methods
-
-| Method | Description |
-| :---: | --- |
-| none |  |
+- System.Object
+  - **WebSupergoo.ABCpdf14.Operations.ImageProperties**
 
 ## Properties
 

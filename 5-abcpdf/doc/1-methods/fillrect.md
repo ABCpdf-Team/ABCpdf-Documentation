@@ -12,7 +12,7 @@ int FillRect(double radiusX, double radiusY)
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | radiusX | The horizontal radius to use for rounded corners. |
 | radiusY | The vertical radius to use for rounded corners. |
 | return | The Object ID of the newly added Graphic Object. |
@@ -39,7 +39,7 @@ doc.FillRect();
 doc.Save("docfillrect.pdf");
 ```
 
-![docfillrect.pdf](../../../images/pdf/docfillrect.pdf.png)  
+![docfillrect.pdf](../../../images/pdf/docfillrect.pdf.png)\
 docfillrect.pdf
 
 Also see example code in: [ABCpdf eForm Placeholder Example](../../../4-examples/15-eform2.md), [ABCpdf Advanced Graphics Example](../../../4-examples/17-advancedgraphics.md), [Doc AddImageBitmap Function](addimagebitmap.md), [Doc AddImageObject Function](addimageobject.md), [Doc AddXObject Function](addxobject.md), [Doc Color Property](../2-properties/color.md), [XHtmlOptions HideBackground Property](../../xhtmloptions/2-properties/hidebackground.md), [XImage SetMask Function](../../ximage/1-methods/setmask.md), [XRendering SaveAlpha Property](../../xrendering/2-properties/savealpha.md), [Page GetBitmap Function](../../../6-abcpdf.objects/page/1-methods/getbitmap.md), [PixMap SetChromakey Function](../../../6-abcpdf.objects/pixmap/1-methods/setchromakey.md).

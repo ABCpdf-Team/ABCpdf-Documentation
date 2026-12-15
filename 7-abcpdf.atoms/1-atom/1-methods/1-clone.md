@@ -4,14 +4,16 @@ Creates a deep copy of the current Atom.
 
 ## Syntax
 
-*C#*
+```csharp
+Atom Clone()
+```
 
-[`Atom`](../index.md)` Clone()`
+Types: [Atom](../index.md)
 
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | return | The newly created copy. |
 
 ## Notes

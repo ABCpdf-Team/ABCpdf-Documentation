@@ -11,7 +11,7 @@ int GetDocObjectID()
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | return | The object ID (or zero if it has no associated object). |
 
 ## Notes

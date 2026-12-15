@@ -6,14 +6,10 @@ This collection has some of the characteristics of an Array and some of a Dictio
 
 We call this type of hybrid object a Soup. We assign it traditional interfaces to make it easier to use.
 
-```
-System.Object
-    WebSupergoo.ABCpdf14.Objects.ObjectSoup
-```
+- System.Object
+  - **WebSupergoo.ABCpdf14.Objects.ObjectSoup**
 
-```
-Implements: IList<IndirectObject>, ICollection<IndirectObject>, IEnumerable<IndirectObject>, IList, ICollection, IEnumerable, IDisposable
-```
+Implements: IList\<IndirectObject>, ICollection\<IndirectObject>, IEnumerable\<IndirectObject>, IList, ICollection, IEnumerable, IDisposable
 
 ## Methods
 

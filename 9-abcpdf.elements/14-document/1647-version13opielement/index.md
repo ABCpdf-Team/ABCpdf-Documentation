@@ -18,17 +18,18 @@ The ImageType entry describes channel count and bit depth. The GrayMap entry hol
 
 The Tags entry holds application-specific key-value metadata not covered by the standard OPI 1.3 entries.
 
-`System.Object`  
-`    `[`WebSupergoo.ABCpdf14.Elements.Element`](../../01-base/1086-element/index.md)  
-`       `[`WebSupergoo.ABCpdf14.Elements.OpiElement`](../1647-opielement/index.md)  
-`          WebSupergoo.ABCpdf14.Elements.Version13OpiElement`
+- System.Object
+  - [WebSupergoo.ABCpdf14.Elements.Element](../../01-base/1086-element/index.md)
+    - [WebSupergoo.ABCpdf14.Elements.OpiElement](../1647-opielement/index.md)
+      - **WebSupergoo.ABCpdf14.Elements.Version13OpiElement**
 
 ## Methods
 
 | Method | Description |
 | --- | --- |
 | [Version13OpiElement](1-methods/01-version13opielement.md) | Create a new Version13OpiElement. |
-|  | [inherited methods...](../1647-opielement/index.md) |
+
+Inherited methods: [OpiElement](../1647-opielement/index.md).
 
 ## Properties
 
@@ -50,4 +51,5 @@ The Tags entry holds application-specific key-value metadata not covered by the 
 | [EntryGrayMap](2-properties/14-entrygraymap.md) | Represents the "GrayMap" entry of the version 1. |
 | [EntryTransparency](2-properties/15-entrytransparency.md) | Represents the "Transparency" entry of the version 1. |
 | [EntryTags](2-properties/16-entrytags.md) | Represents the "Tags" entry of the version 1. |
-|  | [inherited properties...](../1647-opielement/index.md) |
+
+Inherited properties: [OpiElement](../1647-opielement/index.md).

@@ -4,17 +4,19 @@ Create a new [CryptParametersElement](../index.md).
 
 ## Syntax
 
-*C#*
+```csharp
+CryptParametersElement()
+CryptParametersElement(Atom atom, IndirectObject host)
+CryptParametersElement(IndirectObject obj)
+CryptParametersElement(Element relation, CreationOptions options = CreationOptions.Default)
+```
 
-[`CryptParametersElement`](../index.md)`()`  
-[`CryptParametersElement`](../index.md)`(Atom atom, IndirectObject host)`  
-[`CryptParametersElement`](../index.md)`(IndirectObject obj)`  
-[`CryptParametersElement`](../index.md)`(`[`Element`](../../../01-base/1086-element/index.md)` relation, CreationOptions options = CreationOptions.Default)`
+Types: [CryptParametersElement](../index.md), [Element](../../../01-base/1086-element/index.md)
 
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | atom | The Atom to be assigned to this [Element](../../../01-base/1086-element/index.md). |
 | host | An IndirectObject. This can be any IndirectObject from the Soup but ideally should be one closely associated with the Atom. |
 | obj | The IndirectObject to be assigned to this [Element](../../../01-base/1086-element/index.md). |

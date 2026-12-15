@@ -6,17 +6,13 @@ This class represents an array of typed Elements.
 
 Since it is an array, the core Atom it is created from should be an ArrayAtom.
 
-`System.Object`  
-`    `[`WebSupergoo.ABCpdf14.Elements.Element`](../1086-element/index.md)  
-`       WebSupergoo.ABCpdf14.Elements.ArrayElement<T>`
+- System.Object
+  - [WebSupergoo.ABCpdf14.Elements.Element](../1086-element/index.md)
+    - **WebSupergoo.ABCpdf14.Elements.ArrayElement\<T>**
 
-```
-Implements: IList<T>, IList
-```
+Implements: IList\<T>, IList
 
-```
 Type T : The type of Element that this ArrayElement contains.
-```
 
 ## Methods
 
@@ -32,7 +28,8 @@ Type T : The type of Element that this ArrayElement contains.
 | [CopyTo](1-methods/08-copyto.md) | Copies the Elements into an array. |
 | [Remove](1-methods/09-remove.md) | Removes an Element from the array. |
 | [GetEnumerator](1-methods/10-getenumerator.md) | Returns an enumerator that iterates through the collection. |
-|  | [inherited methods...](../1086-element/index.md) |
+
+Inherited methods: [Element](../1086-element/index.md).
 
 ## Properties
 
@@ -43,4 +40,5 @@ Type T : The type of Element that this ArrayElement contains.
 | [Nullable](2-properties/03-nullable.md) | Whether NullAtom values are acceptable within the array. |
 | ⚠ [Item\[int index\]](<2-properties/04-item(intindex).md>) | Gets or sets the Element at the specified index. |
 | [Count](2-properties/05-count.md) | Gets the number of Elements contained in the array. |
-|  | [inherited properties...](../1086-element/index.md) |
+
+Inherited properties: [Element](../1086-element/index.md).

@@ -4,17 +4,19 @@ Create a new [TransitionElement](../index.md).
 
 ## Syntax
 
-*C#*
+```csharp
+TransitionElement()
+TransitionElement(Atom atom, IndirectObject host)
+TransitionElement(IndirectObject obj)
+TransitionElement(Element relation, CreationOptions options = CreationOptions.Default)
+```
 
-[`TransitionElement`](../index.md)`()`  
-[`TransitionElement`](../index.md)`(Atom atom, IndirectObject host)`  
-[`TransitionElement`](../index.md)`(IndirectObject obj)`  
-[`TransitionElement`](../index.md)`(`[`Element`](../../../01-base/1086-element/index.md)` relation, CreationOptions options = CreationOptions.Default)`
+Types: [TransitionElement](../index.md), [Element](../../../01-base/1086-element/index.md)
 
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | atom | The Atom to be assigned to this [Element](../../../01-base/1086-element/index.md). |
 | host | An IndirectObject. This can be any IndirectObject from the Soup but ideally should be one closely associated with the Atom. |
 | obj | The IndirectObject to be assigned to this [Element](../../../01-base/1086-element/index.md). |

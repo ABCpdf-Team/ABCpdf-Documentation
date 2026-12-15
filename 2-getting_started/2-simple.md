@@ -23,5 +23,5 @@ theDoc.Save(Server.MapPath("simple.pdf"));
 
 ## Results
 
-![simple.pdf](../images/pdf/simple.pdf.gif)  
+![simple.pdf](../images/pdf/simple.pdf.gif)\
 simple.pdf

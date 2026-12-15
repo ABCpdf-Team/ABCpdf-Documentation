@@ -11,7 +11,7 @@ void CopyTo(T[] array, int index)
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | array | The array that is the destination for the elements. |
 | index | The zero-based index at which copying begins. |
 

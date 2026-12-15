@@ -4,14 +4,16 @@ Pre-multiplies this transformation matrix by the supplied transform.
 
 ## Syntax
 
-*C#*
+```csharp
+void PreMultiply(XTransform transform)
+```
 
-`void PreMultiply(`[`XTransform`](../index.md)` transform)`
+Types: [XTransform](../index.md)
 
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | transform | The transform to combine with this one. |
 
 ## Notes

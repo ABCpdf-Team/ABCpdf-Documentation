@@ -4,14 +4,16 @@ Add ink annotation to the current page of the doc.
 
 ## Syntax
 
-*C#*
+```csharp
+InkAnnotation(Doc doc, XRect rect)
+```
 
-[`InkAnnotation`](../index.md)`(Doc doc, XRect rect)`
+Types: [InkAnnotation](../index.md)
 
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | doc | Doc |
 | rect | Annotation rectangle |
 

@@ -2,7 +2,7 @@
 
 | Type | Default Value | Read Only | Description |
 | --- | --- | --- | --- |
-| `Func<`[`JSCallInfo`](../../jscallinfo/index.md)`, object>` | null | No | Gets or sets the setter for the new property. |
+| Func<[`JSCallInfo`](../../jscallinfo/index.md), object> | null | No | Gets or sets the setter for the new property. |
 
 ## Notes
 

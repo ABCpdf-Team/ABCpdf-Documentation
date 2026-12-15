@@ -8,14 +8,12 @@ Inserts the certificate object to this collection if its value is not already pr
 bool Insert(int index, X509Certificate2 cert)
 ```
 
-*C#*
-
-⚠ `may throw Exception()`
+Throws: Exception.
 
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | index | The index into this collection for insertion. |
 | cert | The certificate object. |
 | return | True if the certificate object is added; false if the certificate object or its value is already present. |

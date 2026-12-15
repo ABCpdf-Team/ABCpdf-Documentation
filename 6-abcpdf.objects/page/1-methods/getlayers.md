@@ -4,14 +4,16 @@ Gets all the content Layers for the page.
 
 ## Syntax
 
-*C#*
+```csharp
+StreamObject[] GetLayers()
+```
 
-[`StreamObject`](../../streamobject/index.md)`[] GetLayers()`
+Types: [StreamObject](../../streamobject/index.md)
 
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | return | An array of all the content Layers on the page. |
 
 ## Notes

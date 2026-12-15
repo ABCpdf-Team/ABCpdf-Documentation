@@ -8,14 +8,12 @@ Embed the custom font into a document.
 int Embed(Doc doc, bool color, double spacing)
 ```
 
-*C#*
-
-⚠ `Exception:`
+Throws: Exception.
 
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | doc | The document into which the font should be embedded. |
 | color | If the fonts contain multiple colors. |
 | spacing | The spacing after the glyph as a proportion of the right extent of the glyph bounding box/ |

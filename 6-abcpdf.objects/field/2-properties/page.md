@@ -4,7 +4,7 @@
 | --- | --- | --- | --- |
 | [`Page`](../../page/index.md) | See description. | No | The Page on which the field appears. |
 
-⚠ `may throw ArgumentOutOfRangeException()`
+Throws: ArgumentOutOfRangeException.
 
 ## Notes
 

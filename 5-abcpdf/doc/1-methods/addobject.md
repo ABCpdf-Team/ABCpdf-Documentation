@@ -11,7 +11,7 @@ int AddObject(string obj)
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | obj | The raw native object to be added. |
 | return | The Object ID of the newly added Object. |
 

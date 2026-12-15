@@ -4,14 +4,16 @@ Test whether the two OpAtoms are the same
 
 ## Syntax
 
-*C#*
+```csharp
+bool Equals(OpAtom other)
+```
 
-`bool Equals(`[`OpAtom`](../index.md)` other)`
+Types: [OpAtom](../index.md)
 
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | other | The OpAtom to test against. |
 
 ## Notes

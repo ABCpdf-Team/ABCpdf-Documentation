@@ -4,14 +4,16 @@ Create a new [TextState](../index.md) initialized to default values.
 
 ## Syntax
 
-*C#*
+```csharp
+TextState()
+```
 
-[`TextState`](../index.md)`()`
+Types: [TextState](../index.md)
 
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | none |  |
 
 ## Notes

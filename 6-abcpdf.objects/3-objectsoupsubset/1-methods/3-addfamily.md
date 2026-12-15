@@ -4,17 +4,19 @@ Add a parent object along with all objects it refers to.
 
 ## Syntax
 
-*C#*
+```csharp
+int AddFamily(IndirectObject parent)
+int AddFamily(DictAtom parent)
+```
 
-`int AddFamily(`[`IndirectObject`](../../1-indirectobject/index.md)` parent)`  
-`int AddFamily(`[`DictAtom`](../../../7-abcpdf.atoms/dictatom/index.md)` parent)`
+Types: [IndirectObject](../../1-indirectobject/index.md), [DictAtom](../../../7-abcpdf.atoms/dictatom/index.md)
 
-⚠ `may throw Exception()`
+Throws: Exception.
 
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | parent | The IndirectObject, or the dictionary atom, to be added. |
 | return | The number of objects that were added. |
 

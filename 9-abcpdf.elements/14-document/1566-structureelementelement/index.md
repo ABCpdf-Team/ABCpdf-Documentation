@@ -28,9 +28,9 @@ The NS entry references the namespace to which this element type belongs. When a
 
 The PhoneticAlphabet and Phoneme entries support text-to-speech rendering by providing a phonetic transcription of the element content using a named phonetic alphabet.
 
-`System.Object`  
-`    `[`WebSupergoo.ABCpdf14.Elements.Element`](../../01-base/1086-element/index.md)  
-`       WebSupergoo.ABCpdf14.Elements.StructureElementElement`
+- System.Object
+  - [WebSupergoo.ABCpdf14.Elements.Element](../../01-base/1086-element/index.md)
+    - **WebSupergoo.ABCpdf14.Elements.StructureElementElement**
 
 ## Methods
 
@@ -46,7 +46,8 @@ The PhoneticAlphabet and Phoneme entries support text-to-speech rendering by pro
 | [GetStyle](1-methods/07-getstyle.md) | Gets the text style for this structure element. |
 | [SetParent](1-methods/08-setparent.md) | Sets the parent of this structure element. |
 | [FindMcids](1-methods/09-findmcids.md) | Finds all the MCIDs referenced by this structure element and its children. |
-|  | [inherited methods...](../../01-base/1086-element/index.md) |
+
+Inherited methods: [Element](../../01-base/1086-element/index.md).
 
 ## Properties
 
@@ -71,4 +72,5 @@ The PhoneticAlphabet and Phoneme entries support text-to-speech rendering by pro
 | [EntryNS](2-properties/17-entryns.md) | Represents the "NS" entry of the structure element dictionary object. |
 | [EntryPhoneticAlphabet](2-properties/18-entryphoneticalphabet.md) | Represents the "PhoneticAlphabet" entry of the structure element dictionary object. |
 | [EntryPhoneme](2-properties/19-entryphoneme.md) | Represents the "Phoneme" entry of the structure element dictionary object. |
-|  | [inherited properties...](../../01-base/1086-element/index.md) |
+
+Inherited properties: [Element](../../01-base/1086-element/index.md).

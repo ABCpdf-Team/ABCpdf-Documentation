@@ -4,16 +4,18 @@ AccessibilityOperation Constructor.
 
 ## Syntax
 
-*C#*
+```csharp
+AccessibilityOperation(Doc doc)
+```
 
-[`AccessibilityOperation`](../index.md)`(Doc doc)`
+Types: [AccessibilityOperation](../index.md)
 
-⚠ `may throw Exception()`
+Throws: Exception.
 
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | doc | The PDF Document |
 
 ## Notes

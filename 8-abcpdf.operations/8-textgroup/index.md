@@ -4,7 +4,7 @@ A group of text fragments that belong together.
 
 The essence of a TextFragment is that it spans only a small section of text. As such it may be necessary to group fragments together. For example take the following PDF drawing instruction sequence:
 
-```
+```text
 [ (There) 400 (was) 400 (Eru,) 300 (the One) ] TJ
 ```
 
@@ -14,16 +14,8 @@ This sequence will write out the text "There was Eru, the One". There are no spa
 
 Using the [TextOperation.Group](../8-textoperation/1-methods/group.md) method will group them into one TextGroup with the [Text](2-properties/text.md) "was Eru" (space inserted) and a [Rect](2-properties/rect.md) corresponding to the complete selected phrase.
 
-```
-System.Object
-    WebSupergoo.ABCpdf14.Operations.TextGroup
-```
-
-## Methods
-
-| Method | Description |
-| :---: | --- |
-| none |  |
+- System.Object
+  - **WebSupergoo.ABCpdf14.Operations.TextGroup**
 
 ## Properties
 

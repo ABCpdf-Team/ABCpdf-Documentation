@@ -4,16 +4,18 @@ Construct a StringAtom.
 
 ## Syntax
 
-*C#*
+```csharp
+StringAtom()
+StringAtom(string value)
+StringAtom(byte[] value)
+```
 
-[`StringAtom`](../index.md)`()`  
-[`StringAtom`](../index.md)`(string value)`  
-[`StringAtom`](../index.md)`(byte[] value)`
+Types: [StringAtom](../index.md)
 
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | value | The initial value that the Atom should adopt. |
 
 ## Notes

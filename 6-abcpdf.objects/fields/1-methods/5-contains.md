@@ -4,14 +4,16 @@ Determines whether the collection contains a specific item.
 
 ## Syntax
 
-*C#*
+```csharp
+bool Contains(Field value)
+```
 
-`bool Contains(`[`Field`](../../field/index.md)` value)`
+Types: [Field](../../field/index.md)
 
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | value | The object to locate. |
 | return | True if the object is found, otherwise false. |
 

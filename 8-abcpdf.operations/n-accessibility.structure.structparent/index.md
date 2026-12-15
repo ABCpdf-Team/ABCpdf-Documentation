@@ -2,15 +2,13 @@
 
 A class representing an item which may contain marked content sequences.
 
-```
-System.Object
-    WebSupergoo.ABCpdf14.Operations.Accessibility.Structure.StructParent
-```
+- System.Object
+  - **WebSupergoo.ABCpdf14.Operations.Accessibility.Structure.StructParent**
 
 ## Methods
 
 | Method | Description |
-| :---: | --- |
+| --- | --- |
 | [StructParent](1-methods/01-structparent.md) | Construct a StructParent given an owner and a container. |
 | [LoadContents](1-methods/02-loadcontents.md) | Load the contents. Populate the Contents property. |
 | [LoadMCIDs](1-methods/03-loadmcids.md) | Load the MCIDs. Populate the Contents and the MCIDs properties. |
@@ -19,7 +17,7 @@ System.Object
 ## Properties
 
 | Property | Description |
-| :---: | --- |
+| --- | --- |
 | [Container](2-properties/container.md) | The IndirectObject which contains the tagged sequences. |
 | [Contents](2-properties/contents.md) | An array containing the Atoms in the PDF content stream. |
 | [IsParent](2-properties/isparent.md) | Whether this item is the parent of other StructParent objects. |

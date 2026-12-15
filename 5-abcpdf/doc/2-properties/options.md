@@ -27,5 +27,5 @@ doc.AddArc(0, 270, 300, 400, 200, 300);
 doc.Save("docoptions.pdf");
 ```
 
-![docoptions.pdf](../../../images/pdf/docoptions.pdf.png)  
+![docoptions.pdf](../../../images/pdf/docoptions.pdf.png)\
 docoptions.pdf

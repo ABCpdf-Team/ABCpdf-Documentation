@@ -2,11 +2,11 @@
 
 A specific font as used in the document.
 
-`System.Object`  
-`    `[`WebSupergoo.ABCpdf14.Objects.IndirectObject`](../1-indirectobject/index.md)  
-`       WebSupergoo.ABCpdf14.Objects.FontObject`
+- System.Object
+  - [WebSupergoo.ABCpdf14.Objects.IndirectObject](../1-indirectobject/index.md)
+    - **WebSupergoo.ABCpdf14.Objects.FontObject**
 
-`Implements: IEquatable<FontObject>`
+Implements: IEquatable\<FontObject>
 
 ## Methods
 

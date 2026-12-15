@@ -11,7 +11,7 @@ int DrawPage()
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | return | The ID of the newly added object. |
 
 ## Notes

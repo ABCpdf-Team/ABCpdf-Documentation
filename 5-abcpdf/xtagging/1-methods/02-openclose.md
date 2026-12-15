@@ -4,15 +4,17 @@ Opens the tag then closes it.
 
 ## Syntax
 
-*C#*
+```csharp
+Tag OpenClose(Tag tag)
+Tag OpenClose(string type)
+```
 
-[`Tag`](../index.md)` OpenClose(`[`Tag`](../index.md)` tag)`  
-[`Tag`](../index.md)` OpenClose(string type)`
+Types: [Tag](../index.md)
 
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | tag | The tag to be opened and closed. |
 | type | The type of tag to be opened and closed. |
 | return | The tag that was opened and closed. |

@@ -4,17 +4,19 @@ Create a new [FileAttachmentAnnotationElement](../index.md).
 
 ## Syntax
 
-*C#*
+```csharp
+FileAttachmentAnnotationElement()
+FileAttachmentAnnotationElement(Atom atom, IndirectObject host)
+FileAttachmentAnnotationElement(IndirectObject obj)
+FileAttachmentAnnotationElement(Element relation, CreationOptions options = CreationOptions.Default)
+```
 
-[`FileAttachmentAnnotationElement`](../index.md)`()`  
-[`FileAttachmentAnnotationElement`](../index.md)`(Atom atom, IndirectObject host)`  
-[`FileAttachmentAnnotationElement`](../index.md)`(IndirectObject obj)`  
-[`FileAttachmentAnnotationElement`](../index.md)`(`[`Element`](../../../01-base/1086-element/index.md)` relation, CreationOptions options = CreationOptions.Default)`
+Types: [FileAttachmentAnnotationElement](../index.md), [Element](../../../01-base/1086-element/index.md)
 
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | atom | The Atom to be assigned to this [Element](../../../01-base/1086-element/index.md). |
 | host | An IndirectObject. This can be any IndirectObject from the Soup but ideally should be one closely associated with the Atom. |
 | obj | The IndirectObject to be assigned to this [Element](../../../01-base/1086-element/index.md). |
@@ -45,15 +47,19 @@ The CreationOptions enumeration may take the following values:
 
 This code snippet is taken from Annotations.cs line 1656 in the Annotations example project.
 
-[`FileAttachmentAnnotationElement`](../index.md)` annot = new `[`FileAttachmentAnnotationElement`](../index.md)`(AnnotationElement.Object);`  
-`annot.EntrySubtype = "FileAttachment";`  
-`annot.EntryRect = new `[`RectangleElement`](../../../07-syntax/0017-rectangleelement/index.md)`(ArrayAtom.FromXRect(new XRect(rect)), annot.Host);`  
-[`FullFileSpecificationElement`](../../../07-syntax/1110-fullfilespecificationelement/index.md)` fileSpec = new `[`FullFileSpecificationElement`](../../../07-syntax/1110-fullfilespecificationelement/index.md)`(annot);`  
-`fileSpec.EntryType = "Filespec";`  
-`FileInfo fileInfo = new FileInfo(filePath);`  
-`fileSpec.EntryF = fileInfo.Name;`  
-`fileSpec.EntryUF = fileInfo.Name;`  
-`fileSpec.EntryEF = new `[`EmbeddedFileSetElement`](../../../07-syntax/1111-embeddedfilesetelement/index.md)`(annot);`  
-`fileSpec.EntryEF.EntryF = EmbedFileStream(fileInfo);`  
-`annot.EntryFS = fileSpec;`  
-[`AnnotationElement`](../../1391-annotationelement/index.md)` = annot;`
+```csharp
+FileAttachmentAnnotationElement annot = new FileAttachmentAnnotationElement(AnnotationElement.Object);
+annot.EntrySubtype = "FileAttachment";
+annot.EntryRect = new RectangleElement(ArrayAtom.FromXRect(new XRect(rect)), annot.Host);
+FullFileSpecificationElement fileSpec = new FullFileSpecificationElement(annot);
+fileSpec.EntryType = "Filespec";
+FileInfo fileInfo = new FileInfo(filePath);
+fileSpec.EntryF = fileInfo.Name;
+fileSpec.EntryUF = fileInfo.Name;
+fileSpec.EntryEF = new EmbeddedFileSetElement(annot);
+fileSpec.EntryEF.EntryF = EmbedFileStream(fileInfo);
+annot.EntryFS = fileSpec;
+AnnotationElement = annot;
+```
+
+Types: [FileAttachmentAnnotationElement](../index.md), [RectangleElement](../../../07-syntax/0017-rectangleelement/index.md), [FullFileSpecificationElement](../../../07-syntax/1110-fullfilespecificationelement/index.md), [EmbeddedFileSetElement](../../../07-syntax/1111-embeddedfilesetelement/index.md), [AnnotationElement](../../1391-annotationelement/index.md)

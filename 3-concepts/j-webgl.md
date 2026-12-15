@@ -43,7 +43,7 @@ The settings.js file allows control over the environment in which the model shou
 
 You can control these via URL query strings. For example.
 
-```
+```html
 webpage.htm?showAxis=true&showNormals=true
 ```
 
@@ -95,7 +95,7 @@ lf the mouse wheel is enabled ('allowMouseWheelZoom' set to 'true') the view can
 
 Rotate Model:
 
-If the 'modelRotateKey' is set, the model can be rotated while holding down that key, and left-click dragging the mouse. This rotates the model around it's origin  
+If the 'modelRotateKey' is set, the model can be rotated while holding down that key, and left-click dragging the mouse. This rotates the model around it's origin\
 Alternatively, if 'allowQWEASDRotation' is set to 'true' the user can also rotate the view around the model's 3 axis in 90 degree increments, using the A, D (for x-axis rotation), W, S (for y-axis rotation) and Q, E keys (for z-axis rotation)
 
 Move Model:
@@ -140,15 +140,15 @@ Textures you can make yourself using Photoshop filters. Normals can be created u
 
 Given the following texture.
 
-![diffuse_texture.png](../images/pdf/diffuse_texture.png)  
+![diffuse_texture.png](../images/pdf/diffuse_texture.png)\
 diffuse_texture.png
 
 And normal map.
 
-![normal_texture.png](../images/pdf/normal_texture.png)  
+![normal_texture.png](../images/pdf/normal_texture.png)\
 normal_texture.png
 
 This is the kind of output you might expect.
 
-![webgl_screenshot.png](../images/pdf/webgl_screenshot.jpg)  
+![webgl_screenshot.png](../images/pdf/webgl_screenshot.jpg)\
 webgl_screenshot.png

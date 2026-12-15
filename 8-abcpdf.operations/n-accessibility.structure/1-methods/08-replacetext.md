@@ -11,7 +11,7 @@ void ReplaceText(List<StructureElementElement> items, string text)
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | items | The text to be replaced. |
 | text | The new text which will be substituted in. |
 

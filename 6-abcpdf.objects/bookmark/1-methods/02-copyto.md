@@ -4,14 +4,16 @@ Copies the Bookmarks into an array.
 
 ## Syntax
 
-*C#*
+```csharp
+void CopyTo(Bookmark[] array, int index)
+```
 
-`void CopyTo(`[`Bookmark`](../index.md)`[] array, int index)`
+Types: [Bookmark](../index.md)
 
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | array | The array that is the destination for the elements. |
 | index | The zero-based index in array at which copying begins. |
 

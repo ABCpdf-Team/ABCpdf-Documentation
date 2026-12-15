@@ -4,14 +4,16 @@ Construct a FormXObject.
 
 ## Syntax
 
-*C#*
+```csharp
+FormXObject(ObjectSoup soup)
+```
 
-`FormXObject(`[`ObjectSoup`](../../2-objectsoup/index.md)` soup)`
+Types: [ObjectSoup](../../2-objectsoup/index.md)
 
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | soup | The ObjectSoup to contain the newly created FormXObject. |
 
 ## Notes

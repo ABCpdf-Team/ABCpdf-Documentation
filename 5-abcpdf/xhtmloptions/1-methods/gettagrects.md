@@ -4,14 +4,16 @@ Gets an array of the locations of tagged visible items.
 
 ## Syntax
 
-*C#*
+```csharp
+XRect[] GetTagRects(int id)
+```
 
-[`XRect`](../../xrect/index.md)`[] GetTagRects(int id)`
+Types: [XRect](../../xrect/index.md)
 
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | id | The Object ID of the object. |
 | return | The location of tagged visible HTML objects. |
 
@@ -70,5 +72,5 @@ doc.AddText($"Tag ID \"{tagIds[0]}\":");
 doc.Save("HtmlOptionsGetTagRects.pdf");
 ```
 
-![HtmlOptionsGetTagRects.pdf](../../../images/pdf/HtmlOptionsGetTagRects.pdf.png)  
+![HtmlOptionsGetTagRects.pdf](../../../images/pdf/HtmlOptionsGetTagRects.pdf.png)\
 HtmlOptionsGetTagRects.pdf

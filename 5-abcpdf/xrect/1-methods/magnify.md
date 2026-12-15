@@ -11,7 +11,7 @@ void Magnify(double x, double y)
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | x | The horizontal scale factor. |
 | y | The vertical scale factor. |
 
@@ -36,7 +36,7 @@ Response.Write($"Scale = {rc}");
 
 Produces the following output.
 
-```
+```text
 Rect = 20 20 220 120
 Scale = 20 20 120 70
 ```

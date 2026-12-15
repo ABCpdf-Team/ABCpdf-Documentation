@@ -13,7 +13,7 @@ int AddLine(double x1, double y1, double x2, double y2, LineEnding ending1, Line
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | x1 | The horizontal offset of the start point. |
 | x2 | The horizontal offset of the end point. |
 | y1 | The vertical offset of the start point. |
@@ -65,7 +65,7 @@ doc.AddLine(-50, 400, 999, 400);
 doc.Save("docaddline.pdf");
 ```
 
-![docaddline.pdf](../../../images/pdf/docaddline.pdf.png)  
+![docaddline.pdf](../../../images/pdf/docaddline.pdf.png)\
 docaddline.pdf
 
 Also see example code in: [ABCpdf Advanced Graphics Example](../../../4-examples/17-advancedgraphics.md), [Doc TopDown Property](../2-properties/topdown.md), [Doc Width Property](../2-properties/width.md).

@@ -11,7 +11,7 @@ void ReadUrl(string url)
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | url | The URL to read. |
 
 ## Notes

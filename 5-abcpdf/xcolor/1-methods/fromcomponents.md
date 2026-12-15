@@ -4,17 +4,19 @@ Create an XColor from a set of PDF components in the generic ColorSpace color sp
 
 ## Syntax
 
-*C#*
+```csharp
+static XColor FromComponents(double value1)
+static XColor FromComponents(double value1, double value2)
+static XColor FromComponents(double value1, double value2, double value3)
+static XColor FromComponents(double value1, double value2, double value3, double value4)
+```
 
-`static `[`XColor`](../index.md)` FromComponents(double value1)`  
-`static `[`XColor`](../index.md)` FromComponents(double value1, double value2)`  
-`static `[`XColor`](../index.md)` FromComponents(double value1, double value2, double value3)`  
-`static `[`XColor`](../index.md)` FromComponents(double value1, double value2, double value3, double value4)`
+Types: [XColor](../index.md)
 
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | value1 | The intensity of the first component (typically 0 to 1) |
 | value2 | The intensity of the second component (typically 0 to 1) |
 | value3 | The intensity of the third component (typically 0 to 1) |

@@ -20,10 +20,10 @@ Enables the embedding of active content such as Flash (SWF), AVI, MPEG and WMV.
 >
 > For example to take a preview 2000 ms into the movie at 300 dpi you might use the following HTML.
 >
-> ```
+> ```html
 > <EMBED src="https://www.websupergoo.com/helppdfnet/source/5-abcpdf/xhtmloptions/2-properties/frogger.swf"
 > WIDTH="700" HEIGHT="500"
-> ABCpdf_PreviewWaitTime="2000" 
+> ABCpdf_PreviewWaitTime="2000"
 > ABCpdf_PreviewDPI="300"></EMBED>
 > ```
 >

@@ -2,7 +2,7 @@
 
 | Type | Default | Read Only | Description |
 | --- | --- | --- | --- |
-| `IDictionary<`[`XRune`](../../../5-abcpdf/xrune/index.md)`, int>` | n/a | Yes | The character widths indexed by rune. |
+| IDictionary<[`XRune`](../../../5-abcpdf/xrune/index.md), int> | n/a | Yes | The character widths indexed by rune. |
 
 ## Notes
 
@@ -86,5 +86,5 @@ class CurvedText2 {
 }
 ```
 
-![ExampleCurvedText2.pdf](../../../images/pdf/ExampleCurvedText.pdf.png)  
+![ExampleCurvedText2.pdf](../../../images/pdf/ExampleCurvedText.pdf.png)\
 ExampleCurvedText2.pdf

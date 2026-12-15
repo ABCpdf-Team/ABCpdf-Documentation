@@ -4,16 +4,18 @@ Gets a new runtime object for running Python code.
 
 ## Syntax
 
-*C#*
+```csharp
+PythonRuntime GetRuntime()
+```
 
-[`PythonRuntime`](../../04-pythonruntime/index.md)` GetRuntime()`
+Types: [PythonRuntime](../../04-pythonruntime/index.md)
 
-⚠ `InvalidOperationException: Thrown when the Python engine has not been initialized.`
+Throws: InvalidOperationException: Thrown when the Python engine has not been initialized.
 
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | return | A new runtime object. |
 
 ## Notes

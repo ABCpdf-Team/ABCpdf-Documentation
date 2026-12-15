@@ -4,19 +4,21 @@ Determine if this rectangle contains a specified point or rectangle.
 
 ## Syntax
 
-*C#*
+```csharp
+bool Contains(XPoint point)
+bool Contains(PointF point)
+bool Contains(Point point)
+bool Contains(float x, float y)
+bool Contains(double x, double y)
+bool Contains(XRect rect)
+```
 
-`bool Contains(`[`XPoint`](../../xpoint/index.md)` point)`  
-`bool Contains(PointF point)`  
-`bool Contains(Point point)`  
-`bool Contains(float x, float y)`  
-`bool Contains(double x, double y)`  
-`bool Contains(`[`XRect`](../index.md)` rect)`
+Types: [XPoint](../../xpoint/index.md), [XRect](../index.md)
 
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | rect | The rectangle to test. |
 | point | The point to test. |
 | x | The x coordinate of a point to test. |

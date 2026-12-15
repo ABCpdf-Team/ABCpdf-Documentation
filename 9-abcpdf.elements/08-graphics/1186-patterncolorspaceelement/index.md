@@ -18,21 +18,23 @@ When used with a colored (PaintType 1) pattern, no underlying color space is nee
 
 A content stream sets the Pattern color space with the CS or cs operator, and then sets the current pattern with the SCN or scn operator, naming a pattern resource from the resource dictionary.
 
-`System.Object`  
-`    `[`WebSupergoo.ABCpdf14.Elements.Element`](../../01-base/1086-element/index.md)  
-`       `[`WebSupergoo.ABCpdf14.Elements.ColorSpaceElement`](../0020-colorspaceelement/index.md)  
-`          WebSupergoo.ABCpdf14.Elements.PatternColorSpaceElement`
+- System.Object
+  - [WebSupergoo.ABCpdf14.Elements.Element](../../01-base/1086-element/index.md)
+    - [WebSupergoo.ABCpdf14.Elements.ColorSpaceElement](../0020-colorspaceelement/index.md)
+      - **WebSupergoo.ABCpdf14.Elements.PatternColorSpaceElement**
 
 ## Methods
 
 | Method | Description |
 | --- | --- |
 | [PatternColorSpaceElement](1-methods/01-patterncolorspaceelement.md) | Create a new PatternColorSpaceElement. |
-|  | [inherited methods...](../0020-colorspaceelement/index.md) |
+
+Inherited methods: [ColorSpaceElement](../0020-colorspaceelement/index.md).
 
 ## Properties
 
 | Property | Description |
 | --- | --- |
 | [EntryUnderlyingColorSpace](2-properties/01-entryunderlyingcolorspace.md) | This property represents the underlying color space for this pattern. |
-|  | [inherited properties...](../0020-colorspaceelement/index.md) |
+
+Inherited properties: [ColorSpaceElement](../0020-colorspaceelement/index.md).

@@ -4,15 +4,17 @@ Construct an appropriate type of IndirectObject given a string value.
 
 ## Syntax
 
-*C#*
+```csharp
+static IndirectObject FromString(string value)
+static IndirectObject FromString(string value, ObjectSoup soup)
+```
 
-`static `[`IndirectObject`](../index.md)` FromString(string value)`  
-`static `[`IndirectObject`](../index.md)` FromString(string value, `[`ObjectSoup`](../../2-objectsoup/index.md)` soup)`
+Types: [IndirectObject](../index.md), [ObjectSoup](../../2-objectsoup/index.md)
 
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | value | The string representing the value of the object. |
 | soup | The object soup into which the newly constructed object should be placed. |
 | return | The resulting IndirectObject. |

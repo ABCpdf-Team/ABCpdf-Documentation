@@ -4,14 +4,16 @@ Determines the index of a specific object.
 
 ## Syntax
 
-*C#*
+```csharp
+int IndexOf(IndirectObject value)
+```
 
-`int IndexOf(`[`IndirectObject`](../../1-indirectobject/index.md)` value)`
+Types: [IndirectObject](../../1-indirectobject/index.md)
 
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | value | The object to locate in the Soup. |
 | return | If found, the index of value, otherwise -1. |
 

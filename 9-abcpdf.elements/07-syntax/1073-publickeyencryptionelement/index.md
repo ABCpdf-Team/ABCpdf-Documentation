@@ -14,17 +14,18 @@ The P entry encodes the permission flags that apply to the document for recipien
 
 Public-key encryption allows multiple recipients to open the same document, each using their own certificate, without sharing a password. This makes it suitable for controlled distribution workflows.
 
-`System.Object`  
-`    `[`WebSupergoo.ABCpdf14.Elements.Element`](../../01-base/1086-element/index.md)  
-`       `[`WebSupergoo.ABCpdf14.Elements.EncryptionElement`](../1064-encryptionelement/index.md)  
-`          WebSupergoo.ABCpdf14.Elements.PublicKeyEncryptionElement`
+- System.Object
+  - [WebSupergoo.ABCpdf14.Elements.Element](../../01-base/1086-element/index.md)
+    - [WebSupergoo.ABCpdf14.Elements.EncryptionElement](../1064-encryptionelement/index.md)
+      - **WebSupergoo.ABCpdf14.Elements.PublicKeyEncryptionElement**
 
 ## Methods
 
 | Method | Description |
 | --- | --- |
 | [PublicKeyEncryptionElement](1-methods/01-publickeyencryptionelement.md) | Create a new PublicKeyEncryptionElement. |
-|  | [inherited methods...](../1064-encryptionelement/index.md) |
+
+Inherited methods: [EncryptionElement](../1064-encryptionelement/index.md).
 
 ## Properties
 
@@ -32,4 +33,5 @@ Public-key encryption allows multiple recipients to open the same document, each
 | --- | --- |
 | [EntryRecipients](2-properties/01-entryrecipients.md) | Represents the "Recipients" entry of the public-key security handler encryption dictionary object. |
 | [EntryP](2-properties/02-entryp.md) | Represents the "P" entry of the public-key security handler encryption dictionary object. |
-|  | [inherited properties...](../1064-encryptionelement/index.md) |
+
+Inherited properties: [EncryptionElement](../1064-encryptionelement/index.md).

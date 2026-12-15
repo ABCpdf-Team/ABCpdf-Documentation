@@ -38,5 +38,5 @@ doc.Save("deletion.pdf");
 
 ## Results
 
-![deletion.pdf](../images/pdf/deletion.pdf.png)  
+![deletion.pdf](../images/pdf/deletion.pdf.png)\
 deletion.pdf

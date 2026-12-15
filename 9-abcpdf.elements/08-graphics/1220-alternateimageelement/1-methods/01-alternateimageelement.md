@@ -4,17 +4,19 @@ Create a new [AlternateImageElement](../index.md).
 
 ## Syntax
 
-*C#*
+```csharp
+AlternateImageElement()
+AlternateImageElement(Atom atom, IndirectObject host)
+AlternateImageElement(IndirectObject obj)
+AlternateImageElement(Element relation, CreationOptions options = CreationOptions.Default)
+```
 
-[`AlternateImageElement`](../index.md)`()`  
-[`AlternateImageElement`](../index.md)`(Atom atom, IndirectObject host)`  
-[`AlternateImageElement`](../index.md)`(IndirectObject obj)`  
-[`AlternateImageElement`](../index.md)`(`[`Element`](../../../01-base/1086-element/index.md)` relation, CreationOptions options = CreationOptions.Default)`
+Types: [AlternateImageElement](../index.md), [Element](../../../01-base/1086-element/index.md)
 
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | atom | The Atom to be assigned to this [Element](../../../01-base/1086-element/index.md). |
 | host | An IndirectObject. This can be any IndirectObject from the Soup but ideally should be one closely associated with the Atom. |
 | obj | The IndirectObject to be assigned to this [Element](../../../01-base/1086-element/index.md). |

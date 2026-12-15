@@ -2,7 +2,7 @@
 
 | Type | Default Value | Read Only | Description |
 | --- | --- | --- | --- |
-| [`ArrayElement`](../../../01-base/0001-arrayelement_t_/index.md)`<`[`FontElement`](../../../09-text/1262-fontelement/index.md)`>` | null | No | Represents the "FontFauxing" entry of the trap network annotation object. |
+| [`ArrayElement`](../../../01-base/0001-arrayelement_t_/index.md)<[`FontElement`](../../../09-text/1262-fontelement/index.md)> | null | No | Represents the "FontFauxing" entry of the trap network annotation object. |
 
 ## Notes
 

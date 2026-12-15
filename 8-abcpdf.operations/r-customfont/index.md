@@ -4,10 +4,8 @@ A class to allow creation of custom Type3 fonts using color icons and characters
 
 Characters can be added individually or as a group if you have a PDF in a suitable format.
 
-```
-System.Object
-   WebSupergoo.ABCpdf14.Operations.CustomFont
-```
+- System.Object
+  - **WebSupergoo.ABCpdf14.Operations.CustomFont**
 
 ## Methods
 

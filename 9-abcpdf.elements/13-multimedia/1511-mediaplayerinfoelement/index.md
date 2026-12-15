@@ -10,16 +10,17 @@ A media player info dictionary describes a specific media player application. It
 
 The PID entry references a software identifier dictionary that names the player and specifies version constraints. The MH and BE entries carry must-honour and best-effort player-specific parameters.
 
-`System.Object`  
-`    `[`WebSupergoo.ABCpdf14.Elements.Element`](../../01-base/1086-element/index.md)  
-`       WebSupergoo.ABCpdf14.Elements.MediaPlayerInfoElement`
+- System.Object
+  - [WebSupergoo.ABCpdf14.Elements.Element](../../01-base/1086-element/index.md)
+    - **WebSupergoo.ABCpdf14.Elements.MediaPlayerInfoElement**
 
 ## Methods
 
 | Method | Description |
 | --- | --- |
 | [MediaPlayerInfoElement](1-methods/01-mediaplayerinfoelement.md) | Create a new MediaPlayerInfoElement. |
-|  | [inherited methods...](../../01-base/1086-element/index.md) |
+
+Inherited methods: [Element](../../01-base/1086-element/index.md).
 
 ## Properties
 
@@ -29,4 +30,5 @@ The PID entry references a software identifier dictionary that names the player 
 | [EntryPID](2-properties/02-entrypid.md) | Represents the "PID" entry of the media player info dictionary object. |
 | [EntryMH](2-properties/03-entrymh.md) | Represents the "MH" entry of the media player info dictionary object. |
 | [EntryBE](2-properties/04-entrybe.md) | Represents the "BE" entry of the media player info dictionary object. |
-|  | [inherited properties...](../../01-base/1086-element/index.md) |
+
+Inherited properties: [Element](../../01-base/1086-element/index.md).

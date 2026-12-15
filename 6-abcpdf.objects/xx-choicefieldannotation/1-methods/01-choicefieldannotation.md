@@ -4,14 +4,16 @@ Add choicefield annotation to the current page of the doc.
 
 ## Syntax
 
-*C#*
+```csharp
+ChoiceFieldAnnotation(Doc doc, XRect rect)
+```
 
-[`ChoiceFieldAnnotation`](../index.md)`(Doc doc, XRect rect)`
+Types: [ChoiceFieldAnnotation](../index.md)
 
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | doc | Doc |
 | rect | Location for the annotation |
 

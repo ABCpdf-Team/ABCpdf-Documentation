@@ -11,7 +11,7 @@ Range(int start, int end)
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | start | The start index. |
 | end | The end index. |
 

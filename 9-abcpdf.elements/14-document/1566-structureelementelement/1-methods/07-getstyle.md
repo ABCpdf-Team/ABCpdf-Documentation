@@ -11,7 +11,7 @@ Dictionary<string, string> GetStyle()
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | return | A dictionary mapping styles to values. |
 
 ## Notes

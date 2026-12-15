@@ -4,14 +4,16 @@ Removes an object from the Soup.
 
 ## Syntax
 
-*C#*
+```csharp
+bool Remove(IndirectObject value)
+```
 
-`bool Remove(`[`IndirectObject`](../../1-indirectobject/index.md)` value)`
+Types: [IndirectObject](../../1-indirectobject/index.md)
 
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | value | The IndirectObject to be removed. |
 | return | True if the IndirectObject is removed, otherwise false. |
 

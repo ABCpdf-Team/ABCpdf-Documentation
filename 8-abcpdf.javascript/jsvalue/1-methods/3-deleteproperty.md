@@ -8,14 +8,12 @@ Deletes this object's property.
 JSValue DeleteProperty(string name)
 ```
 
-*C#*
-
-⚠ `may throw Exception()`
+Throws: Exception.
 
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | name | The name of the property. |
 | return | Whether the property has been deleted. |
 

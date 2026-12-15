@@ -4,14 +4,16 @@ Test whether the two [Elements](../index.md) are the same.
 
 ## Syntax
 
-*C#*
+```csharp
+bool Equals(Element other)
+```
 
-`bool Equals(`[`Element`](../index.md)` other)`
+Types: [Element](../index.md)
 
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | other | The [Element](../index.md) to test against. |
 | return | Whether the [Elements](../index.md) are equal. |
 

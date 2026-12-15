@@ -9,14 +9,12 @@ int AddImageData(byte[] data)
 int AddImageData(byte[] data, int frame)
 ```
 
-*C#*
-
-⚠ `may throw Exception()`
+Throws: Exception.
 
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | data | The data containing the image in a format such as JPEG or TIFF. |
 | frame | Some image types support multiple frames or pages. This is the one based index specifying the required frame (default one). |
 | return | The ID of the newly added Image Object. |

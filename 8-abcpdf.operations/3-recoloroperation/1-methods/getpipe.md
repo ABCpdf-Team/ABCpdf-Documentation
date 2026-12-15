@@ -11,7 +11,7 @@ RecolorOperation.Pipe GetPipe(Page page, Atom source)
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | page | The page for which the pipe is needed. |
 | source | The source color space atom. |
 | returns | A Pipe which can be used for converting colors. |

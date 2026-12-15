@@ -34,5 +34,5 @@ doc.AddText("Second Rectangle...");
 doc.Save("xrectrectangle.pdf");
 ```
 
-![xrectrectangle.pdf](../../../images/pdf/xrectrectangle.pdf.png)  
+![xrectrectangle.pdf](../../../images/pdf/xrectrectangle.pdf.png)\
 xrectrectangle.pdf

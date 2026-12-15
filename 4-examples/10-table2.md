@@ -58,7 +58,7 @@ doc.Save("table2.pdf");
 
 Using a large quantity of input data. We get the following output.
 
-![table2.pdf - \[Page 1\]](../images/pdf/table2.pdf.png)  
+![table2.pdf - \[Page 1\]](../images/pdf/table2.pdf.png)\
 table2.pdf - \[Page 1\]
 
 |  |  |

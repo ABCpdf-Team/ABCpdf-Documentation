@@ -4,16 +4,18 @@ Adopt a specified Bookmark.
 
 ## Syntax
 
-*C#*
+```csharp
+void Adopt(Bookmark value)
+```
 
-`void Adopt(`[`Bookmark`](../index.md)` value)`
+Types: [Bookmark](../index.md)
 
-⚠ `may throw Exception()`
+Throws: Exception.
 
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | value | The bookmark to be adopted. |
 
 ## Notes

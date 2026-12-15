@@ -4,7 +4,7 @@
 | --- | --- | --- | --- |
 | `int` | The value of [Orientation](orientation.md). | No | The orientation transform that should be applied to the image. |
 
-⚠ `may throw Exception()`
+Throws: Exception.
 
 ## Notes
 

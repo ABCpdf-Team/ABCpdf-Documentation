@@ -4,17 +4,19 @@ Create a new [OpiVersionElement](../index.md).
 
 ## Syntax
 
-*C#*
+```csharp
+OpiVersionElement()
+OpiVersionElement(Atom atom, IndirectObject host)
+OpiVersionElement(IndirectObject obj)
+OpiVersionElement(Element relation, CreationOptions options = CreationOptions.Default)
+```
 
-[`OpiVersionElement`](../index.md)`()`  
-[`OpiVersionElement`](../index.md)`(Atom atom, IndirectObject host)`  
-[`OpiVersionElement`](../index.md)`(IndirectObject obj)`  
-[`OpiVersionElement`](../index.md)`(`[`Element`](../../../01-base/1086-element/index.md)` relation, CreationOptions options = CreationOptions.Default)`
+Types: [OpiVersionElement](../index.md), [Element](../../../01-base/1086-element/index.md)
 
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | atom | The Atom to be assigned to this [Element](../../../01-base/1086-element/index.md). |
 | host | An IndirectObject. This can be any IndirectObject from the Soup but ideally should be one closely associated with the Atom. |
 | obj | The IndirectObject to be assigned to this [Element](../../../01-base/1086-element/index.md). |

@@ -20,9 +20,9 @@ Rectangles are used to define bounding boxes, crop boxes, media boxes, annotatio
 
 A conforming reader normalises a rectangle so that llx is less than urx and lly is less than ury. If a writer provides the corners in a different order, the reader swaps the values as needed.
 
-`System.Object`  
-`    `[`WebSupergoo.ABCpdf14.Elements.Element`](../../01-base/1086-element/index.md)  
-`       WebSupergoo.ABCpdf14.Elements.RectangleElement`
+- System.Object
+  - [WebSupergoo.ABCpdf14.Elements.Element](../../01-base/1086-element/index.md)
+    - **WebSupergoo.ABCpdf14.Elements.RectangleElement**
 
 ## Methods
 
@@ -31,11 +31,13 @@ A conforming reader normalises a rectangle so that llx is less than urx and lly 
 | [RectangleElement](1-methods/01-rectangleelement.md) | Create a new RectangleElement. |
 | [GetRect](1-methods/02-getrect.md) | Get the contents of this RectangleElement as an XRect. |
 | [SetRect](1-methods/03-setrect.md) | Set the contents of this RectangleElement using an XRect. |
-|  | [inherited methods...](../../01-base/1086-element/index.md) |
+
+Inherited methods: [Element](../../01-base/1086-element/index.md).
 
 ## Properties
 
 | Property | Description |
 | --- | --- |
 | [Elements](2-properties/01-elements.md) | A rectangle consists of an array of four values - two pairs of pairs. |
-|  | [inherited properties...](../../01-base/1086-element/index.md) |
+
+Inherited properties: [Element](../../01-base/1086-element/index.md).

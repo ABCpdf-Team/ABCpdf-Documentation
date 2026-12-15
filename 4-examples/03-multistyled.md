@@ -44,5 +44,5 @@ doc.Save("styles.pdf");
 
 ## Results
 
-![styles.pdf](../images/pdf/styles.pdf.png)  
+![styles.pdf](../images/pdf/styles.pdf.png)\
 styles.pdf

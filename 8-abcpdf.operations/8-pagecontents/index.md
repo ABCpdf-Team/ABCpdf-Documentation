@@ -2,10 +2,8 @@
 
 A set of pages or page layers on which to operate.
 
-```
-System.Object
-    WebSupergoo.ABCpdf14.Operations.PageContents
-```
+- System.Object
+  - **WebSupergoo.ABCpdf14.Operations.PageContents**
 
 ## Methods
 

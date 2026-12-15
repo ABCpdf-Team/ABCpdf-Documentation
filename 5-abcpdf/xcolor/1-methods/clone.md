@@ -4,14 +4,16 @@ Creates a deep copy of the current XColor.
 
 ## Syntax
 
-*C#*
+```csharp
+XColor Clone()
+```
 
-[`XColor`](../index.md)` Clone()`
+Types: [XColor](../index.md)
 
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | return | The newly created copy. |
 
 ## Notes

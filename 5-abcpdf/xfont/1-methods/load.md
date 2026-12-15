@@ -11,7 +11,7 @@ static XFont[] Load(string path)
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | path | The path to the file. This file must remain in place. |
 | return | The set of loaded fonts. |
 

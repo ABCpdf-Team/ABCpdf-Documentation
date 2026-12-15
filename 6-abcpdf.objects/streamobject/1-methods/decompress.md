@@ -11,7 +11,7 @@ bool Decompress()
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | return | Whether the data in the stream is uncompressed. |
 
 ## Notes

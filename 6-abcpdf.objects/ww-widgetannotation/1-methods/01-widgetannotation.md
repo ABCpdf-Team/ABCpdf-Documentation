@@ -4,14 +4,16 @@ Add widget annotation to the doc.
 
 ## Syntax
 
-*C#*
+```csharp
+WidgetAnnotation(Doc doc)
+```
 
-[`WidgetAnnotation`](../index.md)`(Doc doc)`
+Types: [WidgetAnnotation](../index.md)
 
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | doc | Doc |
 
 ## Notes

@@ -6,10 +6,10 @@ This class represents the type 10 halftone dictionary. This is definitively deta
 
 [The ISO PDF Specification, ISO 32000-2:2017 PDF 2.0; Table: 130, page 375.](https://www.iso.org/standard/63534.html)
 
-`System.Object`  
-`    `[`WebSupergoo.ABCpdf14.Elements.Element`](../../01-base/1086-element/index.md)  
-`       `[`WebSupergoo.ABCpdf14.Elements.HalftoneElement`](../1316-halftoneelement/index.md)  
-`          WebSupergoo.ABCpdf14.Elements.Type10HalftoneElement`
+- System.Object
+  - [WebSupergoo.ABCpdf14.Elements.Element](../../01-base/1086-element/index.md)
+    - [WebSupergoo.ABCpdf14.Elements.HalftoneElement](../1316-halftoneelement/index.md)
+      - **WebSupergoo.ABCpdf14.Elements.Type10HalftoneElement**
 
 A type 10 halftone is similar to type 6 in that it stores threshold data as stream bytes, but it replaces the simple rectangular cell with a pair of square regions. Together these regions tile to form a parallelogram-shaped cell, which allows the screen to follow irrational angles far more closely than a rectangular grid can.
 
@@ -24,7 +24,8 @@ As with type 6, each sample is one byte giving 256 threshold levels. TransferFun
 | Method | Description |
 | --- | --- |
 | [Type10HalftoneElement](1-methods/01-type10halftoneelement.md) | Create a new Type10HalftoneElement. |
-|  | [inherited methods...](../1316-halftoneelement/index.md) |
+
+Inherited methods: [HalftoneElement](../1316-halftoneelement/index.md).
 
 ## Properties
 
@@ -34,4 +35,5 @@ As with type 6, each sample is one byte giving 256 threshold levels. TransferFun
 | [EntryXsquare](2-properties/02-entryxsquare.md) | Represents the "Xsquare" entry of the type 10 halftone dictionary object. |
 | [EntryYsquare](2-properties/03-entryysquare.md) | Represents the "Ysquare" entry of the type 10 halftone dictionary object. |
 | [EntryTransferFunction](2-properties/04-entrytransferfunction.md) | Represents the "TransferFunction" entry of the type 10 halftone dictionary object. |
-|  | [inherited properties...](../1316-halftoneelement/index.md) |
+
+Inherited properties: [HalftoneElement](../1316-halftoneelement/index.md).

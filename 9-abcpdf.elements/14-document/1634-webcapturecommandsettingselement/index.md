@@ -10,16 +10,17 @@ A web capture command settings dictionary records the global settings in effect 
 
 The G entry holds a dictionary of settings applying to all content types, such as depth limits and follow-link rules. The C entry holds content-type-specific settings keyed by MIME type.
 
-`System.Object`  
-`    `[`WebSupergoo.ABCpdf14.Elements.Element`](../../01-base/1086-element/index.md)  
-`       WebSupergoo.ABCpdf14.Elements.WebCaptureCommandSettingsElement`
+- System.Object
+  - [WebSupergoo.ABCpdf14.Elements.Element](../../01-base/1086-element/index.md)
+    - **WebSupergoo.ABCpdf14.Elements.WebCaptureCommandSettingsElement**
 
 ## Methods
 
 | Method | Description |
 | --- | --- |
 | [WebCaptureCommandSettingsElement](1-methods/01-webcapturecommandsettingselement.md) | Create a new WebCaptureCommandSettingsElement. |
-|  | [inherited methods...](../../01-base/1086-element/index.md) |
+
+Inherited methods: [Element](../../01-base/1086-element/index.md).
 
 ## Properties
 
@@ -27,4 +28,5 @@ The G entry holds a dictionary of settings applying to all content types, such a
 | --- | --- |
 | [EntryG](2-properties/01-entryg.md) | Represents the "G" entry of the web capture command settings dictionary object. |
 | [EntryC](2-properties/02-entryc.md) | Represents the "C" entry of the web capture command settings dictionary object. |
-|  | [inherited properties...](../../01-base/1086-element/index.md) |
+
+Inherited properties: [Element](../../01-base/1086-element/index.md).

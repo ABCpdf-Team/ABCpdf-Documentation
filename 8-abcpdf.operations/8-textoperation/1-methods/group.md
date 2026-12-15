@@ -4,14 +4,16 @@ Group a range of text fragments into a set of lines.
 
 ## Syntax
 
-*C#*
+```csharp
+IList<TextGroup> Group(IList<TextFragment> fragments)
+```
 
-`IList<`[`TextGroup`](../../8-textgroup/index.md)`> Group(IList<`[`TextFragment`](../../8-textfragment/index.md)`> fragments)`
+Types: [TextGroup](../../8-textgroup/index.md), [TextFragment](../../8-textfragment/index.md)
 
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | fragments | The fragments to be grouped. |
 | Return | Returns a list of groups defining the words. |
 

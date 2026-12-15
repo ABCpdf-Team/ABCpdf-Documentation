@@ -13,7 +13,7 @@ Higher levels of encryption provide higher levels of security and more flexibili
 The PDF 2.0 standard deprecates a number of these options as being potentially insecure. The recommended set for PDF 2.0 compliant documents is Type 5 with [SetCryptMethods](../1-methods/setcryptmethods.md) AESV3.
 
 | Type Value | 0 | 1 | 2 | 4 | 5 |
-| --- | :---: | :---: | :---: | :---: | :---: |
+| --- | --- | --- | --- | --- | --- |
 | **Acrobat Version Required** | Any | 2.0 | 5.0 | 7.0 / X - see below | 9.0 / X - see below |
 | **Encryption Key Length (bits)** | None | 40 | 128 | 128 | 256 |
 | [Encryption Algorithm](../1-methods/setcryptmethods.md) | Identity | RC4 | RC4 | Identity/RC4/AES | Identity/AES |

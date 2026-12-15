@@ -20,17 +20,18 @@ The Perms entry, present in revision 6, holds an encrypted copy of the permissio
 
 The EncryptMetadata entry controls whether the document's XML metadata stream is encrypted. When false, the metadata remains accessible without decryption, supporting metadata indexing by search engines and other tools.
 
-`System.Object`  
-`    `[`WebSupergoo.ABCpdf14.Elements.Element`](../../01-base/1086-element/index.md)  
-`       `[`WebSupergoo.ABCpdf14.Elements.EncryptionElement`](../1064-encryptionelement/index.md)  
-`          WebSupergoo.ABCpdf14.Elements.StandardEncryptionElement`
+- System.Object
+  - [WebSupergoo.ABCpdf14.Elements.Element](../../01-base/1086-element/index.md)
+    - [WebSupergoo.ABCpdf14.Elements.EncryptionElement](../1064-encryptionelement/index.md)
+      - **WebSupergoo.ABCpdf14.Elements.StandardEncryptionElement**
 
 ## Methods
 
 | Method | Description |
 | --- | --- |
 | [StandardEncryptionElement](1-methods/01-standardencryptionelement.md) | Create a new StandardEncryptionElement. |
-|  | [inherited methods...](../1064-encryptionelement/index.md) |
+
+Inherited methods: [EncryptionElement](../1064-encryptionelement/index.md).
 
 ## Properties
 
@@ -44,4 +45,5 @@ The EncryptMetadata entry controls whether the document's XML metadata stream is
 | [EntryP](2-properties/06-entryp.md) | Represents the "P" entry of the standard security handler encryption dictionary object. |
 | [EntryPerms](2-properties/07-entryperms.md) | Represents the "Perms" entry of the standard security handler encryption dictionary object. |
 | [EntryEncryptMetadata](2-properties/08-entryencryptmetadata.md) | Represents the "EncryptMetadata" entry of the standard security handler encryption dictionary object. |
-|  | [inherited properties...](../1064-encryptionelement/index.md) |
+
+Inherited properties: [EncryptionElement](../1064-encryptionelement/index.md).

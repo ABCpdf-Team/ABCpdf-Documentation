@@ -11,7 +11,7 @@ void Remove(Field field)
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | field | The field to be removed. |
 
 ## Notes

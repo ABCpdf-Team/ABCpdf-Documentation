@@ -11,7 +11,7 @@ void Translate(double x, double y)
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | x | The distance to translate to the right. |
 | y | The distance to translate upwards. |
 
@@ -36,7 +36,7 @@ doc.FrameRect();
 doc.Save("transformtranslate.pdf");
 ```
 
-![transformtranslate.pdf](../../../images/pdf/transformtranslate.pdf.png)  
+![transformtranslate.pdf](../../../images/pdf/transformtranslate.pdf.png)\
 transformtranslate.pdf
 
 Also see example code in: [ABCpdf Landscape Example](../../../4-examples/08-landscape.md), [Page GetBitmap Function](../../../6-abcpdf.objects/page/1-methods/getbitmap.md), [Page Rotation Property](../../../6-abcpdf.objects/page/2-properties/rotation.md), [XpsImportOperation Import Function](../../../8-abcpdf.operations/4-xpsimportoperation/1-methods/import.md).

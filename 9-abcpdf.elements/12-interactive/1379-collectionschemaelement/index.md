@@ -6,9 +6,9 @@ This class represents the collection schema dictionary. This is definitively det
 
 [The ISO PDF Specification, ISO 32000-2:2017 PDF 2.0; Table: 154, page 447.](https://www.iso.org/standard/63534.html)
 
-`System.Object`  
-`    `[`WebSupergoo.ABCpdf14.Elements.Element`](../../01-base/1086-element/index.md)  
-`       WebSupergoo.ABCpdf14.Elements.CollectionSchemaElement`
+- System.Object
+  - [WebSupergoo.ABCpdf14.Elements.Element](../../01-base/1086-element/index.md)
+    - **WebSupergoo.ABCpdf14.Elements.CollectionSchemaElement**
 
 A collection schema dictionary is a container whose named entries are collection field dictionaries. Each named entry defines one metadata column the viewer can display for portfolio files.
 
@@ -19,11 +19,13 @@ The only defined entry in the schema is the optional Type entry. All other named
 | Method | Description |
 | --- | --- |
 | [CollectionSchemaElement](1-methods/01-collectionschemaelement.md) | Create a new CollectionSchemaElement. |
-|  | [inherited methods...](../../01-base/1086-element/index.md) |
+
+Inherited methods: [Element](../../01-base/1086-element/index.md).
 
 ## Properties
 
 | Property | Description |
 | --- | --- |
 | [EntryType](2-properties/01-entrytype.md) | Represents the "Type" entry of the collection schema dictionary object. |
-|  | [inherited properties...](../../01-base/1086-element/index.md) |
+
+Inherited properties: [Element](../../01-base/1086-element/index.md).

@@ -4,15 +4,17 @@ Opens a sequence of tags.
 
 ## Syntax
 
-*C#*
+```csharp
+Tag Open(Tag tag)
+Tag Open(params string[] types)
+```
 
-[`Tag`](../index.md)` Open(`[`Tag`](../index.md)` tag)`  
-[`Tag`](../index.md)` Open(params string[] types)`
+Types: [Tag](../index.md)
 
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | tag | The tag to be opened. |
 | types | The types of tags to be opened in sequence |
 | return | The last tag opened. |
@@ -61,13 +63,15 @@ var str = ts.ExtractStructure();
 File.WriteAllText("doctagopen.txt", str.ToString());
 ```
 
-|  |  |
-| --- | --- |
-| ![doctagopen.pdf \[Page 1\]](../../../images/pdf/doctagopen.pdf.png)<br>doctagopen.pdf \[Page 1\] | ![doctagopen.pdf \[Page 2\]](../../../images/pdf/doctagopen.pdf2.png)<br>doctagopen.pdf \[Page 2\] |
+![doctagopen.pdf \[Page 1\]](../../../images/pdf/doctagopen.pdf.png)\
+doctagopen.pdf \[Page 1\]
+
+![doctagopen.pdf \[Page 2\]](../../../images/pdf/doctagopen.pdf2.png)\
+doctagopen.pdf \[Page 2\]
 
 The output tag structure from the ExtractStructure call will be something like this,
 
-```
+```html
 <Root ObjID="7">
      <Document ObjID="9">
                 <Sect ObjID="10">

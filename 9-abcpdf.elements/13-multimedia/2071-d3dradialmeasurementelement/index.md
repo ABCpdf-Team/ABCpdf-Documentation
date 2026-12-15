@@ -12,17 +12,18 @@ The AP, A1, A2, N2, TP, TX, TY, TS, C, V, U, P, UT, and S entries have the same 
 
 The EL entry specifies the ellipse parameters when the circular feature appears as an ellipse from the measurement viewpoint. The SC entry specifies the scale centre. The R entry holds the radius value.
 
-`System.Object`  
-`    `[`WebSupergoo.ABCpdf14.Elements.Element`](../../01-base/1086-element/index.md)  
-`       `[`WebSupergoo.ABCpdf14.Elements.D3DMeasurementElement`](../2062-d3dmeasurementelement/index.md)  
-`          WebSupergoo.ABCpdf14.Elements.D3DRadialMeasurementElement`
+- System.Object
+  - [WebSupergoo.ABCpdf14.Elements.Element](../../01-base/1086-element/index.md)
+    - [WebSupergoo.ABCpdf14.Elements.D3DMeasurementElement](../2062-d3dmeasurementelement/index.md)
+      - **WebSupergoo.ABCpdf14.Elements.D3DRadialMeasurementElement**
 
 ## Methods
 
 | Method | Description |
 | --- | --- |
 | [D3DRadialMeasurementElement](1-methods/01-d3dradialmeasurementelement.md) | Create a new D3DRadialMeasurementElement. |
-|  | [inherited methods...](../2062-d3dmeasurementelement/index.md) |
+
+Inherited methods: [D3DMeasurementElement](../2062-d3dmeasurementelement/index.md).
 
 ## Properties
 
@@ -47,4 +48,5 @@ The EL entry specifies the ellipse parameters when the circular feature appears 
 | [EntrySC](2-properties/17-entrysc.md) | Represents the "SC" entry of the 3d radial dimension measurement object. |
 | [EntryR](2-properties/18-entryr.md) | Represents the "R" entry of the 3d radial dimension measurement object. |
 | [EntryS](2-properties/19-entrys.md) | Represents the "S" entry of the 3d radial dimension measurement object. |
-|  | [inherited properties...](../2062-d3dmeasurementelement/index.md) |
+
+Inherited properties: [D3DMeasurementElement](../2062-d3dmeasurementelement/index.md).

@@ -4,7 +4,7 @@
 | --- | --- | --- | --- |
 | `string` | null | No | The URI to the file |
 
-⚠ `may throw Exception()`
+Throws: Exception.
 
 ## Notes
 

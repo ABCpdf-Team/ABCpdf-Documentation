@@ -11,7 +11,7 @@ bool Chainable(int id)
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | id | The Object ID of the object to be tested. |
 | return | Whether the object is chainable or not. |
 

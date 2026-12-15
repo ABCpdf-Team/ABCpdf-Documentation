@@ -6,9 +6,9 @@ This class represents the navigation node dictionary. This is definitively detai
 
 [The ISO PDF Specification, ISO 32000-2:2017 PDF 2.0; Table: 165, page 461.](https://www.iso.org/standard/63534.html)
 
-`System.Object`  
-`    `[`WebSupergoo.ABCpdf14.Elements.Element`](../../01-base/1086-element/index.md)  
-`       WebSupergoo.ABCpdf14.Elements.NavigationNodeElement`
+- System.Object
+  - [WebSupergoo.ABCpdf14.Elements.Element](../../01-base/1086-element/index.md)
+    - **WebSupergoo.ABCpdf14.Elements.NavigationNodeElement**
 
 A navigation node dictionary is part of a navigation tree providing alternate navigation paths for a document, primarily used in connection with PDF presentation features.
 
@@ -19,7 +19,8 @@ The NA and PA entries reference the next and previous actions to execute when na
 | Method | Description |
 | --- | --- |
 | [NavigationNodeElement](1-methods/01-navigationnodeelement.md) | Create a new NavigationNodeElement. |
-|  | [inherited methods...](../../01-base/1086-element/index.md) |
+
+Inherited methods: [Element](../../01-base/1086-element/index.md).
 
 ## Properties
 
@@ -31,4 +32,5 @@ The NA and PA entries reference the next and previous actions to execute when na
 | [EntryNext](2-properties/04-entrynext.md) | Represents the "Next" entry of the navigation node dictionary object. |
 | [EntryPrev](2-properties/05-entryprev.md) | Represents the "Prev" entry of the navigation node dictionary object. |
 | [EntryDur](2-properties/06-entrydur.md) | Represents the "Dur" entry of the navigation node dictionary object. |
-|  | [inherited properties...](../../01-base/1086-element/index.md) |
+
+Inherited properties: [Element](../../01-base/1086-element/index.md).

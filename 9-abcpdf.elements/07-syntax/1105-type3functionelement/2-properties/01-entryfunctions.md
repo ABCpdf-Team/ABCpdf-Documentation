@@ -2,7 +2,7 @@
 
 | Type | Default Value | Read Only | Description |
 | --- | --- | --- | --- |
-| [`ArrayElement`](../../../01-base/0001-arrayelement_t_/index.md)`<`[`FunctionElement`](../../1101-functionelement/index.md)`>` | null | No | Represents the "Functions" entry of the type 3 function dictionary object. |
+| [`ArrayElement`](../../../01-base/0001-arrayelement_t_/index.md)<[`FunctionElement`](../../1101-functionelement/index.md)> | null | No | Represents the "Functions" entry of the type 3 function dictionary object. |
 
 ## Notes
 

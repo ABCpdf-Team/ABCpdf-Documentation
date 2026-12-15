@@ -4,14 +4,16 @@ ImageOperation Constructor.
 
 ## Syntax
 
-*C#*
+```csharp
+ImageOperation(Doc doc)
+```
 
-[`ImageOperation`](../index.md)`(Doc doc)`
+Types: [ImageOperation](../index.md)
 
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | doc | The PDF Document |
 
 ## Notes

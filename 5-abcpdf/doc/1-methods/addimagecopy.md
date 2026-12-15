@@ -8,14 +8,12 @@ Adds a copy of an existing image in the Doc, to the current page.
 int AddImageCopy(int id)
 ```
 
-*C#*
-
-⚠ `may throw Exception()`
+Throws: Exception.
 
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | id | An existing image object ID to be copied to the page again. |
 | return | The ID of the newly added Image Object. |
 

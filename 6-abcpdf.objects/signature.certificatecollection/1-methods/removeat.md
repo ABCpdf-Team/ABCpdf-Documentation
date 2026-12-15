@@ -8,14 +8,12 @@ Removes the certificate object at the specified index.
 void RemoveAt(int index)
 ```
 
-*C#*
-
-⚠ `may throw Exception()`
+Throws: Exception.
 
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | index | The index into this collection. |
 
 ## Notes

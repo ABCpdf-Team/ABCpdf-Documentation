@@ -9,14 +9,12 @@ int AddImageUrl(string url)
 int AddImageUrl(string url, bool paged, int width, bool disableCache)
 ```
 
-*C#*
-
-⚠ `may throw Exception()`
+Throws: Exception.
 
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | url | The URL for the page to be rendered. The actual value may be modified depending on the value of disableCache/[XHtmlOptions.PageCacheEnabled](../../xhtmloptions/2-properties/pagecacheenabled.md). |
 | paged | Allows you to override the default [XHtmlOptions.Paged](../../xhtmloptions/2-properties/paged.md) property. |
 | width | Allows you to override the default [XHtmlOptions.BrowserWidth](../../xhtmloptions/2-properties/browserwidth.md) property. |
@@ -65,7 +63,7 @@ doc.AddImageUrl("http://www.google.com/");
 doc.Save("htmlimport.pdf");
 ```
 
-![htmlimport.pdf](../../../images/pdf/htmlimport.pdf.png)  
+![htmlimport.pdf](../../../images/pdf/htmlimport.pdf.png)\
 htmlimport.pdf
 
 For an example of how to use paged HTML see the [AddImageToChain](addimagetochain.md) method.

@@ -14,16 +14,17 @@ The B entry specifies the background colour of the window behind the media conte
 
 The M entry specifies which monitor the window appears on when multiple monitors are present. The F entry holds a floating window parameters dictionary when the media plays in a floating window.
 
-`System.Object`  
-`    `[`WebSupergoo.ABCpdf14.Elements.Element`](../../01-base/1086-element/index.md)  
-`       WebSupergoo.ABCpdf14.Elements.MediaScreenParametersMhBeElement`
+- System.Object
+  - [WebSupergoo.ABCpdf14.Elements.Element](../../01-base/1086-element/index.md)
+    - **WebSupergoo.ABCpdf14.Elements.MediaScreenParametersMhBeElement**
 
 ## Methods
 
 | Method | Description |
 | --- | --- |
 | [MediaScreenParametersMhBeElement](1-methods/01-mediascreenparametersmhbeelement.md) | Create a new MediaScreenParametersMhBeElement. |
-|  | [inherited methods...](../../01-base/1086-element/index.md) |
+
+Inherited methods: [Element](../../01-base/1086-element/index.md).
 
 ## Properties
 
@@ -34,4 +35,5 @@ The M entry specifies which monitor the window appears on when multiple monitors
 | [EntryO](2-properties/03-entryo.md) | Represents the "O" entry of the media screen parameters mh/be dictionary object. |
 | [EntryM](2-properties/04-entrym.md) | Represents the "M" entry of the media screen parameters mh/be dictionary object. |
 | [EntryF](2-properties/05-entryf.md) | Represents the "F" entry of the media screen parameters mh/be dictionary object. |
-|  | [inherited properties...](../../01-base/1086-element/index.md) |
+
+Inherited properties: [Element](../../01-base/1086-element/index.md).

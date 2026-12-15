@@ -11,7 +11,7 @@ int GetHttpStatusCode(int id)
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | id | The Object ID of the web page to be accessed. |
 | return | The HTTP status code or zero if not available. |
 

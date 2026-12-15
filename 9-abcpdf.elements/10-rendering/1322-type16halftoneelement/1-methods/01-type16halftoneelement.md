@@ -4,17 +4,19 @@ Create a new [Type16HalftoneElement](../index.md).
 
 ## Syntax
 
-*C#*
+```csharp
+Type16HalftoneElement()
+Type16HalftoneElement(Atom atom, IndirectObject host)
+Type16HalftoneElement(IndirectObject obj)
+Type16HalftoneElement(Element relation, CreationOptions options = CreationOptions.Default)
+```
 
-[`Type16HalftoneElement`](../index.md)`()`  
-[`Type16HalftoneElement`](../index.md)`(Atom atom, IndirectObject host)`  
-[`Type16HalftoneElement`](../index.md)`(IndirectObject obj)`  
-[`Type16HalftoneElement`](../index.md)`(`[`Element`](../../../01-base/1086-element/index.md)` relation, CreationOptions options = CreationOptions.Default)`
+Types: [Type16HalftoneElement](../index.md), [Element](../../../01-base/1086-element/index.md)
 
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | atom | The Atom to be assigned to this [Element](../../../01-base/1086-element/index.md). |
 | host | An IndirectObject. This can be any IndirectObject from the Soup but ideally should be one closely associated with the Atom. |
 | obj | The IndirectObject to be assigned to this [Element](../../../01-base/1086-element/index.md). |

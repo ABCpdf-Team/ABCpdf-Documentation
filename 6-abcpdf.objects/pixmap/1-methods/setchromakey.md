@@ -11,7 +11,7 @@ void SetChromakey(string chromakey)
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | chromakey | A chromakey string to assign to this image. |
 
 ## Notes
@@ -50,5 +50,5 @@ im.PixMap.SetChromakey("0 50 0 50 0 50");
 doc.Save("pixmapsetchromakey.pdf");
 ```
 
-![pixmapsetchromakey.pdf](../../../images/pdf/pixmapsetchromakey.pdf.png)  
+![pixmapsetchromakey.pdf](../../../images/pdf/pixmapsetchromakey.pdf.png)\
 pixmapsetchromakey.pdf

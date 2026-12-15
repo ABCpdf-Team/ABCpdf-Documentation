@@ -4,9 +4,9 @@ This class represents the papermetadata generation parameters dictionary. This i
 
 [Adobe Supplement to the ISO 32000, BaseVersion: 1.7, ExtensionLevel: 3; Table: 8.39b, page 47.](http://www.adobe.com/content/dam/Adobe/en/devnet/acrobat/pdfs/adobe_supplement_iso32000.pdf#page=47)
 
-`System.Object`  
-`    `[`WebSupergoo.ABCpdf14.Elements.Element`](../../01-base/1086-element/index.md)  
-`       WebSupergoo.ABCpdf14.Elements.PaperMetaDataGenerationParametersElement`
+- System.Object
+  - [WebSupergoo.ABCpdf14.Elements.Element](../../01-base/1086-element/index.md)
+    - **WebSupergoo.ABCpdf14.Elements.PaperMetaDataGenerationParametersElement**
 
 A paper metadata generation parameters dictionary holds parameters used when generating a paper barcode or metadata glyph for a document: symbology, dimensions, error correction level, and encoding grid dimensions.
 
@@ -15,7 +15,8 @@ A paper metadata generation parameters dictionary holds parameters used when gen
 | Method | Description |
 | --- | --- |
 | [PaperMetaDataGenerationParametersElement](1-methods/01-papermetadatagenerationparameterselement.md) | Create a new PaperMetaDataGenerationParametersElement. |
-|  | [inherited methods...](../../01-base/1086-element/index.md) |
+
+Inherited methods: [Element](../../01-base/1086-element/index.md).
 
 ## Properties
 
@@ -33,4 +34,5 @@ A paper metadata generation parameters dictionary holds parameters used when gen
 | [EntryECC](2-properties/10-entryecc.md) | Represents the "ECC" entry of the papermetadata generation parameters dictionary object. |
 | [EntryNCodeWordRow](2-properties/11-entryncodewordrow.md) | Represents the "nCodeWordRow" entry of the papermetadata generation parameters dictionary object. |
 | [EntryNCodeWordCol](2-properties/12-entryncodewordcol.md) | Represents the "nCodeWordCol" entry of the papermetadata generation parameters dictionary object. |
-|  | [inherited properties...](../../01-base/1086-element/index.md) |
+
+Inherited properties: [Element](../../01-base/1086-element/index.md).

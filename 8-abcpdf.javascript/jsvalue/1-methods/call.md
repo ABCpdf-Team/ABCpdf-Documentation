@@ -8,14 +8,12 @@ Calls this function.
 JSValue Call(IList<JSValue> args)
 ```
 
-*C#*
-
-⚠ `may throw Exception()`
+Throws: Exception.
 
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | args | A list of arguments. The first item is the 'this' argument. |
 | return | The return value of the function call. |
 

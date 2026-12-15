@@ -4,14 +4,16 @@ Add link annotation to the current page of the doc.
 
 ## Syntax
 
-*C#*
+```csharp
+LinkAnnotation(Doc doc, XRect rect)
+```
 
-[`LinkAnnotation`](../index.md)`(Doc doc, XRect rect)`
+Types: [LinkAnnotation](../index.md)
 
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | doc | Doc |
 | rect | Annotation rectangle |
 

@@ -6,10 +6,10 @@ This class represents the rectilinear measure dictionary. This is definitively d
 
 [The ISO PDF Specification, ISO 32000-2:2017 PDF 2.0; Table: 267, page 594.](https://www.iso.org/standard/63534.html)
 
-`System.Object`  
-`    `[`WebSupergoo.ABCpdf14.Elements.Element`](../../01-base/1086-element/index.md)  
-`       `[`WebSupergoo.ABCpdf14.Elements.MeasureElement`](../1488-measureelement/index.md)  
-`          WebSupergoo.ABCpdf14.Elements.RectilinearMeasureElement`
+- System.Object
+  - [WebSupergoo.ABCpdf14.Elements.Element](../../01-base/1086-element/index.md)
+    - [WebSupergoo.ABCpdf14.Elements.MeasureElement](../1488-measureelement/index.md)
+      - **WebSupergoo.ABCpdf14.Elements.RectilinearMeasureElement**
 
 A rectilinear measure dictionary maps page coordinates to real-world units using scale factors for each axis, used for engineering drawings and technical diagrams.
 
@@ -20,7 +20,8 @@ The R entry gives the scale ratio as a human-readable text string. The X and Y e
 | Method | Description |
 | --- | --- |
 | [RectilinearMeasureElement](1-methods/01-rectilinearmeasureelement.md) | Create a new RectilinearMeasureElement. |
-|  | [inherited methods...](../1488-measureelement/index.md) |
+
+Inherited methods: [MeasureElement](../1488-measureelement/index.md).
 
 ## Properties
 
@@ -35,4 +36,5 @@ The R entry gives the scale ratio as a human-readable text string. The X and Y e
 | [EntryS](2-properties/07-entrys.md) | Represents the "S" entry of the rectilinear measure dictionary object. |
 | [EntryO](2-properties/08-entryo.md) | Represents the "O" entry of the rectilinear measure dictionary object. |
 | [EntryCYX](2-properties/09-entrycyx.md) | Represents the "CYX" entry of the rectilinear measure dictionary object. |
-|  | [inherited properties...](../1488-measureelement/index.md) |
+
+Inherited properties: [MeasureElement](../1488-measureelement/index.md).

@@ -11,7 +11,7 @@ override int GetHashCode()
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | return | The hash value calculated. |
 
 ## Notes

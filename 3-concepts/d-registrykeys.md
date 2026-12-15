@@ -19,7 +19,7 @@ HKEY_LOCAL_MACHINE\\SOFTWARE\\WebSupergoo\\ABCpdfNET\\13
 Registry options (with the single exception of PrintHookLog) can also be specified in app.config or web.config. Please see [XSettings.SetConfigSection](../5-abcpdf/xsettings/1-methods/setconfigsection.md) for the syntax.
 
 | Name | Type | Default | Override | Description |
-| :---: | :---: | :---: | :---: | --- |
+| --- | --- | --- | --- | --- |
 | TempDirectory | STRING | "" |  | ABCpdf uses the temp directory.<br>You can override the location it uses by setting this value. The specified directory must pre-exist; ABCpdf does not create the non-default temp directory.<br>Make sure that only the account ABCpdf runs as can use the directory you specify. See [Security - Temporary Files](1-security.md#tempfiles). |
 | V3Compatible | DWORD | 0 \[false\] |  | By setting this value to 1, you can ensure full compatibility with ABCpdf version 3 layout algorithms.<br>This setting is obsolete. |
 | V4Compatible | DWORD | 0 \[false\] |  | By setting this value to 1, you can ensure full compatibility with ABCpdf version 4 layout algorithms.<br>This setting is obsolete. |

@@ -4,14 +4,16 @@ Add textfield annotation to the current page of the doc.
 
 ## Syntax
 
-*C#*
+```csharp
+TextFieldAnnotation(Doc doc, XRect rect)
+```
 
-[`TextFieldAnnotation`](../index.md)`(Doc doc, XRect rect)`
+Types: [TextFieldAnnotation](../index.md)
 
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | doc | Doc |
 | rect | Location for the annotation |
 

@@ -4,17 +4,19 @@ Create a new [CIDSystemInfoElement](../index.md).
 
 ## Syntax
 
-*C#*
+```csharp
+CIDSystemInfoElement()
+CIDSystemInfoElement(Atom atom, IndirectObject host)
+CIDSystemInfoElement(IndirectObject obj)
+CIDSystemInfoElement(Element relation, CreationOptions options = CreationOptions.Default)
+```
 
-[`CIDSystemInfoElement`](../index.md)`()`  
-[`CIDSystemInfoElement`](../index.md)`(Atom atom, IndirectObject host)`  
-[`CIDSystemInfoElement`](../index.md)`(IndirectObject obj)`  
-[`CIDSystemInfoElement`](../index.md)`(`[`Element`](../../../01-base/1086-element/index.md)` relation, CreationOptions options = CreationOptions.Default)`
+Types: [CIDSystemInfoElement](../index.md), [Element](../../../01-base/1086-element/index.md)
 
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | atom | The Atom to be assigned to this [Element](../../../01-base/1086-element/index.md). |
 | host | An IndirectObject. This can be any IndirectObject from the Soup but ideally should be one closely associated with the Atom. |
 | obj | The IndirectObject to be assigned to this [Element](../../../01-base/1086-element/index.md). |

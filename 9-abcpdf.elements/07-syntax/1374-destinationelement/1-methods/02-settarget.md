@@ -4,14 +4,16 @@ Sets the page and type for the destination.
 
 ## Syntax
 
-*C#*
+```csharp
+void SetTarget(PageObjectElement page, DestinationType type)
+```
 
-`void SetTarget(`[`PageObjectElement`](../../1085-pageobjectelement/index.md)` page, DestinationType type)`
+Types: [PageObjectElement](../../1085-pageobjectelement/index.md)
 
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | page | The destination page. |
 | type | The type of destination. |
 

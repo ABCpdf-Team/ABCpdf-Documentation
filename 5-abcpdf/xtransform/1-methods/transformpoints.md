@@ -13,7 +13,7 @@ XPoint[] TransformPoints(XPoint[] points)
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | points | The array of points to be transformed. |
 | return | The array that was passed in. |
 

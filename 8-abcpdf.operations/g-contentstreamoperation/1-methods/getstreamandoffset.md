@@ -11,7 +11,7 @@ Tuple<StreamObject, int> GetStreamAndOffset(IndirectObject owner, int offset, in
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | owner | The owner of the content sequence. |
 | offset | The offset of the start of the token. |
 | length | The length of the token. |

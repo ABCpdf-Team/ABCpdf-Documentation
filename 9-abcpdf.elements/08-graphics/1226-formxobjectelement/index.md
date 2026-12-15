@@ -34,18 +34,19 @@ The OPI entry holds an Open Prepress Interface dictionary for workflows that use
 
 The OC entry associates the form with an optional content group. When the group is off, the form is not painted. This allows form visibility to be toggled by the viewer's optional content configuration.
 
-`System.Object`  
-`    `[`WebSupergoo.ABCpdf14.Elements.Element`](../../01-base/1086-element/index.md)  
-`       `[`WebSupergoo.ABCpdf14.Elements.XObjectElement`](../1209-xobjectelement/index.md)  
-`          WebSupergoo.ABCpdf14.Elements.FormXObjectElement`  
-`             ` [`WebSupergoo.ABCpdf14.Elements.TrapNetworkAppearanceStreamElement`](../../14-document/1646-trapnetworkappearancestreamelement/index.md)
+- System.Object
+  - [WebSupergoo.ABCpdf14.Elements.Element](../../01-base/1086-element/index.md)
+    - [WebSupergoo.ABCpdf14.Elements.XObjectElement](../1209-xobjectelement/index.md)
+      - **WebSupergoo.ABCpdf14.Elements.FormXObjectElement**
+        - [WebSupergoo.ABCpdf14.Elements.TrapNetworkAppearanceStreamElement](../../14-document/1646-trapnetworkappearancestreamelement/index.md)
 
 ## Methods
 
 | Method | Description |
 | --- | --- |
 | [FormXObjectElement](1-methods/01-formxobjectelement.md) | Create a new FormXObjectElement. |
-|  | [inherited methods...](../1209-xobjectelement/index.md) |
+
+Inherited methods: [XObjectElement](../1209-xobjectelement/index.md).
 
 ## Properties
 
@@ -69,4 +70,5 @@ The OC entry associates the form with an optional content group. When the group 
 | [EntryPtData](2-properties/16-entryptdata.md) | Represents the "PtData" entry of the form XObject dictionary object. |
 | [EntryMarkStyle](2-properties/17-entrymarkstyle.md) | Represents the "MarkStyle" entry of the form XObject dictionary object. |
 | [EntryColorants](2-properties/18-entrycolorants.md) | Represents the "Colorants" entry of the form XObject dictionary object. |
-|  | [inherited properties...](../1209-xobjectelement/index.md) |
+
+Inherited properties: [XObjectElement](../1209-xobjectelement/index.md).

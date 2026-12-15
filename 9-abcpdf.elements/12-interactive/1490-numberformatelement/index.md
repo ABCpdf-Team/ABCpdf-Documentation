@@ -6,9 +6,9 @@ This class represents the number format dictionary. This is definitively detaile
 
 [The ISO PDF Specification, ISO 32000-2:2017 PDF 2.0; Table: 268, page 595.](https://www.iso.org/standard/63534.html)
 
-`System.Object`  
-`    `[`WebSupergoo.ABCpdf14.Elements.Element`](../../01-base/1086-element/index.md)  
-`       WebSupergoo.ABCpdf14.Elements.NumberFormatElement`
+- System.Object
+  - [WebSupergoo.ABCpdf14.Elements.Element](../../01-base/1086-element/index.md)
+    - **WebSupergoo.ABCpdf14.Elements.NumberFormatElement**
 
 A number format dictionary describes how a measurement value is formatted and labelled for display, used in rectilinear measure dictionaries for distances, areas, angles, and slopes.
 
@@ -19,7 +19,8 @@ The U entry gives the unit label. The C entry is the conversion factor. The F en
 | Method | Description |
 | --- | --- |
 | [NumberFormatElement](1-methods/01-numberformatelement.md) | Create a new NumberFormatElement. |
-|  | [inherited methods...](../../01-base/1086-element/index.md) |
+
+Inherited methods: [Element](../../01-base/1086-element/index.md).
 
 ## Properties
 
@@ -36,4 +37,5 @@ The U entry gives the unit label. The C entry is the conversion factor. The F en
 | [EntryPS](2-properties/09-entryps.md) | Represents the "PS" entry of the number format dictionary object. |
 | [EntrySS](2-properties/10-entryss.md) | Represents the "SS" entry of the number format dictionary object. |
 | [EntryO](2-properties/11-entryo.md) | Represents the "O" entry of the number format dictionary object. |
-|  | [inherited properties...](../../01-base/1086-element/index.md) |
+
+Inherited properties: [Element](../../01-base/1086-element/index.md).

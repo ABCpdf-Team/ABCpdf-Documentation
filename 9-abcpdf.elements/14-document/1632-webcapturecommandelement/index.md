@@ -16,16 +16,17 @@ The P entry holds an array of web capture command settings dictionaries recordin
 
 The H entry holds the HTTP request headers sent. The S entry holds source information dictionaries for all content retrieved by this command.
 
-`System.Object`  
-`    `[`WebSupergoo.ABCpdf14.Elements.Element`](../../01-base/1086-element/index.md)  
-`       WebSupergoo.ABCpdf14.Elements.WebCaptureCommandElement`
+- System.Object
+  - [WebSupergoo.ABCpdf14.Elements.Element](../../01-base/1086-element/index.md)
+    - **WebSupergoo.ABCpdf14.Elements.WebCaptureCommandElement**
 
 ## Methods
 
 | Method | Description |
 | --- | --- |
 | [WebCaptureCommandElement](1-methods/01-webcapturecommandelement.md) | Create a new WebCaptureCommandElement. |
-|  | [inherited methods...](../../01-base/1086-element/index.md) |
+
+Inherited methods: [Element](../../01-base/1086-element/index.md).
 
 ## Properties
 
@@ -38,4 +39,5 @@ The H entry holds the HTTP request headers sent. The S entry holds source inform
 | [EntryCT](2-properties/05-entryct.md) | Represents the "CT" entry of the web capture command dictionary object. |
 | [EntryH](2-properties/06-entryh.md) | Represents the "H" entry of the web capture command dictionary object. |
 | [EntryS](2-properties/07-entrys.md) | Represents the "S" entry of the web capture command dictionary object. |
-|  | [inherited properties...](../../01-base/1086-element/index.md) |
+
+Inherited properties: [Element](../../01-base/1086-element/index.md).

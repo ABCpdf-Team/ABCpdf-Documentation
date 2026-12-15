@@ -4,16 +4,18 @@ ReduceSizeOperation Constructor.
 
 ## Syntax
 
-*C#*
+```csharp
+ReduceSizeOperation(Doc doc)
+```
 
-[`ReduceSizeOperation`](../index.md)`(Doc doc)`
+Types: [ReduceSizeOperation](../index.md)
 
-⚠ `may throw Exception()`
+Throws: Exception.
 
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | doc | The PDF Document |
 
 ## Notes

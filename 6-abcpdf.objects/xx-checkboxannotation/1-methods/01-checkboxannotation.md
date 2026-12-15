@@ -4,14 +4,16 @@ Add checkbox annotation to the current page of the doc.
 
 ## Syntax
 
-*C#*
+```csharp
+CheckBoxAnnotation(Doc doc, XRect rect, bool selected)
+```
 
-[`CheckBoxAnnotation`](../index.md)`(Doc doc, XRect rect, bool selected)`
+Types: [CheckBoxAnnotation](../index.md)
 
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | doc | Doc |
 | rect | Location for the annotation |
 | selected | Whether the checkbox should be checked or not |

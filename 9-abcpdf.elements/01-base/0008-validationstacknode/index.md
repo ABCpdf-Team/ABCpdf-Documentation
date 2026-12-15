@@ -12,10 +12,8 @@ Each node indicates the state of validation at the point at which a child elemen
 
 There may be apparent duplicates on the stack as sub-classes may result in multiple calls to the Start function.
 
-```
-System.Object
-    WebSupergoo.ABCpdf14.Elements.ValidationStackNode
-```
+- System.Object
+  - **WebSupergoo.ABCpdf14.Elements.ValidationStackNode**
 
 ## Methods
 

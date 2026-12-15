@@ -43,11 +43,11 @@ void function() {
 }
 ```
 
-![Original Image before AutoLevels](images/shipforest.jpg)  
+![Original Image before AutoLevels](images/shipforest.jpg)\
 Original Image before AutoLevels
 
-![After AutoLevels Clip 0.5%](images/autolevels/clip05.jpg)  
+![After AutoLevels Clip 0.5%](images/autolevels/clip05.jpg)\
 After AutoLevels Clip 0.5%
 
-![After AutoLevels Clip 5.0%](images/autolevels/clip50.jpg)  
+![After AutoLevels Clip 5.0%](images/autolevels/clip50.jpg)\
 After AutoLevels Clip 5.0%

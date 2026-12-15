@@ -14,19 +14,20 @@ XObjects are named resources stored in the XObject entry of a resource dictionar
 
 The AF entry, added in PDF 2.0, attaches one or more associated files to the XObject. These files carry supplementary data related to the XObject's content, such as source data or accessibility alternatives.
 
-`System.Object`  
-`    `[`WebSupergoo.ABCpdf14.Elements.Element`](../../01-base/1086-element/index.md)  
-`       WebSupergoo.ABCpdf14.Elements.XObjectElement`  
-`          `[`WebSupergoo.ABCpdf14.Elements.FormXObjectElement`](../1226-formxobjectelement/index.md)  
-`          `[`WebSupergoo.ABCpdf14.Elements.ImageXObjectElement`](../1214-imagexobjectelement/index.md)  
-`          `[`WebSupergoo.ABCpdf14.Elements.PostScriptXObjectElement`](../1210-postscriptxobjectelement/index.md)
+- System.Object
+  - [WebSupergoo.ABCpdf14.Elements.Element](../../01-base/1086-element/index.md)
+    - **WebSupergoo.ABCpdf14.Elements.XObjectElement**
+      - [WebSupergoo.ABCpdf14.Elements.FormXObjectElement](../1226-formxobjectelement/index.md)
+      - [WebSupergoo.ABCpdf14.Elements.ImageXObjectElement](../1214-imagexobjectelement/index.md)
+      - [WebSupergoo.ABCpdf14.Elements.PostScriptXObjectElement](../1210-postscriptxobjectelement/index.md)
 
 ## Methods
 
 | Method | Description |
 | --- | --- |
 | [XObjectElement](1-methods/01-xobjectelement.md) | Create a new XObjectElement. |
-|  | [inherited methods...](../../01-base/1086-element/index.md) |
+
+Inherited methods: [Element](../../01-base/1086-element/index.md).
 
 ## Properties
 
@@ -35,4 +36,5 @@ The AF entry, added in PDF 2.0, attaches one or more associated files to the XOb
 | [StreamElement](2-properties/01-streamelement.md) | The StreamElement associated with this class. |
 | [EntryType](2-properties/02-entrytype.md) | Represents the "Type" entry of the xobject object. |
 | [EntryAF](2-properties/03-entryaf.md) | Represents the "AF" entry of the xobject object. |
-|  | [inherited properties...](../../01-base/1086-element/index.md) |
+
+Inherited properties: [Element](../../01-base/1086-element/index.md).

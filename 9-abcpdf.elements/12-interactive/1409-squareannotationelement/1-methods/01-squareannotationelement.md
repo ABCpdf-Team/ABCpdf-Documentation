@@ -4,17 +4,19 @@ Create a new [SquareAnnotationElement](../index.md).
 
 ## Syntax
 
-*C#*
+```csharp
+SquareAnnotationElement()
+SquareAnnotationElement(Atom atom, IndirectObject host)
+SquareAnnotationElement(IndirectObject obj)
+SquareAnnotationElement(Element relation, CreationOptions options = CreationOptions.Default)
+```
 
-[`SquareAnnotationElement`](../index.md)`()`  
-[`SquareAnnotationElement`](../index.md)`(Atom atom, IndirectObject host)`  
-[`SquareAnnotationElement`](../index.md)`(IndirectObject obj)`  
-[`SquareAnnotationElement`](../index.md)`(`[`Element`](../../../01-base/1086-element/index.md)` relation, CreationOptions options = CreationOptions.Default)`
+Types: [SquareAnnotationElement](../index.md), [Element](../../../01-base/1086-element/index.md)
 
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | atom | The Atom to be assigned to this [Element](../../../01-base/1086-element/index.md). |
 | host | An IndirectObject. This can be any IndirectObject from the Soup but ideally should be one closely associated with the Atom. |
 | obj | The IndirectObject to be assigned to this [Element](../../../01-base/1086-element/index.md). |
@@ -45,9 +47,13 @@ The CreationOptions enumeration may take the following values:
 
 This code snippet is taken from Annotations.cs line 1519 in the Annotations example project.
 
-[`SquareAnnotationElement`](../index.md)` annot = new `[`SquareAnnotationElement`](../index.md)`(AnnotationElement.Object);`  
-`annot.EntrySubtype = "Square";`  
-`annot.EntryRect = new `[`RectangleElement`](../../../07-syntax/0017-rectangleelement/index.md)`(ArrayAtom.FromXRect(new XRect(rect)), annot.Host);`  
-`annot.EntryC = Array.ConvertAll(borderColor.Split(new char[] { ' ' }), s => double.Parse(s, NumberFormatInfo.InvariantInfo) / 255.0);`  
-`annot.EntryIC = Array.ConvertAll(fillColor.Split(new char[] { ' ' }), s => double.Parse(s, NumberFormatInfo.InvariantInfo) / 255.0);`  
-[`AnnotationElement`](../../1391-annotationelement/index.md)` = annot;`
+```csharp
+SquareAnnotationElement annot = new SquareAnnotationElement(AnnotationElement.Object);
+annot.EntrySubtype = "Square";
+annot.EntryRect = new RectangleElement(ArrayAtom.FromXRect(new XRect(rect)), annot.Host);
+annot.EntryC = Array.ConvertAll(borderColor.Split(new char[] { ' ' }), s => double.Parse(s, NumberFormatInfo.InvariantInfo) / 255.0);
+annot.EntryIC = Array.ConvertAll(fillColor.Split(new char[] { ' ' }), s => double.Parse(s, NumberFormatInfo.InvariantInfo) / 255.0);
+AnnotationElement = annot;
+```
+
+Types: [SquareAnnotationElement](../index.md), [RectangleElement](../../../07-syntax/0017-rectangleelement/index.md), [AnnotationElement](../../1391-annotationelement/index.md)

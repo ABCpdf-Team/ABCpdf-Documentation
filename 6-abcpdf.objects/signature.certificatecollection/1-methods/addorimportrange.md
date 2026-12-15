@@ -8,14 +8,12 @@ Adds the certificate objects or imports the certificates from the files to this 
 int AddOrImportRange(IEnumerable certs)
 ```
 
-*C#*
-
-⚠ `may throw Exception()`
+Throws: Exception.
 
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | certs | A System.Collections.IEnumerable of (System.Security.Cryptography X509Certificates.X509Certificate2) certificate objects and (string) file paths. |
 | return | The number of certificate objects added. |
 

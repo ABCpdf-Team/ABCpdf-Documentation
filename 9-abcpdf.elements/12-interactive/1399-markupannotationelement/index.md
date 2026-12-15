@@ -10,25 +10,25 @@ This class represents the markup annotation. This is definitively detailed in:.
 
 This class is always an indirect object because it inherits from AnnotationElement which is always an indirect object.
 
-`System.Object`  
-`    `[`WebSupergoo.ABCpdf14.Elements.Element`](../../01-base/1086-element/index.md)  
-`       `[`WebSupergoo.ABCpdf14.Elements.AnnotationElement`](../1391-annotationelement/index.md)  
-`          WebSupergoo.ABCpdf14.Elements.MarkupAnnotationElement`  
-`             `[`WebSupergoo.ABCpdf14.Elements.CaretAnnotationElement`](../1412-caretannotationelement/index.md)  
-`             `[`WebSupergoo.ABCpdf14.Elements.CircleAnnotationElement`](../1409-circleannotationelement/index.md)  
-`             `[`WebSupergoo.ABCpdf14.Elements.FileAttachmentAnnotationElement`](../1414-fileattachmentannotationelement/index.md)  
-`             `[`WebSupergoo.ABCpdf14.Elements.FreeTextAnnotationElement`](../1404-freetextannotationelement/index.md)  
-`             `[`WebSupergoo.ABCpdf14.Elements.InkAnnotationElement`](../1413-inkannotationelement/index.md)  
-`             `[`WebSupergoo.ABCpdf14.Elements.LineAnnotationElement`](../1406-lineannotationelement/index.md)  
-`             `[`WebSupergoo.ABCpdf14.Elements.PolygonAnnotationElement`](../1410-polygonannotationelement/index.md)  
-`             `[`WebSupergoo.ABCpdf14.Elements.PolylineAnnotationElement`](../1410-polylineannotationelement/index.md)  
-`             `[`WebSupergoo.ABCpdf14.Elements.ProjectionAnnotationElement`](../2039-projectionannotationelement/index.md)  
-`             `[`WebSupergoo.ABCpdf14.Elements.RubberStampAnnotationElement`](../1413-rubberstampannotationelement/index.md)  
-`             `[`WebSupergoo.ABCpdf14.Elements.RedactionAnnotationElement`](../1421-redactionannotationelement/index.md)  
-`             `[`WebSupergoo.ABCpdf14.Elements.SoundAnnotationElement`](../1415-soundannotationelement/index.md)  
-`             `[`WebSupergoo.ABCpdf14.Elements.SquareAnnotationElement`](../1409-squareannotationelement/index.md)  
-`             `[`WebSupergoo.ABCpdf14.Elements.TextAnnotationElement`](../1402-textannotationelement/index.md)  
-`             `[`WebSupergoo.ABCpdf14.Elements.TextMarkupAnnotationElement`](../1411-textmarkupannotationelement/index.md)
+- System.Object
+  - [WebSupergoo.ABCpdf14.Elements.Element](../../01-base/1086-element/index.md)
+    - [WebSupergoo.ABCpdf14.Elements.AnnotationElement](../1391-annotationelement/index.md)
+      - **WebSupergoo.ABCpdf14.Elements.MarkupAnnotationElement**
+        - [WebSupergoo.ABCpdf14.Elements.CaretAnnotationElement](../1412-caretannotationelement/index.md)
+        - [WebSupergoo.ABCpdf14.Elements.CircleAnnotationElement](../1409-circleannotationelement/index.md)
+        - [WebSupergoo.ABCpdf14.Elements.FileAttachmentAnnotationElement](../1414-fileattachmentannotationelement/index.md)
+        - [WebSupergoo.ABCpdf14.Elements.FreeTextAnnotationElement](../1404-freetextannotationelement/index.md)
+        - [WebSupergoo.ABCpdf14.Elements.InkAnnotationElement](../1413-inkannotationelement/index.md)
+        - [WebSupergoo.ABCpdf14.Elements.LineAnnotationElement](../1406-lineannotationelement/index.md)
+        - [WebSupergoo.ABCpdf14.Elements.PolygonAnnotationElement](../1410-polygonannotationelement/index.md)
+        - [WebSupergoo.ABCpdf14.Elements.PolylineAnnotationElement](../1410-polylineannotationelement/index.md)
+        - [WebSupergoo.ABCpdf14.Elements.ProjectionAnnotationElement](../2039-projectionannotationelement/index.md)
+        - [WebSupergoo.ABCpdf14.Elements.RubberStampAnnotationElement](../1413-rubberstampannotationelement/index.md)
+        - [WebSupergoo.ABCpdf14.Elements.RedactionAnnotationElement](../1421-redactionannotationelement/index.md)
+        - [WebSupergoo.ABCpdf14.Elements.SoundAnnotationElement](../1415-soundannotationelement/index.md)
+        - [WebSupergoo.ABCpdf14.Elements.SquareAnnotationElement](../1409-squareannotationelement/index.md)
+        - [WebSupergoo.ABCpdf14.Elements.TextAnnotationElement](../1402-textannotationelement/index.md)
+        - [WebSupergoo.ABCpdf14.Elements.TextMarkupAnnotationElement](../1411-textmarkupannotationelement/index.md)
 
 A markup annotation extends the base annotation with entries for author, creation date, subject, reply threading, and pop-up window management, supporting collaborative annotation workflows.
 
@@ -43,7 +43,8 @@ The ExData entry links the annotation to external data such as a 3D node for a p
 | Method | Description |
 | --- | --- |
 | [MarkupAnnotationElement](1-methods/01-markupannotationelement.md) | Create a new MarkupAnnotationElement. |
-|  | [inherited methods...](../1391-annotationelement/index.md) |
+
+Inherited methods: [AnnotationElement](../1391-annotationelement/index.md).
 
 ## Properties
 
@@ -58,4 +59,5 @@ The ExData entry links the annotation to external data such as a 3D node for a p
 | [EntryRT](2-properties/07-entryrt.md) | Represents the "RT" entry of the markup annotation object. |
 | [EntryIT](2-properties/08-entryit.md) | Represents the "IT" entry of the markup annotation object. |
 | [EntryExData](2-properties/09-entryexdata.md) | Represents the "ExData" entry of the markup annotation object. |
-|  | [inherited properties...](../1391-annotationelement/index.md) |
+
+Inherited properties: [AnnotationElement](../1391-annotationelement/index.md).

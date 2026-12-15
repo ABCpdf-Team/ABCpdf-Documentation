@@ -8,9 +8,9 @@ This class represents the outline item dictionary. This is definitively detailed
 
 This class is always an indirect object because OutlineElement.EntryFirst, OutlineElement.EntryLast, OutlineItemElement.EntryFirst, OutlineItemElement.EntryLast, OutlineItemElement.EntryNext, OutlineItemElement.EntryParent and OutlineItemElement.EntryPrev require it to be so.
 
-`System.Object`  
-`    `[`WebSupergoo.ABCpdf14.Elements.Element`](../../01-base/1086-element/index.md)  
-`       WebSupergoo.ABCpdf14.Elements.OutlineItemElement`
+- System.Object
+  - [WebSupergoo.ABCpdf14.Elements.Element](../../01-base/1086-element/index.md)
+    - **WebSupergoo.ABCpdf14.Elements.OutlineItemElement**
 
 An outline item dictionary describes a single entry in the document outline tree. Each item has a title, links to its siblings and to its own children, and either a destination or an action triggered when the item is activated.
 
@@ -25,7 +25,8 @@ The colour and style flag entries allow individual items to be drawn in a specif
 | Method | Description |
 | --- | --- |
 | [OutlineItemElement](1-methods/01-outlineitemelement.md) | Create a new OutlineItemElement. |
-|  | [inherited methods...](../../01-base/1086-element/index.md) |
+
+Inherited methods: [Element](../../01-base/1086-element/index.md).
 
 ## Properties
 
@@ -43,4 +44,5 @@ The colour and style flag entries allow individual items to be drawn in a specif
 | [EntrySE](2-properties/10-entryse.md) | Represents the "SE" entry of the outline item dictionary object. |
 | [EntryC](2-properties/11-entryc.md) | Represents the "C" entry of the outline item dictionary object. |
 | [EntryF](2-properties/12-entryf.md) | Represents the "F" entry of the outline item dictionary object. |
-|  | [inherited properties...](../../01-base/1086-element/index.md) |
+
+Inherited properties: [Element](../../01-base/1086-element/index.md).

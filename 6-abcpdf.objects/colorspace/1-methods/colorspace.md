@@ -4,15 +4,17 @@ Construct a ColorSpace.
 
 ## Syntax
 
-*C#*
+```csharp
+ColorSpace(ObjectSoup soup)
+ColorSpace(ObjectSoup soup, ColorSpaceType type)
+```
 
-`ColorSpace(`[`ObjectSoup`](../../2-objectsoup/index.md)` soup)`  
-`ColorSpace(`[`ObjectSoup`](../../2-objectsoup/index.md)` soup, `[`ColorSpaceType`](../2-properties/colorspacetype.md)` type)`
+Types: [ObjectSoup](../../2-objectsoup/index.md), [ColorSpaceType](../2-properties/colorspacetype.md)
 
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | soup | The ObjectSoup to contain the newly created StreamObject. |
 | type | The type of color space required. |
 

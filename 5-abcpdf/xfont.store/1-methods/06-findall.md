@@ -4,14 +4,16 @@ Returns all fonts held in this font store.
 
 ## Syntax
 
-*C#*
+```csharp
+XFont[] FindAll()
+```
 
-[`XFont`](../../xfont/index.md)`[] FindAll()`
+Types: [XFont](../../xfont/index.md)
 
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | return | An array of [XFont](../../xfont/index.md) objects representing the complete set of fonts in the store. |
 
 ## Notes

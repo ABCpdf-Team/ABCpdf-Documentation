@@ -16,17 +16,18 @@ The Function maps the scalar parameter to color component values in the shading'
 
 The Extend array works the same way as for Type 2 shadings: it controls whether the terminal color extends beyond the first or second circle.
 
-`System.Object`  
-`    `[`WebSupergoo.ABCpdf14.Elements.Element`](../../01-base/1086-element/index.md)  
-`       `[`WebSupergoo.ABCpdf14.Elements.ShadingElement`](../1191-shadingelement/index.md)  
-`          WebSupergoo.ABCpdf14.Elements.Type3ShadingElement`
+- System.Object
+  - [WebSupergoo.ABCpdf14.Elements.Element](../../01-base/1086-element/index.md)
+    - [WebSupergoo.ABCpdf14.Elements.ShadingElement](../1191-shadingelement/index.md)
+      - **WebSupergoo.ABCpdf14.Elements.Type3ShadingElement**
 
 ## Methods
 
 | Method | Description |
 | --- | --- |
 | [Type3ShadingElement](1-methods/01-type3shadingelement.md) | Create a new Type3ShadingElement. |
-|  | [inherited methods...](../1191-shadingelement/index.md) |
+
+Inherited methods: [ShadingElement](../1191-shadingelement/index.md).
 
 ## Properties
 
@@ -36,4 +37,5 @@ The Extend array works the same way as for Type 2 shadings: it controls whether 
 | [EntryDomain](2-properties/02-entrydomain.md) | Represents the "Domain" entry of the type 3 shading dictionary object. |
 | [EntryFunction](2-properties/03-entryfunction.md) | Represents the "Function" entry of the type 3 shading dictionary object. |
 | [EntryExtend](2-properties/04-entryextend.md) | Represents the "Extend" entry of the type 3 shading dictionary object. |
-|  | [inherited properties...](../1191-shadingelement/index.md) |
+
+Inherited properties: [ShadingElement](../1191-shadingelement/index.md).

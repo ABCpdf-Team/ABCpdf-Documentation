@@ -4,14 +4,16 @@ Fits the rectangle as content inside another rectangle.
 
 ## Syntax
 
-*C#*
+```csharp
+void FitIn(XRect rect, ContentAlign align, ContentScaleMode scaleMode)
+```
 
-`void FitIn(`[`XRect`](../index.md)` rect, ContentAlign align, ContentScaleMode scaleMode)`
+Types: [XRect](../index.md)
 
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | rect | The containing rectangle. |
 | align | The content alignment. |
 | scaleMode | The content scale mode. |

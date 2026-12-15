@@ -14,16 +14,17 @@ Each node may carry document part metadata in a DPM dictionary describing the pr
 
 Associated files may be attached at the document part level, allowing each part to carry its own supplementary data independently of document-level or page-level associated files.
 
-`System.Object`  
-`    `[`WebSupergoo.ABCpdf14.Elements.Element`](../../01-base/1086-element/index.md)  
-`       WebSupergoo.ABCpdf14.Elements.DocumentPartElement`
+- System.Object
+  - [WebSupergoo.ABCpdf14.Elements.Element](../../01-base/1086-element/index.md)
+    - **WebSupergoo.ABCpdf14.Elements.DocumentPartElement**
 
 ## Methods
 
 | Method | Description |
 | --- | --- |
 | [DocumentPartElement](1-methods/01-documentpartelement.md) | Create a new DocumentPartElement. |
-|  | [inherited methods...](../../01-base/1086-element/index.md) |
+
+Inherited methods: [Element](../../01-base/1086-element/index.md).
 
 ## Properties
 
@@ -36,4 +37,5 @@ Associated files may be attached at the document part level, allowing each part 
 | [EntryEnd](2-properties/05-entryend.md) | Represents the "End" entry of the dpart dictionary object. |
 | [EntryDPM](2-properties/06-entrydpm.md) | Represents the "DPM" entry of the dpart dictionary object. |
 | [EntryAF](2-properties/07-entryaf.md) | Represents the "AF" entry of the dpart dictionary object. |
-|  | [inherited properties...](../../01-base/1086-element/index.md) |
+
+Inherited properties: [Element](../../01-base/1086-element/index.md).

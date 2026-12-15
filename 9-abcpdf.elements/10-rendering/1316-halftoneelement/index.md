@@ -4,14 +4,14 @@ This class represents the halftone dictionary. This is definitively detailed in:
 
 [The ISO PDF Specification, ISO 32000-1:2008 PDF 1.7; page 308.](https://opensource.adobe.com/dc-acrobat-sdk-docs/standards/pdfstandards/pdf/PDF32000_2008.pdf#page=316)
 
-`System.Object`  
-`    `[`WebSupergoo.ABCpdf14.Elements.Element`](../../01-base/1086-element/index.md)  
-`       WebSupergoo.ABCpdf14.Elements.HalftoneElement`  
-`          `[`WebSupergoo.ABCpdf14.Elements.Type10HalftoneElement`](../1321-type10halftoneelement/index.md)  
-`          `[`WebSupergoo.ABCpdf14.Elements.Type16HalftoneElement`](../1322-type16halftoneelement/index.md)  
-`          `[`WebSupergoo.ABCpdf14.Elements.Type1HalftoneElement`](../1317-type1halftoneelement/index.md)  
-`          `[`WebSupergoo.ABCpdf14.Elements.Type5HalftoneElement`](../1323-type5halftoneelement/index.md)  
-`          `[`WebSupergoo.ABCpdf14.Elements.Type6HalftoneElement`](../1318-type6halftoneelement/index.md)
+- System.Object
+  - [WebSupergoo.ABCpdf14.Elements.Element](../../01-base/1086-element/index.md)
+    - **WebSupergoo.ABCpdf14.Elements.HalftoneElement**
+      - [WebSupergoo.ABCpdf14.Elements.Type10HalftoneElement](../1321-type10halftoneelement/index.md)
+      - [WebSupergoo.ABCpdf14.Elements.Type16HalftoneElement](../1322-type16halftoneelement/index.md)
+      - [WebSupergoo.ABCpdf14.Elements.Type1HalftoneElement](../1317-type1halftoneelement/index.md)
+      - [WebSupergoo.ABCpdf14.Elements.Type5HalftoneElement](../1323-type5halftoneelement/index.md)
+      - [WebSupergoo.ABCpdf14.Elements.Type6HalftoneElement](../1318-type6halftoneelement/index.md)
 
 Halftone dictionaries tell a PDF viewer how to convert smooth tonal values into the binary dot patterns that most printers require. Without halftoning, a device that can only put ink down or not would have no way to render grey or intermediate colour values.
 
@@ -30,7 +30,8 @@ HalftoneElement is the base class. You should always work with the subclass that
 | Method | Description |
 | --- | --- |
 | [HalftoneElement](1-methods/01-halftoneelement.md) | Create a new HalftoneElement. |
-|  | [inherited methods...](../../01-base/1086-element/index.md) |
+
+Inherited methods: [Element](../../01-base/1086-element/index.md).
 
 ## Properties
 
@@ -38,4 +39,5 @@ HalftoneElement is the base class. You should always work with the subclass that
 | --- | --- |
 | [EntryType](2-properties/01-entrytype.md) | Represents the "Type" entry of the halftone dictionary object. |
 | [EntryHalftoneType](2-properties/02-entryhalftonetype.md) | Represents the "HalftoneType" entry of the halftone dictionary object. |
-|  | [inherited properties...](../../01-base/1086-element/index.md) |
+
+Inherited properties: [Element](../../01-base/1086-element/index.md).

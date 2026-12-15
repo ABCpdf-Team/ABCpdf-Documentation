@@ -2,7 +2,7 @@
 
 | Type | Default Value | Read Only | Description |
 | --- | --- | --- | --- |
-| [`ArrayElement`](../../../01-base/0001-arrayelement_t_/index.md)`<`[`RichMediaInstanceElement`](../../2089-richmediainstanceelement/index.md)`>` | null | No | Represents the "Instances" entry of the richmediaconfiguration dictionary object. |
+| [`ArrayElement`](../../../01-base/0001-arrayelement_t_/index.md)<[`RichMediaInstanceElement`](../../2089-richmediainstanceelement/index.md)> | null | No | Represents the "Instances" entry of the richmediaconfiguration dictionary object. |
 
 ## Notes
 

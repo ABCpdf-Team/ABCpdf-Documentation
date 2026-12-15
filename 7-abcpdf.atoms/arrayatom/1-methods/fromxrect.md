@@ -4,14 +4,16 @@ Create an ArrayAtom from a XRect representation
 
 ## Syntax
 
-*C#*
+```csharp
+static ArrayAtom FromXRect( WebSupergoo.ABCpdf14.XRect value)
+```
 
-`static `[`ArrayAtom`](../index.md)` FromXRect( WebSupergoo.ABCpdf14.XRect value)`
+Types: [ArrayAtom](../index.md)
 
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | value | The XRect representing the value of the object. |
 
 ## Notes

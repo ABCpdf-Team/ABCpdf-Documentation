@@ -15,7 +15,7 @@ int EmbedFont(string font, LanguageType language, bool vertical, bool subset, bo
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | font | The name of the font typeface. |
 | language | The language type to use. See the notes below for the possible values.<br>See the [Fonts and Languages](../../../3-concepts/7-fonts.md) section for details on language types. The default language type is LanguageType.Latin. |
 | vertical | Whether the text direction should be vertical.<br>See the [Fonts and Languages](../../../3-concepts/7-fonts.md) section for details on writing directions. The default is false to indicate standard left to right layout. |
@@ -65,5 +65,5 @@ doc.AddText(font);
 doc.Save("docembedfont.pdf");
 ```
 
-![docembedfont.pdf](../../../images/pdf/docembedfont.pdf.png)  
+![docembedfont.pdf](../../../images/pdf/docembedfont.pdf.png)\
 docembedfont.pdf

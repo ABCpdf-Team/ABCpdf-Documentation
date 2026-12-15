@@ -10,7 +10,7 @@ TIFF and JPEG files can contain an [Orientation](orientation.md) setting describ
 
 Postscript files can contain the DSC comment tag:
 
-```
+```text
 %%Orientation: Landscape/Portrait
 ```
 

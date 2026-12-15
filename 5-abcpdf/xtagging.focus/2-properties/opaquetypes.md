@@ -33,5 +33,5 @@ st.MarkupStructure();
 doc.Save("opaquetags.pdf");
 ```
 
-![opaquetags.pdf](../../../images/pdf/addtagstotaggeddoc.pdf.png)  
+![opaquetags.pdf](../../../images/pdf/addtagstotaggeddoc.pdf.png)\
 opaquetags.pdf

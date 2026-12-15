@@ -8,14 +8,12 @@ Inserts an item into the array at the specified position.
 void Insert(int index, T value)
 ```
 
-*C#*
-
-⚠ `ArgumentOutOfRangeException: Thrown if the index provided is not valid.`
+Throws: ArgumentOutOfRangeException: Thrown if the index provided is not valid.
 
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | index | The zero-based index at which the value should be inserted. |
 | value | The items to insert into the array. |
 

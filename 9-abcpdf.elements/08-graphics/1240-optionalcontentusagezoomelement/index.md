@@ -12,16 +12,17 @@ The min entry gives the minimum magnification factor at which the group is visib
 
 The max entry gives the maximum magnification factor. A value of infinity (represented in the file by a very large number) means no upper bound. When the viewer's zoom falls outside \[min, max\], the group may be turned off automatically.
 
-`System.Object`  
-`    `[`WebSupergoo.ABCpdf14.Elements.Element`](../../01-base/1086-element/index.md)  
-`       WebSupergoo.ABCpdf14.Elements.OptionalContentUsageZoomElement`
+- System.Object
+  - [WebSupergoo.ABCpdf14.Elements.Element](../../01-base/1086-element/index.md)
+    - **WebSupergoo.ABCpdf14.Elements.OptionalContentUsageZoomElement**
 
 ## Methods
 
 | Method | Description |
 | --- | --- |
 | [OptionalContentUsageZoomElement](1-methods/01-optionalcontentusagezoomelement.md) | Create a new OptionalContentUsageZoomElement. |
-|  | [inherited methods...](../../01-base/1086-element/index.md) |
+
+Inherited methods: [Element](../../01-base/1086-element/index.md).
 
 ## Properties
 
@@ -29,4 +30,5 @@ The max entry gives the maximum magnification factor. A value of infinity (repre
 | --- | --- |
 | [EntryMin](2-properties/01-entrymin.md) | Represents the "min" entry of the optional content usage zoom dictionary object. |
 | [EntryMax](2-properties/02-entrymax.md) | Represents the "max" entry of the optional content usage zoom dictionary object. |
-|  | [inherited properties...](../../01-base/1086-element/index.md) |
+
+Inherited properties: [Element](../../01-base/1086-element/index.md).

@@ -4,17 +4,19 @@ Copies a series of X and Y coordinates between arrays of doubles and arrays of X
 
 ## Syntax
 
-*C#*
+```csharp
+static void Copy(XPoint[] sourceArray, double[] destinationArray, int pointLength)
+static void Copy(XPoint[] sourceArray, int sourceIndex, double[] destinationArray, int destinationIndex, int pointLength)
+static void Copy(double[] sourceArray, XPoint[] destinationArray, int pointLength)
+static void Copy(double[] sourceArray, int sourceIndex, XPoint[] destinationArray, int destinationIndex, int pointLength)
+```
 
-`static void Copy(`[`XPoint`](../index.md)`[] sourceArray, double[] destinationArray, int pointLength)`  
-`static void Copy(`[`XPoint`](../index.md)`[] sourceArray, int sourceIndex, double[] destinationArray, int destinationIndex, int pointLength)`  
-`static void Copy(double[] sourceArray, `[`XPoint`](../index.md)`[] destinationArray, int pointLength)`  
-`static void Copy(double[] sourceArray, int sourceIndex, `[`XPoint`](../index.md)`[] destinationArray, int destinationIndex, int pointLength)`
+Types: [XPoint](../index.md)
 
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | sourceArray | An array of points to be copied from. |
 | destinationArray | An array of points to be copied to. |
 | pointLength | The number of points that should be copied. |

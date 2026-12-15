@@ -2,11 +2,11 @@
 
 An Atom representing a text value.
 
-`System.Object`  
-`    `[`WebSupergoo.ABCpdf14.Atoms.Atom`](../1-atom/index.md)  
-`       WebSupergoo.ABCpdf14.Atoms.StringAtom`
+- System.Object
+  - [WebSupergoo.ABCpdf14.Atoms.Atom](../1-atom/index.md)
+    - **WebSupergoo.ABCpdf14.Atoms.StringAtom**
 
-`Implements: IEquatable<StringAtom>, IComparable<StringAtom>`
+Implements: IEquatable\<StringAtom>, IComparable\<StringAtom>
 
 ## Methods
 
@@ -21,7 +21,8 @@ An Atom representing a text value.
 | Ⓢ [DecodeDoubleByte](1-methods/decodedoublebyte.md) | Decode a double byte PDF encoded string into a plain string format. |
 | [Equals](1-methods/equals.md) | Test whether the two StringAtoms are the same. |
 | [ToString](1-methods/tostring.md) | The string representation of the StringAtom as it would appear in a PDF. |
-|  | [inherited methods...](../1-atom/index.md) |
+
+Inherited methods: [Atom](../1-atom/index.md).
 
 ## Properties
 
@@ -29,4 +30,5 @@ An Atom representing a text value.
 | --- | --- |
 | [Text](2-properties/text.md) | The text of the string. |
 | [Data](2-properties/data.md) | The raw un-encoded bytes of the string. |
-|  | [inherited properties...](../1-atom/index.md) |
+
+Inherited properties: [Atom](../1-atom/index.md).

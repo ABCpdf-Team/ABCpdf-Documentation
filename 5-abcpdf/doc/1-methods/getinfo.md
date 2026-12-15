@@ -11,7 +11,7 @@ string GetInfo(int id, string type)
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | id | The Object ID of the object to be queried. |
 | type | The type of information to be retrieved. |
 | return | The returned information. |
@@ -45,7 +45,7 @@ Response.Write($"Height {theHeight}< br>");
 
 This is the kind of output you might expect.
 
-```
+```text
 Width 480
 Height 640
 ```

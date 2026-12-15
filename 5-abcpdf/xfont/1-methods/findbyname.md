@@ -4,15 +4,17 @@ Find all the fonts with a given name.
 
 ## Syntax
 
-*C#*
+```csharp
+static XFont[] FindByName(string name)
+static XFont[] FindByName(string name, Store store)
+```
 
-`static `[`XFont`](../index.md)`[] FindByName(string name)`  
-`static `[`XFont`](../index.md)`[] FindByName(string name, `[`Store`](../../xfont.store/index.md)` store)`
+Types: [XFont](../index.md), [Store](../../xfont.store/index.md)
 
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | name | The name of the font. |
 | store | A font store to use in addition to the fonts installed on the system. Null values are ignored. |
 | return | The set of matching fonts. |

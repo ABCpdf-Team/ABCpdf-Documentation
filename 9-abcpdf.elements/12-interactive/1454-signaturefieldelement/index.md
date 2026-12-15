@@ -8,10 +8,10 @@ This class represents the signature field. This is definitively detailed in:.
 
 This class is always an indirect object because it inherits from FieldElement which is always an indirect object.
 
-`System.Object`  
-`    `[`WebSupergoo.ABCpdf14.Elements.Element`](../../01-base/1086-element/index.md)  
-`       `[`WebSupergoo.ABCpdf14.Elements.FieldElement`](../1440-fieldelement/index.md)  
-`          WebSupergoo.ABCpdf14.Elements.SignatureFieldElement`
+- System.Object
+  - [WebSupergoo.ABCpdf14.Elements.Element](../../01-base/1086-element/index.md)
+    - [WebSupergoo.ABCpdf14.Elements.FieldElement](../1440-fieldelement/index.md)
+      - **WebSupergoo.ABCpdf14.Elements.SignatureFieldElement**
 
 A signature field holds a digital signature dictionary once signed, and before signing holds the lock and seed value dictionaries controlling how it may be signed.
 
@@ -22,7 +22,8 @@ The Lock entry specifies which fields are locked once this field is signed. The 
 | Method | Description |
 | --- | --- |
 | [SignatureFieldElement](1-methods/01-signaturefieldelement.md) | Create a new SignatureFieldElement. |
-|  | [inherited methods...](../1440-fieldelement/index.md) |
+
+Inherited methods: [FieldElement](../1440-fieldelement/index.md).
 
 ## Properties
 
@@ -30,4 +31,5 @@ The Lock entry specifies which fields are locked once this field is signed. The 
 | --- | --- |
 | [EntryLock](2-properties/01-entrylock.md) | Represents the "Lock" entry of the signature field object. |
 | [EntrySV](2-properties/02-entrysv.md) | Represents the "SV" entry of the signature field object. |
-|  | [inherited properties...](../1440-fieldelement/index.md) |
+
+Inherited properties: [FieldElement](../1440-fieldelement/index.md).

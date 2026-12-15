@@ -23,7 +23,7 @@ Response.Write($"Indent = {ts.Indent}");
 
 Produces the following output.
 
-```
+```text
 Size = 24.5
 Indent = 10
 ```

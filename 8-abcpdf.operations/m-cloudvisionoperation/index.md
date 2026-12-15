@@ -9,10 +9,8 @@ These can be used for:.
 
 This class requires .NET 5 or later.
 
-```
-System.Object
-    WebSupergoo.ABCpdf14.Operations.CloudVisionOperation
-```
+- System.Object
+  - **WebSupergoo.ABCpdf14.Operations.CloudVisionOperation**
 
 ## Methods
 

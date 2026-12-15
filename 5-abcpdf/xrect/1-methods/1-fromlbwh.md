@@ -4,14 +4,16 @@ Creates an XRect from a bottom left corner, a width and a height.
 
 ## Syntax
 
-*C#*
+```csharp
+static XRect FromLbwh(double left, double bottom, double width, double height)
+```
 
-`static `[`XRect`](../index.md)` FromLbwh(double left, double bottom, double width, double height)`
+Types: [XRect](../index.md)
 
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | left | The left coordinate. |
 | bottom | The bottom coordinate. |
 | width | The width of the rectangle. |

@@ -8,14 +8,12 @@ Gets the Int32 value of this number.
 int GetNumberInt()
 ```
 
-*C#*
-
-⚠ `may throw Exception()`
+Throws: Exception.
 
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | return | The Int32 value. |
 
 ## Notes

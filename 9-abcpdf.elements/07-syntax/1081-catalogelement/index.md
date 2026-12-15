@@ -34,16 +34,17 @@ The Perms entry holds cryptographic permissions that can restrict document-level
 
 The AF entry holds associated files attached to the document as a whole, used in PDF/A-3 and PDF 2.0 workflows. The Extensions entry lists developer extensions that the document relies on beyond the base PDF specification.
 
-`System.Object`  
-`    `[`WebSupergoo.ABCpdf14.Elements.Element`](../../01-base/1086-element/index.md)  
-`       WebSupergoo.ABCpdf14.Elements.CatalogElement`
+- System.Object
+  - [WebSupergoo.ABCpdf14.Elements.Element](../../01-base/1086-element/index.md)
+    - **WebSupergoo.ABCpdf14.Elements.CatalogElement**
 
 ## Methods
 
 | Method | Description |
 | --- | --- |
 | [CatalogElement](1-methods/01-catalogelement.md) | Create a new CatalogElement. |
-|  | [inherited methods...](../../01-base/1086-element/index.md) |
+
+Inherited methods: [Element](../../01-base/1086-element/index.md).
 
 ## Properties
 
@@ -81,4 +82,5 @@ The AF entry holds associated files attached to the document as a whole, used in
 | [EntryAF](2-properties/30-entryaf.md) | Represents the "AF" entry of the catalog dictionary object. |
 | [EntryDPartRoot](2-properties/31-entrydpartroot.md) | Represents the "DPartRoot" entry of the catalog dictionary object. |
 | [EntryFDF](2-properties/32-entryfdf.md) | Represents the "FDF" entry of the catalog dictionary object. |
-|  | [inherited properties...](../../01-base/1086-element/index.md) |
+
+Inherited properties: [Element](../../01-base/1086-element/index.md).

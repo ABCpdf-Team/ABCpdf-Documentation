@@ -11,7 +11,7 @@ string[] GetFieldOptions()
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | return | The list of field options. |
 
 ## Notes

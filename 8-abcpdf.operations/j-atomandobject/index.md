@@ -2,10 +2,8 @@
 
 A utility class encompassing an Atom and a related IndirectObject.
 
-```
-System.Object
-    WebSupergoo.ABCpdf14.Operations.AtomAndObject
-```
+- System.Object
+  - **WebSupergoo.ABCpdf14.Operations.AtomAndObject**
 
 ## Methods
 

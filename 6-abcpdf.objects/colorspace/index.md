@@ -2,18 +2,19 @@
 
 A color space for an object such as a [PixMap](../pixmap/index.md).
 
-`System.Object`  
-`    `[`WebSupergoo.ABCpdf14.Objects.IndirectObject`](../1-indirectobject/index.md)  
-`       WebSupergoo.ABCpdf14.Objects.ColorSpace`
+- System.Object
+  - [WebSupergoo.ABCpdf14.Objects.IndirectObject](../1-indirectobject/index.md)
+    - **WebSupergoo.ABCpdf14.Objects.ColorSpace**
 
-`Implements: IEquatable<ColorSpace>`
+Implements: IEquatable\<ColorSpace>
 
 ## Methods
 
 | Method | Description |
 | --- | --- |
 | [ColorSpace](1-methods/colorspace.md) | Construct a ColorSpace. |
-|  | [inherited methods...](../1-indirectobject/index.md) |
+
+Inherited methods: [IndirectObject](../1-indirectobject/index.md).
 
 ## Properties
 
@@ -27,4 +28,5 @@ A color space for an object such as a [PixMap](../pixmap/index.md).
 | [Gamma](2-properties/gamma.md) | The gamma correction for the color space. |
 | [BlackPoint](2-properties/blackpoint.md) | The black point for the color space specified in CIE 1931 XYZ space. |
 | [WhitePoint](2-properties/whitepoint.md) | The white point for the color space specified in CIE 1931 XYZ space. |
-|  | [inherited properties...](../1-indirectobject/index.md) |
+
+Inherited properties: [IndirectObject](../1-indirectobject/index.md).

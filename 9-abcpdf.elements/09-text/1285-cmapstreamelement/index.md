@@ -8,9 +8,9 @@ This class represents the cmap stream dictionary. This is definitively detailed 
 
 This class is always an indirect object because it is also a StreamElement and these are always indirect objects.
 
-`System.Object`  
-`    `[`WebSupergoo.ABCpdf14.Elements.Element`](../../01-base/1086-element/index.md)  
-`       WebSupergoo.ABCpdf14.Elements.CMapStreamElement`
+- System.Object
+  - [WebSupergoo.ABCpdf14.Elements.Element](../../01-base/1086-element/index.md)
+    - **WebSupergoo.ABCpdf14.Elements.CMapStreamElement**
 
 A CMap stream defines a mapping from character codes to character identifiers. In a type 0 composite font, the Encoding entry points to either a predefined CMap name or a CMap stream. The stream body holds the CMap program in a PostScript-like syntax that lists the code mappings.
 
@@ -27,7 +27,8 @@ UseCMap names or references another CMap that this one extends. Character codes 
 | Method | Description |
 | --- | --- |
 | [CMapStreamElement](1-methods/01-cmapstreamelement.md) | Create a new CMapStreamElement. |
-|  | [inherited methods...](../../01-base/1086-element/index.md) |
+
+Inherited methods: [Element](../../01-base/1086-element/index.md).
 
 ## Properties
 
@@ -39,4 +40,5 @@ UseCMap names or references another CMap that this one extends. Character codes 
 | [EntryCIDSystemInfo](2-properties/04-entrycidsysteminfo.md) | Represents the "CIDSystemInfo" entry of the cmap stream dictionary object. |
 | [EntryWMode](2-properties/05-entrywmode.md) | Represents the "WMode" entry of the cmap stream dictionary object. |
 | [EntryUseCMap](2-properties/06-entryusecmap.md) | Represents the "UseCMap" entry of the cmap stream dictionary object. |
-|  | [inherited properties...](../../01-base/1086-element/index.md) |
+
+Inherited properties: [Element](../../01-base/1086-element/index.md).

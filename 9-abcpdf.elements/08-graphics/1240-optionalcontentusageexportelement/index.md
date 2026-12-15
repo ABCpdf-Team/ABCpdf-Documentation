@@ -10,20 +10,22 @@ The export usage dictionary specifies whether an optional content group should b
 
 The ExportState entry holds a name indicating the desired visibility: ON means the group should appear in the exported content, and OFF means it should be suppressed.
 
-`System.Object`  
-`    `[`WebSupergoo.ABCpdf14.Elements.Element`](../../01-base/1086-element/index.md)  
-`       WebSupergoo.ABCpdf14.Elements.OptionalContentUsageExportElement`
+- System.Object
+  - [WebSupergoo.ABCpdf14.Elements.Element](../../01-base/1086-element/index.md)
+    - **WebSupergoo.ABCpdf14.Elements.OptionalContentUsageExportElement**
 
 ## Methods
 
 | Method | Description |
 | --- | --- |
 | [OptionalContentUsageExportElement](1-methods/01-optionalcontentusageexportelement.md) | Create a new OptionalContentUsageExportElement. |
-|  | [inherited methods...](../../01-base/1086-element/index.md) |
+
+Inherited methods: [Element](../../01-base/1086-element/index.md).
 
 ## Properties
 
 | Property | Description |
 | --- | --- |
 | [EntryExportState](2-properties/01-entryexportstate.md) | Represents the "ExportState" entry of the optional content usage export dictionary object. |
-|  | [inherited properties...](../../01-base/1086-element/index.md) |
+
+Inherited properties: [Element](../../01-base/1086-element/index.md).

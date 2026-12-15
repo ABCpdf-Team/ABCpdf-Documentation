@@ -8,14 +8,12 @@ Rotate the image clockwise
 void Rotate(int degrees)
 ```
 
-*C#*
-
-⚠ `may throw ArgumentOutOfRangeException()`
+Throws: ArgumentOutOfRangeException.
 
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | degrees | The number of degrees clockwise that the image should be rotated. This must be a multiple of 90. |
 
 ## Notes

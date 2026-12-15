@@ -4,14 +4,16 @@ Test whether the two NameAtoms are the same
 
 ## Syntax
 
-*C#*
+```csharp
+bool Equals(NameAtom other)
+```
 
-`bool Equals(`[`NameAtom`](../index.md)` other)`
+Types: [NameAtom](../index.md)
 
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | other | The NameAtom to test against. |
 
 ## Notes

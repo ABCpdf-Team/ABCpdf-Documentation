@@ -6,14 +6,14 @@ This class represents the font dictionary. This is definitively detailed in:.
 
 This class is always an indirect object because GraphicsStateParameterElement.EntryFont requires it to be so.
 
-`System.Object`  
-`    `[`WebSupergoo.ABCpdf14.Elements.Element`](../../01-base/1086-element/index.md)  
-`       WebSupergoo.ABCpdf14.Elements.FontElement`  
-`          `[`WebSupergoo.ABCpdf14.Elements.CIDFontElement`](../1277-cidfontelement/index.md)  
-`          `[`WebSupergoo.ABCpdf14.Elements.TrueTypeFontElement`](../1265-truetypefontelement/index.md)  
-`          `[`WebSupergoo.ABCpdf14.Elements.Type0FontElement`](../1287-type0fontelement/index.md)  
-`          `[`WebSupergoo.ABCpdf14.Elements.Type1FontElement`](../1262-type1fontelement/index.md)  
-`          `[`WebSupergoo.ABCpdf14.Elements.Type3FontElement`](../1266-type3fontelement/index.md)
+- System.Object
+  - [WebSupergoo.ABCpdf14.Elements.Element](../../01-base/1086-element/index.md)
+    - **WebSupergoo.ABCpdf14.Elements.FontElement**
+      - [WebSupergoo.ABCpdf14.Elements.CIDFontElement](../1277-cidfontelement/index.md)
+      - [WebSupergoo.ABCpdf14.Elements.TrueTypeFontElement](../1265-truetypefontelement/index.md)
+      - [WebSupergoo.ABCpdf14.Elements.Type0FontElement](../1287-type0fontelement/index.md)
+      - [WebSupergoo.ABCpdf14.Elements.Type1FontElement](../1262-type1fontelement/index.md)
+      - [WebSupergoo.ABCpdf14.Elements.Type3FontElement](../1266-type3fontelement/index.md)
 
 A font dictionary tells a PDF viewer how to find, identify, and measure the glyphs used in a piece of text. Every font used in a PDF file must be represented by a font dictionary, and every font dictionary must be an indirect object.
 
@@ -30,11 +30,13 @@ FontElement is the base class. Always use the subclass that matches the Subtype 
 | Method | Description |
 | --- | --- |
 | [FontElement](1-methods/01-fontelement.md) | Create a new FontElement. |
-|  | [inherited methods...](../../01-base/1086-element/index.md) |
+
+Inherited methods: [Element](../../01-base/1086-element/index.md).
 
 ## Properties
 
 | Property | Description |
 | --- | --- |
 | [EntryType](2-properties/01-entrytype.md) | Represents the "Type" entry of the font dictionary object. |
-|  | [inherited properties...](../../01-base/1086-element/index.md) |
+
+Inherited properties: [Element](../../01-base/1086-element/index.md).

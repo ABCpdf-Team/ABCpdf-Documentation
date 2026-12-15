@@ -4,18 +4,20 @@ StreamObject Constructor.
 
 ## Syntax
 
-*C#*
+```csharp
+StreamObject(ObjectSoup soup)
+StreamObject(ObjectSoup soup, byte[] data)
+StreamObject(ObjectSoup soup, string path)
+```
 
-[`StreamObject`](../index.md)`(`[`ObjectSoup`](../../2-objectsoup/index.md)` soup)`  
-[`StreamObject`](../index.md)`(`[`ObjectSoup`](../../2-objectsoup/index.md)` soup, byte[] data)`  
-[`StreamObject`](../index.md)`(`[`ObjectSoup`](../../2-objectsoup/index.md)` soup, string path)`
+Types: [StreamObject](../index.md), [ObjectSoup](../../2-objectsoup/index.md)
 
-⚠ `may throw Exception()`
+Throws: Exception.
 
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | soup | The ObjectSoup to contain the newly created StreamObject. |
 | data | An array of bytes which should be placed in the StreamObject. |
 | path | A path to a file containing data which should be placed in the StreamObject. |

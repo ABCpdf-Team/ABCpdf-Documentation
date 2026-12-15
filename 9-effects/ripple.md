@@ -48,14 +48,14 @@ void function() {
 }
 ```
 
-![Original Image before Ripple](images/astroflag.jpg)  
+![Original Image before Ripple](images/astroflag.jpg)\
 Original Image before Ripple
 
-![After Ripple with default settings](images/ripple/default.jpg)  
+![After Ripple with default settings](images/ripple/default.jpg)\
 After Ripple with default settings
 
-![Height = 15](images/ripple/h15.jpg)  
+![Height = 15](images/ripple/h15.jpg)\
 Height = 15
 
-![Length = 10](images/ripple/l10.jpg)  
+![Length = 10](images/ripple/l10.jpg)\
 Length = 10

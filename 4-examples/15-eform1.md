@@ -37,10 +37,10 @@ doc.Save("eformfields.pdf");
 
 Given the following document.
 
-![form.pdf](../images/pdf/form.pdf.png)  
+![form.pdf](../images/pdf/form.pdf.png)\
 form.pdf
 
 This is the kind of output you might expect.
 
-![eformfields.pdf](../images/pdf/eformfields.pdf.png)  
+![eformfields.pdf](../images/pdf/eformfields.pdf.png)\
 eformfields.pdf

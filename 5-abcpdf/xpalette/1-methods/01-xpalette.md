@@ -4,14 +4,16 @@
 
 ## Syntax
 
-*C#*
+```csharp
+XPalette()
+```
 
-[`XPalette`](../index.md)`()`
+Types: [XPalette](../index.md)
 
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | none |  |
 
 ## Notes

@@ -4,21 +4,21 @@ Check and validate the status of this signature.
 
 ## Syntax
 
-*C#*
-
-`bool Validate()`  
-`bool Validate(string[] certificatePaths)`  
-`bool Validate(System.Collections.IEnumerable certificates)`  
-`bool Validate(`[`Signature.CertificateCollection`](../../signature.certificatecollection/index.md)` certificates) // non-caching`
-
+```csharp
+bool Validate()
+bool Validate(string[] certificatePaths)
+bool Validate(System.Collections.IEnumerable certificates)
+bool Validate(Signature.CertificateCollection certificates) // non-caching
 ```
-may throw Exception()
-```
+
+Types: [Signature.CertificateCollection](../../signature.certificatecollection/index.md)
+
+Throws: Exception.
 
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | certificatePaths | An array of paths to X.509 certificate (.cer) files. |
 | certificates | An IEnumerable collection of System.Security.Cryptography X509Certificates.X509Certificate2 objects and string paths; or an [Signature.CertificateCollection](../../signature.certificatecollection/index.md) object |
 | return | True if the certificate is valid. |

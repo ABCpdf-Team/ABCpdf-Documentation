@@ -11,7 +11,7 @@ void LoadMCIDs()
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | none |  |
 
 ## Notes

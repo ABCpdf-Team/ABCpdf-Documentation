@@ -4,17 +4,19 @@ Create a new [RichMediaConfigElement](../index.md).
 
 ## Syntax
 
-*C#*
+```csharp
+RichMediaConfigElement()
+RichMediaConfigElement(Atom atom, IndirectObject host)
+RichMediaConfigElement(IndirectObject obj)
+RichMediaConfigElement(Element relation, CreationOptions options = CreationOptions.Default)
+```
 
-[`RichMediaConfigElement`](../index.md)`()`  
-[`RichMediaConfigElement`](../index.md)`(Atom atom, IndirectObject host)`  
-[`RichMediaConfigElement`](../index.md)`(IndirectObject obj)`  
-[`RichMediaConfigElement`](../index.md)`(`[`Element`](../../../01-base/1086-element/index.md)` relation, CreationOptions options = CreationOptions.Default)`
+Types: [RichMediaConfigElement](../index.md), [Element](../../../01-base/1086-element/index.md)
 
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | atom | The Atom to be assigned to this [Element](../../../01-base/1086-element/index.md). |
 | host | An IndirectObject. This can be any IndirectObject from the Soup but ideally should be one closely associated with the Atom. |
 | obj | The IndirectObject to be assigned to this [Element](../../../01-base/1086-element/index.md). |
@@ -45,60 +47,64 @@ The CreationOptions enumeration may take the following values:
 
 This code snippet is taken from Annotations.cs line 1803 in the Annotations example project.
 
-`if (mediaType != "Flash" && mediaType != "Video" && mediaType != "Sound" && mediaType != "3D")`  
-`  throw new ArgumentException("Invalid media type.", "mediaType");`
+```csharp
+if (mediaType != "Flash" && mediaType != "Video" && mediaType != "Sound" && mediaType != "3D")
+  throw new ArgumentException("Invalid media type.", "mediaType");
 
-[`RichMediaAnnotationElement`](../../2077-richmediaannotationelement/index.md)` annot = new `[`RichMediaAnnotationElement`](../../2077-richmediaannotationelement/index.md)`(AnnotationElement.Object);`  
-`annot.EntrySubtype = "RichMedia";`  
-`annot.EntryRect = new `[`RectangleElement`](../../../07-syntax/0017-rectangleelement/index.md)`(ArrayAtom.FromXRect(new XRect(rect)), annot.Host);`
+RichMediaAnnotationElement annot = new RichMediaAnnotationElement(AnnotationElement.Object);
+annot.EntrySubtype = "RichMedia";
+annot.EntryRect = new RectangleElement(ArrayAtom.FromXRect(new XRect(rect)), annot.Host);
 
-`string fileName;`  
-[`FullFileSpecificationElement`](../../../07-syntax/1110-fullfilespecificationelement/index.md)` fileSpec = new `[`FullFileSpecificationElement`](../../../07-syntax/1110-fullfilespecificationelement/index.md)`(annot);`  
-`fileSpec.EntryType = "Filespec";`  
-`if (filePathOrUrl.StartsWith("http://", StringComparison.OrdinalIgnoreCase)`  
-`  || filePathOrUrl.StartsWith("https://", StringComparison.OrdinalIgnoreCase)`  
-`  || filePathOrUrl.StartsWith("rtmp://", StringComparison.OrdinalIgnoreCase)) {`  
-`  fileSpec.EntryFS = "URL";`  
-`  fileName = FixUrl(filePathOrUrl);`  
-`}`  
-`else {`  
-`  FileInfo fileInfo = new FileInfo(filePathOrUrl);`  
-`  fileSpec.EntryEF = new `[`EmbeddedFileSetElement`](../../../07-syntax/1111-embeddedfilesetelement/index.md)`(annot);`  
-`  fileSpec.EntryEF.EntryF = EmbedFileStream(fileInfo);`  
-`  fileName = EncodeName(fileInfo.Name);`  
-`}`  
-`fileSpec.EntryF = fileName;`  
-`fileSpec.EntryUF = fileName;`
+string fileName;
+FullFileSpecificationElement fileSpec = new FullFileSpecificationElement(annot);
+fileSpec.EntryType = "Filespec";
+if (filePathOrUrl.StartsWith("http://", StringComparison.OrdinalIgnoreCase)
+  || filePathOrUrl.StartsWith("https://", StringComparison.OrdinalIgnoreCase)
+  || filePathOrUrl.StartsWith("rtmp://", StringComparison.OrdinalIgnoreCase)) {
+  fileSpec.EntryFS = "URL";
+  fileName = FixUrl(filePathOrUrl);
+}
+else {
+  FileInfo fileInfo = new FileInfo(filePathOrUrl);
+  fileSpec.EntryEF = new EmbeddedFileSetElement(annot);
+  fileSpec.EntryEF.EntryF = EmbedFileStream(fileInfo);
+  fileName = EncodeName(fileInfo.Name);
+}
+fileSpec.EntryF = fileName;
+fileSpec.EntryUF = fileName;
 
-`annot.Object.AdbeExtLevel = new int[] { 7, 3 };`  
-[`RichMediaContentElement`](../../2086-richmediacontentelement/index.md)` content = new `[`RichMediaContentElement`](../../2086-richmediacontentelement/index.md)`(annot, CreationOptions.Indirect);`  
-`content.EntryType = "RichMediaContent";`  
-`content.EntryAssets = new `[`NameTreeNodeElement`](../../../07-syntax/1097-nametreenodeelement_t_/index.md)`<`[`FileSpecificationElement`](../../../07-syntax/0011-filespecificationelement/index.md)`>(annot, CreationOptions.Indirect);`  
-`content.EntryAssets.EntryNames = new `[`ArrayElement`](../../../01-base/0001-arrayelement_t_/index.md)`<`[`Element`](../../../01-base/1086-element/index.md)`>(annot);`  
-`content.EntryAssets.EntryNames.Add(new `[`Element`](../../../01-base/1086-element/index.md)`(new StringAtom(fileName), annot.Host));`  
-`content.EntryAssets.EntryNames.Add(fileSpec);`
+annot.Object.AdbeExtLevel = new int[] { 7, 3 };
+RichMediaContentElement content = new RichMediaContentElement(annot, CreationOptions.Indirect);
+content.EntryType = "RichMediaContent";
+content.EntryAssets = new NameTreeNodeElement<FileSpecificationElement>(annot, CreationOptions.Indirect);
+content.EntryAssets.EntryNames = new ArrayElement<Element>(annot);
+content.EntryAssets.EntryNames.Add(new Element(new StringAtom(fileName), annot.Host));
+content.EntryAssets.EntryNames.Add(fileSpec);
 
-[`RichMediaConfigElement`](../index.md)` configuration = new `[`RichMediaConfigElement`](../index.md)`(annot, CreationOptions.Indirect);`  
-`configuration.EntryType = "RichMediaConfiguration";`  
-`configuration.EntrySubtype = mediaType;`  
-[`RichMediaInstanceElement`](../../2089-richmediainstanceelement/index.md)` instance = new `[`RichMediaInstanceElement`](../../2089-richmediainstanceelement/index.md)`(annot, CreationOptions.Indirect);`  
-`instance.EntryType = "RichMediaInstance";`  
-`instance.EntrySubtype = mediaType;`  
-`instance.EntryParams = new `[`RichMediaParamsElement`](../../2090-richmediaparamselement/index.md)`(annot);`  
-`instance.EntryParams.EntryType = "RichMediaParams";`  
-`instance.EntryParams.EntryBinding = "Foreground";`  
-`instance.EntryAsset = fileSpec;`  
-`configuration.EntryInstances = new `[`ArrayElement`](../../../01-base/0001-arrayelement_t_/index.md)`<`[`RichMediaInstanceElement`](../../2089-richmediainstanceelement/index.md)`>(annot);`  
-`configuration.EntryInstances.Add(instance);`
+RichMediaConfigElement configuration = new RichMediaConfigElement(annot, CreationOptions.Indirect);
+configuration.EntryType = "RichMediaConfiguration";
+configuration.EntrySubtype = mediaType;
+RichMediaInstanceElement instance = new RichMediaInstanceElement(annot, CreationOptions.Indirect);
+instance.EntryType = "RichMediaInstance";
+instance.EntrySubtype = mediaType;
+instance.EntryParams = new RichMediaParamsElement(annot);
+instance.EntryParams.EntryType = "RichMediaParams";
+instance.EntryParams.EntryBinding = "Foreground";
+instance.EntryAsset = fileSpec;
+configuration.EntryInstances = new ArrayElement<RichMediaInstanceElement>(annot);
+configuration.EntryInstances.Add(instance);
 
-`content.EntryConfigurations = new `[`ArrayElement`](../../../01-base/0001-arrayelement_t_/index.md)`<`[`RichMediaConfigElement`](../index.md)`>(annot);`  
-`content.EntryConfigurations.Add(configuration);`  
-`annot.EntryRichMediaContent = content;`
+content.EntryConfigurations = new ArrayElement<RichMediaConfigElement>(annot);
+content.EntryConfigurations.Add(configuration);
+annot.EntryRichMediaContent = content;
 
-[`RichMediaSettingsElement`](../../2078-richmediasettingselement/index.md)` settings = new `[`RichMediaSettingsElement`](../../2078-richmediasettingselement/index.md)`(annot, CreationOptions.Indirect);`  
-`settings.EntryType = "RichMediaSettings";`  
-`settings.EntryActivation = new `[`RichMediaActivationElement`](../../2079-richmediaactivationelement/index.md)`(annot);`  
-`settings.EntryActivation.EntryType = "RichMediaActivation";`  
-`settings.EntryActivation.EntryConfiguration = configuration;`  
-`annot.EntryRichMediaSettings = settings;`  
-[`AnnotationElement`](../../1391-annotationelement/index.md)` = annot;`
+RichMediaSettingsElement settings = new RichMediaSettingsElement(annot, CreationOptions.Indirect);
+settings.EntryType = "RichMediaSettings";
+settings.EntryActivation = new RichMediaActivationElement(annot);
+settings.EntryActivation.EntryType = "RichMediaActivation";
+settings.EntryActivation.EntryConfiguration = configuration;
+annot.EntryRichMediaSettings = settings;
+AnnotationElement = annot;
+```
+
+Types: [RichMediaAnnotationElement](../../2077-richmediaannotationelement/index.md), [RectangleElement](../../../07-syntax/0017-rectangleelement/index.md), [FullFileSpecificationElement](../../../07-syntax/1110-fullfilespecificationelement/index.md), [EmbeddedFileSetElement](../../../07-syntax/1111-embeddedfilesetelement/index.md), [RichMediaContentElement](../../2086-richmediacontentelement/index.md), [NameTreeNodeElement](../../../07-syntax/1097-nametreenodeelement_t_/index.md), [FileSpecificationElement](../../../07-syntax/0011-filespecificationelement/index.md), [ArrayElement](../../../01-base/0001-arrayelement_t_/index.md), [Element](../../../01-base/1086-element/index.md), [RichMediaConfigElement](../index.md), [RichMediaInstanceElement](../../2089-richmediainstanceelement/index.md), [RichMediaParamsElement](../../2090-richmediaparamselement/index.md), [RichMediaSettingsElement](../../2078-richmediasettingselement/index.md), [RichMediaActivationElement](../../2079-richmediaactivationelement/index.md), [AnnotationElement](../../1391-annotationelement/index.md)

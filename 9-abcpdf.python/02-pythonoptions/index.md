@@ -2,14 +2,10 @@
 
 Options for initializing the Python engine.
 
-```
-System.Object
-   WebSupergoo.ABCpdf14.Python.PythonOptions
-```
+- System.Object
+  - **WebSupergoo.ABCpdf14.Python.PythonOptions**
 
-```
 Implements: ICloneable
-```
 
 ## Methods
 

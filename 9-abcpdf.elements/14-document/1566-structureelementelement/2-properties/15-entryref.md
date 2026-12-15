@@ -2,7 +2,7 @@
 
 | Type | Default Value | Read Only | Description |
 | --- | --- | --- | --- |
-| [`ArrayElement`](../../../01-base/0001-arrayelement_t_/index.md)`<`[`StructureElementElement`](../index.md)`>` | null | No | Represents the "Ref" entry of the structure element dictionary object. |
+| [`ArrayElement`](../../../01-base/0001-arrayelement_t_/index.md)<[`StructureElementElement`](../index.md)> | null | No | Represents the "Ref" entry of the structure element dictionary object. |
 
 ## Notes
 

@@ -8,14 +8,12 @@ Get the PixMap image as a System.Drawing.Bitmap.
 System.Drawing.Bitmap GetBitmap()
 ```
 
-*C#*
-
-⚠ `may throw Exception()`
+Throws: Exception.
 
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | return | The Bitmap containing the image. |
 
 ## Notes

@@ -14,7 +14,7 @@ void SetCmyk(double cyan, double magenta, double yellow, double black, double al
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | cyan | The amount of cyan (0 to 100). |
 | magenta | The amount of magenta (0 to 100). |
 | yellow | The amount of yellow (0 to 100). |

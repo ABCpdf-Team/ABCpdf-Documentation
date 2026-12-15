@@ -14,16 +14,17 @@ When multiple renditions are available in a selector rendition, a conforming rea
 
 Criteria entries are independent of one another. An absent entry means that criterion is not tested and is treated as satisfied.
 
-`System.Object`  
-`    `[`WebSupergoo.ABCpdf14.Elements.Element`](../../01-base/1086-element/index.md)  
-`       WebSupergoo.ABCpdf14.Elements.MediaCriteriaElement`
+- System.Object
+  - [WebSupergoo.ABCpdf14.Elements.Element](../../01-base/1086-element/index.md)
+    - **WebSupergoo.ABCpdf14.Elements.MediaCriteriaElement**
 
 ## Methods
 
 | Method | Description |
 | --- | --- |
 | [MediaCriteriaElement](1-methods/01-mediacriteriaelement.md) | Create a new MediaCriteriaElement. |
-|  | [inherited methods...](../../01-base/1086-element/index.md) |
+
+Inherited methods: [Element](../../01-base/1086-element/index.md).
 
 ## Properties
 
@@ -40,4 +41,5 @@ Criteria entries are independent of one another. An absent entry means that crit
 | [EntryV](2-properties/09-entryv.md) | Represents the "V" entry of the media criteria dictionary object. |
 | [EntryP](2-properties/10-entryp.md) | Represents the "P" entry of the media criteria dictionary object. |
 | [EntryL](2-properties/11-entryl.md) | Represents the "L" entry of the media criteria dictionary object. |
-|  | [inherited properties...](../../01-base/1086-element/index.md) |
+
+Inherited properties: [Element](../../01-base/1086-element/index.md).

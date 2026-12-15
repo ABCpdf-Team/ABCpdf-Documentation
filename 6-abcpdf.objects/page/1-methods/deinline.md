@@ -4,17 +4,19 @@ Makes any inline images into external images.
 
 ## Syntax
 
-*C#*
+```csharp
+void DeInline(bool convertAnnotations)
+void DeInline(bool convertAnnotations, out PixMap[] detachedPixMaps)
+```
 
-`void DeInline(bool convertAnnotations)`  
-`void DeInline(bool convertAnnotations, out `[`PixMap`](../../pixmap/index.md)`[] detachedPixMaps)`
+Types: [PixMap](../../pixmap/index.md)
 
-⚠ `may throw Exception()`
+Throws: Exception.
 
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | convertAnnotations | Whether to convert the color space of annotation appearance streams. |
 | detachedPixMaps | All the PixMaps which were extracted as a result of the call. |
 

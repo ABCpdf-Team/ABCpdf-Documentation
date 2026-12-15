@@ -14,21 +14,23 @@ A string file specification is the simplest form of file specification, consisti
 
 The string form is compact but less capable than the dictionary form. It cannot carry embedded file data, multiple platform-specific paths, or an associated file relationship type.
 
-`System.Object`  
-`    `[`WebSupergoo.ABCpdf14.Elements.Element`](../../01-base/1086-element/index.md)  
-`       `[`WebSupergoo.ABCpdf14.Elements.FileSpecificationElement`](../0011-filespecificationelement/index.md)  
-`          WebSupergoo.ABCpdf14.Elements.StringFileSpecificationElement`
+- System.Object
+  - [WebSupergoo.ABCpdf14.Elements.Element](../../01-base/1086-element/index.md)
+    - [WebSupergoo.ABCpdf14.Elements.FileSpecificationElement](../0011-filespecificationelement/index.md)
+      - **WebSupergoo.ABCpdf14.Elements.StringFileSpecificationElement**
 
 ## Methods
 
 | Method | Description |
 | --- | --- |
 | [StringFileSpecificationElement](1-methods/01-stringfilespecificationelement.md) | Create a new StringFileSpecificationElement. |
-|  | [inherited methods...](../0011-filespecificationelement/index.md) |
+
+Inherited methods: [FileSpecificationElement](../0011-filespecificationelement/index.md).
 
 ## Properties
 
 | Property | Description |
 | --- | --- |
 | [EntryString](2-properties/01-entrystring.md) | This property represents the path to the file. |
-|  | [inherited properties...](../0011-filespecificationelement/index.md) |
+
+Inherited properties: [FileSpecificationElement](../0011-filespecificationelement/index.md).

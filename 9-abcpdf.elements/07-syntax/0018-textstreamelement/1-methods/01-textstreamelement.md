@@ -4,17 +4,19 @@ Create a new [TextStreamElement](../index.md).
 
 ## Syntax
 
-*C#*
+```csharp
+TextStreamElement()
+TextStreamElement(Atom atom, IndirectObject host)
+TextStreamElement(IndirectObject obj)
+TextStreamElement(Element relation, CreationOptions options = CreationOptions.Default)
+```
 
-[`TextStreamElement`](../index.md)`()`  
-[`TextStreamElement`](../index.md)`(Atom atom, IndirectObject host)`  
-[`TextStreamElement`](../index.md)`(IndirectObject obj)`  
-[`TextStreamElement`](../index.md)`(`[`Element`](../../../01-base/1086-element/index.md)` relation, CreationOptions options = CreationOptions.Default)`
+Types: [TextStreamElement](../index.md), [Element](../../../01-base/1086-element/index.md)
 
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | atom | The Atom to be assigned to this [Element](../../../01-base/1086-element/index.md). |
 | host | An IndirectObject. This can be any IndirectObject from the Soup but ideally should be one closely associated with the Atom. |
 | obj | The IndirectObject to be assigned to this [Element](../../../01-base/1086-element/index.md). |

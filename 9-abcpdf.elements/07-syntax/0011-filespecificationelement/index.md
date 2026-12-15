@@ -12,21 +12,20 @@ File specifications are used in embedded file attachments, external stream refer
 
 In PDF 2.0, file specifications may include an AFRelationship entry that names the relationship between the referencing object and the specified file, supporting the associated files mechanism used in PDF/A-3 and similar profiles.
 
-`System.Object`  
-`    `[`WebSupergoo.ABCpdf14.Elements.Element`](../../01-base/1086-element/index.md)  
-`       WebSupergoo.ABCpdf14.Elements.FileSpecificationElement`  
-`          `[`WebSupergoo.ABCpdf14.Elements.FullFileSpecificationElement`](../1110-fullfilespecificationelement/index.md)  
-`          `[`WebSupergoo.ABCpdf14.Elements.StringFileSpecificationElement`](../1108-stringfilespecificationelement/index.md)
+- System.Object
+  - [WebSupergoo.ABCpdf14.Elements.Element](../../01-base/1086-element/index.md)
+    - **WebSupergoo.ABCpdf14.Elements.FileSpecificationElement**
+      - [WebSupergoo.ABCpdf14.Elements.FullFileSpecificationElement](../1110-fullfilespecificationelement/index.md)
+      - [WebSupergoo.ABCpdf14.Elements.StringFileSpecificationElement](../1108-stringfilespecificationelement/index.md)
 
 ## Methods
 
 | Method | Description |
 | --- | --- |
 | [FileSpecificationElement](1-methods/01-filespecificationelement.md) | Create a new FileSpecificationElement. |
-|  | [inherited methods...](../../01-base/1086-element/index.md) |
+
+Inherited methods: [Element](../../01-base/1086-element/index.md).
 
 ## Properties
 
-| Property | Description |
-| :---: | --- |
-|  | [inherited properties...](../../01-base/1086-element/index.md) |
+Inherited properties: [Element](../../01-base/1086-element/index.md).

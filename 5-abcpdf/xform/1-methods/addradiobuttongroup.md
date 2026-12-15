@@ -11,7 +11,7 @@ Field AddRadioButtonGroup(XRect[] rects, string names, int selected)
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | rects | Radio button rectangles. |
 | names | Name of the radio button form field. |
 | selected | Number of initially selected button using a zero based index. |

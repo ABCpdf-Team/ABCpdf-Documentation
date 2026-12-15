@@ -4,17 +4,19 @@ Create a new [CuePointElement](../index.md).
 
 ## Syntax
 
-*C#*
+```csharp
+CuePointElement()
+CuePointElement(Atom atom, IndirectObject host)
+CuePointElement(IndirectObject obj)
+CuePointElement(Element relation, CreationOptions options = CreationOptions.Default)
+```
 
-[`CuePointElement`](../index.md)`()`  
-[`CuePointElement`](../index.md)`(Atom atom, IndirectObject host)`  
-[`CuePointElement`](../index.md)`(IndirectObject obj)`  
-[`CuePointElement`](../index.md)`(`[`Element`](../../../01-base/1086-element/index.md)` relation, CreationOptions options = CreationOptions.Default)`
+Types: [CuePointElement](../index.md), [Element](../../../01-base/1086-element/index.md)
 
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | atom | The Atom to be assigned to this [Element](../../../01-base/1086-element/index.md). |
 | host | An IndirectObject. This can be any IndirectObject from the Soup but ideally should be one closely associated with the Atom. |
 | obj | The IndirectObject to be assigned to this [Element](../../../01-base/1086-element/index.md). |

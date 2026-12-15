@@ -11,7 +11,7 @@ void SetColor(XColor color)
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | color | The source color. |
 
 ## Notes

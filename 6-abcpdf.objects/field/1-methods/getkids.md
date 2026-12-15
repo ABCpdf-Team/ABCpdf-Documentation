@@ -4,14 +4,16 @@ Gets a set of Fields that are descendents of this one.
 
 ## Syntax
 
-*C#*
+```csharp
+Field[] GetKids(int maximumDepth)
+```
 
-[`Field`](../index.md)`[] GetKids(int maximumDepth)`
+Types: [Field](../index.md)
 
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | maximumDepth | The maximum depth to search. |
 
 ## Notes

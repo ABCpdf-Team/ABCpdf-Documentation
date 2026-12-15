@@ -11,7 +11,7 @@ override string ToString()
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | none | The string representation of the object. |
 
 ## Notes

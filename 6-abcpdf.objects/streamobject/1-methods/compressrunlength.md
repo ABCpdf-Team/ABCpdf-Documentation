@@ -12,7 +12,7 @@ bool CompressRunLength(bool force)
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | force | Whether to force the stream to be compressed in this way. |
 | return | Whether the compression was applied. |
 

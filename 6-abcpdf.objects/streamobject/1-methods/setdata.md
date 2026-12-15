@@ -15,7 +15,7 @@ void SetData(byte[] buffer, int index, int count, bool clearFirst)
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | value | The raw binary content to be assigned to the stream, or the StreamObject from which to copy the data. |
 | buffer | The byte array to be copied to the stream. |
 | index | The index in the array at which copying should start. |

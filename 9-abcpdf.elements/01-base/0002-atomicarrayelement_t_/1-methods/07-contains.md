@@ -11,7 +11,7 @@ bool Contains(T value)
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | value | The value to locate. |
 | return | True if the object is found, otherwise false. |
 

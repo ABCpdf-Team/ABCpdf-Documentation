@@ -4,12 +4,10 @@ Represents a world space transform. When first created the object defaults to th
 
 A world space transform is not same an object transform. You are changing the coordinate system - not the objects you're inserting.
 
-```
-System.Object
-    WebSupergoo.ABCpdf14.XTransform
+- System.Object
+  - **WebSupergoo.ABCpdf14.XTransform**
 
-Implements: IDisposable, IEquatable<XTransform>, IComparable<XTransform>
-```
+Implements: IDisposable, IEquatable\<XTransform>, IComparable\<XTransform>
 
 ## Methods
 

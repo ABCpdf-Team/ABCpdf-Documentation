@@ -11,7 +11,7 @@ static string Encode(double value)
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | value | The number to convert. |
 | return | The string representation. |
 

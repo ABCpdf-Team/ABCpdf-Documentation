@@ -4,15 +4,17 @@ Closes the current tag then opens a new one.
 
 ## Syntax
 
-*C#*
+```csharp
+Tag CloseOpen(Tag tag)
+Tag CloseOpen(string type)
+```
 
-[`Tag`](../index.md)` CloseOpen(`[`Tag`](../index.md)` tag)`  
-[`Tag`](../index.md)` CloseOpen(string type)`
+Types: [Tag](../index.md)
 
 ## Params
 
 | Name | Description |
-| :---: | --- |
+| --- | --- |
 | tag | The tag to be opened. |
 | type | The type of tag to be opened and closed. |
 | return | The tag that was opened. |

@@ -18,16 +18,17 @@ When both are present, their values should be consistent. If they conflict, the 
 
 The Trapped entry is the only entry that affects document processing rather than simply describing the document. It tells a reader whether the document has been trapped for printing.
 
-`System.Object`  
-`    `[`WebSupergoo.ABCpdf14.Elements.Element`](../../01-base/1086-element/index.md)  
-`       WebSupergoo.ABCpdf14.Elements.DocumentInformationElement`
+- System.Object
+  - [WebSupergoo.ABCpdf14.Elements.Element](../../01-base/1086-element/index.md)
+    - **WebSupergoo.ABCpdf14.Elements.DocumentInformationElement**
 
 ## Methods
 
 | Method | Description |
 | --- | --- |
 | [DocumentInformationElement](1-methods/01-documentinformationelement.md) | Create a new DocumentInformationElement. |
-|  | [inherited methods...](../../01-base/1086-element/index.md) |
+
+Inherited methods: [Element](../../01-base/1086-element/index.md).
 
 ## Properties
 
@@ -42,4 +43,5 @@ The Trapped entry is the only entry that affects document processing rather than
 | [EntryCreationDate](2-properties/07-entrycreationdate.md) | Represents the "CreationDate" entry of the document information dictionary object. |
 | [EntryModDate](2-properties/08-entrymoddate.md) | Represents the "ModDate" entry of the document information dictionary object. |
 | [EntryTrapped](2-properties/09-entrytrapped.md) | Represents the "Trapped" entry of the document information dictionary object. |
-|  | [inherited properties...](../../01-base/1086-element/index.md) |
+
+Inherited properties: [Element](../../01-base/1086-element/index.md).
