@@ -1,6 +1,6 @@
 # Previous Property
 
-| Type | Default | Read Only | Description |
+| Type | Default Value | Read Only | Description |
 | --- | --- | --- | --- |
 | [`TextLayer`](../index.md) | n/a | Yes | The previous text object in the text chain. |
 

@@ -1,6 +1,6 @@
 # StreamPosition Property
 
-| Type | Default | Read Only | Description |
+| Type | Default Value | Read Only | Description |
 | --- | --- | --- | --- |
 | `long?` | n/a | No | Gets or Sets the stream position of the source object, if applicable. |
 

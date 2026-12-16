@@ -1,6 +1,6 @@
 # Soup Property
 
-| Type | Default | Read Only | Description |
+| Type | Default Value | Read Only | Description |
 | --- | --- | --- | --- |
 | [`ObjectSoup`](../../2-objectsoup/index.md) | n/a | Yes | The soup containing this IndirectObject. |
 

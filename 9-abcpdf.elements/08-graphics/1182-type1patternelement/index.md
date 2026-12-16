@@ -48,5 +48,6 @@ Inherited methods: [PatternElement](../1181-patternelement/index.md).
 | [EntryYStep](2-properties/07-entryystep.md) | Represents the "YStep" entry of the type 1 pattern dictionary object. |
 | [EntryResources](2-properties/08-entryresources.md) | Represents the "Resources" entry of the type 1 pattern dictionary object. |
 | [EntryMatrix](2-properties/09-entrymatrix.md) | Represents the "Matrix" entry of the type 1 pattern dictionary object. |
+| [EntryXUID](https://www.websupergoo.com/helppdfnet/source/9-abcpdf.elements/08-graphics/1182-type1patternelement/2-properties/10-entryxuid.htm) | Represents the "XUID" entry of the type 1 pattern dictionary object. |
 
 Inherited properties: [PatternElement](../1181-patternelement/index.md).

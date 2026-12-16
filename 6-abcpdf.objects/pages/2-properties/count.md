@@ -1,6 +1,6 @@
 # Count Property
 
-| Type | Default | Read Only | Description |
+| Type | Default Value | Read Only | Description |
 | --- | --- | --- | --- |
 | `int` | n/a | Yes | The number of visible pages under this node. |
 

@@ -8,7 +8,7 @@
 
 Represents the "Type" entry of the structure tree root object.
 
-It is a required entry defined as part of the PDF 1.0 specification.
+It is a required entry defined as part of the PDF 1.3 specification.
 
 It contains a string representing a PDF name object.
 

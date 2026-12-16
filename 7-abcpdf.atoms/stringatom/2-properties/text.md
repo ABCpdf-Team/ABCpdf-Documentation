@@ -1,6 +1,6 @@
 # Text Property
 
-| Type | Default | Read Only | Description |
+| Type | Default Value | Read Only | Description |
 | --- | --- | --- | --- |
 | `string` | n/a | No | The text of the string. |
 

@@ -8,7 +8,7 @@
 
 Represents the "MCID" entry of the marked-content reference dictionary object.
 
-It is a required entry defined as part of the PDF 1.0 specification.
+It is a required entry defined as part of the PDF 1.3 specification.
 
 It contains an integer representing a PDF numeric object.
 

@@ -1,6 +1,6 @@
 # FrameNumber Property
 
-| Type | Default | Read Only | Description |
+| Type | Default Value | Read Only | Description |
 | --- | --- | --- | --- |
 | `long?` | n/a | No | Gets or sets the frame number of the source frame being/to be processed. |
 

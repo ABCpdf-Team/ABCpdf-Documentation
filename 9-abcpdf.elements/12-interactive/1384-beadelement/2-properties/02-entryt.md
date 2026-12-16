@@ -8,7 +8,7 @@
 
 Represents the "T" entry of the bead dictionary object.
 
-It is defined as part of the PDF 1.0 specification.
+It is defined as part of the PDF 1.1 specification.
 
 It contains a [ThreadElement](../../1384-threadelement/index.md).
 

@@ -8,7 +8,7 @@
 
 Represents the "Settings" entry of the richmediaparams dictionary object.
 
-It is defined as part of the PDF 1.0 specification.
+It is defined as part of the PDF 1.7 Extension Level 3 specification. It is not part of PDF 2.0.
 
 This property may contain one of two different types:.
 

@@ -8,7 +8,7 @@
 
 Represents the "A" entry of the structure element dictionary object.
 
-It is an optional entry defined as part of the PDF 1.0 specification.
+It is an optional entry defined as part of the PDF 1.3 specification.
 
 It contains an array which contains [AttributesElements](../../1575-attributeselement/index.md).
 

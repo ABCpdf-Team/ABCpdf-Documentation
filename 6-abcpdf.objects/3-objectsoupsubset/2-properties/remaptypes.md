@@ -1,6 +1,6 @@
 # RemapTypes Property
 
-| Type | Default | Read Only | Description |
+| Type | Default Value | Read Only | Description |
 | --- | --- | --- | --- |
 | `IDictionary<string, int>` | n/a | Yes | A dictionary used to redirect all objects of a specific type to a specific object ID. |
 

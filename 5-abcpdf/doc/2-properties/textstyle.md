@@ -1,6 +1,6 @@
 # TextStyle Property
 
-| Type | Default | Read Only | Description |
+| Type | Default Value | Read Only | Description |
 | --- | --- | --- | --- |
 | [`XTextStyle`](../../xtextstyle/index.md) | Ten point text. | Yes | The current style for drawing text. |
 

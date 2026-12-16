@@ -8,11 +8,11 @@
 
 Represents the "Type" entry of the signature dictionary object.
 
-It is an optional entry defined as part of the PDF 1.0 specification.
+It is an optional entry defined as part of the PDF 1.3 specification.
 
 It contains a string representing a PDF name object.
 
-If provided, this item must always take the value "Sig".
+If provided, this item must take the value "Sig", or "DocTimeStamp" for a document timestamp (PDF 2.0).
 
 For definitive details see:.
 

@@ -8,7 +8,7 @@
 
 Represents the "W" entry of the border style dictionary object.
 
-It is an optional entry defined as part of the PDF 1.0 specification.
+It is an optional entry defined as part of the PDF 1.2 specification.
 
 It contains a double representing a PDF numeric object.
 

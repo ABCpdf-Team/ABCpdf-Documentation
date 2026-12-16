@@ -8,7 +8,7 @@
 
 Represents the "CuePoints" entry of the richmediaparams dictionary object.
 
-It is an optional entry defined as part of the PDF 1.7 Extension Level 3 specification.
+It is an optional entry defined as part of the PDF 1.7 Extension Level 3 specification. It is not part of PDF 2.0.
 
 It contains an array which contains [CuePointElements](../../2092-cuepointelement/index.md).
 

@@ -8,7 +8,7 @@
 
 Represents the "ID" entry of the cross-reference stream dictionary object.
 
-It is defined as part of the PDF 1.1 specification.
+It is defined as part of the PDF 1.5 specification.
 
 It contains an array which contains strings, representing PDF string objects.
 

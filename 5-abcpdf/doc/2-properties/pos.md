@@ -1,6 +1,6 @@
 # Pos Property
 
-| Type | Default | Read Only | Description |
+| Type | Default Value | Read Only | Description |
 | --- | --- | --- | --- |
 | [`XPoint`](../../xpoint/index.md) | The top left of the current rectangle. | No | The current drawing position. |
 

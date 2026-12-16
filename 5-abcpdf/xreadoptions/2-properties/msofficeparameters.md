@@ -1,6 +1,6 @@
 # MSOfficeParameters Property
 
-| Type | Default | Read Only | Description |
+| Type | Default Value | Read Only | Description |
 | --- | --- | --- | --- |
 | `Dictionary<string, string>` | n/a | No | MS Office PDF conversion control parameters. |
 

@@ -8,7 +8,7 @@
 
 Represents the "Default" entry of the type 5 halftone dictionary object.
 
-It is a required entry defined as part of the PDF 1.0 specification.
+It is a required entry defined as part of the PDF 1.2 specification.
 
 It contains an [HalftoneElement](../../1316-halftoneelement/index.md).
 

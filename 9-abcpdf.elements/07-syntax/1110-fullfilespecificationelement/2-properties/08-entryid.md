@@ -8,7 +8,7 @@
 
 Represents the "ID" entry of the full file specification dictionary object.
 
-It is an optional entry defined as part of the PDF 1.0 specification.
+It is an optional entry defined as part of the PDF 1.1 specification.
 
 It contains an array which contains strings, representing PDF string objects.
 

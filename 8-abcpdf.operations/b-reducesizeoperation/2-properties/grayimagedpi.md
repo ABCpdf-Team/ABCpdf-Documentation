@@ -1,6 +1,6 @@
 # GrayImageDpi Property
 
-| Type | Default | Read Only | Description |
+| Type | Default Value | Read Only | Description |
 | --- | --- | --- | --- |
 | `double` | 150.0 | No | The target resolution for the resampling of grayscale images. |
 

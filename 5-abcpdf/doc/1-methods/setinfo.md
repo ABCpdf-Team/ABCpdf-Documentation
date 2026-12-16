@@ -47,37 +47,37 @@ doc.Save("docsetinfo.pdf");
 >
 > To show outlines:
 >
-> ```generic
+> ```text
 > theDoc.SetInfo(theDoc.Root, "/PageMode", "/UseOutlines")
 > ```
 >
 > Or for thumbnails:
 >
-> ```generic
+> ```text
 > theDoc.SetInfo(theDoc.Root, "/PageMode", "/UseThumbs")
 > ```
 >
 > To display two pages side by side:
 >
-> ```generic
+> ```text
 > theDoc.SetInfo(theDoc.Root, "/PageLayout", "/TwoColumnLeft")
 > ```
 >
 > To make the print dialog appear when the document is opened:
 >
-> ```generic
+> ```text
 > theDoc.SetInfo(theDoc.Root, "/OpenAction", "<< /Type /Action /S /Named /N /Print >>")
 > ```
 >
 > To open at 200% zoom onto the current page:
 >
-> ```generic
+> ```text
 > theDoc.SetInfo(theDoc.Root, "/OpenAction", "[ " + theDoc.Page.ToString() +" 0 R /XYZ null null 2 ]")
 > ```
 >
 > To fit the document width onto the current page:
 >
-> ```generic
+> ```text
 > theDoc.SetInfo(theDoc.Root, "/OpenAction", "[ " + theDoc.Page.ToString() + " 0 R /FitH " + theDoc.MediaBox.Height.ToString() + " ]")
 > ```
 

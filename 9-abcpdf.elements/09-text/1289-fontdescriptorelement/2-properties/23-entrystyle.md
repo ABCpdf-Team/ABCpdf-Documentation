@@ -2,7 +2,7 @@
 
 | Type | Default Value | Read Only | Description |
 | --- | --- | --- | --- |
-| [`Element`](../../../01-base/1086-element/index.md) | null | No | Represents the "Style" entry of the font descriptor object. |
+| [`FontStyleElement`](https://www.websupergoo.com/helppdfnet/source/9-abcpdf.elements/09-text/2095-fontstyleelement/default.htm) | null | No | Represents the "Style" entry of the font descriptor object. |
 
 ## Notes
 
@@ -10,7 +10,7 @@ Represents the "Style" entry of the font descriptor object.
 
 It is an optional entry defined as part of the PDF 1.0 specification.
 
-It contains an [Element](../../../01-base/1086-element/index.md).
+It contains a [FontStyleElement](https://www.websupergoo.com/helppdfnet/source/9-abcpdf.elements/09-text/2095-fontstyleelement/default.htm).
 
 For definitive details see:.
 
@@ -20,6 +20,4 @@ For definitive details see:.
 
 [The ISO PDF Specification, ISO 32000-1:2008 PDF 1.7; Table: 124, page 285.](https://opensource.adobe.com/dc-acrobat-sdk-docs/standards/pdfstandards/pdf/PDF32000_2008.pdf#page=293)
 
-Style is a dictionary that carries additional font-style information not covered by the Flags bits. It was introduced in PDF 1.5 to support the CSS-style weight and stretch classifications before FontWeight and FontStretch were added as direct entries.
-
-In current practice, FontWeight and FontStretch are preferred over this dictionary.
+Style is a dictionary describing the style of the glyphs in a CIDFont. Its only defined entry is Panose, which classifies the font so that a similar substitute font can be chosen if the font is not available. It is meaningful only in CIDFont descriptors.

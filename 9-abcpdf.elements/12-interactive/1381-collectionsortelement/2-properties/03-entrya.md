@@ -8,7 +8,7 @@
 
 Represents the "A" entry of the collection sort dictionary object.
 
-It is an optional entry defined as part of the PDF 1.0 specification.
+It is an optional entry defined as part of the PDF 1.7 specification.
 
 It contains an array which contains bool representing a PDF boolean objects.
 

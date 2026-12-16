@@ -1,6 +1,6 @@
 # ColorSpace Property
 
-| Type | Default | Read Only | Description |
+| Type | Default Value | Read Only | Description |
 | --- | --- | --- | --- |
 | [`ColorSpace`](../../colorspace/index.md) | n/a | No | The ColorSpace for this image. |
 

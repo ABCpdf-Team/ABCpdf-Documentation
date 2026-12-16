@@ -1,6 +1,6 @@
 # DotsPerInch Property
 
-| Type | Default | Read Only | Description |
+| Type | Default Value | Read Only | Description |
 | --- | --- | --- | --- |
 | `double` | 96.0 | No | The default resolution to use for the import. |
 

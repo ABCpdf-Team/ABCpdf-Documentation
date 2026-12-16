@@ -8,7 +8,7 @@
 
 Represents the "ColSpan" entry of the standard structure attributes object.
 
-It is an optional entry defined as part of the PDF 1.0 specification.
+It is an optional entry defined as part of the PDF 1.4 specification.
 
 It contains an integer representing a PDF numeric object.
 

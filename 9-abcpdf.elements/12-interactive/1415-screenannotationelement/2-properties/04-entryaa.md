@@ -8,7 +8,7 @@
 
 Represents the "AA" entry of the screen annotation object.
 
-It is an optional entry defined as part of the PDF 1.2 specification.
+It is an optional entry defined as part of the PDF 1.5 specification.
 
 It contains an [AnnotationAdditionalActionsElement](../../1423-annotationadditionalactionselement/index.md).
 

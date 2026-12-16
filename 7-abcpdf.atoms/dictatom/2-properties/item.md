@@ -1,6 +1,6 @@
 # Item Property
 
-| Type | Default | Read Only | Description |
+| Type | Default Value | Read Only | Description |
 | --- | --- | --- | --- |
 | `Atom this[string name]`<br>`int this[string name, int def]`<br>`double this[string name, double def]`<br>`string this[string name, string def]`<br>`string this[string name, Enum def]`<br>Types: [Atom](../../1-atom/index.md) | n/a | No | Get or set the entry with the specified name. |
 
@@ -21,3 +21,5 @@ Atoms can exist in only one place at a time. If the Atom supplied is already con
 Adding a null value will result in a [NullAtom](../../nullatom/index.md) being added to the array.
 
 If the name is null this property throws an ArgumentNullException.
+
+The name is converted to the bytes of a PDF name in the same way as [NameAtom.Text](../../nameatom/2-properties/text.md), so a name taken from the [Keys](keys.md) collection always finds its entry.

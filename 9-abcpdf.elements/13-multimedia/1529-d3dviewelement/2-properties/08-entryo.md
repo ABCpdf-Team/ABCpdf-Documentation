@@ -8,7 +8,7 @@
 
 Represents the "O" entry of the 3d view dictionary object.
 
-It is an optional entry defined as part of the PDF 1.0 specification.
+It is an optional entry defined as part of the PDF 1.6 specification.
 
 It contains a [FormXObjectElement](../../../08-graphics/1226-formxobjectelement/index.md).
 

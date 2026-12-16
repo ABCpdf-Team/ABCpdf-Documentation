@@ -8,7 +8,7 @@
 
 Represents the "3DV" entry of the external data dictionary used to markup 3d annotations object.
 
-It is a required entry defined as part of the PDF 1.0 specification.
+It is a required entry defined as part of the PDF 1.7 specification.
 
 It contains a [D3DViewElement](../../1529-d3dviewelement/index.md).
 

@@ -1,6 +1,6 @@
 # Hyphenation Property
 
-| Type | Default | Read Only | Description |
+| Type | Default Value | Read Only | Description |
 | --- | --- | --- | --- |
 | `bool` | true | No | Whether to de-hyphenate words that appear to be split across two lines. |
 

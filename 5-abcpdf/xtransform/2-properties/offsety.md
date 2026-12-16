@@ -1,6 +1,6 @@
 # OffsetY Property
 
-| Type | Default | Read Only | Description |
+| Type | Default Value | Read Only | Description |
 | --- | --- | --- | --- |
 | `double` | 0 | Yes | The y translation. |
 

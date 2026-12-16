@@ -1,6 +1,6 @@
 # ColorSpaceType Property
 
-| Type | Default | Read Only | Description |
+| Type | Default Value | Read Only | Description |
 | --- | --- | --- | --- |
 | `ColorSpaceType` | n/a | No | The ColorSpace for this image. |
 

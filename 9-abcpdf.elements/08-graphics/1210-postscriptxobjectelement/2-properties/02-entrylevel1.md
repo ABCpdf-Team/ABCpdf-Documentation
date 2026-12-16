@@ -8,7 +8,7 @@
 
 Represents the "Level1" entry of the postscript xobject dictionary object.
 
-It is an optional entry defined as part of the PDF 1.0 specification.
+It is an optional entry defined as part of the PDF 1.1 specification. PostScript XObjects were deprecated in PDF 1.3 and are not part of PDF 2.0.
 
 It contains a [StreamElement](../../../07-syntax/1028-streamelement/index.md).
 

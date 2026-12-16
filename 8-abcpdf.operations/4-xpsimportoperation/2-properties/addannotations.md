@@ -1,6 +1,6 @@
 # AddAnnotations Property
 
-| Type | Default | Read Only | Description |
+| Type | Default Value | Read Only | Description |
 | --- | --- | --- | --- |
 | `XpsImportOperation.AnnotationFlags` | None | No | The types of annotations to be added. |
 

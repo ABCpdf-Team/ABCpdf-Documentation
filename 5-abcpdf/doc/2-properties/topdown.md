@@ -1,6 +1,6 @@
 # TopDown Property
 
-| Type | Default | Read Only | Description |
+| Type | Default Value | Read Only | Description |
 | --- | --- | --- | --- |
 | `bool` | false | No | The current position of the origin. |
 

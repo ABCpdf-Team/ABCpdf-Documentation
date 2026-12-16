@@ -71,9 +71,9 @@ doctagopen.pdf \[Page 2\]
 
 The output tag structure from the ExtractStructure call will be something like this,
 
-```html
+```xml
 <Root ObjID="7">
-     <Document ObjID="9">
+      <Document ObjID="9">
                 <Sect ObjID="10">
                    <Div ObjID="11">
                             <P ObjID="12">

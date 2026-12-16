@@ -1,6 +1,6 @@
 # BoundingBox Property
 
-| Type | Default | Read Only | Description |
+| Type | Default Value | Read Only | Description |
 | --- | --- | --- | --- |
 | [`XRect`](../../xrect/index.md) | The bounds of the current frame. | Yes | The physical bounds of the image in points. |
 

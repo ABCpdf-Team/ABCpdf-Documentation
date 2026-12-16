@@ -1,6 +1,6 @@
 # Rotation Property
 
-| Type | Default | Read Only | Description |
+| Type | Default Value | Read Only | Description |
 | --- | --- | --- | --- |
 | `int` | n/a | No | The number of degrees to rotate the page before display. |
 

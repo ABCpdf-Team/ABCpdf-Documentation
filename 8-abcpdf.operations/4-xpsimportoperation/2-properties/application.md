@@ -1,6 +1,6 @@
 # Application Property
 
-| Type | Default | Read Only | Description |
+| Type | Default Value | Read Only | Description |
 | --- | --- | --- | --- |
 | `ImportApplicationType` | ShellAssociation | No | The application used by ImportAny. |
 

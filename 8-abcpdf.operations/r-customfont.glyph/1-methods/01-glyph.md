@@ -12,7 +12,7 @@ Types: [Glyph](../index.md)
 
 ## Params
 
-| [Name](../2-properties/05-name.md) | Description |
+| Name | Description |
 | --- | --- |
 | c | The character to be used to reference this glyph. |
 | unicode | The [Unicode](../2-properties/02-unicode.md) value. |

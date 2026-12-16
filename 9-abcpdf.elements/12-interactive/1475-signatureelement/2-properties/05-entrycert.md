@@ -8,7 +8,7 @@
 
 Represents the "Cert" entry of the signature dictionary object.
 
-It is defined as part of the PDF 1.0 specification.
+It is defined as part of the PDF 1.3 specification.
 
 It contains an array which contains strings, representing PDF string objects.
 

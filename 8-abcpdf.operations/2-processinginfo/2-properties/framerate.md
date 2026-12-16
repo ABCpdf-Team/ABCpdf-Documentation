@@ -1,6 +1,6 @@
 # FrameRate Property
 
-| Type | Default | Read Only | Description |
+| Type | Default Value | Read Only | Description |
 | --- | --- | --- | --- |
 | `double?` | n/a | Yes | Gets the number of frames per second for the source object. |
 

@@ -1,6 +1,6 @@
 # Width Property
 
-| Type | Default | Read Only | Description |
+| Type | Default Value | Read Only | Description |
 | --- | --- | --- | --- |
 | `int` | n/a | No | The width of the image in pixels. |
 

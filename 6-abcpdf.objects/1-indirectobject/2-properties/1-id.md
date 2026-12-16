@@ -1,6 +1,6 @@
 # ID Property
 
-| Type | Default | Read Only | Description |
+| Type | Default Value | Read Only | Description |
 | --- | --- | --- | --- |
 | `int` | n/a | Yes | The ID of the PDF object. |
 

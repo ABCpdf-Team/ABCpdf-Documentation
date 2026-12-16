@@ -8,7 +8,7 @@
 
 Represents the "Cert" entry of the signature field seed value dictionary object.
 
-It is an optional entry defined as part of the PDF 1.0 specification.
+It is an optional entry defined as part of the PDF 1.5 specification.
 
 It contains a [CertificateSeedValueElement](../../1457-certificateseedvalueelement/index.md).
 

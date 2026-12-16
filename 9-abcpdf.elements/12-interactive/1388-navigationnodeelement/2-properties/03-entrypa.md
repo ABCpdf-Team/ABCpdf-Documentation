@@ -8,7 +8,7 @@
 
 Represents the "PA" entry of the navigation node dictionary object.
 
-It is an optional entry defined as part of the PDF 1.0 specification.
+It is an optional entry defined as part of the PDF 1.5 specification.
 
 It contains an [ActionElement](../../1422-actionelement/index.md).
 

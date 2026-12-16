@@ -8,7 +8,7 @@
 
 Represents the "D" entry of the thread action object.
 
-It is a required entry defined as part of the PDF 1.0 specification.
+It is a required entry defined as part of the PDF 1.1 specification.
 
 This property may contain one of three different types:.
 

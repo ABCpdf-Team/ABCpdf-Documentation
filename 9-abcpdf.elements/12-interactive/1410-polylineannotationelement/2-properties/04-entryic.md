@@ -8,7 +8,7 @@
 
 Represents the "IC" entry of the polyline annotation object.
 
-It is an optional entry defined as part of the PDF 1.4 specification.
+It is an optional entry defined as part of the PDF 1.5 specification.
 
 It contains an array which contains doubles, representing PDF numeric objects.
 

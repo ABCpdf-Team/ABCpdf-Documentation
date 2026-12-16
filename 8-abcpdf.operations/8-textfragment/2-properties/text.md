@@ -1,6 +1,6 @@
 # Text Property
 
-| Type | Default | Read Only | Description |
+| Type | Default Value | Read Only | Description |
 | --- | --- | --- | --- |
 | `string` | n/a | Yes | The text of the fragment. A fragment may span only a portion of the complete text drawing operator. |
 

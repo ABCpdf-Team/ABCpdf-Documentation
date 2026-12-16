@@ -1,6 +1,6 @@
 # Top Property
 
-| Type | Default | Read Only | Description |
+| Type | Default Value | Read Only | Description |
 | --- | --- | --- | --- |
 | `double` | 0 | No | The top coordinate. |
 

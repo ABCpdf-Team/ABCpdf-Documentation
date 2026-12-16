@@ -8,7 +8,7 @@
 
 Represents the "Usage" entry of the optional content group dictionary object.
 
-It is an optional entry defined as part of the PDF 1.0 specification.
+It is an optional entry defined as part of the PDF 1.5 specification.
 
 It contains an [OptionalContentUsageElement](../../1240-optionalcontentusageelement/index.md).
 

@@ -8,7 +8,7 @@
 
 Represents the "P" entry of the media rendition dictionary object.
 
-It is defined as part of the PDF 1.0 specification.
+It is defined as part of the PDF 1.5 specification.
 
 It contains a [MediaPlayParametersElement](../../1504-mediaplayparameterselement/index.md).
 

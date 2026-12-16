@@ -1,6 +1,6 @@
 # PreserveTransparency Property
 
-| Type | Default | Read Only | Description |
+| Type | Default Value | Read Only | Description |
 | --- | --- | --- | --- |
 | `bool` | false | No | Gets or sets a value that indicates whether the transparency of raster images should be preserved. |
 

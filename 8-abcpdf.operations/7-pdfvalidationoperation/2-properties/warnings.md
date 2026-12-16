@@ -1,6 +1,6 @@
 # Warnings Property
 
-| Type | Default | Read Only | Description |
+| Type | Default Value | Read Only | Description |
 | --- | --- | --- | --- |
 | `IList<string>` | null | Yes | The validation warnings. |
 
@@ -16,7 +16,7 @@ Warnings are outside the PDF/A spec and so a warning does not indicate any probl
 
 For example, the following warnings might be emitted.
 
-```error
+```text
 Type-2 CIDFont descriptor 198 uses PDF 1.5 FontFamily.
 Layout attribute object 187 uses PDF 1.5 BackgroundColor.
 Layout attribute object 187 uses PDF 1.5 BorderColor.

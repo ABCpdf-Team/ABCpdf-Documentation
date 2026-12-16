@@ -40,7 +40,7 @@ Linux does not come with the .NET runtime pre-installed.
 
 If you have not installed it and you try to publish with self-contained false, then you will get an error when you try and run the executable. Something similar to this.
 
-```html
+```text
 You must install .NET to run this application.
 
 App: /home/pcuser/helloworld/helloworld
@@ -53,14 +53,14 @@ Publishing with self-contained true is a good alternative if your chosen runtime
 
 Details of how to install the runtime may be found [here](https://learn.microsoft.com/en-us/dotnet/core/install/linux). If you are using .NET 10 you might need the following. However the process does vary by platform so you may need to check the Microsoft documentation.
 
-```html
+```text
 sudo apt update
 sudo apt install dotnet-runtime-10.0
 ```
 
 If you are using ABCChrome then you may need to install a few extra packages.
 
-```html
+```text
 # for Ubuntu 22 and 23
 sudo apt install -y libasound2 libnss3 libcurl4
 
@@ -74,7 +74,7 @@ sudo apt install -y libcairo2 libatk1.0-0 libatk-bridge2.0-0 libcups2 libxcompos
 
 While ABCpdf does not officially support Debian Linux, here are the additional packages ABCChrome requires.
 
-```html
+```text
 # for Debian Linux 12.7 - much the same as Ubuntu 22
 sudo apt install -y libasound2 libnss3 libcurl4
 sudo apt install -y xserver-xorg-core --no-install-recommends --no-install-suggests
@@ -85,7 +85,7 @@ sudo apt install -y libglib2.0-0
 
 While ABCpdf does not officially support Fedora Linux, here are the additional packages ABCChrome requires.
 
-```html
+```text
 # for Fedora Linux 40
 sudo dnf install -y alsa-lib mesa-libgbm cairo atk at-spi2-atk cups-libs libXcomposite libXdamage libXrandr pango
 ```
@@ -122,13 +122,13 @@ On your Windows computer open a Visual Studio developer command prompt and then 
 
 Here we will assume that you have a project called 'helloworld", that you have a WSL Linux installation called "Ubuntu" and a Linux user called "pcuser". Run the following to deploy the release build to your Linux installation. Here we deploy assuming that the .NET runtime is already installed. If your chosen .NET runtime is not easily available on your distro then you might prefer to set self-contained to true.
 
-```html
+```text
 dotnet publish helloworld.csproj -r linux-x64 -c Release --self-contained false --output \\wsl.localhost\Ubuntu\home\pcuser\helloworld
 ```
 
 You need to flag your compiled output as executable. Open up a bash shell by clicking in the Windows task bar search box and typing "bash". Enter the following.
 
-```html
+```text
 cd ~/helloworld
 dir # just a sanity check
 sudo chmod +x helloworld
@@ -136,19 +136,19 @@ sudo chmod +x helloworld
 
 If you are deploying ABCChrome then you will need to flag that too.
 
-```html
+```text
 sudo chmod +x ABCChrome146/ABCChrome146
 ```
 
 Then run your executable to produce an output.
 
-```html
+```text
 ./helloworld
 ```
 
 Sometimes WSL will create your files owned by root rather than as your pcuser. This is related to the way files are written from the Windows side to the Linux side. If this is the case you will get a permissions error and you will need to change the ownership. If you build from the Linux side permissions will be more straightforward.
 
-```html
+```text
 sudo chown -R pcuser:pcuser /home/pcuser/helloworld
 ```
 

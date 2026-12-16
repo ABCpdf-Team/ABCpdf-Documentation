@@ -1,6 +1,6 @@
 # LicenseType Property
 
-| Type | Default | Read Only | Description |
+| Type | Default Value | Read Only | Description |
 | --- | --- | --- | --- |
 | `LicenseType` | n/a | Yes | The current feature level for the software. |
 

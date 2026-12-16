@@ -8,7 +8,7 @@
 
 Represents the "3DD" entry of the 3d reference dictionary object.
 
-It is a required entry defined as part of the PDF 1.0 specification.
+It is a required entry defined as part of the PDF 1.6 specification.
 
 It contains a [D3DStreamElement](../../1524-d3dstreamelement/index.md).
 

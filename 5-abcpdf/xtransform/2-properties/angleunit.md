@@ -1,6 +1,6 @@
 # AngleUnit Property
 
-| Type | Default | Read Only | Description |
+| Type | Default Value | Read Only | Description |
 | --- | --- | --- | --- |
 | `AngleUnitType` | Degrees | No | The angle unit, degrees or radians. |
 

@@ -1,6 +1,6 @@
 # TextSpanIndex Property
 
-| Type | Default | Read Only | Description |
+| Type | Default Value | Read Only | Description |
 | --- | --- | --- | --- |
 | `int` | n/a | Yes | The zero based index of the drawing operator text array item that contains this fragment. For non text array operators this value is zero. |
 
@@ -12,7 +12,7 @@ Each TextFragment spans a part of a PDF stream drawing operator. The part may be
 
 Some text drawing operators allow multiple items of text to be drawn. This provides a useful shorthand to allow character placement to be adjusted within a string. For example the following command will draw two items of text with a wide space (specified by the number) between the words.
 
-```error
+```text
 [ (Breaking) 4000 (Bad) ] TJ
 ```
 

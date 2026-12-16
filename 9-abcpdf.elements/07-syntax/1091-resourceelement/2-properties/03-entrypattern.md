@@ -8,7 +8,7 @@
 
 Represents the "Pattern" entry of the resource dictionary object.
 
-It is an optional entry defined as part of the PDF 1.0 specification.
+It is an optional entry defined as part of the PDF 1.2 specification.
 
 It contains an [Element](../../../01-base/1086-element/index.md).
 

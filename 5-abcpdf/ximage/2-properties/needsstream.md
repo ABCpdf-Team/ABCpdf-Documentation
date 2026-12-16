@@ -1,6 +1,6 @@
 # NeedsStream Property
 
-| Type | Default | Read Only | Description |
+| Type | Default Value | Read Only | Description |
 | --- | --- | --- | --- |
 | `bool` | See description. | Yes | Whether the stream needs be kept open. |
 

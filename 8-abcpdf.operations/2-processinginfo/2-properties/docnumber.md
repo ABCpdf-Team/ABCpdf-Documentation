@@ -1,6 +1,6 @@
 # DocNumber Property
 
-| Type | Default | Read Only | Description |
+| Type | Default Value | Read Only | Description |
 | --- | --- | --- | --- |
 | `int?` | n/a | No | Gets or sets the document number of the source document being/to be processed. |
 

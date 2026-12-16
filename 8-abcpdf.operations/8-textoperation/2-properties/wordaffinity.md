@@ -1,6 +1,6 @@
 # WordAffinity Property
 
-| Type | Default | Read Only | Description |
+| Type | Default Value | Read Only | Description |
 | --- | --- | --- | --- |
 | `double` | 0.15 | No | The minimum distance at which two fragments will be assumed to be part of one undivided word. |
 

@@ -1,6 +1,6 @@
 # AllowIntentChanges Property
 
-| Type | Default | Read Only | Description |
+| Type | Default Value | Read Only | Description |
 | --- | --- | --- | --- |
 | `bool` | true | No | Whether content in the PDF is allowed to override the rendering intent. |
 

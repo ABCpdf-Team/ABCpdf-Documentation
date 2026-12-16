@@ -36,5 +36,6 @@ Inherited methods: [Element](../../01-base/1086-element/index.md).
 | [EntryBaseVersion](2-properties/02-entrybaseversion.md) | Represents the "BaseVersion" entry of the developer extensions dictionary object. |
 | [EntryExtensionLevel](2-properties/03-entryextensionlevel.md) | Represents the "ExtensionLevel" entry of the developer extensions dictionary object. |
 | [EntryURL](2-properties/04-entryurl.md) | Represents the "URL" entry of the developer extensions dictionary object. |
+| [EntryExtensionRevision](https://www.websupergoo.com/helppdfnet/source/9-abcpdf.elements/07-syntax/1116-developerextensionselement/2-properties/05-entryextensionrevision.htm) | Represents the "ExtensionRevision" entry of the developer extensions dictionary object. |
 
 Inherited properties: [Element](../../01-base/1086-element/index.md).

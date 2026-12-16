@@ -8,7 +8,7 @@
 
 Represents the "BaseFont" entry of the cidfont dictionary object.
 
-It is a required entry defined as part of the PDF 1.0 specification.
+It is a required entry defined as part of the PDF 1.2 specification.
 
 It contains a string representing a PDF name object.
 

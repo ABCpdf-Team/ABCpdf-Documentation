@@ -1,6 +1,6 @@
 # Trailer Property
 
-| Type | Default | Read Only | Description |
+| Type | Default Value | Read Only | Description |
 | --- | --- | --- | --- |
 | [`StreamObject`](../../streamobject/index.md) | n/a | Yes | The Trailer or XRef for the document. |
 

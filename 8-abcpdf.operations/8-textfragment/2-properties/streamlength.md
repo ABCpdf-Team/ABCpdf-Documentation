@@ -1,6 +1,6 @@
 # StreamLength Property
 
-| Type | Default | Read Only | Description |
+| Type | Default Value | Read Only | Description |
 | --- | --- | --- | --- |
 | `int` | n/a | Yes | The length within the content stream of the drawing operation that contains this fragment. |
 

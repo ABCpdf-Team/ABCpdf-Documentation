@@ -7,11 +7,6 @@ These align with the official categories as defined in the PDF specification.
 - System.Object
   - **WebSupergoo.ABCpdf14.Operations.ContentStreamScanner.OperatorCategories**
 
-## Methods
-
-| Method | Description |
-| --- | --- |
-
 ## Properties
 
 | Property | Description |

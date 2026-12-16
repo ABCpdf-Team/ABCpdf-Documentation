@@ -1,6 +1,6 @@
 # OpenOfficeParameters Property
 
-| Type | Default | Read Only | Description |
+| Type | Default Value | Read Only | Description |
 | --- | --- | --- | --- |
 | `ListDictionary` | false | No | OpenOffice.org PDF conversion control parameters. |
 

@@ -1,6 +1,6 @@
 # Tag Property
 
-| Type | Default | Read Only | Description |
+| Type | Default Value | Read Only | Description |
 | --- | --- | --- | --- |
 | [`XTagging`](../../xtagging/index.md) | n/a | Yes | The document tagging control. |
 

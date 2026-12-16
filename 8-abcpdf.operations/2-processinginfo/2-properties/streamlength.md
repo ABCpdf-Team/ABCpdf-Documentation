@@ -1,6 +1,6 @@
 # StreamLength Property
 
-| Type | Default | Read Only | Description |
+| Type | Default Value | Read Only | Description |
 | --- | --- | --- | --- |
 | `long?` | n/a | Yes | Gets the stream length of the source object, if applicable. |
 

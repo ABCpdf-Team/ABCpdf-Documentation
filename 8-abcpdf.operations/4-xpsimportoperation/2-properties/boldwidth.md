@@ -1,6 +1,6 @@
 # BoldWidth Property
 
-| Type | Default | Read Only | Description |
+| Type | Default Value | Read Only | Description |
 | --- | --- | --- | --- |
 | `double` | 1.0 | No | The percentage of boldness to apply when creating a synthetic bold style. |
 

@@ -1,6 +1,6 @@
 # DocCount Property
 
-| Type | Default | Read Only | Description |
+| Type | Default Value | Read Only | Description |
 | --- | --- | --- | --- |
 | `int?` | n/a | Yes | Gets the number of documents in the source object. |
 

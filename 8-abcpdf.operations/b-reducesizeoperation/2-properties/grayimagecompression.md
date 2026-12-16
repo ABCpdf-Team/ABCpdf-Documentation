@@ -1,6 +1,6 @@
 # GrayImageCompression Property
 
-| Type | Default | Read Only | Description |
+| Type | Default Value | Read Only | Description |
 | --- | --- | --- | --- |
 | [`CompressionType`](../../../6-abcpdf.objects/streamobject/2-properties/compression.md) | Jpeg | No | The target compression type for the re-encoding of grayscale images. |
 

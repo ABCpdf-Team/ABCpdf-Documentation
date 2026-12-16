@@ -1,6 +1,6 @@
 # DefaultFont Property
 
-| Type | Default | Read Only | Description |
+| Type | Default Value | Read Only | Description |
 | --- | --- | --- | --- |
 | `string` | "Helvetica" | No | The font to use for text that does not specify a font. |
 

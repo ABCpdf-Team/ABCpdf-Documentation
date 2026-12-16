@@ -1,6 +1,6 @@
 # ImageMask Property
 
-| Type | Default | Read Only | Description |
+| Type | Default Value | Read Only | Description |
 | --- | --- | --- | --- |
 | `bool` | n/a | No | Whether this image is a one bit image mask. |
 

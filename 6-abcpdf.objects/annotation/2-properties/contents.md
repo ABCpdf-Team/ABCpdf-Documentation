@@ -1,6 +1,6 @@
 # Contents Property
 
-| Type | Default | Read Only | Description |
+| Type | Default Value | Read Only | Description |
 | --- | --- | --- | --- |
 | `string` | n/a | Yes | The visible text of the annotation. |
 

@@ -1,6 +1,6 @@
 # ColorSpace Property
 
-| Type | Default | Read Only | Description |
+| Type | Default Value | Read Only | Description |
 | --- | --- | --- | --- |
 | `int` | 0 | No | The current ColorSpace ID. |
 

@@ -1,6 +1,6 @@
 # SkipRevisions Property
 
-| Type | Default | Read Only | Description |
+| Type | Default Value | Read Only | Description |
 | --- | --- | --- | --- |
 | `int` | 0 | No | Skip back a number of revisions when reading an incrementally saved PDF document. |
 

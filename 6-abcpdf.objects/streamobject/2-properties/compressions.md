@@ -1,6 +1,6 @@
 # Compressions Property
 
-| Type | Default | Read Only | Description |
+| Type | Default Value | Read Only | Description |
 | --- | --- | --- | --- |
 | `CompressionType`\[\] | See description. | Yes | All the compression types applied to the stream. |
 

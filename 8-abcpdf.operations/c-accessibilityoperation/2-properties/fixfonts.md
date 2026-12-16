@@ -1,6 +1,6 @@
 # FixFonts Property
 
-| Type | Default | Read Only | Description |
+| Type | Default Value | Read Only | Description |
 | --- | --- | --- | --- |
 | `bool` | true | No | Whether to attempt to fix font settings that may be required for accessibility. |
 

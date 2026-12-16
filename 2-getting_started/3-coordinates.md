@@ -4,7 +4,7 @@
 
 ABCpdf uses the standard Adobe PDF coordinate space. The origin of this space is at the bottom left of the document. Distances are measured up and to the right in points. Points are a traditional measure for print work - there are 72 points in an inch.
 
-**Please note that the bottom-up PDF coordinate space is different from the top-down coordinate system often used in Windows. It means that everything is based around the bottom left of objects - not the top left**. If you wish to use a different coordinate system you can use the document [Units](../5-abcpdf/doc/2-properties/units.md), [TopDown](../5-abcpdf/doc/2-properties/topdown.md) or [Transform](../5-abcpdf/doc/2-properties/transform.md) to accomplish this.
+**Please note that the bottom-up PDF coordinate space is different from the top-down coordinate system often used in Windows. It means that everything is based around the bottom left of objects - not the top left.** If you wish to use a different coordinate system you can use the document [Units](../5-abcpdf/doc/2-properties/units.md), [TopDown](../5-abcpdf/doc/2-properties/topdown.md) or [Transform](../5-abcpdf/doc/2-properties/transform.md) to accomplish this.
 
 ABCpdf uses the [XPoint](../5-abcpdf/xpoint/index.md) object to represent positions in space. It uses the [XRect](../5-abcpdf/xrect/index.md) object to represent areas like the current drawing area or the size of a page.
 

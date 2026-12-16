@@ -1,6 +1,6 @@
 # Point Property
 
-| Type | Default | Read Only | Description |
+| Type | Default Value | Read Only | Description |
 | --- | --- | --- | --- |
 | `Point` | n/a | No | The System.Drawing.Point. |
 

@@ -1,6 +1,6 @@
 # Item Property
 
-| Type | Default | Read Only | Description |
+| Type | Default Value | Read Only | Description |
 | --- | --- | --- | --- |
 | [`Field`](../../field/index.md) this\[int index\]<br>[`Field`](../../field/index.md) this\[string name\] | n/a | No | Get or set the item at the specified index. |
 

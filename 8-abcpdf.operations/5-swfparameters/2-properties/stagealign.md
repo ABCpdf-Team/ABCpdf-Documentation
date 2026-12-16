@@ -1,6 +1,6 @@
 # StageAlign Property
 
-| Type | Default | Read Only | Description |
+| Type | Default Value | Read Only | Description |
 | --- | --- | --- | --- |
 | `ContentAlign?` | null | No | The stage alignment. |
 

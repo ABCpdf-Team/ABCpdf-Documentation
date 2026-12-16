@@ -1,6 +1,6 @@
 # Color Property
 
-| Type | Default | Read Only | Description |
+| Type | Default Value | Read Only | Description |
 | --- | --- | --- | --- |
 | `Color` | n/a | No | The System.Drawing.Color. |
 

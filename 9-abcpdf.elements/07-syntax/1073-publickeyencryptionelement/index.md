@@ -33,5 +33,6 @@ Inherited methods: [EncryptionElement](../1064-encryptionelement/index.md).
 | --- | --- |
 | [EntryRecipients](2-properties/01-entryrecipients.md) | Represents the "Recipients" entry of the public-key security handler encryption dictionary object. |
 | [EntryP](2-properties/02-entryp.md) | Represents the "P" entry of the public-key security handler encryption dictionary object. |
+| [EntryEncryptMetadata](https://www.websupergoo.com/helppdfnet/source/9-abcpdf.elements/07-syntax/1073-publickeyencryptionelement/2-properties/03-entryencryptmetadata.htm) | Represents the "EncryptMetadata" entry of the public-key security handler encryption dictionary object. |
 
 Inherited properties: [EncryptionElement](../1064-encryptionelement/index.md).

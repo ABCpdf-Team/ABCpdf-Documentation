@@ -8,7 +8,7 @@
 
 Represents the "DestOutputProfile" entry of the output intent dictionary object.
 
-It is defined as part of the PDF 1.0 specification.
+It is defined as part of the PDF 1.4 specification.
 
 It contains an [ICCProfileStreamElement](../../../08-graphics/1157-iccprofilestreamelement/index.md).
 

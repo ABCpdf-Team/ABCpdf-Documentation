@@ -1,6 +1,6 @@
 # Values Property
 
-| Type | Default | Read Only | Description |
+| Type | Default Value | Read Only | Description |
 | --- | --- | --- | --- |
 | `DictAtom.ValueCollection` | n/a | Yes | Get the collection of the Atoms in the dictionary. |
 

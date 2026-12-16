@@ -8,7 +8,7 @@
 
 Represents the "T" entry of the media duration dictionary object.
 
-It is defined as part of the PDF 1.0 specification.
+It is defined as part of the PDF 1.5 specification.
 
 It contains a [TimespanElement](../../1510-timespanelement/index.md).
 

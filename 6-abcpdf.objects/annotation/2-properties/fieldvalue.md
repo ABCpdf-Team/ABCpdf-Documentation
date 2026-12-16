@@ -1,6 +1,6 @@
 # FieldValue Property
 
-| Type | Default | Read Only | Description |
+| Type | Default Value | Read Only | Description |
 | --- | --- | --- | --- |
 | `string` | n/a | No | The field value for any form field associated with this annotation. |
 

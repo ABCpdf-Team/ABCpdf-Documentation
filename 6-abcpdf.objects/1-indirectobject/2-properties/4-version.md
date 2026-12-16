@@ -1,6 +1,6 @@
 # Version Property
 
-| Type | Default | Read Only | Description |
+| Type | Default Value | Read Only | Description |
 | --- | --- | --- | --- |
 | `int` | 10 | No | The minimum version of the PDF specification required to support this object. |
 

@@ -8,7 +8,7 @@
 
 Represents the "State" entry of the set-ocg-state action object.
 
-It is a required entry defined as part of the PDF 1.0 specification.
+It is a required entry defined as part of the PDF 1.5 specification.
 
 It contains an array which contains [Elements](../../../01-base/1086-element/index.md).
 

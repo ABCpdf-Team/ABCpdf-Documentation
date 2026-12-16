@@ -8,7 +8,7 @@
 
 Represents the "F" entry of the thread dictionary object.
 
-It is a required entry defined as part of the PDF 1.0 specification.
+It is a required entry defined as part of the PDF 1.1 specification.
 
 It contains a [BeadElement](../../1384-beadelement/index.md).
 

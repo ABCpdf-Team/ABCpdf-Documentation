@@ -1,6 +1,6 @@
 # Item Property
 
-| Type | Default | Read Only | Description |
+| Type | Default Value | Read Only | Description |
 | --- | --- | --- | --- |
 | [`Atom`](../../1-atom/index.md) this\[int index\]<br>`int this[int index, int def]`<br>`double this[int index, double def]`<br>`string this[int index, string def]`<br>`string this[int index, Enum def]`<br>`byte[] this[int index, byte[] def]` | n/a | No | Get or set the Atom at the specified index. |
 

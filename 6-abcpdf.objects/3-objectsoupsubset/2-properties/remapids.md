@@ -1,6 +1,6 @@
 # RemapIDs Property
 
-| Type | Default | Read Only | Description |
+| Type | Default Value | Read Only | Description |
 | --- | --- | --- | --- |
 | `IDictionary<int, int>` | n/a | Yes | Gets the dictionary used to map object IDs from the source soup to new object IDs in the final soup. |
 

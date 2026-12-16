@@ -8,7 +8,7 @@
 
 Represents the "Frequency" entry of the type 1 halftone dictionary object.
 
-It is a required entry defined as part of the PDF 1.0 specification.
+It is a required entry defined as part of the PDF 1.2 specification.
 
 It contains a double representing a PDF numeric object.
 

@@ -20,7 +20,7 @@ First, we define the table structure.
 
 Our Small and Large tables have a fairly simple structure. For example, the small table structure is defined in a XAML design file - SmallTable.xaml.
 
-```undefined
+```xml
 <Table Name="ItemsTable" CellSpacing="10" BorderBrush="Black" BorderThickness="2" TextAlignment="Justify">
   <Table.Columns>
     <TableColumn Width="120"/>
@@ -65,19 +65,19 @@ Refer to the [MSDN WPF Table Overview](http://msdn2.microsoft.com/en-us/library/
 
 Our table definition contains a single row with five columns. We will see later on how to duplicate this row so that there is one for every item in the data source so as to achieve list binding in code. Our data source is defined as follows:
 
-```undefined
+```xml
 <c:TextDataProvider x:Key="InputData" FileName="text6.txt"/>
 ```
 
 Our TextDataProvider is a custom-written class that extracts text from a tab separated input file. It supplies this text to the targets via the binding indicated by the DataContext and Binding attributes:
 
-```undefined
+```xml
 <TableRowGroup Background="White" DataContext="{Binding Source={StaticResource InputData}, Path=[0]}">
 ```
 
 ... indicates that this row group is bound to the first line of the file.
 
-```undefined
+```xml
 <TextBlock TextWrapping="Wrap" Text="{Binding Path=Columns[0]}"/>
 ```
 

@@ -1,6 +1,6 @@
 # Height Property
 
-| Type | Default | Read Only | Description |
+| Type | Default Value | Read Only | Description |
 | --- | --- | --- | --- |
 | `double?` | n/a | Yes | Gets the height of the source object. |
 

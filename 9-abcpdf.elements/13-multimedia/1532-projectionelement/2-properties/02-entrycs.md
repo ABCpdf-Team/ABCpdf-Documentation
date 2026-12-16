@@ -8,7 +8,7 @@
 
 Represents the "CS" entry of the projection dictionary object.
 
-It is an optional entry defined as part of the PDF 1.0 specification.
+It is an optional entry defined as part of the PDF 1.6 specification.
 
 It contains a string representing a PDF name object.
 
@@ -17,7 +17,6 @@ The PDF specification states that this item assumes a value of "ANF" if no value
 This item may take one of the following valid values:.
 
 - XNF
-- far
 - ANF
 
 For definitive details see:.

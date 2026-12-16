@@ -8,7 +8,7 @@
 
 Represents the "MN" entry of the printer's mark annotation object.
 
-It is an optional entry defined as part of the PDF 1.0 specification.
+It is an optional entry defined as part of the PDF 1.4 specification.
 
 It contains a string representing a PDF name object.
 

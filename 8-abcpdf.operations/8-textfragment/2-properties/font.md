@@ -1,6 +1,6 @@
 # Font Property
 
-| Type | Default | Read Only | Description |
+| Type | Default Value | Read Only | Description |
 | --- | --- | --- | --- |
 | [`FontObject`](../../../6-abcpdf.objects/fontobject/index.md) | n/a | Yes | The font object used for drawing this text fragment. |
 

@@ -8,7 +8,7 @@
 
 Represents the "3DB" entry of the 3d annotation object.
 
-It is an optional entry defined as part of the PDF 1.0 specification.
+It is an optional entry defined as part of the PDF 1.6 specification.
 
 It contains a [RectangleElement](../../../07-syntax/0017-rectangleelement/index.md).
 

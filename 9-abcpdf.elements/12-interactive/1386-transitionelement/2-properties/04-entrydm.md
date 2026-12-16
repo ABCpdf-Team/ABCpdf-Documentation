@@ -8,7 +8,7 @@
 
 Represents the "Dm" entry of the transition dictionary object.
 
-It is an optional entry defined as part of the PDF 1.0 specification.
+It is an optional entry defined as part of the PDF 1.1 specification.
 
 It contains a string representing a PDF name object.
 

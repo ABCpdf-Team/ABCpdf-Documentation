@@ -1,6 +1,6 @@
 # ContentItem Property
 
-| Type | Default | Read Only | Description |
+| Type | Default Value | Read Only | Description |
 | --- | --- | --- | --- |
 | `ContentItemType` | Default | No | Gets or sets the content items to process. |
 

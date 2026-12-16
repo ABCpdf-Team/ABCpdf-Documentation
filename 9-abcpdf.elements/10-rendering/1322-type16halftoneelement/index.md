@@ -39,5 +39,6 @@ Inherited methods: [HalftoneElement](../1316-halftoneelement/index.md).
 | [EntryWidth2](2-properties/04-entrywidth2.md) | Represents the "Width2" entry of the type 16 halftone dictionary object. |
 | [EntryHeight2](2-properties/05-entryheight2.md) | Represents the "Height2" entry of the type 16 halftone dictionary object. |
 | [EntryTransferFunction](2-properties/06-entrytransferfunction.md) | Represents the "TransferFunction" entry of the type 16 halftone dictionary object. |
+| [StreamElement](https://www.websupergoo.com/helppdfnet/source/9-abcpdf.elements/10-rendering/1322-type16halftoneelement/2-properties/07-streamelement.htm) | The StreamElement associated with this class. |
 
 Inherited properties: [HalftoneElement](../1316-halftoneelement/index.md).

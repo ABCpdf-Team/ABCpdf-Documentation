@@ -1,6 +1,6 @@
 # ContentScaleMode Property
 
-| Type | Default | Read Only | Description |
+| Type | Default Value | Read Only | Description |
 | --- | --- | --- | --- |
 | `ContentScaleMode?` | ExactFit | No | Gets or sets the content scale mode. |
 

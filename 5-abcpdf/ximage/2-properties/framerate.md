@@ -1,6 +1,6 @@
 # FrameRate Property
 
-| Type | Default | Read Only | Description |
+| Type | Default Value | Read Only | Description |
 | --- | --- | --- | --- |
 | `double` | See description. | Yes | The default frame rate for a moving image. |
 

@@ -1,6 +1,6 @@
 # Convert Property
 
-| Type | Default | Read Only | Description |
+| Type | Default Value | Read Only | Description |
 | --- | --- | --- | --- |
 | [`Converter`](../../4-converter/index.md) | n/a | Yes | A Converter for the document. |
 

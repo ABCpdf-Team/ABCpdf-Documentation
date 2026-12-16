@@ -8,7 +8,7 @@
 
 Represents the "Name" entry of the optional content group dictionary object.
 
-It is a required entry defined as part of the PDF 1.0 specification.
+It is a required entry defined as part of the PDF 1.5 specification.
 
 It contains a string representing a PDF string object.
 

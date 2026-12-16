@@ -1,6 +1,6 @@
 # Options Property
 
-| Type | Default | Read Only | Description |
+| Type | Default Value | Read Only | Description |
 | --- | --- | --- | --- |
 | `PdfConformityOperationOptions` | None | No | The PDF update options. |
 

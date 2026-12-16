@@ -8,7 +8,7 @@
 
 Represents the "IDTree" entry of the structure tree root object.
 
-It is defined as part of the PDF 1.0 specification.
+It is defined as part of the PDF 1.3 specification.
 
 It contains a [NameTreeNodeElement](../../../07-syntax/1097-nametreenodeelement_t_/index.md) containing [StructureElementElements](../../1566-structureelementelement/index.md).
 

@@ -8,7 +8,7 @@
 
 Represents the "IF" entry of the appearance characteristics dictionary object.
 
-It is an optional entry defined as part of the PDF 1.0 specification.
+It is an optional entry defined as part of the PDF 1.3 specification.
 
 It contains an [IconFitElement](../../1471-iconfitelement/index.md).
 

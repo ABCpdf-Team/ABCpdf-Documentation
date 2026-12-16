@@ -28,5 +28,6 @@ Inherited methods: [AttributesElement](../1575-attributeselement/index.md).
 | [EntryType](2-properties/01-entrytype.md) | Represents the "Type" entry of the artifact attributes object. |
 | [EntryBBox](2-properties/02-entrybbox.md) | Represents the "BBox" entry of the artifact attributes object. |
 | [EntrySubtype](2-properties/03-entrysubtype.md) | Represents the "Subtype" entry of the artifact attributes object. |
+| [EntryContents](https://www.websupergoo.com/helppdfnet/source/9-abcpdf.elements/14-document/1681-artifactattributeselement/2-properties/04-entrycontents.htm) | Represents the "Contents" entry of the artifact attributes object. |
 
 Inherited properties: [AttributesElement](../1575-attributeselement/index.md).

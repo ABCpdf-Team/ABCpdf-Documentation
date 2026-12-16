@@ -1,6 +1,6 @@
 # Item Property
 
-| Type | Default | Read Only | Description |
+| Type | Default Value | Read Only | Description |
 | --- | --- | --- | --- |
 | [`IndirectObject`](../../1-indirectobject/index.md) this\[int index\] | n/a | No | Gets or sets the object at the specified index. |
 

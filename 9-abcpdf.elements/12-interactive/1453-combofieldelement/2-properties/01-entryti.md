@@ -8,7 +8,7 @@
 
 Represents the "TI" entry of the combo field object.
 
-It is an optional entry defined as part of the PDF 1.0 specification.
+It is an optional entry defined as part of the PDF 1.2 specification.
 
 It contains an integer representing a PDF numeric object.
 

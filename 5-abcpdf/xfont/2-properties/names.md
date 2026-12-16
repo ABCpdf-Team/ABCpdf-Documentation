@@ -1,6 +1,6 @@
 # Names Property
 
-| Type | Default | Read Only | Description |
+| Type | Default Value | Read Only | Description |
 | --- | --- | --- | --- |
 | `System.Collections.Specialized.StringCollection` | n/a | Yes | The complete set of names by which this font is known. |
 

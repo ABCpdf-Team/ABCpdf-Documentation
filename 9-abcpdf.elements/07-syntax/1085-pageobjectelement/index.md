@@ -76,5 +76,6 @@ Inherited methods: [Element](../../01-base/1086-element/index.md).
 | [EntryAF](2-properties/30-entryaf.md) | Represents the "AF" entry of the page object object. |
 | [EntryOutputIntents](2-properties/31-entryoutputintents.md) | Represents the "OutputIntents" entry of the page object object. |
 | [EntryDPart](2-properties/32-entrydpart.md) | Represents the "DPart" entry of the page object object. |
+| [EntryHid](https://www.websupergoo.com/helppdfnet/source/9-abcpdf.elements/07-syntax/1085-pageobjectelement/2-properties/33-entryhid.htm) | Represents the "Hid" entry of the page object object. |
 
 Inherited properties: [Element](../../01-base/1086-element/index.md).

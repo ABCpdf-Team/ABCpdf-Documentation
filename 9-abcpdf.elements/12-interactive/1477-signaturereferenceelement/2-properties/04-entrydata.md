@@ -8,7 +8,7 @@
 
 Represents the "Data" entry of the signature reference dictionary object.
 
-It is defined as part of the PDF 1.0 specification.
+It is defined as part of the PDF 1.5 specification.
 
 The specification defines this property as being of any type. So any type of atom or data content is valid.
 

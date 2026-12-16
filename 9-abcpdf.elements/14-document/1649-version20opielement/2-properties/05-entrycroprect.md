@@ -8,7 +8,7 @@
 
 Represents the "CropRect" entry of the version 2.0 opi dictionary object.
 
-It is an optional entry defined as part of the PDF 1.0 specification.
+It is an optional entry defined as part of the PDF 1.2 specification. It was deprecated in PDF 2.0.
 
 It contains a [RectangleElement](../../../07-syntax/0017-rectangleelement/index.md).
 

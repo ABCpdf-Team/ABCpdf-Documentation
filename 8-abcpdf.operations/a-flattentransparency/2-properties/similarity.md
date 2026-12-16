@@ -1,6 +1,6 @@
 # Similarity Property
 
-| Type | Default | Read Only | Description |
+| Type | Default Value | Read Only | Description |
 | --- | --- | --- | --- |
 | `Dictionary<Page, float[]>` | null | No | A measure of the visual change introduced by the flattening operation. |
 

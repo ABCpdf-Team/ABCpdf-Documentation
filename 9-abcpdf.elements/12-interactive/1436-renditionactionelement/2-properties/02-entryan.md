@@ -8,7 +8,7 @@
 
 Represents the "AN" entry of the rendition action object.
 
-It is defined as part of the PDF 1.0 specification.
+It is defined as part of the PDF 1.5 specification.
 
 It contains a [ScreenAnnotationElement](../../1415-screenannotationelement/index.md).
 

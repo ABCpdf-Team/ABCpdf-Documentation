@@ -8,7 +8,7 @@
 
 Represents the "DR" entry of the interactive form dictionary object.
 
-It is an optional entry defined as part of the PDF 1.0 specification.
+It is an optional entry defined as part of the PDF 1.2 specification.
 
 It contains a [ResourceElement](../../../07-syntax/1091-resourceelement/index.md).
 

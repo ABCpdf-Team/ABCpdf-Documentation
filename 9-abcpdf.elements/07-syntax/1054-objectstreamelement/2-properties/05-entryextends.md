@@ -8,7 +8,7 @@
 
 Represents the "Extends" entry of the object stream dictionary object.
 
-It is an optional entry defined as part of the PDF 1.0 specification.
+It is an optional entry defined as part of the PDF 1.5 specification.
 
 It contains an [ObjectStreamElement](../index.md).
 

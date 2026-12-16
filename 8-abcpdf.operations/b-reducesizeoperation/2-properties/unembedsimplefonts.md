@@ -1,6 +1,6 @@
 # UnembedSimpleFonts Property
 
-| Type | Default | Read Only | Description |
+| Type | Default Value | Read Only | Description |
 | --- | --- | --- | --- |
 | `bool` | true | No | Whether to unembed simple fonts where possible. |
 

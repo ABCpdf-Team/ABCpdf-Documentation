@@ -1,6 +1,6 @@
 # BackgroundRegion Property
 
-| Type | Default | Read Only | Description |
+| Type | Default Value | Read Only | Description |
 | --- | --- | --- | --- |
 | [`XRect`](../../../5-abcpdf/xrect/index.md) | null | No | Gets or sets the background rectangle. |
 

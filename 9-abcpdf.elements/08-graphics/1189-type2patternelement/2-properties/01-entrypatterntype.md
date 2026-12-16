@@ -8,7 +8,7 @@
 
 Represents the "PatternType" entry of the type 2 pattern dictionary object.
 
-It is a required entry defined as part of the PDF 1.0 specification.
+It is a required entry defined as part of the PDF 1.3 specification.
 
 It contains an integer representing a PDF numeric object.
 

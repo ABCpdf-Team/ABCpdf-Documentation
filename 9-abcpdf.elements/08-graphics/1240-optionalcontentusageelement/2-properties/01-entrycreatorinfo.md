@@ -8,7 +8,7 @@
 
 Represents the "CreatorInfo" entry of the optional content usage dictionary object.
 
-It is an optional entry defined as part of the PDF 1.0 specification.
+It is an optional entry defined as part of the PDF 1.5 specification.
 
 It contains an [OptionalContentUsageCreatorElement](../../1240-optionalcontentusagecreatorelement/index.md).
 

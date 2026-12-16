@@ -1,6 +1,6 @@
 # FamilyName Property
 
-| Type | Default | Read Only | Description |
+| Type | Default Value | Read Only | Description |
 | --- | --- | --- | --- |
 | `string` | n/a | Yes | The name of the family to which the font belongs. |
 

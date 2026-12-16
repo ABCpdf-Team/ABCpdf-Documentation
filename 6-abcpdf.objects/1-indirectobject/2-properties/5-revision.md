@@ -1,6 +1,6 @@
 # Revision Property
 
-| Type | Default | Read Only | Description |
+| Type | Default Value | Read Only | Description |
 | --- | --- | --- | --- |
 | `int` | 0 | Yes | The revision of the document in which this object is stored. |
 

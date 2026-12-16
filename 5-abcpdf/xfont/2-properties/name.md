@@ -1,6 +1,6 @@
 # Name Property
 
-| Type | Default | Read Only | Description |
+| Type | Default Value | Read Only | Description |
 | --- | --- | --- | --- |
 | `string` | n/a | Yes | The complete human readable name of the font. |
 

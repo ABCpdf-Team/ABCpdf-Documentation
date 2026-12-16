@@ -8,7 +8,7 @@
 
 Represents the "PL" entry of the media play parameters dictionary object.
 
-It is an optional entry defined as part of the PDF 1.0 specification.
+It is an optional entry defined as part of the PDF 1.5 specification.
 
 It contains a [MediaPlayersElement](../../1510-mediaplayerselement/index.md).
 

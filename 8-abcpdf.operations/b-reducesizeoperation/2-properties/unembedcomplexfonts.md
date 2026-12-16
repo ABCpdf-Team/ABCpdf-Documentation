@@ -1,6 +1,6 @@
 # UnembedComplexFonts Property
 
-| Type | Default | Read Only | Description |
+| Type | Default Value | Read Only | Description |
 | --- | --- | --- | --- |
 | `bool` | true | No | Whether to unembed complex Unicode based fonts where possible. |
 

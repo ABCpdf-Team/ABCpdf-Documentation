@@ -8,7 +8,7 @@
 
 Represents the "InitialFields" entry of the navigator dictionary object.
 
-It is an optional entry defined as part of the PDF 1.7 Extension Level 3 specification.
+It is an optional entry defined as part of the PDF 1.7 Extension Level 3 specification. It is not part of PDF 2.0.
 
 It contains a [CollectionSchemaElement](../../1379-collectionschemaelement/index.md).
 

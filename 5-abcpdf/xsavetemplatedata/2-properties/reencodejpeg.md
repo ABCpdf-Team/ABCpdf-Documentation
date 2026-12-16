@@ -1,6 +1,6 @@
 # ReencodeJpeg Property
 
-| Type | Default | Read Only | Description |
+| Type | Default Value | Read Only | Description |
 | --- | --- | --- | --- |
 | `bool` | false | No | Whether JPEG images are re-encoded in JPEG. |
 

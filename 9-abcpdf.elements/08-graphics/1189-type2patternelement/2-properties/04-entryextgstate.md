@@ -8,7 +8,7 @@
 
 Represents the "ExtGState" entry of the type 2 pattern dictionary object.
 
-It is an optional entry defined as part of the PDF 1.0 specification.
+It is an optional entry defined as part of the PDF 1.3 specification.
 
 It contains a [GraphicsStateParameterElement](../../1136-graphicsstateparameterelement/index.md).
 

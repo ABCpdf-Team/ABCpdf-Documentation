@@ -1,6 +1,6 @@
 # FullName Property
 
-| Type | Default | Read Only | Description |
+| Type | Default Value | Read Only | Description |
 | --- | --- | --- | --- |
 | `string` | n/a | Yes | The full name of any form field associated with this annotation. |
 

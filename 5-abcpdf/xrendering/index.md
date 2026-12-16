@@ -37,6 +37,7 @@ Rendering is initiated by using the [Save](1-methods/save.md) method. Properties
 | [DotsPerInchX](2-properties/dotsperinchx.md) | The horizontal output resolution in dots per inch (DPI). |
 | [DotsPerInchY](2-properties/dotsperinchy.md) | The vertical output resolution in dots per inch (DPI). |
 | [DrawAnnotations](2-properties/drawannotations.md) | Whether to render fields and annotations. |
+| [ErrorHandling](https://www.websupergoo.com/helppdfnet/source/5-abcpdf/xrendering/2-properties/errorhandling.htm) | Determines what a fatal error does to the render of a page. |
 | [ExtraThreads](2-properties/extrathreads.md) | The number of extra threads the renderer is allowed to create. |
 | [FlateCompression](2-properties/flatecompression.md) | The level of compression to apply when using Flate compression. |
 | [FontSubstitutions](2-properties/fontsubstitutions.md) | Font substitutions to make when rendering. |
@@ -62,5 +63,6 @@ Rendering is initiated by using the [Save](1-methods/save.md) method. Properties
 | [SaveAppend](2-properties/saveappend.md) | Whether to append to (rather than overwrite) existing image files. |
 | [SaveCompression](2-properties/savecompression.md) | The preferred compression method. |
 | [SaveQuality](2-properties/savequality.md) | The output file quality for lossy compression. |
+| [Timeout](https://www.websupergoo.com/helppdfnet/source/5-abcpdf/xrendering/2-properties/timeout.htm) | The maximum time, in milliseconds, that rendering a page may take. |
 | [UseEmbeddedHalftone](2-properties/useembeddedhalftone.md) | Whether to use embedded halftones. |
 | [UseFontHints](2-properties/usefonthints.md) | Whether to use font hinting instructions. |

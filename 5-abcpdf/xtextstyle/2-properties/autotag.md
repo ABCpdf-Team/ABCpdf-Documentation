@@ -16,7 +16,7 @@ Methods such as AddTextStyled will drop appropriate metatags into the content st
 
 The tags that are added are of the form,,
 
-```html
+```text
 /ABCTag << /T /P /ID 10 >> BDC
 ```
 

@@ -8,7 +8,7 @@
 
 Represents the "F" entry of the media screen parameters mh/be dictionary object.
 
-It is defined as part of the PDF 1.0 specification.
+It is defined as part of the PDF 1.5 specification.
 
 It contains a [FloatingWindowParametersElement](../../1508-floatingwindowparameterselement/index.md).
 

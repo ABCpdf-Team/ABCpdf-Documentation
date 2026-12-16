@@ -1,6 +1,6 @@
 # ResetRegions Property
 
-| Type | Default | Read Only | Description |
+| Type | Default Value | Read Only | Description |
 | --- | --- | --- | --- |
 | `bool` | true | No | Gets or sets a value that indicates whether BackgroundRegion and ClipRegion are reset when the [Operation.ProcessingObject](../../1-operation/3-events/1-processingobject.md) event of ProcessingSourceType.MultiFrameImage or of ProcessingSourceType.ImageFrame is generated. |
 

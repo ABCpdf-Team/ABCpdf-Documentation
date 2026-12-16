@@ -1,6 +1,6 @@
 # RenderingIntent Property
 
-| Type | Default | Read Only | Description |
+| Type | Default Value | Read Only | Description |
 | --- | --- | --- | --- |
 | `RenderingIntent` | RelativeColorimetric | No | Gets or sets the default rendering intent. |
 

@@ -3,7 +3,7 @@
 A named parameter to be applied to an effect.
 
 - System.Object
-  - WebSupergoo.ABCpdf14.Operations.EffectParameter
+  - **WebSupergoo.ABCpdf14.Operations.EffectParameter**
 
 ## Properties
 

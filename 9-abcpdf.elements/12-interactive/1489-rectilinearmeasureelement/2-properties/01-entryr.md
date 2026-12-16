@@ -8,7 +8,7 @@
 
 Represents the "R" entry of the rectilinear measure dictionary object.
 
-It is a required entry defined as part of the PDF 1.0 specification.
+It is a required entry defined as part of the PDF 1.6 specification.
 
 It contains a string representing a PDF string object.
 

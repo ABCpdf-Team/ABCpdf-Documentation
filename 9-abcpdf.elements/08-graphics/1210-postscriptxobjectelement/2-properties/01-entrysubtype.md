@@ -8,7 +8,7 @@
 
 Represents the "Subtype" entry of the postscript xobject dictionary object.
 
-It is a required entry defined as part of the PDF 1.0 specification.
+It is a required entry defined as part of the PDF 1.1 specification. PostScript XObjects were deprecated in PDF 1.3 and are not part of PDF 2.0.
 
 It contains a string representing a PDF name object.
 

@@ -1,6 +1,6 @@
 # DefaultRect Property
 
-| Type | Default | Read Only | Description |
+| Type | Default Value | Read Only | Description |
 | --- | --- | --- | --- |
 | [`XRect`](../../xrect/index.md) | "Letter" | No | The default document size for documents that do not specify a size. |
 

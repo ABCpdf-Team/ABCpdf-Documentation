@@ -1,6 +1,6 @@
 # RefactorImages Property
 
-| Type | Default | Read Only | Description |
+| Type | Default Value | Read Only | Description |
 | --- | --- | --- | --- |
 | `bool` | true | No | Whether to refactor and remove duplicate images where possible. |
 

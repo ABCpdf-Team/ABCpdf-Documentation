@@ -1,6 +1,6 @@
 # Elements Property
 
-| Type | Default | Read Only | Description |
+| Type | Default Value | Read Only | Description |
 | --- | --- | --- | --- |
 | `double[]` | n/a | No | The transform as an array of floating-point values. |
 

@@ -1,6 +1,6 @@
 # DestinationColorSpace Property
 
-| Type | Default | Read Only | Description |
+| Type | Default Value | Read Only | Description |
 | --- | --- | --- | --- |
 | [`ColorSpace`](../../../6-abcpdf.objects/colorspace/index.md) | null | No | Gets or sets the destination ColorSpace. |
 

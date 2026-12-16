@@ -34,6 +34,8 @@ This item may take one of the following valid values:.
 - GoTo3DView
 - RichMediaExecute
 - GoToDp
+- NOP (PDF 1.2 only)
+- SetState (PDF 1.2 only)
 
 For definitive details see:.
 

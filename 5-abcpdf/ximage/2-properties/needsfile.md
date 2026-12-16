@@ -1,6 +1,6 @@
 # NeedsFile Property
 
-| Type | Default | Read Only | Description |
+| Type | Default Value | Read Only | Description |
 | --- | --- | --- | --- |
 | `bool` | See description. | Yes | Whether the file needs to exist. |
 

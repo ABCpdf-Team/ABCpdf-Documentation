@@ -73,9 +73,9 @@ taggedarea.pdf
 
 The output tag structure from the ExtractStructure call will be something like this,
 
-```html
+```xml
 <Root ObjID="1">
-       <Document ObjID="3">
+        <Document ObjID="3">
                 <Div ObjID="4">
                      <Artifact PageNumber="1" ObjID="5">
                                <ActualText>     18    </ActualText>

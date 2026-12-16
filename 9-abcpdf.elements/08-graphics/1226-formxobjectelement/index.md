@@ -70,5 +70,6 @@ Inherited methods: [XObjectElement](../1209-xobjectelement/index.md).
 | [EntryPtData](2-properties/16-entryptdata.md) | Represents the "PtData" entry of the form XObject dictionary object. |
 | [EntryMarkStyle](2-properties/17-entrymarkstyle.md) | Represents the "MarkStyle" entry of the form XObject dictionary object. |
 | [EntryColorants](2-properties/18-entrycolorants.md) | Represents the "Colorants" entry of the form XObject dictionary object. |
+| [EntryXUID](https://www.websupergoo.com/helppdfnet/source/9-abcpdf.elements/08-graphics/1226-formxobjectelement/2-properties/19-entryxuid.htm) | Represents the "XUID" entry of the form XObject dictionary object. |
 
 Inherited properties: [XObjectElement](../1209-xobjectelement/index.md).

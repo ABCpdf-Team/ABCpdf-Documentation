@@ -8,7 +8,7 @@
 
 Represents the "Action" entry of the signature field lock dictionary object.
 
-It is a required entry defined as part of the PDF 1.0 specification.
+It is a required entry defined as part of the PDF 1.5 specification.
 
 It contains a string representing a PDF name object.
 
@@ -16,7 +16,7 @@ This item may take one of the following valid values:.
 
 - All
 - Include
-- ExcludeAll
+- Exclude
 
 For definitive details see:.
 

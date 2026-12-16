@@ -8,7 +8,7 @@
 
 Represents the "D" entry of the embedded go-to action object.
 
-It is a required entry defined as part of the PDF 1.0 specification.
+It is a required entry defined as part of the PDF 1.6 specification.
 
 This property may contain one of three different types:.
 

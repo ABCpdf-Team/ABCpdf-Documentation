@@ -8,7 +8,7 @@
 
 Represents the "Name" entry of the rubber stamp annotation object.
 
-It is an optional entry defined as part of the PDF 1.0 specification.
+It is an optional entry defined as part of the PDF 1.3 specification.
 
 It contains a string representing a PDF name object.
 

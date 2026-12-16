@@ -8,7 +8,7 @@
 
 Represents the "ColorSpace" entry of the 3d stream dictionary object.
 
-It is defined as part of the PDF 1.0 specification.
+It is defined as part of the PDF 2.0 specification.
 
 It contains a [ColorSpaceElement](../../../08-graphics/0020-colorspaceelement/index.md).
 

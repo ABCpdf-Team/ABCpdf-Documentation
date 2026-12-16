@@ -1,6 +1,6 @@
 # MediaBox Property
 
-| Type | Default | Read Only | Description |
+| Type | Default Value | Read Only | Description |
 | --- | --- | --- | --- |
 | [`XRect`](../../xrect/index.md) | Letter Size<br>\[0, 0, 612, 792\]. | No | The current document page size (width and height). |
 

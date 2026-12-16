@@ -1,6 +1,6 @@
 # ExcludedConformity Property
 
-| Type | Default | Read Only | Description |
+| Type | Default Value | Read Only | Description |
 | --- | --- | --- | --- |
 | `PdfConformity` | None | No | The PDF conformity to exclude. |
 

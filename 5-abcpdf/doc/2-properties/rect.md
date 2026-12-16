@@ -1,6 +1,6 @@
 # Rect Property
 
-| Type | Default | Read Only | Description |
+| Type | Default Value | Read Only | Description |
 | --- | --- | --- | --- |
 | [`XRect`](../../xrect/index.md) | The dimensions of the current page. | No | The current rectangle used for drawing operations. |
 

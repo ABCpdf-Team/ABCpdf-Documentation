@@ -1,6 +1,6 @@
 # Layer Property
 
-| Type | Default | Read Only | Description |
+| Type | Default Value | Read Only | Description |
 | --- | --- | --- | --- |
 | `int` | 1 | No | The insertion layer for new content. |
 

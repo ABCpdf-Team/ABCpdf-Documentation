@@ -22,8 +22,3 @@ Different factory methods are appropriate at different times. For example the cr
 | Method | Description |
 | --- | --- |
 | Ⓢ [AutodetectFactory](1-methods/01-autodetectfactory.md) | Autodetect Factory. |
-
-## Properties
-
-| Property | Description |
-| --- | --- |

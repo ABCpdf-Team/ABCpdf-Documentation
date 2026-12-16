@@ -1,6 +1,6 @@
 # ObjectSoup Property
 
-| Type | Default | Read Only | Description |
+| Type | Default Value | Read Only | Description |
 | --- | --- | --- | --- |
 | [`ObjectSoup`](../../../6-abcpdf.objects/2-objectsoup/index.md) | n/a | Yes | The collection of objects that make up the PDF. |
 

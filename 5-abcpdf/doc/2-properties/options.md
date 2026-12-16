@@ -1,6 +1,6 @@
 # Options Property
 
-| Type | Default | Read Only | Description |
+| Type | Default Value | Read Only | Description |
 | --- | --- | --- | --- |
 | `string` | "" | No | The state options for low level drawing control. |
 

@@ -1,6 +1,6 @@
 # Color Property
 
-| Type | Default | Read Only | Description |
+| Type | Default Value | Read Only | Description |
 | --- | --- | --- | --- |
 | [`XColor`](../../xcolor/index.md) | Black | No | The current drawing and filling color. |
 

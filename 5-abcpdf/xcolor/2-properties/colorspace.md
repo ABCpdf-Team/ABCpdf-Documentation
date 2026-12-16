@@ -1,6 +1,6 @@
 # ColorSpace Property
 
-| Type | Default | Read Only | Description |
+| Type | Default Value | Read Only | Description |
 | --- | --- | --- | --- |
 | `ColorOperatorType` | ColorOperatorType.DeviceRGB | No | The color space for the color. |
 

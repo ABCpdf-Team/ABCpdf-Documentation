@@ -8,7 +8,7 @@
 
 Represents the "Resources" entry of the slideshow dictionary object.
 
-It is a required entry defined as part of the PDF 1.4 specification.
+It is a required entry defined as part of the PDF 1.4 specification. It was deprecated in PDF 2.0.
 
 It contains a [NameTreeNodeElement](../../../07-syntax/1097-nametreenodeelement_t_/index.md) containing [Elements](../../../01-base/1086-element/index.md).
 

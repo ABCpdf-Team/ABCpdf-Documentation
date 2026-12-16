@@ -8,7 +8,7 @@
 
 Represents the "CP" entry of the sound object stream object.
 
-It is an optional entry defined as part of the PDF 1.0 specification.
+It is an optional entry defined as part of the PDF 1.2 specification. It was deprecated in PDF 2.0.
 
 The specification defines this property as being of undefined type. So the type of atom or data contained is not part of the specification. For practical purposes this means it may be of any type.
 

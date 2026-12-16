@@ -1,6 +1,6 @@
 # Item Property
 
-| Type | Default | Read Only | Description |
+| Type | Default Value | Read Only | Description |
 | --- | --- | --- | --- |
 | [`Bookmark`](../index.md) this\[int index\] | n/a | No | Get or set the Bookmark at the specified index. |
 

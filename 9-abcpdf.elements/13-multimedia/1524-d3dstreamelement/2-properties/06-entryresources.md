@@ -8,7 +8,7 @@
 
 Represents the "Resources" entry of the 3d stream dictionary object.
 
-It is an optional entry defined as part of the PDF 1.0 specification.
+It is an optional entry defined as part of the PDF 1.6 specification.
 
 It contains a [NameTreeNodeElement](../../../07-syntax/1097-nametreenodeelement_t_/index.md) containing [Elements](../../../01-base/1086-element/index.md).
 

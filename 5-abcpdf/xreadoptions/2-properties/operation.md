@@ -1,6 +1,6 @@
 # Operation Property
 
-| Type | Default | Read Only | Description |
+| Type | Default Value | Read Only | Description |
 | --- | --- | --- | --- |
 | [`Operation`](../../../8-abcpdf.operations/1-operation/index.md) | null | No | Gets or sets the Operation to use. |
 

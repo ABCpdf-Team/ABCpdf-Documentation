@@ -1,6 +1,6 @@
 # Conformance Property
 
-| Type | Default | Read Only | Description |
+| Type | Default Value | Read Only | Description |
 | --- | --- | --- | --- |
 | `PdfConformance` | Pdf | No | The PDF conformance. |
 

@@ -1,6 +1,6 @@
 # Height Property
 
-| Type | Default | Read Only | Description |
+| Type | Default Value | Read Only | Description |
 | --- | --- | --- | --- |
 | `int` | See description. | Yes | The height of the current frame (pixels). |
 

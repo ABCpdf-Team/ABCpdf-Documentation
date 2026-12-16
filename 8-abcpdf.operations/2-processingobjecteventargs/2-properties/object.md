@@ -1,6 +1,6 @@
 # Object Property
 
-| Type | Default | Read Only | Description |
+| Type | Default Value | Read Only | Description |
 | --- | --- | --- | --- |
 | [`IndirectObject`](../../../6-abcpdf.objects/1-indirectobject/index.md) | n/a | Yes | Gets the IndirectObject to be processed. |
 

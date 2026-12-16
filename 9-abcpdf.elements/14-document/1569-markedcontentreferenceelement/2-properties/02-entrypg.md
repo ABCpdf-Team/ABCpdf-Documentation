@@ -8,7 +8,7 @@
 
 Represents the "Pg" entry of the marked-content reference dictionary object.
 
-It is an optional entry defined as part of the PDF 1.0 specification.
+It is an optional entry defined as part of the PDF 1.3 specification.
 
 It contains a [PageObjectElement](../../../07-syntax/1085-pageobjectelement/index.md).
 

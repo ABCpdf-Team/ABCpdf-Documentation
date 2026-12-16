@@ -43,7 +43,7 @@ The settings.js file allows control over the environment in which the model shou
 
 You can control these via URL query strings. For example.
 
-```html
+```text
 webpage.htm?showAxis=true&showNormals=true
 ```
 

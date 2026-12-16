@@ -1,6 +1,6 @@
 # ClippedTextTolerance Property
 
-| Type | Default | Read Only | Description |
+| Type | Default Value | Read Only | Description |
 | --- | --- | --- | --- |
 | `double` | 0.0 | No | How much overlap to require clipped text to have before it is defined as visible. |
 

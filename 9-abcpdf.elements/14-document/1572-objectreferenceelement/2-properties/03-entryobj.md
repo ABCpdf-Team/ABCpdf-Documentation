@@ -8,7 +8,7 @@
 
 Represents the "Obj" entry of the object reference dictionary object.
 
-It is a required entry defined as part of the PDF 1.0 specification.
+It is a required entry defined as part of the PDF 1.3 specification.
 
 The specification defines this property as being of any type. So any type of atom or data content is valid.
 

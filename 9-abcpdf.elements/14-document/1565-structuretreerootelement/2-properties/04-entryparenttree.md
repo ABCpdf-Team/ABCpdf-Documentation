@@ -8,7 +8,7 @@
 
 Represents the "ParentTree" entry of the structure tree root object.
 
-It is defined as part of the PDF 1.0 specification.
+It is defined as part of the PDF 1.3 specification.
 
 It contains a [NumberTreeNodeElement](../../../07-syntax/1099-numbertreenodeelement_t_/index.md) containing [Elements](../../../01-base/1086-element/index.md).
 

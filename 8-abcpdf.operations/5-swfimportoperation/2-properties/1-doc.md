@@ -1,6 +1,6 @@
 # Doc Property
 
-| Type | Default | Read Only | Description |
+| Type | Default Value | Read Only | Description |
 | --- | --- | --- | --- |
 | [`Doc`](../../../5-abcpdf/doc/index.md) | null | No | The target PDF document. |
 

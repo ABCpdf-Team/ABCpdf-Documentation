@@ -8,7 +8,7 @@
 
 Represents the "BG" entry of the 3d view dictionary object.
 
-It is an optional entry defined as part of the PDF 1.0 specification.
+It is an optional entry defined as part of the PDF 1.6 specification.
 
 It contains a [D3DBackgroundElement](../../1535-d3dbackgroundelement/index.md).
 

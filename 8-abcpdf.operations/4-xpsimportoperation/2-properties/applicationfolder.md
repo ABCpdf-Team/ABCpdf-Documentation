@@ -1,6 +1,6 @@
 # ApplicationFolder Property
 
-| Type | Default | Read Only | Description |
+| Type | Default Value | Read Only | Description |
 | --- | --- | --- | --- |
 | `string` | null | No | The folder of the application used by ImportAny. |
 

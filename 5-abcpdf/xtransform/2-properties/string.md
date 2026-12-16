@@ -1,6 +1,6 @@
 # String Property
 
-| Type | Default | Read Only | Description |
+| Type | Default Value | Read Only | Description |
 | --- | --- | --- | --- |
 | `string` | "1 0 0 1 0 0" | No | The transform as a string. |
 

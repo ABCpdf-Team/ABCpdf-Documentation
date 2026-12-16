@@ -8,7 +8,7 @@
 
 Represents the "Parent" entry of the widget annotation object.
 
-It is defined as part of the PDF 1.0 specification.
+It is defined as part of the PDF 1.2 specification.
 
 It contains a [FieldElement](../../1440-fieldelement/index.md).
 

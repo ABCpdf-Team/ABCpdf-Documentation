@@ -8,7 +8,7 @@
 
 Represents the "1.3" entry of the opi version dictionary object.
 
-It is an optional entry defined as part of the PDF 1.2 specification.
+It is an optional entry defined as part of the PDF 1.2 specification. It was deprecated in PDF 2.0.
 
 It contains a [Version13OpiElement](../../1647-version13opielement/index.md).
 

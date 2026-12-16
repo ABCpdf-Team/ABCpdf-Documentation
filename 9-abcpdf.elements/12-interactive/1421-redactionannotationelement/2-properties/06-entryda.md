@@ -8,7 +8,7 @@
 
 Represents the "DA" entry of the redaction annotation object.
 
-It is defined as part of the PDF 1.0 specification.
+It is defined as part of the PDF 1.7 specification.
 
 It contains a string representing a PDF string object.
 

@@ -1,6 +1,6 @@
 # Errors Property
 
-| Type | Default | Read Only | Description |
+| Type | Default Value | Read Only | Description |
 | --- | --- | --- | --- |
 | `IList<string>` | null | Yes | The validation errors. |
 
@@ -16,7 +16,7 @@ Some errors indicate problem with the PDF rather than the PDF/A specification. I
 
 For example, the following errors might be emitted.
 
-```error
+```text
 Outline item 88's required Count is missing.
 PDF/A-1 6.3.5 Font subsets: Type-0 font 198 is a font subset without CIDSet.
 PDF/A-1 6.3.6 Font metrics: TrueType font 201's Widths is inconsistent with the embedded font program.

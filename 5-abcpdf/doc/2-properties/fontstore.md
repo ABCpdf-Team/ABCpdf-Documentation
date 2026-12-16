@@ -1,6 +1,6 @@
 # FontStore Property
 
-| Type | Default | Read Only | Description |
+| Type | Default Value | Read Only | Description |
 | --- | --- | --- | --- |
 | [`XFont.Store`](../../xfont.store/index.md) | null | No | The private font store for the document. |
 

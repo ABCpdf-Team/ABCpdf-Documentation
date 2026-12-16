@@ -8,7 +8,7 @@
 
 Represents the "P" entry of the ur transform parameters dictionary object.
 
-It is an optional entry defined as part of the PDF 1.6 specification.
+It is an optional entry defined as part of the PDF 1.6 specification. It was deprecated in PDF 2.0.
 
 It contains a bool representing a PDF boolean object.
 

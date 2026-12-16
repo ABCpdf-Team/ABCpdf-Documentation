@@ -1,6 +1,6 @@
 # SourceType Property
 
-| Type | Default | Read Only | Description |
+| Type | Default Value | Read Only | Description |
 | --- | --- | --- | --- |
 | `ProcessingSourceType` | See description. | Yes | Gets the type of the source object to be processed and the stage of operation. |
 

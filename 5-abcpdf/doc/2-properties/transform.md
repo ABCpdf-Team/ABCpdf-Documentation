@@ -1,6 +1,6 @@
 # Transform Property
 
-| Type | Default | Read Only | Description |
+| Type | Default Value | Read Only | Description |
 | --- | --- | --- | --- |
 | [`XTransform`](../../xtransform/index.md) | No transformation. | No | The current transformation for drawing. |
 

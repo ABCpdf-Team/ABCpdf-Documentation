@@ -1,6 +1,6 @@
 # StageHeight Property
 
-| Type | Default | Read Only | Description |
+| Type | Default Value | Read Only | Description |
 | --- | --- | --- | --- |
 | `double?` | null | No | The stage height when the scale mode is NoScale. |
 

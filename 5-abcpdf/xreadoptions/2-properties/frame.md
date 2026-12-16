@@ -1,6 +1,6 @@
 # Frame Property
 
-| Type | Default | Read Only | Description |
+| Type | Default Value | Read Only | Description |
 | --- | --- | --- | --- |
 | `long` | 0 | No | The frame to be read from a multiple frame image such as a movie. |
 

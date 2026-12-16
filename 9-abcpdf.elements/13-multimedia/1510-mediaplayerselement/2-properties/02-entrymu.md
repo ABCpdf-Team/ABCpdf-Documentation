@@ -8,7 +8,7 @@
 
 Represents the "MU" entry of the media players dictionary object.
 
-It is an optional entry defined as part of the PDF 1.0 specification.
+It is an optional entry defined as part of the PDF 1.5 specification.
 
 It contains an array which contains [MediaPlayerInfoElements](../../1511-mediaplayerinfoelement/index.md).
 

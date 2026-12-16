@@ -1,6 +1,6 @@
 # Errors Property
 
-| Type | Default | Read Only | Description |
+| Type | Default Value | Read Only | Description |
 | --- | --- | --- | --- |
 | `IList<string>` | null | Yes | The features within the document which could not be made conformant. |
 

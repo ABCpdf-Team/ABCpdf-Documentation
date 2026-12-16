@@ -1,6 +1,6 @@
 # SimilarityMetric Property
 
-| Type | Default | Read Only | Description |
+| Type | Default Value | Read Only | Description |
 | --- | --- | --- | --- |
 | `SimilarityAlgorithm` | None | No | The type of visual change metric to use. |
 

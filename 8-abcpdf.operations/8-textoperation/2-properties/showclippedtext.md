@@ -1,6 +1,6 @@
 # ShowClippedText Property
 
-| Type | Default | Read Only | Description |
+| Type | Default Value | Read Only | Description |
 | --- | --- | --- | --- |
 | `bool` | true | No | Whether to show text which is invisible because it is affected by a clip path. |
 

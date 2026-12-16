@@ -1,6 +1,6 @@
 # Layout Property
 
-| Type | Default | Read Only | Description |
+| Type | Default Value | Read Only | Description |
 | --- | --- | --- | --- |
 | `LayoutMethod` | Recursive | No | The method that should be used for determining paragraph order. |
 

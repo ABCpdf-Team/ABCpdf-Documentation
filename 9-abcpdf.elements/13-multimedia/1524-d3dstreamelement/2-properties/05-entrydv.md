@@ -8,7 +8,7 @@
 
 Represents the "DV" entry of the 3d stream dictionary object.
 
-It is an optional entry defined as part of the PDF 1.0 specification.
+It is an optional entry defined as part of the PDF 1.6 specification.
 
 This property may contain one of four different types:.
 

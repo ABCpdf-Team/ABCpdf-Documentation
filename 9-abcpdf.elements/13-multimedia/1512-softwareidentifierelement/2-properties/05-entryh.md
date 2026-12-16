@@ -8,7 +8,7 @@
 
 Represents the "H" entry of the software identifier dictionary object.
 
-It is an optional entry defined as part of the PDF 1.0 specification.
+It is an optional entry defined as part of the PDF 1.5 specification.
 
 It contains an array which contains integers, representing PDF numeric objects.
 

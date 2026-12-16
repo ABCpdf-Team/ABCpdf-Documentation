@@ -1,6 +1,6 @@
 # Direction Property
 
-| Type | Default | Read Only | Description |
+| Type | Default Value | Read Only | Description |
 | --- | --- | --- | --- |
 | `XTextStyle.DirectionType` | DirectionType.Default | No | The default direction for text. |
 

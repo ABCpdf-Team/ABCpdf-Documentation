@@ -8,7 +8,7 @@
 
 Represents the "Info" entry of the cross-reference stream dictionary object.
 
-It is an optional entry defined as part of the PDF 1.0 specification.
+It is an optional entry defined as part of the PDF 1.5 specification.
 
 It contains a [DocumentInformationElement](../../../14-document/1558-documentinformationelement/index.md).
 

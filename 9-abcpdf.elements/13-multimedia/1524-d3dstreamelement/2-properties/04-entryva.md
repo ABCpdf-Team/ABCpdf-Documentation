@@ -8,7 +8,7 @@
 
 Represents the "VA" entry of the 3d stream dictionary object.
 
-It is an optional entry defined as part of the PDF 1.0 specification.
+It is an optional entry defined as part of the PDF 1.6 specification.
 
 It contains an array which contains [D3DViewElements](../../1529-d3dviewelement/index.md).
 

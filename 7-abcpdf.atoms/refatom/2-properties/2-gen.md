@@ -1,6 +1,6 @@
 # Gen Property
 
-| Type | Default | Read Only | Description |
+| Type | Default Value | Read Only | Description |
 | --- | --- | --- | --- |
 | `int` | n/a | No | The generation of the referenced IndirectObject. |
 

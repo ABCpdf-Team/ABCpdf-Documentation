@@ -43,3 +43,6 @@ The PDFVersion enumeration may take the following values:
 - PDF20 - Introduced in PDF 2.0.
 - PDF20Deprecated - Deprecated in PDF 2.0.
 - PDF17ErrataDeprecated - Deprecated in the PDF 1.7 errata.
+- PDF12Deprecated - Deprecated in PDF 1.2.
+- PDF13Deprecated - Deprecated in PDF 1.3.
+- PDF15Deprecated - Deprecated in PDF 1.5.

@@ -8,7 +8,7 @@
 
 Represents the "F" entry of the user property dictionary object.
 
-It is an optional entry defined as part of the PDF 1.0 specification.
+It is an optional entry defined as part of the PDF 1.6 specification.
 
 It contains a string representing a PDF string object.
 

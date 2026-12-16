@@ -71,5 +71,6 @@ Inherited methods: [Element](../../01-base/1086-element/index.md).
 | [EntryTK](2-properties/27-entrytk.md) | Represents the "TK" entry of the graphics state parameter dictionary object. |
 | [EntryUseBlackPtComp](2-properties/28-entryuseblackptcomp.md) | Represents the "UseBlackPtComp" entry of the graphics state parameter dictionary object. |
 | [EntryHTO](2-properties/29-entryhto.md) | Represents the "HTO" entry of the graphics state parameter dictionary object. |
+| [EntryHTP](https://www.websupergoo.com/helppdfnet/source/9-abcpdf.elements/08-graphics/1136-graphicsstateparameterelement/2-properties/30-entryhtp.htm) | Represents the "HTP" entry of the graphics state parameter dictionary object. |
 
 Inherited properties: [Element](../../01-base/1086-element/index.md).

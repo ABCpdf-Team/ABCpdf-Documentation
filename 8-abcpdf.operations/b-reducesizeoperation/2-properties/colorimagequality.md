@@ -1,6 +1,6 @@
 # ColorImageQuality Property
 
-| Type | Default | Read Only | Description |
+| Type | Default Value | Read Only | Description |
 | --- | --- | --- | --- |
 | `int` | 50 | No | The target compression quality for the re-encoding of color images. |
 

@@ -1,6 +1,6 @@
 # Messages Property
 
-| Type | Default | Read Only | Description |
+| Type | Default Value | Read Only | Description |
 | --- | --- | --- | --- |
 | `IList<string>` | null | Yes | The changes made to make the document conformant. |
 

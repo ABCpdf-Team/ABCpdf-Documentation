@@ -8,7 +8,7 @@
 
 Represents the "FS" entry of the file attachment annotation object.
 
-It is a required entry defined as part of the PDF 1.0 specification.
+It is a required entry defined as part of the PDF 1.3 specification.
 
 It contains a [FileSpecificationElement](../../../07-syntax/0011-filespecificationelement/index.md).
 

@@ -8,7 +8,7 @@
 
 Represents the "CT" entry of the media clip data dictionary object.
 
-It is an optional entry defined as part of the PDF 1.0 specification.
+It is an optional entry defined as part of the PDF 1.5 specification.
 
 It contains a string representing a PDF string object.
 

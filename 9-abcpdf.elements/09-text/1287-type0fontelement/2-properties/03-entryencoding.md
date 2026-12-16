@@ -8,13 +8,13 @@
 
 Represents the "Encoding" entry of the type 0 font dictionary object.
 
-It is a required entry defined as part of the PDF 1.0 specification.
+It is a required entry defined as part of the PDF 1.2 specification.
 
 This property may contain one of two different types:.
 
 1\) A string representing a PDF name object.
 
-2\) A [StreamElement](../../../07-syntax/1028-streamelement/index.md).
+2\) A [CMapStreamElement](../../1285-cmapstreamelement/index.md).
 
 For definitive details see:.
 

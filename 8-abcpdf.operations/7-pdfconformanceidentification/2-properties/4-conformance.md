@@ -1,6 +1,6 @@
 # Conformance Property
 
-| Type | Default | Read Only | Description |
+| Type | Default Value | Read Only | Description |
 | --- | --- | --- | --- |
 | `string` | null | No | The conformance level. |
 

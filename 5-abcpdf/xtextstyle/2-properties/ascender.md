@@ -1,6 +1,6 @@
 # Ascender Property
 
-| Type | Default | Read Only | Description |
+| Type | Default Value | Read Only | Description |
 | --- | --- | --- | --- |
 | `int` | -1 | No | An adjustment to allow the text ascender to coincide with the top of the text area. |
 

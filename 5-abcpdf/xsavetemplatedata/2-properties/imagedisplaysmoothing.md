@@ -1,6 +1,6 @@
 # ImageDisplaySmoothing Property
 
-| Type | Default | Read Only | Description |
+| Type | Default Value | Read Only | Description |
 | --- | --- | --- | --- |
 | `RasterSmoothing` | Default | No | The smoothing for displaying images. |
 

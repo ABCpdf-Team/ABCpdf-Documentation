@@ -1,6 +1,6 @@
 # Strike Property
 
-| Type | Default | Read Only | Description |
+| Type | Default Value | Read Only | Description |
 | --- | --- | --- | --- |
 | `bool` | false | No | Whether to apply a strikethrough effect. |
 

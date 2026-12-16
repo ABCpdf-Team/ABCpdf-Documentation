@@ -8,7 +8,7 @@
 
 Represents the "Symbology" entry of the papermetadata generation parameters dictionary object.
 
-It is a required entry defined as part of the PDF 1.7 Extension Level 3 specification.
+It is a required entry defined as part of the PDF 1.7 Extension Level 3 specification. It is not part of PDF 2.0.
 
 It contains a string representing a PDF name object.
 

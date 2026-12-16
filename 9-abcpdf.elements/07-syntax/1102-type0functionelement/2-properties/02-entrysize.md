@@ -8,7 +8,7 @@
 
 Represents the "Size" entry of the type 0 function dictionary object.
 
-It is a required entry defined as part of the PDF 1.0 specification.
+It is a required entry defined as part of the PDF 1.2 specification.
 
 It contains an array which contains integers, representing PDF numeric objects.
 

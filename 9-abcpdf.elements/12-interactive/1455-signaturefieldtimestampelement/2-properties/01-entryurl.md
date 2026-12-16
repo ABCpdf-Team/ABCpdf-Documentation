@@ -8,7 +8,7 @@
 
 Represents the "URL" entry of the signature field time stamp dictionary object.
 
-It is defined as part of the PDF 1.0 specification.
+It is defined as part of the PDF 1.6 specification.
 
 It contains a string representing a PDF string object.
 

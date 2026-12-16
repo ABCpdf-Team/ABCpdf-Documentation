@@ -27,5 +27,6 @@ Inherited methods: [Element](../../01-base/1086-element/index.md).
 | Property | Description |
 | --- | --- |
 | [EntryD](2-properties/01-entryd.md) | This property represents the "D" entry of the object. |
+| [EntrySD](https://www.websupergoo.com/helppdfnet/source/9-abcpdf.elements/07-syntax/1375-destinationactionelement/2-properties/02-entrysd.htm) | This property represents the "SD" entry of the object. |
 
 Inherited properties: [Element](../../01-base/1086-element/index.md).

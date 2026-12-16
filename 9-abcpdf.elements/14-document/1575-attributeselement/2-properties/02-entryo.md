@@ -12,13 +12,7 @@ It is a required entry defined as part of the PDF 1.0 specification.
 
 It contains a string representing a PDF name object.
 
-This item may take one of the following valid values:.
-
-- Layout
-- List
-- PrintField
-- Table
-- Link
+The value names the owner of the attributes: NSO, UserProperties, one of the standard owners listed in ISO 32000-2 Table 376 (such as Layout, List, PrintField, Table, Artifact or XML-1.00), or a second-class name. Link is an undocumented Adobe extension.
 
 The specification defines this as exensible which means that it may contain entries in addition to those defined in the specification.
 

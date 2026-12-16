@@ -1,6 +1,6 @@
 # Root Property
 
-| Type | Default | Read Only | Description |
+| Type | Default Value | Read Only | Description |
 | --- | --- | --- | --- |
 | `int` | 0 | Yes | The root catalog object. |
 

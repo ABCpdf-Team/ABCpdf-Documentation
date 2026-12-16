@@ -1,6 +1,6 @@
 # Tag Property
 
-| Type | Default | Read Only | Description |
+| Type | Default Value | Read Only | Description |
 | --- | --- | --- | --- |
 | `object` | n/a | No | Gets or sets an object which can be used to save data about the event. |
 

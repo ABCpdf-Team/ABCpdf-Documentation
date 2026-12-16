@@ -1,6 +1,6 @@
 # PalettizationTolerance Property
 
-| Type | Default | Read Only | Description |
+| Type | Default Value | Read Only | Description |
 | --- | --- | --- | --- |
 | `double` | 0.01 | No | The amount of divergence from the target palette which will be allowed. |
 

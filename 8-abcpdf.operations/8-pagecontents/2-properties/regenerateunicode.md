@@ -1,6 +1,6 @@
 # RegenerateUnicode Property
 
-| Type | Default | Read Only | Description |
+| Type | Default Value | Read Only | Description |
 | --- | --- | --- | --- |
 | `bool` | true | No | Whether to attempt to regenerate missing Unicode tables from embedded fonts. |
 

@@ -40,5 +40,6 @@ Inherited methods: [Element](../../01-base/1086-element/index.md).
 | [EntryFont](2-properties/06-entryfont.md) | Represents the "Font" entry of the resource dictionary object. |
 | [EntryProcSet](2-properties/07-entryprocset.md) | Represents the "ProcSet" entry of the resource dictionary object. |
 | [EntryProperties](2-properties/08-entryproperties.md) | Represents the "Properties" entry of the resource dictionary object. |
+| [EntryEncoding](https://www.websupergoo.com/helppdfnet/source/9-abcpdf.elements/07-syntax/1091-resourceelement/2-properties/09-entryencoding.htm) | Represents the "Encoding" entry of the resource dictionary object. |
 
 Inherited properties: [Element](../../01-base/1086-element/index.md).

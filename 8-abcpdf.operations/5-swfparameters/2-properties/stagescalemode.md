@@ -1,6 +1,6 @@
 # StageScaleMode Property
 
-| Type | Default | Read Only | Description |
+| Type | Default Value | Read Only | Description |
 | --- | --- | --- | --- |
 | `ContentScaleMode?` | null | No | The stage scale mode. |
 

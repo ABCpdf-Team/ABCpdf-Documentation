@@ -8,7 +8,7 @@
 
 Represents the "N" entry of the 3d node dictionary object.
 
-It is a required entry defined as part of the PDF 1.0 specification.
+It is a required entry defined as part of the PDF 1.7 specification.
 
 It contains a string representing a PDF string object.
 

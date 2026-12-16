@@ -2,7 +2,7 @@
 
 | Type | Default Value | Read Only | Description |
 | --- | --- | --- | --- |
-| [`Element`](../../../01-base/1086-element/index.md) | null | No | Represents the "MDP" entry of the signature field seed value dictionary object. |
+| [`SignatureFieldMDPElement`](https://www.websupergoo.com/helppdfnet/source/9-abcpdf.elements/12-interactive/2096-signaturefieldmdpelement/default.htm) | null | No | Represents the "MDP" entry of the signature field seed value dictionary object. |
 
 ## Notes
 
@@ -10,7 +10,7 @@ Represents the "MDP" entry of the signature field seed value dictionary object.
 
 It is an optional entry defined as part of the PDF 1.6 specification.
 
-It contains an [Element](../../../01-base/1086-element/index.md).
+It contains a [SignatureFieldMDPElement](https://www.websupergoo.com/helppdfnet/source/9-abcpdf.elements/12-interactive/2096-signaturefieldmdpelement/default.htm).
 
 For definitive details see:.
 
@@ -20,4 +20,4 @@ For definitive details see:.
 
 [The ISO PDF Specification, ISO 32000-2:2017 PDF 2.0; Table: 237, page 543.](https://www.iso.org/standard/63534.html)
 
-The MDP entry constrains which DocMDP permission level the signer may certify the document with. It is an integer matching the P values in the DocMDP transform parameters dictionary.
+The MDP dictionary constrains the type of signature applied to the field. Its P entry is 0 for an approval signature, or 1 to 3 for a certification signature with the matching DocMDP permissions.

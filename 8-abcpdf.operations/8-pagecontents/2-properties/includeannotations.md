@@ -1,6 +1,6 @@
 # IncludeAnnotations Property
 
-| Type | Default | Read Only | Description |
+| Type | Default Value | Read Only | Description |
 | --- | --- | --- | --- |
 | `bool` | true | No | Whether to include annotation and field text in the output. |
 

@@ -1,6 +1,6 @@
 # Object Property
 
-| [Type](01-type.md) | Default Value | Read Only | Description |
+| Type | Default Value | Read Only | Description |
 | --- | --- | --- | --- |
 | [`IndirectObject`](../../../6-abcpdf.objects/1-indirectobject/index.md) | null | No | Any Object Reference for this tag. |
 

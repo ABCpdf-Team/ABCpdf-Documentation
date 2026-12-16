@@ -8,7 +8,7 @@
 
 Represents the "E" entry of the sound object stream object.
 
-It is an optional entry defined as part of the PDF 1.0 specification.
+It is an optional entry defined as part of the PDF 1.2 specification. It was deprecated in PDF 2.0.
 
 It contains a string representing a PDF name object.
 
@@ -19,6 +19,7 @@ This item may take one of the following valid values:.
 - Raw
 - Signed
 - ALaw
+- muLaw
 
 For definitive details see:.
 

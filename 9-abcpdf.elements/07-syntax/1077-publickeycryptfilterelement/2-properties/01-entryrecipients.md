@@ -8,7 +8,7 @@
 
 Represents the "Recipients" entry of the public-key security handler crypt filter object.
 
-It is a required entry defined as part of the PDF 1.0 specification.
+It is a required entry defined as part of the PDF 1.5 specification.
 
 It contains an array which contains strings, representing PDF string objects.
 

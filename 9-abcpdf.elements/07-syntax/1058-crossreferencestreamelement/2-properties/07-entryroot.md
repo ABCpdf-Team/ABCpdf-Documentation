@@ -8,7 +8,7 @@
 
 Represents the "Root" entry of the cross-reference stream dictionary object.
 
-It is a required entry defined as part of the PDF 1.0 specification.
+It is a required entry defined as part of the PDF 1.5 specification.
 
 It contains a [CatalogElement](../../1081-catalogelement/index.md).
 

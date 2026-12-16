@@ -8,7 +8,7 @@
 
 Represents the "Colorants" entry of the devicen colour space attributes dictionary object.
 
-It is defined as part of the PDF 1.0 specification.
+It is defined as part of the PDF 1.3 specification.
 
 It contains an [Element](../../../01-base/1086-element/index.md).
 

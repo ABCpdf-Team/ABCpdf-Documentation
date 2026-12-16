@@ -8,7 +8,7 @@
 
 Represents the "DocMDP" entry of the permissions dictionary object.
 
-It is an optional entry defined as part of the PDF 1.0 specification.
+It is an optional entry defined as part of the PDF 1.5 specification.
 
 It contains a [SignatureElement](../../1475-signatureelement/index.md).
 

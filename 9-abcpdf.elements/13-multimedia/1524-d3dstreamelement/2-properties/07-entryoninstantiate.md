@@ -8,7 +8,7 @@
 
 Represents the "OnInstantiate" entry of the 3d stream dictionary object.
 
-It is an optional entry defined as part of the PDF 1.0 specification.
+It is an optional entry defined as part of the PDF 1.6 specification.
 
 It contains a [StreamElement](../../../07-syntax/1028-streamelement/index.md).
 

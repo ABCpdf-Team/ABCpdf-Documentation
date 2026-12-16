@@ -8,7 +8,7 @@
 
 Represents the "SpiderInfo" entry of the catalog dictionary object.
 
-It is an optional entry defined as part of the PDF 1.3 specification.
+It is an optional entry defined as part of the PDF 1.3 specification. It was deprecated in PDF 2.0.
 
 It contains a [WebCaptureInformationElement](../../../14-document/1625-webcaptureinformationelement/index.md).
 

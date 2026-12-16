@@ -1,8 +1,8 @@
 # PreserveK Property
 
-| Type | Default | Read Write | Description |
+| Type | Default Value | Read Only | Description |
 | --- | --- | --- | --- |
-| `bool` | `false` | Yes | Determines if color transforms preserve black when recoloring to CMYK. |
+| `bool` | `false` | No | Determines if color transforms preserve black when recoloring to CMYK. |
 
 ## Notes
 

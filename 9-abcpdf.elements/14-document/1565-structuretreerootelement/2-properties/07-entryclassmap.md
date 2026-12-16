@@ -8,7 +8,7 @@
 
 Represents the "ClassMap" entry of the structure tree root object.
 
-It is an optional entry defined as part of the PDF 1.0 specification.
+It is an optional entry defined as part of the PDF 1.3 specification.
 
 It contains an [Element](../../../01-base/1086-element/index.md).
 

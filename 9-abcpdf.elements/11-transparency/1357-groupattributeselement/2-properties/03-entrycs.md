@@ -8,7 +8,7 @@
 
 Represents the "CS" entry of the group attributes dictionary object.
 
-It is defined as part of the PDF 1.0 specification.
+It is defined as part of the PDF 1.4 specification.
 
 It contains a [ColorSpaceElement](../../../08-graphics/0020-colorspaceelement/index.md).
 

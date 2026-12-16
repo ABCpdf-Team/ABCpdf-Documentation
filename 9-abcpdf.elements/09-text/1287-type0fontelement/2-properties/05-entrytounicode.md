@@ -8,7 +8,7 @@
 
 Represents the "ToUnicode" entry of the type 0 font dictionary object.
 
-It is an optional entry defined as part of the PDF 1.0 specification.
+It is an optional entry defined as part of the PDF 1.2 specification.
 
 It contains a [StreamElement](../../../07-syntax/1028-streamelement/index.md).
 

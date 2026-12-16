@@ -8,7 +8,7 @@
 
 Represents the "DeviceColorant" entry of the separation dictionary object.
 
-It is a required entry defined as part of the PDF 1.0 specification.
+It is a required entry defined as part of the PDF 1.3 specification. It was deprecated in PDF 2.0.
 
 This property may contain one of two different types:.
 

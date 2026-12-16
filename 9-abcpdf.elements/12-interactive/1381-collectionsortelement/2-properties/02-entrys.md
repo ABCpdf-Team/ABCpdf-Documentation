@@ -8,7 +8,7 @@
 
 Represents the "S" entry of the collection sort dictionary object.
 
-It is a required entry defined as part of the PDF 1.0 specification.
+It is a required entry defined as part of the PDF 1.7 specification.
 
 It contains an array which contains strings, representing PDF name objects.
 

@@ -1,6 +1,6 @@
 # Parameters Property
 
-| Type | Default | Read Only | Description |
+| Type | Default Value | Read Only | Description |
 | --- | --- | --- | --- |
 | [`SwfParameters`](../../5-swfparameters/index.md) | null | No | The parameters for initializing the SWF machine. |
 

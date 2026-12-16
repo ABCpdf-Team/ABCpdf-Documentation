@@ -1,6 +1,6 @@
 # ShrinkToFit Property
 
-| Type | Default | Read Only | Description |
+| Type | Default Value | Read Only | Description |
 | --- | --- | --- | --- |
 | `bool` | true | No | Whether to try and determine the document size based on the size of the content. |
 

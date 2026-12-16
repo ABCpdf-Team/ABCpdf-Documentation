@@ -8,7 +8,7 @@
 
 Represents the "O" entry of the 3d node dictionary object.
 
-It is an optional entry defined as part of the PDF 1.0 specification.
+It is an optional entry defined as part of the PDF 1.7 specification.
 
 It contains a double representing a PDF numeric object.
 

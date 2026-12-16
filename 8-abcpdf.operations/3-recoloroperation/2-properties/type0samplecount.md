@@ -1,6 +1,6 @@
 # Type0SampleCount Property
 
-| Type | Default | Read Only | Description |
+| Type | Default Value | Read Only | Description |
 | --- | --- | --- | --- |
 | `int` | 64 | No | Gets or sets the number of Type 0 function samples to generate (between 64 and 1000). |
 

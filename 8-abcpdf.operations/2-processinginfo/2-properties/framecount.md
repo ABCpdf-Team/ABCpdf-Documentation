@@ -1,6 +1,6 @@
 # FrameCount Property
 
-| Type | Default | Read Only | Description |
+| Type | Default Value | Read Only | Description |
 | --- | --- | --- | --- |
 | `long?` | n/a | Yes | Gets the number of frames in the source object. |
 

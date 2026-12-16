@@ -1,6 +1,6 @@
 # PageContents Property
 
-| Type | Default | Read Only | Description |
+| Type | Default Value | Read Only | Description |
 | --- | --- | --- | --- |
 | [`PageContents`](../../8-pagecontents/index.md) | n/a | No | The pages to be operated upon. |
 

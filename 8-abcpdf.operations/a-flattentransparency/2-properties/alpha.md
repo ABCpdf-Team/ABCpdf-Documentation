@@ -1,6 +1,6 @@
 # Alpha Property
 
-| Type | Default | Read Only | Description |
+| Type | Default Value | Read Only | Description |
 | --- | --- | --- | --- |
 | `double` | 1.0 | No | Sets the backdrop alpha |
 

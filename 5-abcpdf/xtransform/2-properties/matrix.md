@@ -1,6 +1,6 @@
 # Matrix Property
 
-| Type | Default | Read Only | Description |
+| Type | Default Value | Read Only | Description |
 | --- | --- | --- | --- |
 | `Matrix` | n/a | No | The transform as a System.Drawing.Drawing2D Matrix. |
 

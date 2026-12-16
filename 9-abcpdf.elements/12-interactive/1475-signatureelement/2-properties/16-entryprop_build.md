@@ -2,7 +2,7 @@
 
 | Type | Default Value | Read Only | Description |
 | --- | --- | --- | --- |
-| [`Element`](../../../01-base/1086-element/index.md) | null | No | Represents the "Prop_Build" entry of the signature dictionary object. |
+| [`SignatureBuildPropertiesElement`](https://www.websupergoo.com/helppdfnet/source/9-abcpdf.elements/12-interactive/2097-signaturebuildpropertieselement/default.htm) | null | No | Represents the "Prop_Build" entry of the signature dictionary object. |
 
 ## Notes
 
@@ -10,7 +10,7 @@ Represents the "Prop_Build" entry of the signature dictionary object.
 
 It is an optional entry defined as part of the PDF 1.5 specification.
 
-It contains an [Element](../../../01-base/1086-element/index.md).
+It contains a [SignatureBuildPropertiesElement](https://www.websupergoo.com/helppdfnet/source/9-abcpdf.elements/12-interactive/2097-signaturebuildpropertieselement/default.htm).
 
 For definitive details see:.
 
@@ -18,4 +18,6 @@ For definitive details see:.
 
 [The ISO PDF Specification, ISO 32000-2:2017 PDF 2.0; Table: 255, page 567.](https://www.iso.org/standard/63534.html)
 
-The Prop_Build dictionary records information about the application, operating system, and other environment components involved in creating the signature. It is informational metadata embedded by the signing application.
+The Prop_Build dictionary records the application, signature handler and other software involved in creating the signature. ISO 32000 leaves its contents undefined; they are defined by Adobe in the Digital Signature Build Dictionary Specification.
+
+Validation now checks its contents. Entries not defined by that specification are reported as unknown.

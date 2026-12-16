@@ -1,6 +1,6 @@
 # StageWidth Property
 
-| Type | Default | Read Only | Description |
+| Type | Default Value | Read Only | Description |
 | --- | --- | --- | --- |
 | `double?` | null | No | The stage width when the scale mode is NoScale. |
 

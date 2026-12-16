@@ -8,7 +8,7 @@
 
 Represents the "OptionalContent" entry of the legal attestation dictionary object.
 
-It is an optional entry defined as part of the PDF 1.0 specification.
+It is an optional entry defined as part of the PDF 1.5 specification.
 
 It contains a bool representing a PDF boolean object.
 

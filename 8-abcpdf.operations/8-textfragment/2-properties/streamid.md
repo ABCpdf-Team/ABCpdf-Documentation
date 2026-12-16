@@ -1,6 +1,6 @@
 # StreamID Property
 
-| Type | Default | Read Only | Description |
+| Type | Default Value | Read Only | Description |
 | --- | --- | --- | --- |
 | `int` | n/a | Yes | The Stream ID of the content stream in which this text fragment is located. |
 

@@ -1,6 +1,6 @@
 # Size Property
 
-| Type | Default | Read Only | Description |
+| Type | Default Value | Read Only | Description |
 | --- | --- | --- | --- |
 | `double` | 10.0 | No | The current text size. |
 

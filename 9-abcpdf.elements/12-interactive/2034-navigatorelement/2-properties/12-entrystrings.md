@@ -8,7 +8,7 @@
 
 Represents the "Strings" entry of the navigator dictionary object.
 
-It is an optional entry defined as part of the PDF 1.7 Extension Level 3 specification.
+It is an optional entry defined as part of the PDF 1.7 Extension Level 3 specification. It is not part of PDF 2.0.
 
 It contains a [NameTreeNodeElement](../../../07-syntax/1097-nametreenodeelement_t_/index.md) containing strings, representing PDF string objects.
 

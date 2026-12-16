@@ -1,6 +1,6 @@
 # RuneWidths Property
 
-| Type | Default | Read Only | Description |
+| Type | Default Value | Read Only | Description |
 | --- | --- | --- | --- |
 | IDictionary<[`XRune`](../../../5-abcpdf/xrune/index.md), int> | n/a | Yes | The character widths indexed by rune. |
 

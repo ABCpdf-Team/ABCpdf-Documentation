@@ -8,7 +8,7 @@
 
 Represents the "Schema" entry of the collection dictionary object.
 
-It is an optional entry defined as part of the PDF 1.0 specification.
+It is an optional entry defined as part of the PDF 1.7 specification.
 
 It contains a [CollectionSchemaElement](../../1379-collectionschemaelement/index.md).
 

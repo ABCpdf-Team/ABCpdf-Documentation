@@ -1,6 +1,6 @@
 # Substitutions Property
 
-| Type | Default | Read Only | Description |
+| Type | Default Value | Read Only | Description |
 | --- | --- | --- | --- |
 | `IDictionary<char, string>` | n/a | No | A set of character to string substitutions used for translating typographic characters like ligatures into more normal text. |
 

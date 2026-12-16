@@ -1,6 +1,6 @@
 # CharUsage Property
 
-| Type | Default | Read Only | Description |
+| Type | Default Value | Read Only | Description |
 | --- | --- | --- | --- |
 | `CharUsageType` | CharUsageType.Default | No | The usage of characters. |
 

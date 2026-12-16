@@ -1,6 +1,6 @@
 # UserUnit Property
 
-| Type | Default | Read Only | Description |
+| Type | Default Value | Read Only | Description |
 | --- | --- | --- | --- |
 | `double` | n/a | No | The size of default user space units. |
 

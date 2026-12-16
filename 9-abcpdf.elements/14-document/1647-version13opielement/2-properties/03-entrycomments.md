@@ -8,7 +8,7 @@
 
 Represents the "Comments" entry of the version 1.3 opi dictionary object.
 
-It is an optional entry defined as part of the PDF 1.0 specification.
+It is an optional entry defined as part of the PDF 1.2 specification. It was deprecated in PDF 2.0.
 
 It contains a string representing a PDF string object.
 

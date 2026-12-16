@@ -29,5 +29,7 @@ Inherited methods: [Element](../../01-base/1086-element/index.md).
 | [EntryTransformParams](2-properties/03-entrytransformparams.md) | Represents the "TransformParams" entry of the signature reference dictionary object. |
 | [EntryData](2-properties/04-entrydata.md) | Represents the "Data" entry of the signature reference dictionary object. |
 | [EntryDigestMethod](2-properties/05-entrydigestmethod.md) | Represents the "DigestMethod" entry of the signature reference dictionary object. |
+| [EntryDigestValue](https://www.websupergoo.com/helppdfnet/source/9-abcpdf.elements/12-interactive/1477-signaturereferenceelement/2-properties/06-entrydigestvalue.htm) | Represents the "DigestValue" entry of the signature reference dictionary object. |
+| [EntryDigestLocation](https://www.websupergoo.com/helppdfnet/source/9-abcpdf.elements/12-interactive/1477-signaturereferenceelement/2-properties/07-entrydigestlocation.htm) | Represents the "DigestLocation" entry of the signature reference dictionary object. |
 
 Inherited properties: [Element](../../01-base/1086-element/index.md).

@@ -1,6 +1,6 @@
 # PageOffset Property
 
-| Type | Default | Read Only | Description |
+| Type | Default Value | Read Only | Description |
 | --- | --- | --- | --- |
 | `int` | n/a | Yes | The offset to the top of the current page in pixels. |
 

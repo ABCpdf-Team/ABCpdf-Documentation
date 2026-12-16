@@ -8,7 +8,7 @@
 
 Represents the "QuadPoints" entry of the text markup annotation object.
 
-It is a required entry defined as part of the PDF 1.0 specification.
+It is a required entry defined as part of the PDF 1.3 specification.
 
 It contains an array which contains doubles, representing PDF numeric objects.
 

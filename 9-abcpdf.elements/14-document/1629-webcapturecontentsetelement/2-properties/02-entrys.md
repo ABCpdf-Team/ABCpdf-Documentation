@@ -8,7 +8,7 @@
 
 Represents the "S" entry of the web capture content set object.
 
-It is a required entry defined as part of the PDF 1.0 specification.
+It is a required entry defined as part of the PDF 1.0 specification. It was deprecated in PDF 2.0.
 
 It contains a string representing a PDF name object.
 

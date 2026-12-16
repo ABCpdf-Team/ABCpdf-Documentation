@@ -8,7 +8,7 @@
 
 Represents the "F" entry of the embedded go-to action object.
 
-It is an optional entry defined as part of the PDF 1.0 specification.
+It is an optional entry defined as part of the PDF 1.6 specification.
 
 It contains a [FileSpecificationElement](../../../07-syntax/0011-filespecificationelement/index.md).
 

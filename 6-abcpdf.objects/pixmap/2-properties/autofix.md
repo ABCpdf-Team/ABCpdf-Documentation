@@ -1,6 +1,6 @@
 # AutoFix Property
 
-| Type | Default | Read Only | Description |
+| Type | Default Value | Read Only | Description |
 | --- | --- | --- | --- |
 | `bool` | true | No | Whether to automatically fix corrupt images. |
 

@@ -32,6 +32,8 @@ For this reason Adobe released an update to resolve these - PDF 1.7 Extension Le
 
 Since we feel it important that encryption be secure, we produce AES 128 and AES 256 documents conforming to this later specification - hence only readable by Acrobat X and later.
 
+Passwords for Types 1 to 4 are limited to the PDFDocEncoding character set. Type 5 accepts any Unicode password. For details see the [Password](password.md) property.
+
 ## Example
 
 See the [Doc.Encryption](../../doc/2-properties/encryption.md) property and the [SetCryptMethods](../1-methods/setcryptmethods.md) method.

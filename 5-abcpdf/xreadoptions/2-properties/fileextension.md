@@ -1,6 +1,6 @@
 # FileExtension Property
 
-| Type | Default | Read Only | Description |
+| Type | Default Value | Read Only | Description |
 | --- | --- | --- | --- |
 | `string` | null | No | Gets or sets the file extension for data sources that do not have file names. |
 

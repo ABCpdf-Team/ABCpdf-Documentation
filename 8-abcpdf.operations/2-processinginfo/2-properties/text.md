@@ -1,6 +1,6 @@
 # Text Property
 
-| Type | Default | Read Only | Description |
+| Type | Default Value | Read Only | Description |
 | --- | --- | --- | --- |
 | `string` | n/a | Yes | Gets the unicode Text of the Source Event, if applicable. |
 

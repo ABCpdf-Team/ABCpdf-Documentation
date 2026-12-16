@@ -1,6 +1,6 @@
 # EndPos Property
 
-| Type | Default | Read Only | Description |
+| Type | Default Value | Read Only | Description |
 | --- | --- | --- | --- |
 | [`XPoint`](../../../5-abcpdf/xpoint/index.md) | n/a | Yes | The point defining the end position of the text. |
 

@@ -8,7 +8,7 @@
 
 Represents the "SignaturePolicyCommitmentType" entry of the certificate seed value dictionary object.
 
-It is defined as part of the PDF 1.0 specification.
+It is defined as part of the PDF 2.0 specification.
 
 It contains an array which contains strings, representing PDF string objects.
 

@@ -1,6 +1,6 @@
 # Renditions Property
 
-| Type | Default | Read Only | Description |
+| Type | Default Value | Read Only | Description |
 | --- | --- | --- | --- |
 | IList<[`ImageRendition`](../../9-imagerendition/index.md)> | n/a | Yes | The set of renditions of the image at different locations within the document. |
 

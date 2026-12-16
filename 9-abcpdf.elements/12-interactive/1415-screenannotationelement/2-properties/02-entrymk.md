@@ -8,7 +8,7 @@
 
 Represents the "MK" entry of the screen annotation object.
 
-It is an optional entry defined as part of the PDF 1.0 specification.
+It is an optional entry defined as part of the PDF 1.5 specification.
 
 It contains an [AppearanceCharacteristicsElement](../../1417-appearancecharacteristicselement/index.md).
 

@@ -1,6 +1,6 @@
 # Width Property
 
-| Type | Default | Read Only | Description |
+| Type | Default Value | Read Only | Description |
 | --- | --- | --- | --- |
 | `int` | See description. | Yes | The width of the current frame (pixels). |
 

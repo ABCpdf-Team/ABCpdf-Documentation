@@ -1,6 +1,6 @@
 # Attributes Property
 
-| [Type](01-type.md) | Default Value | Read Only | Description |
+| Type | Default Value | Read Only | Description |
 | --- | --- | --- | --- |
 | [`DictAtom`](../../../7-abcpdf.atoms/dictatom/index.md) | null | No | Any attributes for this tag. |
 

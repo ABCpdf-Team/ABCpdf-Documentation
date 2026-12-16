@@ -1,6 +1,6 @@
 # AdbeExtLevel Property
 
-| Type | Default | Read Only | Description |
+| Type | Default Value | Read Only | Description |
 | --- | --- | --- | --- |
 | `int[]` | null | No | The minimum extension level of Adobe Supplement to the PDF specification required to support this object. |
 

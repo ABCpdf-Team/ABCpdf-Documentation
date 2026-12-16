@@ -8,7 +8,7 @@
 
 Represents the "TA" entry of the go-to-3d-view action object.
 
-It is a required entry defined as part of the PDF 1.0 specification.
+It is a required entry defined as part of the PDF 1.6 specification.
 
 It contains an [AnnotationElement](../../1391-annotationelement/index.md).
 

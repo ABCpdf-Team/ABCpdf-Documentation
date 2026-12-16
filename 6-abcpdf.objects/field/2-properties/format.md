@@ -12,7 +12,7 @@ The PDF specification does not define how fields should be formatted. Acrobat us
 
 This property reflects the JavaScript formatting function which is being used and the values which are being passed to it. A typical value might be:
 
-```jscript
+```js
 AFNumber_Format(2, 3, 0, 0, "", true);
 ```
 
@@ -20,7 +20,7 @@ This defines a number format with two decimal places. Other typical formatting f
 
 For a definitive guide to these formatting functions you should see the JavaScripts which come installed with your version of Acrobat. However as of early 2019, the following are defined.
 
-```jscript
+```js
 AFNumber_Format(decimals, separator, negative, unused, currency, prepend);
 AFPercent_Format(decimals, separator);
 AFSpecial_Format(special_type)

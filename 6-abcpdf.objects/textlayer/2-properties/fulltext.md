@@ -1,6 +1,6 @@
 # FullText Property
 
-| Type | Default | Read Only | Description |
+| Type | Default Value | Read Only | Description |
 | --- | --- | --- | --- |
 | `string` | n/a | Yes | The full text provided in the initial call to AddTextStyled or AddText. |
 

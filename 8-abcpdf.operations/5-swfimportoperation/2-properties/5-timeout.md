@@ -1,6 +1,6 @@
 # Timeout Property
 
-| Type | Default | Read Only | Description |
+| Type | Default Value | Read Only | Description |
 | --- | --- | --- | --- |
 | `TimeSpan?` | null | No | Gets or sets the time-out for script execution. |
 

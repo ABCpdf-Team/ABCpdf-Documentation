@@ -29,8 +29,3 @@ However generally you will want to derive from ValidationBase as it includes a n
 | [ReportIncorrectNumberOfEntries](1-methods/11-reportincorrectnumberofentries.md) | Called to report an array with an incorrect number of entries. |
 | [ReportException](1-methods/12-reportexception.md) | Called to report an Exception that was thrown during validation. |
 | [ReportRecursiveStructure](1-methods/13-reportrecursivestructure.md) | Called to report detection of a recursive structure. |
-
-## Properties
-
-| Property | Description |
-| --- | --- |

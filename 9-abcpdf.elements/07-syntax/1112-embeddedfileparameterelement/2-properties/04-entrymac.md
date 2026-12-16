@@ -8,7 +8,7 @@
 
 Represents the "Mac" entry of the embedded file parameter dictionary object.
 
-It is an optional entry defined as part of the PDF 1.0 specification. It was deprecated in PDF 2.0.
+It is an optional entry defined as part of the PDF 1.3 specification. It was deprecated in PDF 2.0.
 
 It contains a [MacOSFileInformationElement](../../1113-macosfileinformationelement/index.md).
 

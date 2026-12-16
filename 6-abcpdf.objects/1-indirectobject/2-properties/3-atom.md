@@ -1,6 +1,6 @@
 # Atom Property
 
-| Type | Default | Read Only | Description |
+| Type | Default Value | Read Only | Description |
 | --- | --- | --- | --- |
 | [`Atom`](../../../7-abcpdf.atoms/1-atom/index.md) | n/a | No | The Atom contained by the IndirectObject. |
 

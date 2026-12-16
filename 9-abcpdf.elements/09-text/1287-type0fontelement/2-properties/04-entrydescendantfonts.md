@@ -8,7 +8,7 @@
 
 Represents the "DescendantFonts" entry of the type 0 font dictionary object.
 
-It is a required entry defined as part of the PDF 1.0 specification.
+It is a required entry defined as part of the PDF 1.2 specification.
 
 It contains an array which contains [CIDFontElements](../../1277-cidfontelement/index.md).
 

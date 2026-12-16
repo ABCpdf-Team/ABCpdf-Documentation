@@ -8,7 +8,7 @@
 
 Represents the "PS" entry of the projection dictionary object.
 
-It is an optional entry defined as part of the PDF 1.0 specification.
+It is an optional entry defined as part of the PDF 1.6 specification.
 
 This property may contain one of two different types:.
 

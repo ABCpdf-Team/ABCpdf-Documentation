@@ -1,6 +1,6 @@
 # PostScriptName Property
 
-| Type | Default | Read Only | Description |
+| Type | Default Value | Read Only | Description |
 | --- | --- | --- | --- |
 | `string` | n/a | Yes | The name the font will be known by on a PostScript printer. |
 

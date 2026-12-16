@@ -8,7 +8,7 @@
 
 Represents the "A" entry of the target dictionary object.
 
-It is defined as part of the PDF 1.0 specification.
+It is defined as part of the PDF 1.6 specification.
 
 This property may contain one of two different types:.
 

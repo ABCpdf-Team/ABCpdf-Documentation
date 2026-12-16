@@ -8,7 +8,7 @@
 
 Represents the "R" entry of the web capture image set object.
 
-It is a required entry defined as part of the PDF 1.0 specification.
+It is a required entry defined as part of the PDF 1.3 specification. It was deprecated in PDF 2.0.
 
 It contains an array which contains integers, representing PDF numeric objects.
 

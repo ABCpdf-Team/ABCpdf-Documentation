@@ -8,7 +8,7 @@
 
 Represents the "FontFile" entry of the font descriptor object.
 
-It is an optional entry defined as part of the PDF 1.0 specification.
+It is an optional entry defined as part of the PDF 1.1 specification.
 
 It contains an [EmbeddedFontStreamElement](../../1298-embeddedfontstreamelement/index.md).
 

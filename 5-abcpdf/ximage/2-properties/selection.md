@@ -1,6 +1,6 @@
 # Selection Property
 
-| Type | Default | Read Only | Description |
+| Type | Default Value | Read Only | Description |
 | --- | --- | --- | --- |
 | [`XRect`](../../xrect/index.md) | The dimensions of the current frame. | Yes | The current selection rectangle. |
 

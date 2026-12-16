@@ -1,6 +1,6 @@
 # Indirect Property
 
-| Type | Default | Read Only | Description |
+| Type | Default Value | Read Only | Description |
 | --- | --- | --- | --- |
 | `bool` | See description. | Yes | Whether the image will be added using indirect mode. |
 

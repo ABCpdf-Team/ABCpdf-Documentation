@@ -1,6 +1,6 @@
 # IncludeColor Property
 
-| Type | Default | Read Only | Description |
+| Type | Default Value | Read Only | Description |
 | --- | --- | --- | --- |
 | `bool` | false | No | Whether to include color information in the output. |
 

@@ -1,6 +1,6 @@
 # Successful Property
 
-| Type | Default | Read Only | Description |
+| Type | Default Value | Read Only | Description |
 | --- | --- | --- | --- |
 | `bool` | n/a | Yes | Gets a value indicating whether the processing was successful. |
 

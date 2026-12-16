@@ -8,7 +8,7 @@
 
 Represents the "Pages" entry of the separation dictionary object.
 
-It is a required entry defined as part of the PDF 1.0 specification.
+It is a required entry defined as part of the PDF 1.3 specification. It was deprecated in PDF 2.0.
 
 It contains an array which contains [PageObjectElements](../../../07-syntax/1085-pageobjectelement/index.md).
 

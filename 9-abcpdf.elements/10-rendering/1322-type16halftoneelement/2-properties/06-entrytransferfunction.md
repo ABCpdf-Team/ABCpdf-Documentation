@@ -8,7 +8,7 @@
 
 Represents the "TransferFunction" entry of the type 16 halftone dictionary object.
 
-It is an optional entry defined as part of the PDF 1.0 specification.
+It is an optional entry defined as part of the PDF 1.3 specification.
 
 This property may contain one of two different types:.
 

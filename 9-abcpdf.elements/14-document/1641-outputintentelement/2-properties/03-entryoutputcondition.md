@@ -8,7 +8,7 @@
 
 Represents the "OutputCondition" entry of the output intent dictionary object.
 
-It is an optional entry defined as part of the PDF 1.0 specification.
+It is an optional entry defined as part of the PDF 1.4 specification.
 
 It contains a string representing a PDF string object.
 

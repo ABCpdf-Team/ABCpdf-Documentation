@@ -8,7 +8,7 @@
 
 Represents the "ColorSpace" entry of the separation dictionary object.
 
-It is an optional entry defined as part of the PDF 1.0 specification.
+It is an optional entry defined as part of the PDF 1.3 specification. It was deprecated in PDF 2.0.
 
 It contains an array which contains [ColorSpaceElements](../../../08-graphics/0020-colorspaceelement/index.md).
 

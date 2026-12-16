@@ -1,6 +1,6 @@
 # TextNext Property
 
-| Type | Default | Read Only | Description |
+| Type | Default Value | Read Only | Description |
 | --- | --- | --- | --- |
 | `int` | n/a | No | The offset to the character which will be drawn at the start of next item in the chain. |
 

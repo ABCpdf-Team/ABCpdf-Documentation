@@ -8,7 +8,7 @@
 
 Represents the "BBox" entry of the standard layout attributes object.
 
-It is defined as part of the PDF 1.0 specification.
+It is defined as part of the PDF 1.4 specification.
 
 It contains a [RectangleElement](../../../07-syntax/0017-rectangleelement/index.md).
 

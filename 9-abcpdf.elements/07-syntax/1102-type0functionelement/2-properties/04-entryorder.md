@@ -8,11 +8,11 @@
 
 Represents the "Order" entry of the type 0 function dictionary object.
 
-It is an optional entry defined as part of the PDF 1.0 specification.
+It is an optional entry defined as part of the PDF 1.2 specification.
 
 It contains an integer representing a PDF numeric object.
 
-It should have a minimum value of 1 and a maximum of 3.
+It should have a value of 1 or 3.
 
 The PDF specification states that this item assumes a value of 1 if no value has been provided.
 

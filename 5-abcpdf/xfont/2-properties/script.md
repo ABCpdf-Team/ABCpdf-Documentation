@@ -1,6 +1,6 @@
 # Script Property
 
-| Type | Default | Read Only | Description |
+| Type | Default Value | Read Only | Description |
 | --- | --- | --- | --- |
 | `bool` | n/a | Yes | Whether the font is in a script style. |
 

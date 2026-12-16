@@ -8,7 +8,7 @@
 
 Represents the "OCGs" entry of the optional content membership dictionary object.
 
-It is an optional entry defined as part of the PDF 1.0 specification.
+It is an optional entry defined as part of the PDF 1.5 specification.
 
 It contains an array which contains [OptionalContentGroupElements](../../1230-optionalcontentgroupelement/index.md).
 

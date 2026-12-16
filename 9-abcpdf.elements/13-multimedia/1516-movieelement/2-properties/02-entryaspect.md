@@ -8,7 +8,7 @@
 
 Represents the "Aspect" entry of the movie dictionary object.
 
-It is an optional entry defined as part of the PDF 1.0 specification.
+It is an optional entry defined as part of the PDF 1.2 specification. It was deprecated in PDF 2.0.
 
 It contains an array which contains integers, representing PDF numeric objects.
 

@@ -8,7 +8,7 @@
 
 Represents the "Prev" entry of the cross-reference stream dictionary object.
 
-It is defined as part of the PDF 1.0 specification.
+It is defined as part of the PDF 1.5 specification.
 
 It contains an integer representing a PDF numeric object.
 

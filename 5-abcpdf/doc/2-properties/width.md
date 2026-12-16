@@ -1,6 +1,6 @@
 # Width Property
 
-| Type | Default | Read Only | Description |
+| Type | Default Value | Read Only | Description |
 | --- | --- | --- | --- |
 | `double` | 1.0 | No | The current line width. |
 

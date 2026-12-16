@@ -1,6 +1,6 @@
 # Metadata Property
 
-| Type | Default | Read Only | Description |
+| Type | Default Value | Read Only | Description |
 | --- | --- | --- | --- |
 | [`Metadata`](../../metadata/index.md) | n/a | No | Any document level Metadata. |
 

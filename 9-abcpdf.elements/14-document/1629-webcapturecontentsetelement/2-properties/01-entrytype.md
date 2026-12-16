@@ -8,7 +8,7 @@
 
 Represents the "Type" entry of the web capture content set object.
 
-It is an optional entry defined as part of the PDF 1.0 specification.
+It is an optional entry defined as part of the PDF 1.0 specification. It was deprecated in PDF 2.0.
 
 It contains a string representing a PDF name object.
 

@@ -1,6 +1,6 @@
 # Rect Property
 
-| Type | Default | Read Only | Description |
+| Type | Default Value | Read Only | Description |
 | --- | --- | --- | --- |
 | [`XRect`](../../../5-abcpdf/xrect/index.md) | n/a | No | The rectangle which defines the position and area of the annotation on the page. |
 

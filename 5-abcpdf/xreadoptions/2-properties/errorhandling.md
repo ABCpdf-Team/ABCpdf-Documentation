@@ -1,6 +1,6 @@
 # ErrorHandling Property
 
-| Type | Default | Read Only | Description |
+| Type | Default Value | Read Only | Description |
 | --- | --- | --- | --- |
 | `ErrorHandlingType` | OutputUntilError | No | The error handling behavior. |
 

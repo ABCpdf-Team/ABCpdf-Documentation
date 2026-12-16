@@ -8,7 +8,7 @@
 
 Represents the "D" entry of the windows launch parameter dictionary object.
 
-It is an optional entry defined as part of the PDF 1.0 specification.
+It is an optional entry defined as part of the PDF 1.1 specification. It was deprecated in PDF 2.0.
 
 It contains a string representing a PDF string object.
 

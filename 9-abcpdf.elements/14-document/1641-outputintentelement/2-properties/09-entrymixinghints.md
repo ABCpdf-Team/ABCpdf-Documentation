@@ -8,7 +8,7 @@
 
 Represents the "MixingHints" entry of the output intent dictionary object.
 
-It is defined as part of the PDF 1.0 specification.
+It is defined as part of the PDF 2.0 specification.
 
 It contains a [DeviceNMixingHintsElement](../../../08-graphics/1171-devicenmixinghintselement/index.md).
 

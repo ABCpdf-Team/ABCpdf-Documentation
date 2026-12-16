@@ -8,7 +8,7 @@
 
 Represents the "PrintingOrder" entry of the devicen mixing hints dictionary object.
 
-It is defined as part of the PDF 1.0 specification.
+It is defined as part of the PDF 1.6 specification.
 
 It contains an array which contains strings, representing PDF name objects.
 

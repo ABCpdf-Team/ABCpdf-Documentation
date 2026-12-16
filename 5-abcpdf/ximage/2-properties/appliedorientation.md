@@ -1,6 +1,6 @@
 # AppliedOrientation Property
 
-| Type | Default | Read Only | Description |
+| Type | Default Value | Read Only | Description |
 | --- | --- | --- | --- |
 | `int` | The value of [Orientation](orientation.md). | No | The orientation transform that should be applied to the image. |
 

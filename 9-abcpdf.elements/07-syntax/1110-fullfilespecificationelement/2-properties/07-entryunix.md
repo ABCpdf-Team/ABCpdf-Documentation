@@ -8,7 +8,7 @@
 
 Represents the "Unix" entry of the full file specification dictionary object.
 
-It is an optional entry defined as part of the PDF 1.0 specification. It was marked obsolescent in PDF 1.7 and deprecated in PDF 2.0.
+It is an optional entry defined as part of the PDF 1.1 specification. It was marked obsolescent in PDF 1.7 and deprecated in PDF 2.0.
 
 It contains a string representing a PDF string object.
 

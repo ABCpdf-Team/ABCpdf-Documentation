@@ -1,6 +1,6 @@
 # IccProfile Property
 
-| Type | Default | Read Only | Description |
+| Type | Default Value | Read Only | Description |
 | --- | --- | --- | --- |
 | [`IccProfile`](../../iccprofile/index.md) | n/a | No | Any ICC Color Profile associated with this color space. |
 

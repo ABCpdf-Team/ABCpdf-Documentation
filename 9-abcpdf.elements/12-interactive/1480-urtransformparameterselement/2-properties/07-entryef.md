@@ -8,11 +8,16 @@
 
 Represents the "EF" entry of the ur transform parameters dictionary object.
 
-It is an optional entry defined as part of the PDF 1.6 specification.
+It is an optional entry defined as part of the PDF 1.6 specification. It was deprecated in PDF 2.0.
 
 It contains an array which contains strings, representing PDF name objects.
 
-If provided, items in this array must always take the value "shall".
+Each item may take one of the following valid values:
+
+- Create
+- Delete
+- Modify
+- Import
 
 For definitive details see:.
 

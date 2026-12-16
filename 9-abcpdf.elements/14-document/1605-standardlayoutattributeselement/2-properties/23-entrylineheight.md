@@ -8,7 +8,7 @@
 
 Represents the "LineHeight" entry of the standard layout attributes object.
 
-It is an optional entry defined as part of the PDF 1.0 specification.
+It is an optional entry defined as part of the PDF 1.4 specification.
 
 This property may contain one of two different types:.
 

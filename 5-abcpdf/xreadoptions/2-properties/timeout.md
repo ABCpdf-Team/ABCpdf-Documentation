@@ -1,6 +1,6 @@
 # Timeout Property
 
-| Type | Default | Read Only | Description |
+| Type | Default Value | Read Only | Description |
 | --- | --- | --- | --- |
 | `int` | 60000 | No | Gets or sets the timeout in milliseconds for external components. |
 

@@ -8,7 +8,7 @@
 
 Represents the "Sound" entry of the sound action object.
 
-It is a required entry defined as part of the PDF 1.0 specification.
+It is a required entry defined as part of the PDF 1.2 specification. It was deprecated in PDF 2.0.
 
 It contains a [SoundObjectStreamElement](../../../13-multimedia/1514-soundobjectstreamelement/index.md).
 

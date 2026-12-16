@@ -1,6 +1,6 @@
 # EffectiveConformance Property
 
-| Type | Default | Read Only | Description |
+| Type | Default Value | Read Only | Description |
 | --- | --- | --- | --- |
 | `PdfConformance` | Pdf | Yes | The effective PdfConformance value. |
 

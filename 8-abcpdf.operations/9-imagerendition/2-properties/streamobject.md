@@ -1,6 +1,6 @@
 # StreamObject Property
 
-| Type | Default | Read Only | Description |
+| Type | Default Value | Read Only | Description |
 | --- | --- | --- | --- |
 | [`StreamObject`](../../../6-abcpdf.objects/streamobject/index.md) | n/a | Yes | The StreamObject in which the image draw operation is contained. |
 

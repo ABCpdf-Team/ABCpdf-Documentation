@@ -8,7 +8,7 @@
 
 Represents the "P" entry of the bead dictionary object.
 
-It is a required entry defined as part of the PDF 1.0 specification.
+It is a required entry defined as part of the PDF 1.1 specification.
 
 It contains a [PageObjectElement](../../../07-syntax/1085-pageobjectelement/index.md).
 

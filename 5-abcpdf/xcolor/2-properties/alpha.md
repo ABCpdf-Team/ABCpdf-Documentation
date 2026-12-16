@@ -1,6 +1,6 @@
 # Alpha Property
 
-| Type | Default | Read Only | Description |
+| Type | Default Value | Read Only | Description |
 | --- | --- | --- | --- |
 | `int` | 255 | No | The alpha opacity. |
 

@@ -8,9 +8,9 @@
 
 Represents the "CIDSystemInfo" entry of the cmap stream dictionary object.
 
-It is a required entry defined as part of the PDF 1.0 specification.
+It is a required entry defined as part of the PDF 1.2 specification.
 
-It contains an [Element](../../../01-base/1086-element/index.md).
+It contains a [CIDSystemInfoElement](../../1276-cidsysteminfoelement/index.md). If the entry holds an array of these dictionaries it contains an [ArrayElement](../../../01-base/0001-arrayelement_t_/index.md)<[CIDSystemInfoElement](../../1276-cidsysteminfoelement/index.md)>.
 
 For definitive details see:.
 

@@ -1,6 +1,6 @@
 # RawText Property
 
-| Type | Default | Read Only | Description |
+| Type | Default Value | Read Only | Description |
 | --- | --- | --- | --- |
 | `string` | n/a | Yes | The text specified in the drawing operator or the text array item of the drawing operator. |
 

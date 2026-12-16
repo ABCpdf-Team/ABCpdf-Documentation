@@ -1,6 +1,6 @@
 # Indent Property
 
-| Type | Default | Read Only | Description |
+| Type | Default Value | Read Only | Description |
 | --- | --- | --- | --- |
 | `double` | 0 | No | The first line of paragraph indent. |
 

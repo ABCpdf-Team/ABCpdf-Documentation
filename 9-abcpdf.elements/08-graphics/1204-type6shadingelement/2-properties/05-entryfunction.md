@@ -8,7 +8,7 @@
 
 Represents the "Function" entry of the type 6 shading dictionary object.
 
-It is an optional entry defined as part of the PDF 1.0 specification.
+It is an optional entry defined as part of the PDF 1.3 specification.
 
 It contains an array which contains [FunctionElements](../../../07-syntax/1101-functionelement/index.md).
 

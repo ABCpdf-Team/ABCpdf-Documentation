@@ -1,6 +1,6 @@
 # UnembedUnusualFonts Property
 
-| Type | Default | Read Only | Description |
+| Type | Default Value | Read Only | Description |
 | --- | --- | --- | --- |
 | `bool` | false | No | Whether to unembed embedded fonts that do not have an obvious substitute on the local machine. |
 

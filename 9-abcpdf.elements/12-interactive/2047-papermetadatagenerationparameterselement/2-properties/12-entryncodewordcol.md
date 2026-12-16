@@ -8,7 +8,7 @@
 
 Represents the "nCodeWordCol" entry of the papermetadata generation parameters dictionary object.
 
-It is defined as part of the PDF 1.0 specification.
+It is defined as part of the PDF 1.7 Extension Level 3 specification. It is not part of PDF 2.0.
 
 It contains a double representing a PDF numeric object.
 

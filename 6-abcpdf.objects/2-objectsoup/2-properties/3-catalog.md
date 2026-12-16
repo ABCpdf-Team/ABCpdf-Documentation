@@ -1,6 +1,6 @@
 # Catalog Property
 
-| Type | Default | Read Only | Description |
+| Type | Default Value | Read Only | Description |
 | --- | --- | --- | --- |
 | [`Catalog`](../../catalog/index.md) | n/a | Yes | The Catalog for the document. |
 

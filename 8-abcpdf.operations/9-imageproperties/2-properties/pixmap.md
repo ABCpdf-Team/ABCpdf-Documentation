@@ -1,6 +1,6 @@
 # PixMap Property
 
-| Type | Default | Read Only | Description |
+| Type | Default Value | Read Only | Description |
 | --- | --- | --- | --- |
 | [`PixMap`](../../../6-abcpdf.objects/pixmap/index.md) | n/a | Yes | The PixMap object associated with the image. |
 

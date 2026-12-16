@@ -1,6 +1,6 @@
 # StreamLength Property
 
-| Type | Default | Read Only | Description |
+| Type | Default Value | Read Only | Description |
 | --- | --- | --- | --- |
 | `int` | n/a | Yes | The length within the uncompressed StreamObject of the drawing operation that contains this image draw operation. |
 

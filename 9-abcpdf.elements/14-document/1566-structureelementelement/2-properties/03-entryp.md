@@ -8,7 +8,7 @@
 
 Represents the "P" entry of the structure element dictionary object.
 
-It is a required entry defined as part of the PDF 1.0 specification.
+It is a required entry defined as part of the PDF 1.3 specification.
 
 This property may contain one of two different types:.
 

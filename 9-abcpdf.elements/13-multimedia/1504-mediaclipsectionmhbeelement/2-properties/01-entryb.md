@@ -8,7 +8,7 @@
 
 Represents the "B" entry of the media clip section mh/be dictionary object.
 
-It is an optional entry defined as part of the PDF 1.0 specification.
+It is an optional entry defined as part of the PDF 1.5 specification.
 
 It contains a [MediaOffsetElement](../../1509-mediaoffsetelement/index.md).
 

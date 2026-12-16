@@ -1,6 +1,6 @@
 # Bookmarks Property
 
-| Type | Default | Read Only | Description |
+| Type | Default Value | Read Only | Description |
 | --- | --- | --- | --- |
 | `BookmarkType` | DontCare | No | Bookmark creation strategy. |
 

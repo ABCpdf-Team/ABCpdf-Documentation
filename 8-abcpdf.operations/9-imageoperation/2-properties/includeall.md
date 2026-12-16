@@ -1,6 +1,6 @@
 # IncludeAll Property
 
-| Type | Default | Read Only | Description |
+| Type | Default Value | Read Only | Description |
 | --- | --- | --- | --- |
 | `bool` | false | No | Whether to include all images in the analysis to allow the detection of orphans. |
 

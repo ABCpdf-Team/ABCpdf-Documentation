@@ -8,7 +8,7 @@
 
 Represents the "Print" entry of the optional content usage dictionary object.
 
-It is an optional entry defined as part of the PDF 1.0 specification.
+It is an optional entry defined as part of the PDF 1.5 specification.
 
 It contains an [OptionalContentUsagePrintElement](../../1240-optionalcontentusageprintelement/index.md).
 

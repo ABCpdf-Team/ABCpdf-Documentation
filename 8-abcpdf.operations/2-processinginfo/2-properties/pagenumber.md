@@ -1,6 +1,6 @@
 # PageNumber Property
 
-| Type | Default | Read Only | Description |
+| Type | Default Value | Read Only | Description |
 | --- | --- | --- | --- |
 | `int?` | n/a | No | Gets or sets the page number of the source page being/to be processed. |
 

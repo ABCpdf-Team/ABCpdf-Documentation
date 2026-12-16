@@ -1,6 +1,6 @@
 # FlashVars Property
 
-| Type | Default | Read Only | Description |
+| Type | Default Value | Read Only | Description |
 | --- | --- | --- | --- |
 | `IEnumerable<KeyValuePair<string, object>>` | null | No | The Flash variables. |
 

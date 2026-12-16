@@ -35,5 +35,6 @@ Inherited methods: [HalftoneElement](../1316-halftoneelement/index.md).
 | [EntryXsquare](2-properties/02-entryxsquare.md) | Represents the "Xsquare" entry of the type 10 halftone dictionary object. |
 | [EntryYsquare](2-properties/03-entryysquare.md) | Represents the "Ysquare" entry of the type 10 halftone dictionary object. |
 | [EntryTransferFunction](2-properties/04-entrytransferfunction.md) | Represents the "TransferFunction" entry of the type 10 halftone dictionary object. |
+| [StreamElement](https://www.websupergoo.com/helppdfnet/source/9-abcpdf.elements/10-rendering/1321-type10halftoneelement/2-properties/05-streamelement.htm) | The StreamElement associated with this class. |
 
 Inherited properties: [HalftoneElement](../1316-halftoneelement/index.md).

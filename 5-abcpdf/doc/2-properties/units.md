@@ -1,6 +1,6 @@
 # Units Property
 
-| Type | Default | Read Only | Description |
+| Type | Default Value | Read Only | Description |
 | --- | --- | --- | --- |
 | `UnitType` | UnitType.Points | No | The current measurement units. |
 

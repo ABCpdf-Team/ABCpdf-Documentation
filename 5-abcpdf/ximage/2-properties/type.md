@@ -1,6 +1,6 @@
 # Type Property
 
-| Type | Default | Read Only | Description |
+| Type | Default Value | Read Only | Description |
 | --- | --- | --- | --- |
 | `string` | See description. | Yes | The type of image. |
 

@@ -1,6 +1,6 @@
 # Item Property
 
-| Type | Default | Read Only | Description |
+| Type | Default Value | Read Only | Description |
 | --- | --- | --- | --- |
 | [`Field`](../../../6-abcpdf.objects/field/index.md) this\[string name\] | n/a | No | Gets or sets a particular field referenced by full name. |
 

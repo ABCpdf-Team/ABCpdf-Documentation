@@ -8,13 +8,13 @@
 
 Represents the "UseCMap" entry of the cmap stream dictionary object.
 
-It is an optional entry defined as part of the PDF 1.0 specification.
+It is an optional entry defined as part of the PDF 1.2 specification.
 
 This property may contain one of two different types:.
 
 1\) A string representing a PDF name object.
 
-2\) A [StreamElement](../../../07-syntax/1028-streamelement/index.md).
+2\) A [CMapStreamElement](../index.md).
 
 For definitive details see:.
 

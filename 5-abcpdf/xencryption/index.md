@@ -30,8 +30,10 @@ Implements: IDisposable
 | [CanPrintHi](2-properties/canprinthi.md) | Whether a user can print a high resolution copy of the document. |
 | [EncryptMetadata](2-properties/encryptmetadata.md) | Whether to encrypt the document metadata for encryption levels of type 4 or above. |
 | [OwnerPassword](2-properties/ownerpassword.md) | The owner password. |
+| [OwnerPasswordKnown](https://www.websupergoo.com/helppdfnet/source/5-abcpdf/xencryption/2-properties/ownerpasswordknown.htm) | Whether the owner password is known. |
 | [Password](2-properties/password.md) | The user password. |
 | [StreamCryptionMethod](2-properties/streamcryptionmethod.md) | The crypt method for streams for encryption levels of type 4 or above. |
 | [String](2-properties/string.md) | The encryption settings as a string. |
 | [StringCryptionMethod](2-properties/stringcryptionmethod.md) | The crypt method for strings for encryption levels of type 4 or above. |
 | [Type](2-properties/type.md) | The level of encryption to use. |
+| [UserPasswordKnown](https://www.websupergoo.com/helppdfnet/source/5-abcpdf/xencryption/2-properties/userpasswordknown.htm) | Whether the user password is known. |

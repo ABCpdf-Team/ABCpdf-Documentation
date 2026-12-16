@@ -1,6 +1,6 @@
 # BaseColorSpaceType Property
 
-| Type | Default | Read Only | Description |
+| Type | Default Value | Read Only | Description |
 | --- | --- | --- | --- |
 | `ColorSpaceType` | n/a | Yes | The base type of color space. |
 

@@ -1,6 +1,6 @@
 # PreserveSpace Property
 
-| Type | Default | Read Only | Description |
+| Type | Default Value | Read Only | Description |
 | --- | --- | --- | --- |
 | `bool` | false | No | Whether to preserve white space characters for plain text. |
 

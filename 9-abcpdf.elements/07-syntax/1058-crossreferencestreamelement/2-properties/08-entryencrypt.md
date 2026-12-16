@@ -8,7 +8,7 @@
 
 Represents the "Encrypt" entry of the cross-reference stream dictionary object.
 
-It is defined as part of the PDF 1.1 specification.
+It is defined as part of the PDF 1.5 specification.
 
 It contains an [EncryptionElement](../../1064-encryptionelement/index.md).
 

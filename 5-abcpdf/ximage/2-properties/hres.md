@@ -1,6 +1,6 @@
 # HRes Property
 
-| Type | Default | Read Only | Description |
+| Type | Default Value | Read Only | Description |
 | --- | --- | --- | --- |
 | `double` | See description. | Yes | The horizontal resolution of the current frame (DPI). |
 

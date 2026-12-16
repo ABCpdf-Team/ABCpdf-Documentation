@@ -8,7 +8,7 @@
 
 Represents the "Flags" entry of the submit-form action object.
 
-It is an optional entry defined as part of the PDF 1.0 specification.
+It is an optional entry defined as part of the PDF 1.2 specification.
 
 It contains an integer representing a PDF numeric object.
 

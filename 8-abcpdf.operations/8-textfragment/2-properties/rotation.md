@@ -1,6 +1,6 @@
 # Rotation Property
 
-| Type | Default | Read Only | Description |
+| Type | Default Value | Read Only | Description |
 | --- | --- | --- | --- |
 | `int` | n/a | Yes | The angle of rotation of the fragment in degrees. |
 

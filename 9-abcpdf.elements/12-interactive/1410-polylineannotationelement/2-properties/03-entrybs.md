@@ -8,7 +8,7 @@
 
 Represents the "BS" entry of the polyline annotation object.
 
-It is an optional entry defined as part of the PDF 1.0 specification.
+It is an optional entry defined as part of the PDF 1.5 specification.
 
 It contains a [BorderStyleElement](../../1394-borderstyleelement/index.md).
 

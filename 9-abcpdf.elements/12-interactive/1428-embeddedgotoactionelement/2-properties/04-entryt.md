@@ -8,7 +8,7 @@
 
 Represents the "T" entry of the embedded go-to action object.
 
-It is defined as part of the PDF 1.0 specification.
+It is defined as part of the PDF 1.6 specification.
 
 It contains a [TargetElement](../../1428-targetelement/index.md).
 

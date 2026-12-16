@@ -1,6 +1,6 @@
 # Handled Property
 
-| Type | Default | Read Only | Description |
+| Type | Default Value | Read Only | Description |
 | --- | --- | --- | --- |
 | `bool` | false | No | Gets or sets a value that indicates whether the event handler has handled the event so that the operation skips the default processing. |
 

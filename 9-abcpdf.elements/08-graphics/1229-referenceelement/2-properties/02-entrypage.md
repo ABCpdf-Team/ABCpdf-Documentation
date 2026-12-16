@@ -8,7 +8,7 @@
 
 Represents the "Page" entry of the reference dictionary object.
 
-It is a required entry defined as part of the PDF 1.0 specification.
+It is a required entry defined as part of the PDF 1.4 specification.
 
 This property may contain one of two different types:.
 

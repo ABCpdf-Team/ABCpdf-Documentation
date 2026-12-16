@@ -8,7 +8,7 @@
 
 Represents the "C2W" entry of the 3d view dictionary object.
 
-It is defined as part of the PDF 1.0 specification.
+It is defined as part of the PDF 1.6 specification.
 
 It contains an array which contains doubles, representing PDF numeric objects.
 

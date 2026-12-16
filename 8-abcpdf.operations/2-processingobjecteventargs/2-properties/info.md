@@ -1,6 +1,6 @@
 # Info Property
 
-| Type | Default | Read Only | Description |
+| Type | Default Value | Read Only | Description |
 | --- | --- | --- | --- |
 | [`ProcessingInfo`](../../2-processinginfo/index.md) | n/a | Yes | Gets the ProcessingInfo containing related information. |
 

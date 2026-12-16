@@ -1,6 +1,6 @@
 # TextEnd Property
 
-| Type | Default | Read Only | Description |
+| Type | Default Value | Read Only | Description |
 | --- | --- | --- | --- |
 | `int` | n/a | Yes | The offset to the last character drawn onto this layer. |
 

@@ -8,7 +8,7 @@
 
 Represents the "R" entry of the signature dictionary object.
 
-It is an optional entry defined as part of the PDF 1.0 specification. It was deprecated in PDF 2.0.
+It is an optional entry defined as part of the PDF 1.3 specification. It should not be used from PDF 1.5 and was deprecated in PDF 2.0.
 
 It contains an integer representing a PDF numeric object.
 

@@ -8,7 +8,7 @@
 
 Represents the "R" entry of the standard security handler encryption dictionary object.
 
-It is a required entry defined as part of the PDF 1.0 specification.
+It is a required entry defined as part of the PDF 1.1 specification.
 
 It contains an integer representing a PDF numeric object.
 
@@ -18,6 +18,7 @@ This item may take one of the following valid values:.
 - 3
 - 4
 - 5
+- 6
 
 For definitive details see:.
 

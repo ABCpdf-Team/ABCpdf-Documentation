@@ -8,7 +8,7 @@
 
 Represents the "PID" entry of the media player info dictionary object.
 
-It is a required entry defined as part of the PDF 1.0 specification.
+It is a required entry defined as part of the PDF 1.5 specification.
 
 It contains a [SoftwareIdentifierElement](../../1512-softwareidentifierelement/index.md).
 

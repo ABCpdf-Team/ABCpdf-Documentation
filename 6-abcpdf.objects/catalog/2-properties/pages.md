@@ -1,6 +1,6 @@
 # Pages Property
 
-| Type | Default | Read Only | Description |
+| Type | Default Value | Read Only | Description |
 | --- | --- | --- | --- |
 | [`Pages`](../../pages/index.md) | n/a | Yes | The root Pages object. |
 

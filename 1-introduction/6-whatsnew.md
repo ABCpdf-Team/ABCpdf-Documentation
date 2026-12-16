@@ -22,6 +22,8 @@ On Linux the temporary files ABCpdf uses - including those used to communicate w
 
 And the messages between ABCpdf and ABCChrome are now more tightly specified and more carefully checked.
 
+Encryption Settings
+
 ## Ubuntu 26
 
 We have expanded our Linux support to include Ubuntu 26.04 LTS. Being the latest stable long-term support release, it will receive security and maintenance updates for five years (until April 2031). This means you can deploy your PDF workflows on a modern, well-supported foundation without having to worry about compatibility with older libraries.

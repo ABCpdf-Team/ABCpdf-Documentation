@@ -1,6 +1,6 @@
 # Data Property
 
-| Type | Default | Read Only | Description |
+| Type | Default Value | Read Only | Description |
 | --- | --- | --- | --- |
 | `byte[]` | n/a | No | The raw un-encoded bytes of the string. |
 

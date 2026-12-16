@@ -1,6 +1,6 @@
 # StreamOffset Property
 
-| Type | Default | Read Only | Description |
+| Type | Default Value | Read Only | Description |
 | --- | --- | --- | --- |
 | `int` | n/a | Yes | The offset within the uncompressed StreamObject to the start of the drawing operation that contains this image draw operation. |
 

@@ -1,6 +1,6 @@
 # Password Property
 
-| Type | Default | Read Only | Description |
+| Type | Default Value | Read Only | Description |
 | --- | --- | --- | --- |
 | `string` | null | No | The password needed to read the source. |
 

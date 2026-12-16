@@ -1,6 +1,6 @@
 # ReadModule Property
 
-| Type | Default | Read Only | Description |
+| Type | Default Value | Read Only | Description |
 | --- | --- | --- | --- |
 | `ReadModuleType` | Default | No | Gets or sets the module to use. |
 

@@ -8,7 +8,7 @@
 
 Represents the "IT" entry of the projection annotation object.
 
-It is an optional entry defined as part of the PDF 1.6 specification.
+It is an optional entry defined as part of the PDF 1.7 Extension Level 3 specification.
 
 It contains a string representing a PDF name object.
 

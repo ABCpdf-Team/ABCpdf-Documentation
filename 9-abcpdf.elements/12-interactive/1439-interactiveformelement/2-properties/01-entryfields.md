@@ -8,7 +8,7 @@
 
 Represents the "Fields" entry of the interactive form dictionary object.
 
-It is a required entry defined as part of the PDF 1.0 specification.
+It is a required entry defined as part of the PDF 1.2 specification.
 
 It contains an array which contains [FieldElements](../../1440-fieldelement/index.md).
 

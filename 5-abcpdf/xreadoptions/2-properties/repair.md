@@ -1,4 +1,4 @@
-# Repair
+# Repair Property
 
 | Type | Default Value | Read Only | Description |
 | --- | --- | --- | --- |

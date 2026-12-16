@@ -1,6 +1,6 @@
 # Rectangle Property
 
-| Type | Default | Read Only | Description |
+| Type | Default Value | Read Only | Description |
 | --- | --- | --- | --- |
 | `Rectangle` | n/a | No | The System.Drawing.Rectangle. |
 

@@ -1,6 +1,6 @@
 # RenderingMode Property
 
-| Type | Default | Read Only | Description |
+| Type | Default Value | Read Only | Description |
 | --- | --- | --- | --- |
 | `TextRenderingMode` | n/a | Yes | The text rendering mode used for drawing this text fragment. |
 

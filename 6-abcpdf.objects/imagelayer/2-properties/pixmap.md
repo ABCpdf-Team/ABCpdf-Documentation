@@ -1,6 +1,6 @@
 # PixMap Property
 
-| Type | Default | Read Only | Description |
+| Type | Default Value | Read Only | Description |
 | --- | --- | --- | --- |
 | [`PixMap`](../../pixmap/index.md) | n/a | Yes | The PixMap containing the image data. |
 

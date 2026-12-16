@@ -48,5 +48,6 @@ Inherited methods: [Element](../../01-base/1086-element/index.md).
 | [EntryProp_Build](2-properties/16-entryprop_build.md) | Represents the "Prop_Build" entry of the signature dictionary object. |
 | [EntryProp_AuthTime](2-properties/17-entryprop_authtime.md) | Represents the "Prop_AuthTime" entry of the signature dictionary object. |
 | [EntryProp_AuthType](2-properties/18-entryprop_authtype.md) | Represents the "Prop_AuthType" entry of the signature dictionary object. |
+| [EntryADBE_Build](https://www.websupergoo.com/helppdfnet/source/9-abcpdf.elements/12-interactive/1475-signatureelement/2-properties/19-entryadbe_build.htm) | Represents the "ADBE_Build" entry of the signature dictionary object. |
 
 Inherited properties: [Element](../../01-base/1086-element/index.md).

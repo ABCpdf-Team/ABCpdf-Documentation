@@ -8,7 +8,7 @@
 
 Represents the "V" entry of the fieldmdp transform parameters dictionary object.
 
-It is an optional entry defined as part of the PDF 1.0 specification.
+It is an optional entry defined as part of the PDF 1.5 specification.
 
 It contains a string representing a PDF name object.
 
@@ -17,7 +17,6 @@ The PDF specification states that this item assumes a value of "1.2" if no value
 This item may take one of the following valid values:.
 
 - 1.2
-- 1
 
 For definitive details see:.
 

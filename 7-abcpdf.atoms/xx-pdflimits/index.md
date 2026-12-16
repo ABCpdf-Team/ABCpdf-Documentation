@@ -9,11 +9,6 @@ All the methods and properties on this class are static, so you will never need 
 - System.Object
   - **WebSupergoo.ABCpdf14.Atoms.PDFLimits**
 
-## Methods
-
-| Method | Description |
-| --- | --- |
-
 ## Properties
 
 | Property | Description |

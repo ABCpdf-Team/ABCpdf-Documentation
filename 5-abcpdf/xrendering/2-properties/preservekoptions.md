@@ -1,8 +1,8 @@
 # PreserveKOptions Property
 
-| Type | Default | Read Write | Description |
+| Type | Default Value | Read Only | Description |
 | --- | --- | --- | --- |
-| `BlackPreservation` | Intent | Yes | Determines how or if color transforms preserve black when rendering to CMYK. |
+| `BlackPreservation` | Intent | No | Determines how or if color transforms preserve black when rendering to CMYK. |
 
 ## Notes
 

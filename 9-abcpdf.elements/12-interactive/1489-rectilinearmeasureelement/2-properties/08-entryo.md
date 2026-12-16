@@ -8,7 +8,7 @@
 
 Represents the "O" entry of the rectilinear measure dictionary object.
 
-It is an optional entry defined as part of the PDF 1.0 specification.
+It is an optional entry defined as part of the PDF 1.6 specification.
 
 It contains an array which contains doubles, representing PDF numeric objects.
 

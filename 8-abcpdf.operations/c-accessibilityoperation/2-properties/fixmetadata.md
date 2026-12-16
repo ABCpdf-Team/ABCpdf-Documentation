@@ -1,6 +1,6 @@
 # FixMetadata Property
 
-| Type | Default | Read Only | Description |
+| Type | Default Value | Read Only | Description |
 | --- | --- | --- | --- |
 | `bool` | true | No | Whether to attempt to fix or add metadata that may be required for accessibility. |
 

@@ -8,7 +8,7 @@
 
 Represents the "SignaturePolicyOID" entry of the certificate seed value dictionary object.
 
-It is defined as part of the PDF 1.0 specification.
+It is defined as part of the PDF 2.0 specification.
 
 It contains a string representing a PDF string object.
 

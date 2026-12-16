@@ -8,7 +8,7 @@
 
 Represents the "Fields" entry of the signature field lock dictionary object.
 
-It is defined as part of the PDF 1.0 specification.
+It is defined as part of the PDF 1.5 specification.
 
 It contains an array which contains strings, representing PDF string objects.
 

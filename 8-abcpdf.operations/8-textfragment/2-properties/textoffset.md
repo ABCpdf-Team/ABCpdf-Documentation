@@ -1,6 +1,6 @@
 # TextOffset Property
 
-| Type | Default | Read Only | Description |
+| Type | Default Value | Read Only | Description |
 | --- | --- | --- | --- |
 | `int` | n/a | Yes | The offset to the Text of this fragment. |
 
